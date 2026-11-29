@@ -4,6 +4,7 @@ import {
   extractChangelogFromReleases,
   extractFallbackChangelogFromFiles,
   normalizeChangelogNotes,
+  resolveCatalogImageUrl,
 } from "./validate-and-build-catalog.mjs";
 
 test("normalizeChangelogNotes normalizes line endings, collapses blank lines, and truncates cleanly", () => {
@@ -91,5 +92,69 @@ test("extractFallbackChangelogFromFiles reads root CHANGELOG.md when no release 
         notes: "## 0.1.1\n\n- Initial commit release",
       },
     ],
+  );
+});
+
+test("resolveCatalogImageUrl prefers matching Release asset, falls back to pinned commit raw URL, and treats missing standalone assets as optional", async () => {
+  const bytes = Buffer.from("89504e470d0a1a0a0001", "hex");
+  const baseArgs = {
+    bytes,
+    path: "icon.png",
+    maxBytes: 1024,
+    label: "Icon",
+    owner: "TimYuhong",
+    repo: "codexhost-theme-background",
+  };
+
+  // 1. Standalone Release asset attached and matching
+  const assetUrl = "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.5/icon.png";
+  assert.equal(
+    await resolveCatalogImageUrl({
+      ...baseArgs,
+      release: { tag_name: "v1.1.5", assets: [{ name: "icon.png", browser_download_url: assetUrl }] },
+      downloadBytes: async (url) => {
+        assert.equal(url, assetUrl);
+        return bytes;
+      },
+    }),
+    assetUrl,
+  );
+
+  // 2. Standalone Release asset omitted, but identical file exists at the Release's pinned commit
+  const commitSha = "671c45dc01ee87543451c79858bc24b0c0b01a7a";
+  const rawUrl = `https://raw.githubusercontent.com/TimYuhong/codexhost-theme-background/${commitSha}/icon.png`;
+  assert.equal(
+    await resolveCatalogImageUrl({
+      ...baseArgs,
+      release: { tag_name: "v1.1.5", assets: [{ name: "theme-background-1.1.5.zip", browser_download_url: "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.5/theme-background-1.1.5.zip" }] },
+      resolveReleaseCommitSha: async () => commitSha,
+      downloadBytes: async (url, _limit, opts) => {
+        assert.equal(url, rawUrl);
+        assert.equal(opts?.missingOk, true);
+        return bytes;
+      },
+    }),
+    rawUrl,
+  );
+
+  // 3. Standalone Release asset omitted and not present in repo tree -> optional (undefined)
+  assert.equal(
+    await resolveCatalogImageUrl({
+      ...baseArgs,
+      release: { tag_name: "v1.1.5", assets: [] },
+      resolveReleaseCommitSha: async () => commitSha,
+      downloadBytes: async () => undefined,
+    }),
+    undefined,
+  );
+
+  // 4. Standalone Release asset attached but differs from ZIP -> still fails
+  await assert.rejects(
+    resolveCatalogImageUrl({
+      ...baseArgs,
+      release: { tag_name: "v1.1.5", assets: [{ name: "icon.png", browser_download_url: assetUrl }] },
+      downloadBytes: async () => Buffer.from("different"),
+    }),
+    /Published icon differs from ZIP/,
   );
 });

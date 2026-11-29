@@ -458,6 +458,46 @@ function resolveV2TargetsAndApis(manifest) {
   return { targets, apis };
 }
 
+export async function resolveCatalogImageUrl({
+  bytes,
+  path,
+  maxBytes,
+  label,
+  owner,
+  repo,
+  release,
+  sha,
+  resolveReleaseCommitSha,
+  downloadBytes = download,
+}) {
+  const encodedPath = path.split("/").map(encodeURIComponent).join("/");
+  if (release) {
+    const fileName = path.split("/").at(-1);
+    const matches = (release.assets ?? []).filter(({ name }) => name === fileName);
+    if (matches.length > 1)
+      throw new Error(`Multiple Release assets match ${path}`);
+    if (matches.length === 1) {
+      const url = assetUrl(matches[0], owner, repo);
+      if (!bytes.equals(await downloadBytes(url, maxBytes)))
+        throw new Error(`Published ${label.toLowerCase()} differs from ZIP: ${path}`);
+      return url;
+    }
+    const commitSha = resolveReleaseCommitSha ? await resolveReleaseCommitSha() : undefined;
+    if (commitSha) {
+      const rawUrl = `https://raw.githubusercontent.com/${owner}/${repo}/${commitSha}/${encodedPath}`;
+      const downloaded = await downloadBytes(rawUrl, maxBytes, { missingOk: true });
+      if (downloaded && bytes.equals(downloaded)) return rawUrl;
+    }
+    return undefined;
+  }
+  const url = `https://raw.githubusercontent.com/${owner}/${repo}/${sha}/${encodedPath}`;
+  const downloaded = await downloadBytes(url, maxBytes, { missingOk: true });
+  if (!downloaded) return undefined;
+  if (!bytes.equals(downloaded))
+    throw new Error(`Published ${label.toLowerCase()} differs from ZIP: ${path}`);
+  return url;
+}
+
 async function validateSource(source, previous, starsByRepository, downloads) {
   const [, owner, repositoryName] = github.exec(source.repository);
   const repo = repositoryName.replace(/\.git$/iu, "");
@@ -565,30 +605,46 @@ async function validateSource(source, previous, starsByRepository, downloads) {
     }
     if (blockedHits.length) throw new Error(`Static scan flagged ${file}: ${blockedHits.join(", ")}`);
   }
+  let releaseCommitShaPromise;
+  const resolveReleaseCommitSha = () => {
+    if (!release?.tag_name) return Promise.resolve(undefined);
+    if (!releaseCommitShaPromise) {
+      releaseCommitShaPromise = loadGitHubJson(
+        `${api}/commits/${encodeURIComponent(release.tag_name)}`,
+        headers,
+        true,
+      )
+        .then((commit) =>
+          typeof commit?.sha === "string" && /^[a-f0-9]{40}$/u.test(commit.sha)
+            ? commit.sha
+            : undefined,
+        )
+        .catch(() => undefined);
+    }
+    return releaseCommitShaPromise;
+  };
   async function resolveImage(path, maxBytes, label) {
     const bytes = getResource(files, path, maxBytes);
     validateImage(bytes, path, label);
-    let url;
-    if (release) {
-      const matches = release.assets.filter(({ name }) => name === path.split("/").at(-1));
-      if (matches.length !== 1)
-        throw new Error(`Also attach ${path} to the Release as an individual image asset`);
-      url = assetUrl(matches[0], owner, repo);
-    } else {
-      url = `https://raw.githubusercontent.com/${owner}/${repo}/${selected.sha}/${path.split("/").map(encodeURIComponent).join("/")}`;
-    }
-    if (!bytes.equals(await download(url, maxBytes)))
-      throw new Error(`Published ${label.toLowerCase()} differs from ZIP: ${path}`);
-    return url;
+    return resolveCatalogImageUrl({
+      bytes,
+      path,
+      maxBytes,
+      label,
+      owner,
+      repo,
+      release,
+      sha: selected.sha,
+      resolveReleaseCommitSha,
+    });
   }
   const icon = manifest.icon
     ? await resolveImage(manifest.icon, DESKTOP_EXTENSION_ICON_MAX_BYTES, "Icon")
     : undefined;
   const screenshots = [];
   for (const path of manifest.screenshots ?? []) {
-    screenshots.push(
-      await resolveImage(path, DESKTOP_EXTENSION_SCREENSHOT_MAX_BYTES, "Screenshot"),
-    );
+    const resolved = await resolveImage(path, DESKTOP_EXTENSION_SCREENSHOT_MAX_BYTES, "Screenshot");
+    if (resolved) screenshots.push(resolved);
   }
   // Multiple sources can publish distinct assets from the same GitHub repository.
   const repositoryKey = api.toLowerCase();
@@ -677,6 +733,8 @@ export async function buildCatalog({
         if (error.code !== "ENOENT") throw error;
         return undefined;
       });
+    const existingV1 = new Map((previous?.extensions ?? []).map((entry) => [entry.id, entry]));
+    const existingV2 = new Map((previousV2?.extensions ?? []).map((entry) => [entry.id, entry]));
     const existing = new Map(
       (previousV2?.extensions ?? previous?.extensions ?? []).map((entry) => [entry.id, entry]),
     );
@@ -685,8 +743,8 @@ export async function buildCatalog({
       console.warn("Download stats unavailable; preserving previous catalog download counts.");
     }
     for (const source of sources) {
+      const previousEntry = existing.get(source.id);
       try {
-        const previousEntry = existing.get(source.id);
         const count =
           counts !== undefined && Object.hasOwn(counts, source.id)
             ? counts[source.id]
@@ -713,8 +771,19 @@ export async function buildCatalog({
           `- PASS — ${inline(v2Entry.id)} ${inline(v2Entry.version)} (${v2Entry.trustTier}, ${v2Entry.targets.join("+")}) · ${inline(source.repository)} · ${inline(v2Entry.downloadUrl)} · SHA-256: ${v2Entry.sha256}${notes.length ? ` · ${notes.join(" · ")}` : ""}`,
         );
       } catch (error) {
-        failed = true;
-        report.push(`- FAIL — ${inline(source.id)}: ${inline(error.message)}`);
+        const prevV1 = existingV1.get(source.id);
+        const prevV2 = existingV2.get(source.id);
+        if (!checkOnly && (prevV1 || prevV2)) {
+          if (prevV1) entries.push(prevV1);
+          if (prevV2) entriesV2.push(prevV2);
+          const preservedVersion = (prevV2 ?? prevV1).version;
+          const warning = `- WARN — ${inline(source.id)}: ${inline(error.message)} (preserved previous ${inline(preservedVersion)})`;
+          report.push(warning);
+          console.warn(warning);
+        } else {
+          failed = true;
+          report.push(`- FAIL — ${inline(source.id)}: ${inline(error.message)}`);
+        }
       }
     }
     const now = new Date().toISOString();
