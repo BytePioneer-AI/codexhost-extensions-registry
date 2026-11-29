@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T08:25:51.741Z",
+  "generatedAt": "2026-11-29T08:55:50.405Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 137,
+      "downloads": 138,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 326,
+      "downloads": 330,
       "categories": [
         "analytics",
         "interface"
@@ -156,7 +156,7 @@
     },
     {
       "id": "claude-style",
-      "version": "1.7.4",
+      "version": "1.7.5",
       "name": {
         "en": "Claude Style",
         "zh-CN": "Claude 风格主题"
@@ -172,24 +172,24 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 89,
+      "downloads": 99,
       "categories": [
         "appearance",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.4/icon.png",
+      "icon": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.5/icon.png",
       "screenshots": [
-        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.4/preview-light.png",
-        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.4/preview-dark.png"
+        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.5/preview-light.png",
+        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.5/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.4/claude-style-1.7.4.zip",
-      "sha256": "48a324d0749bdbd964c57f254f9a65a36b87a1dcfd5f864adb1e4837296fba55",
+      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.5/claude-style-1.7.5.zip",
+      "sha256": "00f22278f43705c99f298f96d6545b7ff8d98948261dd79e7db2951013480746",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-27T14:52:11Z",
-      "updatedAt": "2026-11-29T08:24:22Z",
+      "updatedAt": "2026-11-29T08:50:06Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -201,6 +201,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.7.5",
+          "publishedAt": "2026-11-29T08:50:06Z",
+          "notes": "## What's New in v1.7.5\n\n- **Genuine Claude Desktop Warm Ivory Light Palette**: Updated the default `Claude` light theme to warm ivory paper (`#FAF9F5`), two-tone warm cream sidebar (`#F5F4EF`, auto-transparent when background opacity < 100%), warm parchment user bubbles (`#F0EEE6`), warm active pills (`#EAE8E1`), crisp white floating composer (`#FFFFFF`), warm hairline borders (`#E8E6DF` / `#DDDAD0`), and charcoal ink (`#141413`).\n- **Mixed Latin-Serif + CJK-Sans Editorial Prose**: Added Latin `unicode-range` cuts to bundled `ClaudeStyle Inter` / `ClaudeStyle Serif` plus `ClaudeStyle Symbols` fallback, prioritizing `Anthropic Serif` / `Anthropic Sans` / `Anthropic Mono`. Assistant prose renders English/numbers in crisp editorial serif while CJK cleanly falls through to PingFang SC / system sans, with `1.65` line-height, `0.75em` paragraph spacing, `500` heading weight, and underlined cobalt prose links.\n- **Composer & Studio Polish**: Refined desktop composer border-radius to `20px` (preserving mobile `[data-phone]` safe compositing) and updated Studio live preview.",
+          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.7.5"
+        },
         {
           "version": "1.7.4",
           "publishedAt": "2026-11-29T08:24:22Z",
@@ -224,12 +230,6 @@
           "publishedAt": "2026-11-29T06:45:46Z",
           "notes": "v1.4.2 — Final Hardening & Polish:\n- Filtered MutationObserver callbacks to ignore mutations inside our own overlay/style nodes (eliminates self-triggering refresh loops)\n- Paused background polling and WAAPI mascot loops when document.hidden is true; added popstate/hashchange listeners for instant SPA route response\n- Injected bundled webfonts into the Studio page (page/index.mjs) so headings and previews render with Inter / Noto Serif / JetBrains Mono\n- Extended [data-phone] safe composer/sidebar rules beyond 768px for landscape phone layouts\n- Removed dead code and 4 unreferenced whalegirl sprite PNGs, updated manifest/README, and added zero-dependency scripts/verify.mjs",
           "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.4.2"
-        },
-        {
-          "version": "1.4.1",
-          "publishedAt": "2026-11-29T06:40:30Z",
-          "notes": "v1.4.1 mobile hotfix:\n- Fixed iOS WebKit compositing bug where [data-composer-card] bottom half disappeared/clipped on [data-phone] due to desktop transform/shadow overrides conflicting with backdrop-filter::before (now isolated with solid themed surface + crisp border on mobile)\n- Synced html root background color to active theme canvas so the iOS top status bar safe-area no longer flashes white in dark mode\n- Lifted compact mobile mascot above heroWorkspaceRow so it never overlaps workspace labels",
-          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.4.1"
         }
       ]
     },
@@ -251,7 +251,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 75,
+      "downloads": 76,
       "categories": [
         "appearance",
         "interface"
@@ -413,7 +413,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "interface",
         "tools"
@@ -813,7 +813,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 0,
-      "downloads": 15,
+      "downloads": 17,
       "categories": [
         "interface"
       ],
@@ -872,7 +872,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 131,
+      "downloads": 133,
       "categories": [
         "appearance",
         "interface",
@@ -956,7 +956,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 109,
+      "downloads": 110,
       "categories": [
         "workflow",
         "tools"
@@ -1242,7 +1242,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 266,
+      "downloads": 268,
       "categories": [
         "interface",
         "workflow"
@@ -1281,7 +1281,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 2451,
+      "downloads": 2466,
       "categories": [
         "interface",
         "workflow"
@@ -1362,7 +1362,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 290,
+      "downloads": 292,
       "categories": [
         "workflow",
         "tools"
@@ -1442,7 +1442,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 107,
+      "downloads": 109,
       "categories": [
         "appearance",
         "interface"
