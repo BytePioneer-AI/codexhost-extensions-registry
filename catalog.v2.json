@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T08:20:42.960Z",
+  "generatedAt": "2026-11-29T08:25:51.741Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -156,7 +156,7 @@
     },
     {
       "id": "claude-style",
-      "version": "1.7.3",
+      "version": "1.7.4",
       "name": {
         "en": "Claude Style",
         "zh-CN": "Claude 风格主题"
@@ -178,18 +178,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.3/icon.png",
+      "icon": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.4/icon.png",
       "screenshots": [
-        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.3/preview-light.png",
-        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.3/preview-dark.png"
+        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.4/preview-light.png",
+        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.4/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.3/claude-style-1.7.3.zip",
-      "sha256": "86e15107c3c1076946492ba39ff16afe13cdaa140280db8e60cda5c9e2d07ddc",
+      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.4/claude-style-1.7.4.zip",
+      "sha256": "48a324d0749bdbd964c57f254f9a65a36b87a1dcfd5f864adb1e4837296fba55",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-27T14:52:11Z",
-      "updatedAt": "2026-11-29T08:19:18Z",
+      "updatedAt": "2026-11-29T08:24:22Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -201,6 +201,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.7.4",
+          "publishedAt": "2026-11-29T08:24:22Z",
+          "notes": "### v1.7.4 — Desktop Brand & Mobile Sidebar Stability\n\n- **Restored Desktop Top-Left Claude Logo**: Relaxed brand target matching to allow `div` / `svg` / `header` wrappers within top-left bounds (`width <= 320px`, `height <= 96px`, `top < 120px`).\n- **Protected Mobile Sidebar Drawer**: Enforced container guards excluding `aside`, `nav`, `[role=\"dialog\"]`, `[data-cx-region=\"sidebar\"]`, and any element containing conversation list items (`treeitem`, `listitem`, `chat-turn`), ensuring mobile sidebar drawers open normally without overlap or hiding.",
+          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.7.4"
+        },
         {
           "version": "1.7.3",
           "publishedAt": "2026-11-29T08:19:18Z",
@@ -224,12 +230,6 @@
           "publishedAt": "2026-11-29T06:40:30Z",
           "notes": "v1.4.1 mobile hotfix:\n- Fixed iOS WebKit compositing bug where [data-composer-card] bottom half disappeared/clipped on [data-phone] due to desktop transform/shadow overrides conflicting with backdrop-filter::before (now isolated with solid themed surface + crisp border on mobile)\n- Synced html root background color to active theme canvas so the iOS top status bar safe-area no longer flashes white in dark mode\n- Lifted compact mobile mascot above heroWorkspaceRow so it never overlaps workspace labels",
           "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.4.1"
-        },
-        {
-          "version": "1.4.0",
-          "publishedAt": "2026-11-29T06:32:16Z",
-          "notes": "v1.4.0 — Editorial Motion & Surface Craft:\n- Calibrated exponential deceleration curves (--cs-ease-out / --cs-ease-tactile / --cs-ease-exit) with faster exits than entrances and zero blur-in text jank\n- Switched mascot perch positioning from layout left/top transitions to GPU-composited translate3d()\n- Quiet editorial breathing rim for active generation, directional soft composer elevation, and tactile active-press micro-interactions\n- Themed browser surfaces: accent-tinted ::selection, caret-color, prose underline offsets, tabular-nums indices, and palette-tinted scrollbars\n- Elevated Studio page with editorial serif heading, clean border elevation, and full prefers-reduced-motion support",
-          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.4.0"
         }
       ]
     },
@@ -251,7 +251,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 74,
+      "downloads": 75,
       "categories": [
         "appearance",
         "interface"
@@ -1281,7 +1281,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 2438,
+      "downloads": 2451,
       "categories": [
         "interface",
         "workflow"
