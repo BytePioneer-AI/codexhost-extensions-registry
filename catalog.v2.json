@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T06:22:56.197Z",
+  "generatedAt": "2026-11-29T06:35:45.929Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 136,
+      "downloads": 137,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 318,
+      "downloads": 321,
       "categories": [
         "analytics",
         "interface"
@@ -156,7 +156,7 @@
     },
     {
       "id": "claude-style",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "name": {
         "en": "Claude Style",
         "zh-CN": "Claude 风格主题"
@@ -172,24 +172,24 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 80,
+      "downloads": 82,
       "categories": [
         "appearance",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.3.2/icon.png",
+      "icon": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.4.0/icon.png",
       "screenshots": [
-        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.3.2/preview-light.png",
-        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.3.2/preview-dark.png"
+        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.4.0/preview-light.png",
+        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.4.0/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.3.2/claude-style-1.3.2.zip",
-      "sha256": "0a2098071bb29fd305ad87edf8bce67e1e55fce425e7fb74e504051c34040ebd",
+      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.4.0/claude-style-1.4.0.zip",
+      "sha256": "34efff0a4daf926643364c5585743325c95db171117efb44880ee7420104e3d4",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-27T14:52:11Z",
-      "updatedAt": "2026-11-29T06:17:33Z",
+      "updatedAt": "2026-11-29T06:32:16Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -201,6 +201,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.4.0",
+          "publishedAt": "2026-11-29T06:32:16Z",
+          "notes": "v1.4.0 — Editorial Motion & Surface Craft:\n- Calibrated exponential deceleration curves (--cs-ease-out / --cs-ease-tactile / --cs-ease-exit) with faster exits than entrances and zero blur-in text jank\n- Switched mascot perch positioning from layout left/top transitions to GPU-composited translate3d()\n- Quiet editorial breathing rim for active generation, directional soft composer elevation, and tactile active-press micro-interactions\n- Themed browser surfaces: accent-tinted ::selection, caret-color, prose underline offsets, tabular-nums indices, and palette-tinted scrollbars\n- Elevated Studio page with editorial serif heading, clean border elevation, and full prefers-reduced-motion support",
+          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.4.0"
+        },
         {
           "version": "1.3.2",
           "publishedAt": "2026-11-29T06:17:33Z",
@@ -239,7 +245,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 73,
+      "downloads": 74,
       "categories": [
         "appearance",
         "interface"
@@ -288,7 +294,7 @@
       "author": "Danny",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 6,
+      "downloads": 8,
       "categories": [
         "tools",
         "workflow"
@@ -401,6 +407,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
+      "downloads": 2,
       "categories": [
         "interface",
         "tools"
@@ -451,7 +458,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "tools",
         "workflow"
@@ -573,7 +580,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 86,
+      "downloads": 88,
       "categories": [
         "appearance",
         "interface",
@@ -647,7 +654,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 135,
+      "downloads": 137,
       "categories": [
         "integrations",
         "tools"
@@ -724,7 +731,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 114,
+      "downloads": 115,
       "categories": [
         "integrations",
         "tools",
@@ -800,7 +807,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 0,
-      "downloads": 11,
+      "downloads": 13,
       "categories": [
         "interface"
       ],
@@ -859,7 +866,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 128,
+      "downloads": 130,
       "categories": [
         "appearance",
         "interface",
@@ -943,7 +950,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 107,
+      "downloads": 108,
       "categories": [
         "workflow",
         "tools"
@@ -996,7 +1003,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 116,
+      "downloads": 117,
       "categories": [
         "workflow",
         "tools"
@@ -1149,7 +1156,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 216,
+      "downloads": 219,
       "categories": [
         "workflow",
         "interface"
@@ -1268,7 +1275,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 2277,
+      "downloads": 2287,
       "categories": [
         "interface",
         "workflow"
@@ -1349,7 +1356,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 288,
+      "downloads": 289,
       "categories": [
         "workflow",
         "tools"
@@ -1429,7 +1436,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 103,
+      "downloads": 105,
       "categories": [
         "appearance",
         "interface"
