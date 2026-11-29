@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T09:30:52.359Z",
+  "generatedAt": "2026-11-29T09:56:52.192Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 139,
+      "downloads": 140,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 334,
+      "downloads": 335,
       "categories": [
         "analytics",
         "interface"
@@ -151,6 +151,51 @@
           "publishedAt": "2026-11-24T02:07:14Z",
           "notes": "## ch-context v0.3.3\n\n### Highlights\n- **`dsh-context`-inspired Apple Neutral UI**:\n  - Dedicated **Context Stats** card (5 summary wells + 2×2 clickable category ledger).\n  - Paired **Token Stats** donut card and **Performance & Cache** card with a loaded-window chronological activity sequence strip.\n  - Refactored **Current Context** card (large occupancy hero, hatched ≥75% caution reference zone, integrated live observation sparkline) and **Activity Timeline** (clickable turn strip + 3-row Step Brief).\n  - **Inline-expandable Context Browser**: category accordions with subtle corner tinting, in-place structured tool-call argument tables (`→ tool`) and nested result cards (`● OK / ● Error`, line counts, `Rendered | Raw text`).\n  - Dedicated full-width **File Activity**, full-width 2-pane **Command Executions** (summary KPIs, attention callouts, searchable program bars, inline output previews), and visual **Session Network** node tree.\n- **New Productivity Features (100% read-only & honest to CodexHost data)**:\n  - **Find-in-Record** match highlighting with Unicode-safe offsets and prev/next navigation.\n  - **Character-Volume Treemap** toggle for the loaded history window (strictly text characters, never estimated tokens).\n  - Scoped keyboard shortcuts (`/` search, `[` / `]` step filtered records, `Esc` clear).\n  - **One-click Diagnostic Report export**: copy Markdown or download `.md` / `.json`.\n  - **Overview Dashboard upgrades**: 2×3 KPIs, queried-session usage comparison chart, aggregate token distribution (honest 4-part / 2-part fallback), 8-week updated-date activity heatmap, workspace/harness breakdowns, high-context & relation quick filters, and up to 3-session side-by-side comparison.\n\n### Verification\n- `npm run check`: strict `tsc`, 75/75 unit tests, legacy + native builds, package & Shadow DOM verification.\n- `npm run test:browser`: full E2E + 16 EN/ZH × Light/Dark × 375–1920px zero-overflow captures.\n- `npm run test:market`: 13/13 native `WebExtensionApi` / Shadow DOM / settings / lifecycle tests.\n\n### Checksum\n`68ec797ddde38c873486f881610586c9e7e28abb304d25a51945fb56fe8c6387  ch-context-0.3.3.zip`",
           "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.3.3"
+        }
+      ]
+    },
+    {
+      "id": "claude-brand",
+      "version": "1.2.0",
+      "name": {
+        "en": "Claude Logo",
+        "zh-CN": "Claude 图标"
+      },
+      "description": {
+        "en": "Replace the CH Web sidebar and new-conversation branding with the Claude spark and wordmark. Pure frontend, no backend, and no changes to CodexHost itself.",
+        "zh-CN": "将 CH Web 左上角与新对话区域的品牌替换为 Claude 星芒和字标。纯前端、无后台，不修改 CodexHost 主程序。"
+      },
+      "details": {
+        "en": "### Claude Logo\n\nA small, independent CH Web appearance extension.\n\n- Replaces the sidebar mark and CodexHost wordmark with the Claude spark and wordmark.\n- Replaces the new-conversation hero mark with the Claude spark.\n- Preserves original SVG nodes, layout, pointer events, and sidebar interactions.\n- Uses inline SVG vectors and requires no network requests, backend, settings, or host patches.\n\nThis is an unofficial community appearance extension and is not affiliated with or endorsed by Anthropic.",
+        "zh-CN": "### Claude 图标\n\n一个独立、轻量的 CH Web 外观扩展。\n\n- 将左上角图标与 CodexHost 字标替换为 Claude 星芒和字标。\n- 将新对话区域的图标替换为 Claude 星芒。\n- 保留原始 SVG 节点、布局、指针事件和侧栏交互。\n- 使用内嵌 SVG 矢量图形，无网络请求、无后台、无设置项，也不修改宿主文件。\n\n这是非官方社区外观扩展，与 Anthropic 无隶属关系，也未获得其背书。"
+      },
+      "author": "hhucz",
+      "repository": "https://github.com/hhucz/codexhost-claude-brand",
+      "stars": 0,
+      "categories": [
+        "appearance",
+        "interface"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/hhucz/codexhost-claude-brand/releases/download/v1.2.0/icon.png",
+      "downloadUrl": "https://github.com/hhucz/codexhost-claude-brand/releases/download/v1.2.0/claude-brand-1.2.0.zip",
+      "sha256": "c4da5e66ce20c1be6964ed21bc3fd73f137d345f74b017dc6d2fda17d3c242d2",
+      "slots": [],
+      "publishedAt": "2026-11-29T09:54:46Z",
+      "updatedAt": "2026-11-29T09:54:46Z",
+      "format": "codexhost",
+      "targets": [
+        "web"
+      ],
+      "apis": {
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-11-29T09:54:46Z",
+          "notes": "免费、非官方的 CH Web 外观扩展。只替换侧栏和新对话的星芒与字标，保留原生操作；不用与 Claude Style -- 同时启用。",
+          "url": "https://github.com/hhucz/codexhost-claude-brand/releases/tag/v1.2.0"
         }
       ]
     },
@@ -234,6 +279,59 @@
       ]
     },
     {
+      "id": "claude-style-plus-plus",
+      "version": "1.0.7",
+      "name": {
+        "en": "Claude Style --",
+        "zh-CN": "Claude Style --"
+      },
+      "description": {
+        "en": "A slim CodexHost Web theme based on Claude Style by @Solren-zhen. Includes preset palettes, fonts, the Clawd pixel crab, a conversation outline, and Claude Logo.",
+        "zh-CN": "基于 @Solren-zhen 的 Claude Style 改编，面向 CodexHost Web。保留主题预设、字体、Clawd 像素蟹和对话大纲，并整合 Claude Logo。"
+      },
+      "details": {
+        "en": "**Based on Claude Style by [@Solren-zhen](https://github.com/Solren-zhen).** [View the original project](https://github.com/Solren-zhen/codexhost-claude-style).\n\nChoose from six palettes or keep the host colors. The pixel crab sits to the left of the composer controls; the crab and outline hide while Settings is open. This edition removes the timer capsule and custom color controls, and includes Claude Logo while preserving the native sidebar controls.\n\nUse on its own, without Claude Style or Claude Logo. This community fork is not affiliated with or endorsed by Anthropic, CodexHost, or the upstream authors.",
+        "zh-CN": "**基于 [@Solren-zhen](https://github.com/Solren-zhen) 的 Claude Style 改编。** [查看上游项目](https://github.com/Solren-zhen/codexhost-claude-style)。\n\n面向 CodexHost Web：可选六套主题预设或沿用宿主配色；像素蟹左移给输入框控件让位，打开设置时像素蟹和大纲暂时隐藏。本版移除计时胶囊和自定义配色入口，整合 Claude Logo，并保留原生侧栏操作。\n\n请单独启用，不要与原 Claude Style 或 Claude Logo 同时启用。本扩展独立维护，未获 Anthropic、CodexHost 或上游作者背书。"
+      },
+      "author": "hhucz (community fork)",
+      "repository": "https://github.com/hhucz/claude-style-plus-plus",
+      "stars": 0,
+      "categories": [
+        "appearance",
+        "interface"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.7/icon.png",
+      "screenshots": [
+        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.7/preview-light.png",
+        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.7/preview-dark.png"
+      ],
+      "downloadUrl": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.7/claude-style-plus-plus-1.0.7.zip",
+      "sha256": "d196ad0d69dc66d06acab21a6a3b0c2446069c8f69ea362464a6de1bada53671",
+      "slots": [
+        "appearance.theme"
+      ],
+      "publishedAt": "2026-11-29T09:54:48Z",
+      "updatedAt": "2026-11-29T09:54:48Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.7",
+          "publishedAt": "2026-11-29T09:54:48Z",
+          "notes": "免费、非官方的 CH Web 社区精简版。基于 [@Solren-zhen 的 Claude Style](https://github.com/Solren-zhen/codexhost-claude-style)。集成 Web Logo，移除 Desktop 主界面注入；请勿与原 Claude Style 或独立 Claude Logo 同时启用。",
+          "url": "https://github.com/hhucz/claude-style-plus-plus/releases/tag/v1.0.7"
+        }
+      ]
+    },
+    {
       "id": "codexhost-chat-width",
       "version": "0.1.0",
       "name": {
@@ -251,7 +349,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 77,
+      "downloads": 78,
       "categories": [
         "appearance",
         "interface"
@@ -300,7 +398,7 @@
       "author": "Danny",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 10,
+      "downloads": 11,
       "categories": [
         "tools",
         "workflow"
@@ -1281,7 +1379,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 2513,
+      "downloads": 2525,
       "categories": [
         "interface",
         "workflow"
@@ -1362,7 +1460,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 294,
+      "downloads": 295,
       "categories": [
         "workflow",
         "tools"
@@ -1442,7 +1540,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 109,
+      "downloads": 110,
       "categories": [
         "appearance",
         "interface"
