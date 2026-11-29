@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T06:20:51.809Z",
+  "generatedAt": "2026-11-29T06:22:56.197Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -172,7 +172,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 79,
+      "downloads": 80,
       "categories": [
         "appearance",
         "interface"
@@ -380,6 +380,56 @@
           "publishedAt": "2026-11-22T03:06:34Z",
           "notes": "A floating timer and workspace page with synchronized countdowns, task notes, and daily completion counts. No backend is required. Download focus-pomodoro.zip to install.",
           "url": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro/releases/tag/v1.1.0"
+        }
+      ]
+    },
+    {
+      "id": "genui",
+      "version": "0.1.2",
+      "name": {
+        "en": "GenUI",
+        "zh-CN": "交互组件"
+      },
+      "description": {
+        "en": "Interactive tables, charts and forms inside Web replies.",
+        "zh-CN": "在 Web 回复中显示可交互的表格、图表和表单。"
+      },
+      "details": {
+        "en": "Render codex-ui JSON fences in assistant replies. Sort and filter tables locally, view bar and line charts, and fill form results into the current chat draft. Nothing is sent automatically. Includes an Agent guide; no backend or external scripts. Web only. The pale green panel-and-pointer icon follows the Zhangzhang design specification.",
+        "zh-CN": "将助手回复中的 codex-ui JSON 代码块显示为交互组件。支持表格排序筛选、柱状图和折线图、表单与选择项，将操作结果填入当前聊天草稿，由你检查后发送。附 Agent 使用说明，无后台进程，不加载外部脚本。仅支持 Web。图标采用张张设计规范的浅绿底、白色面板和品牌绿线条。"
+      },
+      "author": "zxd-666",
+      "repository": "https://github.com/zxd-666/codexhost-genui",
+      "stars": 0,
+      "categories": [
+        "interface",
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/zxd-666/codexhost-genui/releases/download/v0.1.2/icon.png",
+      "screenshots": [
+        "https://github.com/zxd-666/codexhost-genui/releases/download/v0.1.2/preview-light.png",
+        "https://github.com/zxd-666/codexhost-genui/releases/download/v0.1.2/preview-dark.png",
+        "https://github.com/zxd-666/codexhost-genui/releases/download/v0.1.2/preview-mobile.png"
+      ],
+      "downloadUrl": "https://github.com/zxd-666/codexhost-genui/releases/download/v0.1.2/genui-0.1.2.zip",
+      "sha256": "6b4edef9e2d2a96a7f62a1953a720d432bd9038b9236fd744c1376e56bd35f4b",
+      "slots": [],
+      "publishedAt": "2026-11-29T06:20:01Z",
+      "updatedAt": "2026-11-29T06:20:01Z",
+      "format": "codexhost",
+      "targets": [
+        "web"
+      ],
+      "apis": {
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "0.1.2",
+          "publishedAt": "2026-11-29T06:20:01Z",
+          "notes": "首个公开发布版本，适用于 CodexHost Web。\n\n- 在助手回复中显示可排序筛选的表格、指标、进度、柱状图、折线图和表单。\n- 操作结果填入当前空白草稿，由用户检查后发送。\n- 跟随宿主深浅色及中英文，支持窄屏布局。\n- 无 Node 后台、运行时依赖或外部脚本。\n\n安装后请让 Agent 读取仓库的 AGENT-GUIDE.md，插件不会自动注入模型提示词。已有旧版时先卸载，再导入本版。\n\n验证：7项逻辑测试、9组固定示例浏览器检查；在0.29.2的独立Web实例验证安装、真实输入框、主题与窄屏；用户确认0.1.1真实会话渲染、排序筛选和回传正常。本版运行代码与0.1.1相同，仅补充市场资源与说明。未覆盖手机真机和真实历史消息虚拟滚动。\n\nFirst public release for CodexHost Web. Renders declarative tables, charts and forms in assistant replies. Actions fill an empty draft; users send it manually. Read AGENT-GUIDE.md before use. No backend, runtime dependencies, or external scripts. Runtime code is unchanged from the user-tested 0.1.1.",
+          "url": "https://github.com/zxd-666/codexhost-genui/releases/tag/v0.1.2"
         }
       ]
     },
