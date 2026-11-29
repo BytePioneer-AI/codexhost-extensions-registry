@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T15:30:53.676Z",
+  "generatedAt": "2026-11-29T03:24:13.721Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 134,
+      "downloads": 135,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 281,
+      "downloads": 302,
       "categories": [
         "analytics",
         "interface"
@@ -172,7 +172,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 72,
+      "downloads": 77,
       "categories": [
         "appearance",
         "interface"
@@ -227,7 +227,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 71,
+      "downloads": 72,
       "categories": [
         "appearance",
         "interface"
@@ -276,7 +276,7 @@
       "author": "Danny",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "tools",
         "workflow"
@@ -389,7 +389,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 10,
+      "downloads": 19,
       "categories": [
         "tools",
         "workflow"
@@ -585,7 +585,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 128,
+      "downloads": 132,
       "categories": [
         "integrations",
         "tools"
@@ -662,7 +662,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 110,
+      "downloads": 111,
       "categories": [
         "integrations",
         "tools",
@@ -738,7 +738,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 0,
-      "downloads": 7,
+      "downloads": 10,
       "categories": [
         "interface"
       ],
@@ -797,7 +797,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 126,
+      "downloads": 127,
       "categories": [
         "appearance",
         "interface",
@@ -881,7 +881,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 100,
+      "downloads": 104,
       "categories": [
         "workflow",
         "tools"
@@ -933,8 +933,8 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
-      "stars": 0,
-      "downloads": 109,
+      "stars": 1,
+      "downloads": 111,
       "categories": [
         "workflow",
         "tools"
@@ -1011,7 +1011,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 242,
+      "downloads": 245,
       "categories": [
         "tools",
         "workflow"
@@ -1087,7 +1087,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 208,
+      "downloads": 213,
       "categories": [
         "workflow",
         "interface"
@@ -1167,7 +1167,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 263,
+      "downloads": 265,
       "categories": [
         "interface",
         "workflow"
@@ -1190,7 +1190,7 @@
     },
     {
       "id": "sidebar-thread-tree",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "name": {
         "en": "Sidebar Thread Tree",
         "zh-CN": "侧栏委派树"
@@ -1200,33 +1200,33 @@
         "zh-CN": "把委派出去的子会话收进父会话下方，上下文交接前后的会话并排相连，桌面端和网页端都能用。"
       },
       "details": {
-        "en": "Delegated Threads fold under the Thread that started them, and Threads that continue one another after a context handoff stay side by side, so a busy project reads as a few tidy groups instead of one long list. It works in codexhost Desktop and in codexhost Web.\n\n- **Handoffs stay connected.** Hand a conversation's context to another agent and both Threads stay together, each at its own level: the one that received the context on top, the one it came from right below, joined on their left by the tree's own rounded line. A longer chain of handoffs reads the same way. The earlier Thread joins its successor even when it sits far down the list or behind **Show more**.\n- **Progress at a glance.** A collapsed parent keeps one summary line, such as \"5 child sessions · 2 running · 1 needs approval\".\n- **Expand in place.** Hover a parent's agent icon and it turns into an arrow. Select it, or the summary line, and nested delegations unfold level by level along rounded guides.\n- **Connected across projects.** A child started in another project still hangs under its parent, and its own project shows that parent above it, so you always see where it belongs.\n- **See what needs you.** Every child row shows its agent, title and live status, so running work and Threads waiting for you stand out.\n- **Works like a native row.** Select any row to open it. Every row, parents and children alike, offers Desktop's own pin, rename and archive from its hover buttons and right-click menu. A child Desktop does not list in the sidebar, such as one started in a folder that is not a project, offers a **…** button and right-click that open it with Desktop's own **Chat actions** menu, so it can still be renamed, pinned, archived or deleted. On Web, a row moved next to its handoff keeps Web's own look, and its click, right-click menu and buttons act on Web's own row. Opening a Thread expands its parents, and Desktop's next and previous Thread shortcuts follow the tree.\n- **Native look and feel.** Rows take their size, fonts and colors from the sidebar they sit in, in light and dark themes. Motion follows Desktop's own curve and is skipped under Reduce Motion. Expanded trees are remembered on this device.\n\ncodexhost Web already folds delegated Threads in its sidebar; there the extension adds the handoff links.\n\nThe extension never changes a Thread on its own: ownership, execution, titles, pinning, archiving and the sidebar's order stay with you and codexhost, and rows from remote Hosts are left alone. Turn the extension off and the sidebar is exactly as before. Its backend only reads, on this machine: codexhost's record of handoffs, and codexhost's local Thread list for a Thread the sidebar does not show.\n\nNeeds codexhost 0.24.0 or later. Handoff links need codexhost 0.27.0 or later, which added context handoff.\n\nShares the sidebar badge slot with Sidebar Delegation Badges, so only one of the two can be on at a time.\n\nIdeas and bug reports are welcome in [GitHub Issues](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/issues). I read every one and act on it as soon as I can.\n\n⭐ If Sidebar Thread Tree is useful to you, please give it a star on [GitHub](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree)! ⭐",
-        "zh-CN": "委派出去的子会话会收在发起它的父会话下方，上下文交接前后的会话也会并排相连，项目再忙，侧栏也只是几组层次分明的会话。codexhost 桌面端和网页端都能用。\n\n- **交接前后连在一起。** 把对话的上下文交给另一个 Agent 之后，两个会话会排在一起，各自保持原来的层级。接手的新会话在上，原来的会话紧跟在下，左侧用和委派树相同的圆角连线连起来。连续多次交接也连成同样的一串。原会话即使排得很靠后，或者收在「展开显示」里，也会跟到新会话下方。\n- **不点开也能看进度。** 父会话收起时保留一行小结，例如“5 个子会话 · 2 运行中 · 1 待批准”。\n- **原地展开。** 鼠标移到父会话的 Agent 图标上，图标会变成箭头。点击箭头或小结行，多层委派沿圆角连线逐级展开。\n- **跨项目也连在一起。** 子会话即使属于另一个项目，也挂在父会话下方；在子会话自己的项目里，也会在它上方显示所属的父会话，隶属关系始终清楚。\n- **需要你处理的，一眼就能找到。** 每个子会话都显示 Agent 图标、标题和实时状态，正在运行还是等待处理一目了然。\n- **和原生行一样操作。** 点击任意一行即可打开。父会话和子会话都能通过悬停按钮和右键菜单，使用 Desktop 自己的置顶、重命名和归档。Desktop 侧栏里没有列出的子会话（比如在非项目文件夹里启动的），悬停时显示 **…** 按钮，点它或右键会打开这个会话，并弹出 Desktop 自己的「聊天操作」菜单，同样可以重命名、置顶、归档和删除。在网页端，挪到交接会话旁边的行保持网页侧栏原本的样子，点击、右键菜单和行上的按钮都交给网页自己的那一行处理。打开某个会话时，它的上级会自动展开；切换上一个、下一个会话的快捷键也按树的顺序走。\n- **与原生侧栏浑然一体。** 行高、字体和颜色都取自所在的侧栏，浅色深色主题都合适。展开收起的动效沿用 Desktop 自己的曲线，开启“减少动态效果”时不播放。展开状态保存在本机。\n\n网页端的侧栏本身已经会把委派的子会话收成树，插件在网页端负责加上交接连线。\n\n插件不会自行改动任何会话，归属、执行、标题、置顶、归档和侧栏的排序都由你和 codexhost 决定，远程 Host 的行也不受影响。关闭插件后，侧栏立即恢复原样。插件的后台只在本机读取两样东西，一是 codexhost 记录的交接关系，二是侧栏没有显示的会话在 codexhost 本地会话列表里的标题和状态。\n\n需要 codexhost 0.24.0 或更高版本。交接连线需要 codexhost 0.27.0 或更高版本，这一版加入了上下文交接。\n\n本插件与「侧栏委派角标」共用侧栏角标槽位，两者同一时间只能启用一个。\n\n有任何意见或问题，欢迎到 [GitHub Issues](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/issues) 反馈，每一条我都会认真看，并尽快参考修改。\n\n⭐ 如果侧栏委派树对你有帮助，欢迎到 [GitHub](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) 点个 Star！⭐"
+        "en": "Delegated Threads fold under the Thread that started them, and Threads that continue one another after a context handoff stay side by side, so a busy project reads as a few tidy groups instead of one long list. It works in codexhost Desktop and in codexhost Web.\n\n- **Handoffs stay connected.** Hand a conversation's context to another agent and both Threads stay together, each at its own level: the one that received the context on top, the one it came from right below, joined on their left by the tree's own rounded line. A longer chain of handoffs reads the same way. The earlier Thread joins its successor even when it sits far down the list or behind **Show more**.\n- **Progress at a glance.** A collapsed parent keeps one summary line, such as \"5 child sessions · 2 running · 1 needs approval\".\n- **Expand in place.** Hover a parent's agent icon and it turns into an arrow. Select it, or the summary line, and nested delegations unfold level by level along rounded guides.\n- **Connected across projects.** A child started in another project still hangs under its parent, and its own project shows that parent above it, so you always see where it belongs.\n- **See what needs you.** Every child row shows its agent, title and live status, so running work and Threads waiting for you stand out.\n- **Works like a native row.** Select any row to open it. Every row, parents and children alike, offers Desktop's own pin, rename and archive from its hover buttons and right-click menu. A child Desktop does not list in the sidebar, such as one started in a folder that is not a project, offers a **…** button and right-click that open it with Desktop's own **Chat actions** menu, so it can still be renamed, pinned, archived or deleted. On Web, a row moved next to its handoff keeps Web's own look, and its click, right-click menu and buttons act on Web's own row. Opening a Thread expands its parents, and Desktop's next and previous Thread shortcuts follow the tree.\n- **Native look and feel.** Rows take their size, fonts and colors from the sidebar they sit in, in light and dark themes. Motion follows Desktop's own curve and is skipped under Reduce Motion. Expanded trees are remembered on this device.\n\ncodexhost Web already folds delegated Threads in its sidebar; there the extension adds the handoff links.\n\nThe extension never changes a Thread on its own: ownership, execution, titles, pinning, archiving and the sidebar's order stay with you and codexhost, and rows from remote Hosts are left alone. Turn the extension off and the sidebar is exactly as before. It runs no background process of its own: the delegations and handoffs it shows come from codexhost's extension API, on Desktop and Web alike.\n\nNeeds codexhost 0.24.0 or later. Handoff links need codexhost 0.29.0 or later, which reports handoffs to extensions.\n\nShares the sidebar badge slot with Sidebar Delegation Badges, so only one of the two can be on at a time.\n\nIdeas and bug reports are welcome in [GitHub Issues](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/issues). I read every one and act on it as soon as I can.\n\n⭐ If Sidebar Thread Tree is useful to you, please give it a star on [GitHub](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree)! ⭐",
+        "zh-CN": "委派出去的子会话会收在发起它的父会话下方，上下文交接前后的会话也会并排相连，项目再忙，侧栏也只是几组层次分明的会话。codexhost 桌面端和网页端都能用。\n\n- **交接前后连在一起。** 把对话的上下文交给另一个 Agent 之后，两个会话会排在一起，各自保持原来的层级。接手的新会话在上，原来的会话紧跟在下，左侧用和委派树相同的圆角连线连起来。连续多次交接也连成同样的一串。原会话即使排得很靠后，或者收在「展开显示」里，也会跟到新会话下方。\n- **不点开也能看进度。** 父会话收起时保留一行小结，例如“5 个子会话 · 2 运行中 · 1 待批准”。\n- **原地展开。** 鼠标移到父会话的 Agent 图标上，图标会变成箭头。点击箭头或小结行，多层委派沿圆角连线逐级展开。\n- **跨项目也连在一起。** 子会话即使属于另一个项目，也挂在父会话下方；在子会话自己的项目里，也会在它上方显示所属的父会话，隶属关系始终清楚。\n- **需要你处理的，一眼就能找到。** 每个子会话都显示 Agent 图标、标题和实时状态，正在运行还是等待处理一目了然。\n- **和原生行一样操作。** 点击任意一行即可打开。父会话和子会话都能通过悬停按钮和右键菜单，使用 Desktop 自己的置顶、重命名和归档。Desktop 侧栏里没有列出的子会话（比如在非项目文件夹里启动的），悬停时显示 **…** 按钮，点它或右键会打开这个会话，并弹出 Desktop 自己的「聊天操作」菜单，同样可以重命名、置顶、归档和删除。在网页端，挪到交接会话旁边的行保持网页侧栏原本的样子，点击、右键菜单和行上的按钮都交给网页自己的那一行处理。打开某个会话时，它的上级会自动展开；切换上一个、下一个会话的快捷键也按树的顺序走。\n- **与原生侧栏浑然一体。** 行高、字体和颜色都取自所在的侧栏，浅色深色主题都合适。展开收起的动效沿用 Desktop 自己的曲线，开启“减少动态效果”时不播放。展开状态保存在本机。\n\n网页端的侧栏本身已经会把委派的子会话收成树，插件在网页端负责加上交接连线。\n\n插件不会自行改动任何会话，归属、执行、标题、置顶、归档和侧栏的排序都由你和 codexhost 决定，远程 Host 的行也不受影响。关闭插件后，侧栏立即恢复原样。插件不运行自己的后台进程，显示的委派和交接关系都来自 codexhost 提供给插件的接口，桌面端和网页端一样。\n\n需要 codexhost 0.24.0 或更高版本。交接连线需要 codexhost 0.29.0 或更高版本，这一版开始向插件提供交接关系。\n\n本插件与「侧栏委派角标」共用侧栏角标槽位，两者同一时间只能启用一个。\n\n有任何意见或问题，欢迎到 [GitHub Issues](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/issues) 反馈，每一条我都会认真看，并尽快参考修改。\n\n⭐ 如果侧栏委派树对你有帮助，欢迎到 [GitHub](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) 点个 Star！⭐"
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 1813,
+      "downloads": 2073,
       "categories": [
         "interface",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.2.0/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.2.1/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.2.0/expanded.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.2.0/handoff.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.2.0/collapsed.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.2.0/dark.png"
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.2.1/expanded.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.2.1/handoff.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.2.1/collapsed.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.2.1/dark.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.2.0/sidebar-thread-tree.zip",
-      "sha256": "9edd492d0567d28cfbfd66761dc51ce9ed1e83b9dc9e6cfc76ac3c34f69e4938",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.2.1/sidebar-thread-tree.zip",
+      "sha256": "71d2e58af27c0aff3d38811e2d6da9f06b68d3f08192c3bbf1c1db877876c112",
       "slots": [
         "sidebar.thread-badge",
         "sidebar.thread-layout"
       ],
       "publishedAt": "2026-11-20T16:00:04Z",
-      "updatedAt": "2026-11-28T08:08:25Z",
+      "updatedAt": "2026-11-29T02:16:52Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1234,10 +1234,15 @@
       ],
       "apis": {
         "desktop": 1,
-        "web": 1,
-        "backend": 1
+        "web": 1
       },
       "changelog": [
+        {
+          "version": "0.2.1",
+          "publishedAt": "2026-11-29T02:16:52Z",
+          "notes": "- **不再占用后台进程。** 插件去掉了自己的后台，codexhost 不必再为它常驻一个 Node 进程。交接关系、会话标题和最近活动时间改从 codexhost 提供给插件的会话树读取，有变化时由 codexhost 推送，不再每 15 秒查询一次。插件也不再读取 codexhost 的任何文件。\n- 网页端打开侧栏没有显示的会话、显示 Agent 名称和图标，都改用 codexhost 网页端提供的插件接口。\n- 侧栏没有显示的会话如果已归档，不会画进交接分组。\n- 已知限制：在 codexhost 0.29.2 上，只开网页端、没有打开 Codex Desktop 时，会话树里的官方 Codex 会话没有标题。这时侧栏没有列出的 Codex 原会话不会画进交接分组；两个会话都在列表里时照常相连。codexhost 补上标题后会自动恢复，插件不用更新。\n- 需要 codexhost 0.24.0 或更高版本；交接连线需要 codexhost 0.29.0 或更高版本。更早的版本上，桌面端照常显示委派树，只是没有交接连线。\n\n---\n\n- **No background process.** The extension drops its backend, so codexhost no longer keeps a Node process running for it. Handoffs, Thread titles and last activity now come from the Thread tree codexhost gives extensions, pushed when they change instead of asked for every 15 seconds. The extension no longer reads any of codexhost's files.\n- On Web, opening a Thread the sidebar does not show, and an agent's name and icon, now use codexhost Web's extension API.\n- A Thread the sidebar does not show is not drawn into a handoff group once it is archived.\n- Known limitation: on codexhost 0.29.2, with only codexhost Web open and Codex Desktop closed, official Codex Threads in the Thread tree have no title. A Codex Thread the sidebar does not list is then not drawn into its handoff group; when both Threads are listed, they still join. Once codexhost fills in those titles, this works again without an extension update.\n- Needs codexhost 0.24.0 or later; handoff links need codexhost 0.29.0 or later. On earlier versions, Desktop still shows the delegation tree, without handoff links.",
+          "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.2.1"
+        },
         {
           "version": "0.2.0",
           "publishedAt": "2026-11-28T08:08:25Z",
@@ -1261,12 +1266,6 @@
           "publishedAt": "2026-11-21T04:52:53Z",
           "notes": "Every row now works like a native one.\n\n- **Desktop's own actions on every row.** Rows the extension draws, delegated children and parents shown in another member's place, offer Desktop's pin and archive on hover and Desktop's own right-click menu (pin, rename, archive). Double-clicking the open Thread's title renames it.\n- **Connected across projects**, now described: a child started in another project still hangs under its parent, and its own project shows that parent above it.\n\nA Thread whose Desktop row is not mounted (for example one beyond **Show more**) offers these once its row is shown.\n\n---\n\n现在每一行都能像原生行一样操作。\n\n- **每一行都有 Desktop 自己的操作。** 插件画出的行，包括子会话和代画的父会话，悬停时提供置顶和归档，右键弹出 Desktop 自己的菜单（置顶、重命名、归档）。双击当前打开会话的标题即可重命名。\n- **跨项目也连在一起**，并写进了介绍：子会话即使属于另一个项目，也挂在父会话下方；在子会话自己的项目里，也会在它上方显示所属的父会话。\n\n如果某个会话的原生行还没挂载（比如在「展开显示」之后），等它显示出来后即可使用这些操作。",
           "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.1.3"
-        },
-        {
-          "version": "0.1.2",
-          "publishedAt": "2026-11-21T02:37:33Z",
-          "notes": "Fixes the collapse arrow on codexhost 0.23.0.\n\n- codexhost 0.23.0 moved the sidebar Agent icon out of the title container. On parent rows that carry their own tree, the arrow no longer appeared over the icon and could not be clicked, so those trees could not be collapsed. Thanks to @xzxxn777 for the fix in #1.\n\nUpdate it from **Settings → Plugins**, or import `sidebar-thread-tree.zip` below.\n\n---\n\n修复 codexhost 0.23.0 上的折叠箭头。\n\n- codexhost 0.23.0 把侧栏 Agent 图标移出了标题容器。树直接画在父会话原生行上时，箭头不再出现在图标位置，也无法点击，这些树因此收不回去。感谢 @xzxxn777 在 #1 中的修复。\n\n可在「设置 → 插件」中更新，也可以导入下面的 `sidebar-thread-tree.zip`。",
-          "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.1.2"
         }
       ]
     },
@@ -1288,7 +1287,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 269,
+      "downloads": 279,
       "categories": [
         "workflow",
         "tools"
@@ -1352,7 +1351,7 @@
     },
     {
       "id": "theme-background",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "name": {
         "en": "Theme Background",
         "zh-CN": "主题背景"
@@ -1362,8 +1361,8 @@
         "zh-CN": "高度可定制的外观引擎：启用后默认保持宿主原生界面不强制改动，支持按需一键选用 4 套零掉帧高清静态方案，或通过独立自定义工坊自由组合本地图片/视频/着色器、配色、字体、五区通透度、昼夜切换与 JSON 导入导出。"
       },
       "details": {
-        "en": "### Highlights\n\n- **Non-Intrusive Enable + 4 Optional Static HD Suites**: Enabling the extension keeps the native Host appearance completely untouched — choose at your own pace from 4 ready-to-use offline static HD suites (**Default · Moonlit Sakurabridge**, **Rainy Forest**, **Nordic Minimal**, and **Glacial Glass**) with zero frame drops, or restore the native Host look anytime with one click.\n- **Highly Extensible Custom Theme Studio (Up to 20 Themes)**: Go far beyond built-in presets — build, edit, duplicate, or snapshot your current setup into independent custom themes, schedule automatic day/night switching by local time or OS appearance, and share or back up complete configurations via JSON file or text import/export.\n- **Flexible Multi-Source Backdrops**: Import local JPEG/PNG/WebP/GIF/AVIF images (up to 20 MiB), silent looping MP4/WebM videos (up to 200 MiB with automatic card poster previews), public HTTPS image URLs, 30-image auto-rotation pools (on reload/hourly/daily/weekly), or parameterizable Mesh gradients, 4 WebGL shaders (Aurora, Nebula, Flow, Starfield), and 6 Canvas patterns — with 5 framing modes, wheel zoom, and drag panning.\n- **Full Palette Studio & 5-Zone Surface Control**: Dial in colors with a 2D HSV color wheel, HEX/RGB/HSL inputs, one-click wallpaper color extraction, pixel eyedropper, and automatic WCAG AA contrast calibration. Independently tune opacity (0–100%), frost blur (0–40 px), and text outline across Main Canvas, Sidebar, Cards & Menus (including the right-side Changes panel), Composer, and Settings Panel, with synced Windows titlebar controls and a luminous top-left CodexHost logo.\n- **Curated Typography + Custom Local Fonts**: Choose from 6 built-in CJK/Latin typography presets (Modern Sans, Airy Clean, Editorial Serif, Literary Kai, Fine FangSong, Geometric Tech) or load any WOFF2/WOFF/TTF/OTF font up to 50 MiB while keeping monospace code blocks, terminals, and icons intact.\n- **Interactive Pixel Otter Composer Pet**: A 2.5D pixel-voxel CodexHost otter with a mini coding laptop hangs playfully on the composer edge, taps along as you type, hops with a sparkle when clicked, smoothly rides above queue/todo docks and hops back when they close, and pauses automatically when hidden or under reduced motion.\n\n### Storage, Migration & Privacy\n\n- Pure frontend Manifest v2 extension with **zero background processes**, zero telemetry, lazy settings-tab loading, and O(1) streaming DOM observation.\n- Appearance settings, custom theme profiles, schedules, and media UUID references are saved in the active Host's extension storage (browsers connected to the same CH Web server sync automatically; Codex Desktop and CH Web keep separate Host storage and can be mirrored anytime via built-in JSON import/export). Local uploaded files stay strictly in per-browser IndexedDB and can be relinked cleanly on another client via **Link file on this device**.",
-        "zh-CN": "### 核心特性\n\n- **启用无打扰 + 4 套可选高清静态内置方案（丝滑零掉帧）**：启用扩展后默认保持宿主原生界面，绝不强制套用主题；你可以按需在设置页一键挑选 **「默认 · 月夜樱桥」**、**「雨林森屿」**、**「云岚雅白」**、**「冰湖琉璃」** 4 套离线高清静态套装，也可随时一键「恢复原生宿主」。\n- **高自由度独立自定义工坊与强扩展性（最多 20 套个人方案）**：不局限于内置样式，支持从零自由搭建、独立编辑、复制或一键保存当前界面配方；支持按本地时间或系统明暗在方案间自动昼夜切换，并提供 JSON 文件与文本导入导出，方便跨端备份或与朋友分享整套主题。\n- **多源动/静态背景自由扩展**：除离线内置高清静态壁纸外，可直接拖放导入任意本地图片（JPEG / PNG / WebP / GIF / AVIF，上限 20 MiB）、静音循环视频（MP4 / WebM，上限 200 MiB，保存后卡片自动截帧封面）、公开 HTTPS 网络图片、30 图定时轮换池（支持启动/每小时/每日/每周切换），以及可自定义种子与参数的网格渐变、4 种 WebGL 着色器（极光/星云/流体/星海）与 6 种几何图案，支持 5 种构图布局、滚轮缩放与拖拽平移。\n- **全功能配色与五大界面区域精细定制**：内置 2D HSV 色轮、HEX/RGB/HSL 精准输入、一键从壁纸提色与像素吸管，自动守住 WCAG AA 可读对比度；独立调节**主界面、侧栏、卡片与菜单（含右侧变更面板）、输入区、设置面板**的不透明度（0–100%）、磨砂模糊（0–40 px）与文字描边，并同步适配 Windows 原生顶栏按钮与左上角 CodexHost 品牌标志。\n- **内置排版风格 + 任意本端字体扩展**：内置 6 套中英协调排版预设（现代黑体、轻盈等线、人文宋体、书卷楷体、清雅仿宋、科技几何），亦支持上传任意 WOFF2 / WOFF / TTF / OTF 本端字体（上限 50 MiB）替换界面文字，代码块、终端与图标保持原样。\n- **输入框右上角像素水獭挂件**：2.5D 像素体素风格 CodexHost 小水獭与迷你编程电脑搭在聊天输入框上沿，打字时双爪同步敲击、点击开心跃起并冒出星光，遇到队列或待办面板自动上移避让并在移除后即时落回，隐藏标签页与降低动效时自动暂停零负担。\n\n### 数据存储与轻量架构\n\n- 纯前端 Manifest v2 架构，**零后台常驻进程**、零外部遥测，设置页按需懒加载且对话流式输出零额外查询开销。\n- 外观参数、自定义方案、昼夜定时与媒体 UUID 引用保存在当前宿主的扩展存储中（同一 CH Web 服务下的多浏览器自动同步；Codex Desktop 与 CH Web 由宿主各自独立存储，可通过内置 JSON 导入导出快速迁移）；本地上传的大文件仅留存在当前浏览器 IndexedDB 中，迁移后可通过「在此端关联文件」复用 UUID 无损绑定。"
+        "en": "### Highlights\n\n- **Non-Intrusive Enable + 4 Optional Static HD Suites**: Enabling the extension keeps the native Host appearance completely untouched — choose at your own pace from 4 ready-to-use offline static HD suites (**Default · Moonlit Sakurabridge**, **Rainy Forest**, **Nordic Minimal**, and **Glacial Glass**) with zero frame drops, or restore the native Host look anytime with one click.\n- **Highly Extensible Custom Theme Studio (Up to 20 Themes)**: Go far beyond built-in presets — build, edit, duplicate, or snapshot your current setup into independent custom themes, schedule automatic day/night switching by local time or OS appearance, and share or back up complete configurations via JSON file or text import/export.\n- **Flexible Multi-Source Backdrops**: Import local JPEG/PNG/WebP/GIF/AVIF images (up to 20 MiB), silent looping MP4/WebM videos (up to 200 MiB with automatic card poster previews), public HTTPS image URLs, 30-image auto-rotation pools (on reload/hourly/daily/weekly), or parameterizable Mesh gradients, 4 WebGL shaders (Aurora, Nebula, Flow, Starfield), and 6 Canvas patterns — with 5 framing modes, wheel zoom, and drag panning.\n- **Full Palette Studio & 5-Zone Surface Control**: Dial in colors with a 2D HSV color wheel, HEX/RGB/HSL inputs, one-click wallpaper color extraction, pixel eyedropper, and automatic WCAG AA contrast calibration. Independently tune opacity (0–100%), frost blur (0–40 px), and text outline across Main Canvas, Sidebar, Cards & Menus (including the right-side Changes panel), Composer, and Settings Panel, with synced Windows titlebar controls and a luminous top-left CodexHost logo.\n- **Curated Typography + Custom Local Fonts**: Choose from 6 built-in CJK/Latin typography presets (Modern Sans, Airy Clean, Editorial Serif, Literary Kai, Fine FangSong, Geometric Tech) or load any WOFF2/WOFF/TTF/OTF font up to 50 MiB while keeping monospace code blocks, terminals, and icons intact.\n- **Interactive Pixel Otter Composer Pet**: A 2.5D pixel-voxel CodexHost otter with a mini coding laptop hangs playfully on the composer edge, taps along as you type, hops with a sparkle when clicked, sprouts a bubbling pixel-matrix thinking timer during active tasks (celebrating on completion), smoothly rides above queue/todo docks, and pauses automatically when hidden or under reduced motion.\n\n### Storage, Migration & Privacy\n\n- Pure frontend Manifest v2 extension with **zero background processes**, zero telemetry, lazy settings-tab loading, and O(1) streaming DOM observation.\n- Appearance settings, custom theme profiles, schedules, and media UUID references are saved in the active Host's extension storage (browsers connected to the same CH Web server sync automatically; Codex Desktop and CH Web keep separate Host storage and can be mirrored anytime via built-in JSON import/export). Local uploaded files stay strictly in per-browser IndexedDB and can be relinked cleanly on another client via **Link file on this device**.",
+        "zh-CN": "### 核心特性\n\n- **启用无打扰 + 4 套可选高清静态内置方案（丝滑零掉帧）**：启用扩展后默认保持宿主原生界面，绝不强制套用主题；你可以按需在设置页一键挑选 **「默认 · 月夜樱桥」**、**「雨林森屿」**、**「云岚雅白」**、**「冰湖琉璃」** 4 套离线高清静态套装，也可随时一键「恢复原生宿主」。\n- **高自由度独立自定义工坊与强扩展性（最多 20 套个人方案）**：不局限于内置样式，支持从零自由搭建、独立编辑、复制或一键保存当前界面配方；支持按本地时间或系统明暗在方案间自动昼夜切换，并提供 JSON 文件与文本导入导出，方便跨端备份或与朋友分享整套主题。\n- **多源动/静态背景自由扩展**：除离线内置高清静态壁纸外，可直接拖放导入任意本地图片（JPEG / PNG / WebP / GIF / AVIF，上限 20 MiB）、静音循环视频（MP4 / WebM，上限 200 MiB，保存后卡片自动截帧封面）、公开 HTTPS 网络图片、30 图定时轮换池（支持启动/每小时/每日/每周切换），以及可自定义种子与参数的网格渐变、4 种 WebGL 着色器（极光/星云/流体/星海）与 6 种几何图案，支持 5 种构图布局、滚轮缩放与拖拽平移。\n- **全功能配色与五大界面区域精细定制**：内置 2D HSV 色轮、HEX/RGB/HSL 精准输入、一键从壁纸提色与像素吸管，自动守住 WCAG AA 可读对比度；独立调节**主界面、侧栏、卡片与菜单（含右侧变更面板）、输入区、设置面板**的不透明度（0–100%）、磨砂模糊（0–40 px）与文字描边，并同步适配 Windows 原生顶栏按钮与左上角 CodexHost 品牌标志。\n- **内置排版风格 + 任意本端字体扩展**：内置 6 套中英协调排版预设（现代黑体、轻盈等线、人文宋体、书卷楷体、清雅仿宋、科技几何），亦支持上传任意 WOFF2 / WOFF / TTF / OTF 本端字体（上限 50 MiB）替换界面文字，代码块、终端与图标保持原样。\n- **输入框右上角像素水獭挂件**：2.5D 像素体素风格 CodexHost 小水獭与迷你编程电脑搭在聊天输入框上沿，打字时双爪同步敲击、点击开心跃起并冒出星光，任务执行期间左侧冒出 3×3 像素点阵思考计时横幅（完成时变为像素绿勾并庆祝），遇到队列或待办面板自动上移避让，隐藏标签页与降低动效时自动暂停零负担。\n\n### 数据存储与轻量架构\n\n- 纯前端 Manifest v2 架构，**零后台常驻进程**、零外部遥测，设置页按需懒加载且对话流式输出零额外查询开销。\n- 外观参数、自定义方案、昼夜定时与媒体 UUID 引用保存在当前宿主的扩展存储中（同一 CH Web 服务下的多浏览器自动同步；Codex Desktop 与 CH Web 由宿主各自独立存储，可通过内置 JSON 导入导出快速迁移）；本地上传的大文件仅留存在当前浏览器 IndexedDB 中，迁移后可通过「在此端关联文件」复用 UUID 无损绑定。"
       },
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
@@ -1374,19 +1373,13 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.4/icon.png",
-      "screenshots": [
-        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.4/preview-dark.webp",
-        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.4/preview-settings.webp",
-        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.4/preview-light.webp"
-      ],
-      "downloadUrl": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.4/theme-background-1.1.4.zip",
-      "sha256": "b97eff3f5cceeb214425b5dd13bf502c72352222fc02a9cb1ac3d06b18b3246d",
+      "downloadUrl": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.5/theme-background-1.1.5.zip",
+      "sha256": "6371721639b01c8fa99421e13f9620c16f0a75fd22edccf22e380ecf3cc36602",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-25T13:42:26Z",
-      "updatedAt": "2026-11-27T08:25:58Z",
+      "updatedAt": "2026-11-28T20:27:30Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1398,6 +1391,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.5",
+          "publishedAt": "2026-11-28T20:27:30Z",
+          "notes": "## Theme Background v1.1.5\n\n### Highlights\n- **CodexHost 0.29.0 Compatibility Fixes**: Eliminated the Tauri `window_set_theme` feedback loop under `system` theme source, wired hidden-window pause gates (`__codexhostWindowHidden` / `data-codexhost-window-hidden` / `codexhost:window-hidden-change`), aligned CH Web offscreen `backdrop-filter` clipping, and polished Plugin Center / detail modal & AppFrame visuals.\n- **Settings UI Redesign**: Defaulted to the `Profiles` tab with a single 48px horizontal tab bar and native SVG icons, switched the default Moonlit Sakurabridge accent to soft sakura pink `#e594b8`, elevated sidebar surface readability, removed card thumbnail `backdrop-filter`, added full-width custom theme zerostate and progressive disclosure controls.\n- **Lossless Performance Tuning**: Zero-blur static presets now render directly on native `<img>` (0 extra render canvases), built-in `blurs.settings` defaults to `0`, backdrop layers and otter pet run on filter-free GPU layers, while dynamic wallpapers keep their full `2048px` cap at smooth `60fps`.\n- **Otter Pet Thinking Timer**: Upgraded the 2.5D pixel-voxel otter with lively states and a bubbling thinking timer banner adapted from React Bits `LatticeLoader` + `ThoughtLine` (3×3 pixel orbit morphing into a 3×3 pixel checkmark on completion, shimmer status label, decisecond tabular clock, monotonic host elapsed sync).\n- **Light Wallpaper Readability**: Solidified translucent and pale gray text (sidebar rows, secondary labels, placeholders) into 100% opaque deep ink (`#0b0e14` / `#1b212c`) over light wallpapers without halos or outlines.\n\n### Checksums\n- `theme-background-1.1.5.zip` (`1,376,831 B`)\n- SHA-256: `6371721639b01c8fa99421e13f9620c16f0a75fd22edccf22e380ecf3cc36602`",
+          "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v1.1.5"
+        },
         {
           "version": "1.1.4",
           "publishedAt": "2026-11-27T08:25:58Z",
@@ -1421,12 +1420,6 @@
           "publishedAt": "2026-11-27T00:40:01Z",
           "notes": "## Theme Background v1.1.1 / 主题背景 v1.1.1\n\n### What's Updated / 更新内容\n\n- **Marketplace & Manifest Description Refresh / 插件市场介绍文案更新**\n  - Updated bilingual `manifest.json` description & details to accurately reflect the 4 curated suites led by animated **Default · Moonlit Sakurabridge / 默认 · 月夜樱桥** (`Rainy Forest`, `Nordic Minimal`, `Glacial Glass`).\n  - Highlighted high user customizability and extensibility: independent Custom Theme Studio (up to 20 custom themes), local image/video/font import, 30-image rotation pools, generative Mesh/Shader/Pattern backdrops, full HSV/HEX/RGB/eyedropper palette studio, 5-zone surface control (including translucent right-side Changes panel), day/night scheduling, JSON import/export, and the interactive pixel otter composer pet.\n\n### Package Checksum / 安装包校验\n\n- `theme-background-1.1.1.zip` (`7,285,575 bytes`)\n- SHA-256: `beb4a12b0efe34b41f7921b751cf4cd2fc014a0edc4cc1f2e273995be4badbbb`",
           "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v1.1.1"
-        },
-        {
-          "version": "1.1.0",
-          "publishedAt": "2026-11-26T16:45:14Z",
-          "notes": "## Theme Background v1.1.0 / 主题背景 v1.1.0\n\n### Highlights / 更新内容\n\n- **4 Built-in Curated Theme Suites & Animated Default / 四套内置主题与开箱动态默认方案**\n  - Fresh installs now activate **Default · Moonlit Sakurabridge / 默认 · 月夜樱桥** out of the box with a seamless-looping animated WebP backdrop, dark palette (`#00ef07`), translucent surfaces, and Modern Sans typography — while keeping **Restore native host / 恢复原生宿主** one click away.\n  - Curated 4-suite lineup: **Default · Moonlit Sakurabridge**, **Rainy Forest / 雨林森屿**, **Nordic Minimal / 云岚雅白**, and **Glacial Glass / 冰湖琉璃**, plus refreshed `1280×800` preview images.\n- **Independent Custom Theme Studio / 独立自定义主题工坊**\n  - Create, edit, duplicate, and switch custom theme profiles independently from built-in presets, with local image/video/font upload, remote HTTPS wallpapers, generative Mesh/Shader/Pattern backdrops, full HSV/HEX/RGB color wheel & wallpaper color extraction, and automatic static poster capture for local video profile cards.\n- **Interactive Composer Otter Pet / 输入框像素水獭挂件**\n  - Added a 2.5D pixel-voxel CodexHost otter & mini coding laptop perched on the composer card edge across CH Web and Codex Desktop, reacting to typing, focus, and clicks, automatically riding above queue/todo docks and hopping back cleanly when docks close, and pausing when hidden or under `prefers-reduced-motion`.\n- **Visual Polish & Runtime Optimization / 界面细节与性能资源优化**\n  - Restored true single-layer translucency on the right-side Changes review panel (`变更`) so it responds cleanly to the Cards & Panels opacity and frost controls.\n  - Synced Windows titlebar & window chrome color with the active theme scheme and accent; refined hero composer positioning and reorganized bilingual READMEs.\n  - Deferred hidden settings-tab asset/preview decoding, generated lightweight static WebP posters for animated preset thumbnails, avoided pre-read/read-only asset fetches, bounded Desktop preset cache, and eliminated event-listener retention on card re-renders.\n\n### Package Checksum / 安装包校验\n\n- `theme-background-1.1.0.zip` (`7,285,071 bytes`)\n- SHA-256: `e61df6ba8da0c14be442200a38dafa13d0765f1fcf5a29d76ed0928875c8510b`",
-          "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v1.1.0"
         }
       ]
     }
