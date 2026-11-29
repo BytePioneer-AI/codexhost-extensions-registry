@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T03:24:13.721Z",
+  "generatedAt": "2026-11-29T03:35:49.207Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -881,7 +881,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 104,
+      "downloads": 105,
       "categories": [
         "workflow",
         "tools"
@@ -918,7 +918,7 @@
     },
     {
       "id": "prompt-templates",
-      "version": "1.8.0",
+      "version": "1.11.1",
       "name": {
         "en": "Prompt Templates",
         "zh-CN": "提示词模板"
@@ -928,8 +928,8 @@
         "zh-CN": "在对话输入框左下角搜索常用提示词，一键插入草稿。"
       },
       "details": {
-        "en": "### Reuse prompts in chat\n\n- Click **Prompt templates** in the bottom-left toolbar to search and insert a template. Use **+** beside search to create a template in place, or tap a tag below search to show only that tag. Each result has actions to edit, insert, or send directly when the composer is empty. Use the Up and Down keys to move through the list.\n- Click a tag in the management page to filter templates, or drag templates to change their order in the picker. Create and edit templates in a dialog, undo a deletion from the notice that follows, or hide built-ins.\n- Export custom templates to an Excel `.xlsx` file, or import templates from one. Duplicate rows are skipped.\n- Desktop and Web share the same library when connected to the same Host.",
-        "zh-CN": "### 在对话中复用提示词\n\n- 点击输入框左下角的 **提示词模板**，搜索并插入模板。也可点搜索框右侧的 **＋** 原地新建模板，或点搜索框下方的标签只看该标签的模板。列表每条模板可编辑、插入或在输入框为空时直接发送，上下方向键可在列表里移动。\n- 在管理页点击标签可筛选模板，拖拽模板可调整弹窗里的顺序。新增和编辑在弹窗里完成，删除后可在提示里撤销。也可隐藏内置模板。\n- 可将自定义模板导出为 Excel（`.xlsx`），也可从 Excel 批量导入，重复的行会自动跳过。\n- 连接同一 Host 的 Desktop 和 Web 共享模板库。"
+        "en": "### Reuse prompts in chat\n\nA pale green icon with a green document outline.\n\n- Click **Prompt templates** in the bottom-left toolbar to search and insert a template. Use **+** beside search to create a template in place, or tap a tag below search to show only that tag. Each result has actions to edit, insert, or send directly when the composer is empty. Use the Up and Down keys to move through the list.\n- Click a tag in the management page to filter templates, hold and drag a tag to set its display order across all tag lists, or drag templates to change their order in the picker. Use the multi-select tag dropdown in either editor to search, select, deselect, or create tags. Create and edit templates in a dialog, undo a deletion from the notice that follows, or hide built-ins. Built-in templates can be edited or deleted; plugin updates preserve your edits and deletions.\n- Export custom templates and edited built-ins to an Excel `.xlsx` file, or import templates from one. Duplicate rows are skipped.\n- Desktop and Web share the same library when connected to the same Host.",
+        "zh-CN": "### 在对话中复用提示词\n\n浅绿底、品牌绿文档线条的清新图标。\n\n- 点击输入框左下角的 **提示词模板**，搜索并插入模板。也可点搜索框右侧的 **＋** 原地新建模板，或点搜索框下方的标签只看该标签的模板。列表每条模板可编辑、插入或在输入框为空时直接发送，上下方向键可在列表里移动。\n- 在管理页点击标签可筛选模板，长按拖动标签可调整所有入口的标签展示顺序，拖拽模板可调整弹窗里的模板顺序。新增和编辑在弹窗里完成，标签使用下拉框多选，可搜索已有标签或新建标签。删除后可在提示里撤销。内置模板也可直接编辑、删除，更新插件会保留修改和删除记录。也可隐藏内置模板。\n- 可将自定义模板和已编辑的内置模板导出为 Excel（`.xlsx`），也可从 Excel 批量导入，重复的行会自动跳过。\n- 连接同一 Host 的 Desktop 和 Web 共享模板库。"
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
@@ -940,16 +940,16 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/zxd-666/codexhost-prompt-templates/releases/download/v1.8.0/icon.png",
+      "icon": "https://github.com/zxd-666/codexhost-prompt-templates/releases/download/v1.11.1/icon.png",
       "screenshots": [
-        "https://github.com/zxd-666/codexhost-prompt-templates/releases/download/v1.8.0/composer.png",
-        "https://github.com/zxd-666/codexhost-prompt-templates/releases/download/v1.8.0/library.png"
+        "https://github.com/zxd-666/codexhost-prompt-templates/releases/download/v1.11.1/composer.png",
+        "https://github.com/zxd-666/codexhost-prompt-templates/releases/download/v1.11.1/library.png"
       ],
-      "downloadUrl": "https://github.com/zxd-666/codexhost-prompt-templates/releases/download/v1.8.0/prompt-templates-1.8.0.zip",
-      "sha256": "6fc31c0f352fe12313dca41a978a4e5a3326cd82e09d83a2e9e87af0dc6427be",
+      "downloadUrl": "https://github.com/zxd-666/codexhost-prompt-templates/releases/download/v1.11.1/prompt-templates-1.11.1.zip",
+      "sha256": "89cdae3e91a4414ccbf034e359bcc798348cbd6e71bf7c70e37324327d89542c",
       "slots": [],
       "publishedAt": "2026-11-26T01:13:19Z",
-      "updatedAt": "2026-11-27T10:40:40Z",
+      "updatedAt": "2026-11-29T03:33:27Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -961,6 +961,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.11.1",
+          "publishedAt": "2026-11-29T03:33:27Z",
+          "notes": "标签改为可搜索的下拉多选，内置模板支持直接编辑和删除，更新时保留用户修改与删除记录。本次同时带来统一标签顺序、更宽的搜索框和清新的浅绿图标。\n\n### 更新内容\n\n- 新建和编辑模板时，通过下拉框搜索、多选或新建标签。\n- 管理页长按标签后拖动排序，顺序同步到聊天弹窗、标签下拉框、已选标签及模板卡片；普通点击仍用于筛选。\n- 内置模板可直接编辑、删除和撤销删除；更新后保留已修改的名称、标签、正文及删除记录，未修改的模板继续接收新版内容。\n- Excel 导出包含已编辑的内置模板，避免遗漏用户内容。\n- 搜索框填满开关左侧可用空间，缩短中间间距；替换为浅绿底、品牌绿线条的文档图标。\n\n### 安装与更新\n\n下载 `prompt-templates-1.11.1.zip`，在插件中心导入并启用。已通过本地 ZIP 安装旧版时，可先标准卸载旧版再导入；本次已在 CodexHost 0.29.2 Web 开发实例验证，标准卸载再导入会保留模板数据、内置模板修改与删除记录、标签顺序。请保留 Host 的插件数据目录。\n\n### 验证\n\n- 14 项回归测试通过。\n- Web 开发实例已验证标签多选、新建、鼠标及触屏长按排序、多端编辑冲突、内置模板删除撤销、安装包更新后的数据保留，以及深浅色和窄屏显示。\n- ZIP 完整性及包内文件一致性检查通过。\n- Desktop 本次未实机验证；两端共用的页面、挂件与后端已同步更新。\n\n### English\n\n- Search, select multiple tags, or create tags in a dropdown.\n- Hold and drag tags to save a shared display order across filter bars, dropdowns, selected tags, and template cards.\n- Edit or delete built-in templates directly. Updates retain your changes and deletions; untouched templates receive updated defaults.\n- Include edited built-ins in Excel exports, widen the search field, and refresh the icon with the pale green design palette.\n- Verified on CodexHost 0.29.2 Web with 14 passing regression tests. Desktop was not tested in this release.\n\nZIP SHA256: `89cdae3e91a4414ccbf034e359bcc798348cbd6e71bf7c70e37324327d89542c`",
+          "url": "https://github.com/zxd-666/codexhost-prompt-templates/releases/tag/v1.11.1"
+        },
         {
           "version": "1.8.0",
           "publishedAt": "2026-11-27T10:40:40Z",
@@ -984,12 +990,6 @@
           "publishedAt": "2026-11-26T01:13:19Z",
           "notes": "## 标签筛选\n\n- 在模板管理页点击顶部或模板卡片上的标签，只显示该标签下的模板。\n- 标签筛选可与关键词搜索叠加。点击「全部模板」恢复完整列表。\n- 在筛选结果里拖拽排序时，其他模板留在原位。\n\n已在 CodexHost 0.27.0 的 Desktop 和 CH Web 验证。",
           "url": "https://github.com/zxd-666/codexhost-prompt-templates/releases/tag/v1.2.0"
-        },
-        {
-          "version": "1.1.1",
-          "publishedAt": "2026-11-25T16:17:44Z",
-          "notes": "首个公开版本，适用于 CodexHost 的 Codex Desktop 和 CH Web。\n\n- 在聊天输入框左下角搜索并插入模板。搜索匹配名称、标签和正文。\n- 在管理页拖拽排序，管理页与输入框弹窗共享顺序。\n- 连接同一个 Host 的 Desktop 和 Web 共享模板数据。\n\n在 CodexHost 的「插件」中心导入 `prompt-templates-1.1.1.zip` 并启用。模板会插入当前草稿，可编辑后再发送。",
-          "url": "https://github.com/zxd-666/codexhost-prompt-templates/releases/tag/v1.1.1"
         }
       ]
     },
@@ -1206,7 +1206,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 2073,
+      "downloads": 2078,
       "categories": [
         "interface",
         "workflow"
