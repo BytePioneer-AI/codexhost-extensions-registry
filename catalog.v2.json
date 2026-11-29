@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T03:35:49.207Z",
+  "generatedAt": "2026-11-29T04:45:43.970Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 135,
+      "downloads": 136,
       "categories": [
         "workflow",
         "tools"
@@ -82,7 +82,7 @@
     },
     {
       "id": "ch-context",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "Context Insights",
         "zh-CN": "上下文洞察"
@@ -92,28 +92,28 @@
         "zh-CN": "在 CodexHost Web 中只读查看上下文、用量、消息、工具与文件活动。"
       },
       "details": {
-        "en": "Enable this Web-only extension and open Context Insights from the sidebar. Choose a conversation to inspect confirmed Host usage, a linked activity timeline and categorized rich-text records. Includes raw text, command/file links and Host-reported relationships. Unknown data remains unavailable; exact prompt composition and historical request-token charts are not inferred. No backend process or external telemetry. Screenshots use synthetic test data. Desktop is not supported by this entry.",
-        "zh-CN": "启用后从侧栏进入“上下文洞察”，选择会话即可查看宿主上报的真实用量、联动时间线与分类富文本记录。支持原文、命令和文件跳转，以及宿主上报的会话关系。缺失数据保持未知，不推测完整提示词组成或历史逐请求 Token 曲线。无后台进程，不向外部发送遥测。截图使用测试数据。此入口仅支持 CH Web，不支持 Desktop。"
+        "en": "Enable this Web-only extension to open Context Insights directly inside a conversation (in the composer dock on CodexHost 0.29+ with automatic active-thread locking, or via a compact in-conversation button on earlier versions) or from the sidebar. Inspect confirmed Host usage, a linked activity timeline and categorized rich-text records, including raw text, command/file links and Host-reported relationships. Unknown data remains unavailable; exact prompt composition and historical request-token charts are not inferred. No backend process or external telemetry. Screenshots use synthetic test data. Desktop is not supported by this entry.",
+        "zh-CN": "启用后可在会话内直接打开“上下文洞察”（CodexHost 0.29+ 位于输入框下方并自动锁定当前会话，旧版本提供会话内浮窗入口），也可从侧栏进入总览与会话洞察。查看宿主上报的真实用量、联动时间线与分类富文本记录，支持原文、命令和文件跳转以及宿主上报的会话关系。缺失数据保持未知，不推测完整提示词组成或历史逐请求 Token 曲线。无后台进程，不向外部发送遥测。截图使用测试数据。此入口仅支持 CH Web，不支持 Desktop。"
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 302,
+      "downloads": 307,
       "categories": [
         "analytics",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.0.0/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.1.0/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.0.0/preview.png",
-        "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.0.0/preview-dark.png"
+        "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.1.0/preview.png",
+        "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.1.0/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.0.0/ch-context-1.0.0.zip",
-      "sha256": "bad7c3fb3c6d2c8f4e0a08822bc286c9d3c430887258d25c8a7e0487e10152ca",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.1.0/ch-context-1.1.0.zip",
+      "sha256": "87d5b72ca3de76e66cef9b711e70c4735c19543f0509ed60fd4d8a22dd4d3bf5",
       "slots": [],
       "publishedAt": "2026-11-23T15:06:28Z",
-      "updatedAt": "2026-11-28T13:37:28Z",
+      "updatedAt": "2026-11-29T04:44:13Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -122,6 +122,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-11-29T04:44:13Z",
+          "notes": "## ch-context v1.1.0 — In-Conversation Context Insights / 会话内上下文入口\n\nInspect conversation context right inside any active chat without leaving the conversation — using only public CodexHost `WebExtensionApi` primitives and owned Shadow DOM.\n\n无需切出对话页面，直接在活跃会话内查看上下文洞察与用量（100% 基于官方公开 `WebExtensionApi` 与独立 Shadow DOM，无宿主私有对象访问，未展开时零网络请求）。\n\n### What's New / 更新亮点\n\n- **CodexHost 0.29+ native `composer-dock` trigger & auto-lock**\n  - Mounts a compact **Context / 上下文** trigger right beside CodexHost's native context meter via `api.dom.mount('composer-dock')`, preserving `.hero .dock:empty` on blank conversations.\n  - Clicking opens an in-conversation Shadow DOM overlay automatically locked to the active thread via `api.session.getActive()` / `api.session.onChange()`, complete with a **← Back to chat / ← 返回对话** button, active thread title badge, and `Esc` close with focus restoration.\n  - Clicking related parent/child/subagent sessions navigates natively via `api.navigate.openThread()`, while opening the sidebar **Context Insights** panel remembers the last active conversation automatically.\n- **CodexHost 0.25–0.28 graceful fallback**\n  - On Hosts without `api.session` or `composer-dock`, mounts a compact frosted **Context / 上下文** trigger inside `api.dom.mount('conversation')` (hidden on blank/hero screens, responsive safe-area placement on narrow/mobile screens) to open the inspector overlay in place without losing chat position.\n- **Lifecycle & Verification**\n  - Zero background RPC/SSE requests while closed; idempotent cleanup of all mounts, Shadow roots, observers, rAFs, and listeners on disable or reload.\n  - Verified with `tsc --noEmit`, 98 unit tests, 18 native Playwright market tests, full browser E2E suite, and native v2 manifest / Shadow CSS static validation.\n\n### Package Checksum\n\n```text\n87d5b72ca3de76e66cef9b711e70c4735c19543f0509ed60fd4d8a22dd4d3bf5  ch-context-1.1.0.zip\n```",
+          "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v1.1.0"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-11-28T13:37:28Z",
@@ -145,12 +151,6 @@
           "publishedAt": "2026-11-24T02:07:14Z",
           "notes": "## ch-context v0.3.3\n\n### Highlights\n- **`dsh-context`-inspired Apple Neutral UI**:\n  - Dedicated **Context Stats** card (5 summary wells + 2×2 clickable category ledger).\n  - Paired **Token Stats** donut card and **Performance & Cache** card with a loaded-window chronological activity sequence strip.\n  - Refactored **Current Context** card (large occupancy hero, hatched ≥75% caution reference zone, integrated live observation sparkline) and **Activity Timeline** (clickable turn strip + 3-row Step Brief).\n  - **Inline-expandable Context Browser**: category accordions with subtle corner tinting, in-place structured tool-call argument tables (`→ tool`) and nested result cards (`● OK / ● Error`, line counts, `Rendered | Raw text`).\n  - Dedicated full-width **File Activity**, full-width 2-pane **Command Executions** (summary KPIs, attention callouts, searchable program bars, inline output previews), and visual **Session Network** node tree.\n- **New Productivity Features (100% read-only & honest to CodexHost data)**:\n  - **Find-in-Record** match highlighting with Unicode-safe offsets and prev/next navigation.\n  - **Character-Volume Treemap** toggle for the loaded history window (strictly text characters, never estimated tokens).\n  - Scoped keyboard shortcuts (`/` search, `[` / `]` step filtered records, `Esc` clear).\n  - **One-click Diagnostic Report export**: copy Markdown or download `.md` / `.json`.\n  - **Overview Dashboard upgrades**: 2×3 KPIs, queried-session usage comparison chart, aggregate token distribution (honest 4-part / 2-part fallback), 8-week updated-date activity heatmap, workspace/harness breakdowns, high-context & relation quick filters, and up to 3-session side-by-side comparison.\n\n### Verification\n- `npm run check`: strict `tsc`, 75/75 unit tests, legacy + native builds, package & Shadow DOM verification.\n- `npm run test:browser`: full E2E + 16 EN/ZH × Light/Dark × 375–1920px zero-overflow captures.\n- `npm run test:market`: 13/13 native `WebExtensionApi` / Shadow DOM / settings / lifecycle tests.\n\n### Checksum\n`68ec797ddde38c873486f881610586c9e7e28abb304d25a51945fb56fe8c6387  ch-context-0.3.3.zip`",
           "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.3.3"
-        },
-        {
-          "version": "0.3.2",
-          "publishedAt": "2026-11-23T15:06:28Z",
-          "notes": "## 上下文洞察 / Context Insights 0.3.2\n\n全新 **苹果素灰（Apple Neutral）** 视觉系统与双视图架构升级。原生 CodexHost Host 扩展，使用 manifestVersion: 2 和公开 WebExtensionApi。本版仅支持 **CH Web / PWA**；不声明 Desktop、跨端 page/widget 或 backend，启用后不会启动扩展后台进程。\n\nMajor Apple Neutral UI redesign and dual-view workspace for CodexHost Web (manifestVersion: 2, public WebExtensionApi, owned Shadow DOM, zero backend process).\n\n### 本版更新 / What's New\n\n- **苹果素灰（Apple Neutral）深浅双主题**：纯中性苹果灰层级、macOS 浮起分段控件、克制苹果蓝选中态与 HIG 校准数据色，优先继承宿主 --dsw-alias-* 变量。\n- **双视图导航（总览 / 会话洞察）**：新增「全部会话总览」画廊（工作区筛选、搜索、排序、按需迷你占用环与缺失遥测虚线态），单会话页升级为轻量面包屑浮层切换器。\n- **三联遥测驾驶舱置顶**：① 当前上下文窗口（65%/85% 动态警戒、75%/90% 刻度线、剩余容量胶囊与内嵌实时观测曲线）；② 累计用量环形图（新增 \neasoningOutputTokens 含推理输出与成本来源标识）；③ 性能与缓存（内凹 KPI 槽 + 紧凑可点击活动脉冲条）。\n- **轮次分带事件轨 & 三合一信号卡**：时间线支持 T1/T2 轮次分带、callId 配对连线、错误标记与配对跳转；左侧收纳为文件活动（扩展名徽标、读写搜筛选与逐次展开跳转）、命令记录（程序分布筛选、Shell 语法着色与三态过滤）、会话关系谱系树。\n- **上下文浏览器精修**：支持「仅错误」筛选、配对调用↔输出一键跨筛选跳转，以及原生分段视图切换。\n\n### 安装 / Install\n\n在 CodexHost 0.25.0 或更新版本的「插件 → 插件中心」导入 ch-context-0.3.2.zip，或直接导入仓库 URL https://github.com/ABC-xiaoxuan/ch-context，启用后从侧栏「上下文洞察」进入。\n\n### 验证 / Validation\n\n- Strict TypeScript check, 65 focused Node unit tests, legacy/native builds and static/Shadow-CSS validation passed.\n- Full browser regression (16 locale/theme/viewport audits, zero horizontal overflow) and 13 native WebExtensionApi tests passed.\n- Independent pre-release code review completed with all 11 verified findings resolved.\n- Screenshots use synthetic test data; unknown Harness telemetry remains unavailable (—) without fabricated zeros or inferred prompt breakdown.\n\nApache-2.0; upstream dsh-context and bundled React/Marked notices are included. Marketplace listing remains subject to registry-maintainer review (PR #12).",
-          "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.3.2"
         }
       ]
     },
@@ -172,7 +172,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 77,
+      "downloads": 78,
       "categories": [
         "appearance",
         "interface"
@@ -276,7 +276,7 @@
       "author": "Danny",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 4,
+      "downloads": 6,
       "categories": [
         "tools",
         "workflow"
@@ -389,7 +389,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 19,
+      "downloads": 22,
       "categories": [
         "tools",
         "workflow"
@@ -585,7 +585,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 132,
+      "downloads": 134,
       "categories": [
         "integrations",
         "tools"
@@ -662,7 +662,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 111,
+      "downloads": 113,
       "categories": [
         "integrations",
         "tools",
@@ -797,7 +797,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 127,
+      "downloads": 128,
       "categories": [
         "appearance",
         "interface",
@@ -881,7 +881,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 105,
+      "downloads": 106,
       "categories": [
         "workflow",
         "tools"
@@ -934,7 +934,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 111,
+      "downloads": 116,
       "categories": [
         "workflow",
         "tools"
@@ -1087,7 +1087,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 213,
+      "downloads": 214,
       "categories": [
         "workflow",
         "interface"
@@ -1167,7 +1167,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 265,
+      "downloads": 266,
       "categories": [
         "interface",
         "workflow"
@@ -1206,7 +1206,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 2078,
+      "downloads": 2104,
       "categories": [
         "interface",
         "workflow"
@@ -1287,7 +1287,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 279,
+      "downloads": 284,
       "categories": [
         "workflow",
         "tools"
