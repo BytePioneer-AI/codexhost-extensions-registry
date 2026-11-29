@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T16:21:08.004Z",
+  "generatedAt": "2026-11-29T17:35:59.816Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 353,
+      "downloads": 355,
       "categories": [
         "analytics",
         "interface"
@@ -448,7 +448,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "workflow",
         "tools"
@@ -886,7 +886,7 @@
     },
     {
       "id": "mcp-sync-hub",
-      "version": "2.5.8",
+      "version": "2.5.9",
       "name": {
         "en": "MCP Sync Hub",
         "zh-CN": "MCP 统一中心"
@@ -902,22 +902,22 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 121,
+      "downloads": 122,
       "categories": [
         "integrations",
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.5.8/icon.png",
+      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.5.9/icon.png",
       "screenshots": [
-        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.5.8/preview.png"
+        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.5.9/preview.png"
       ],
-      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.5.8/mcp-sync-hub-2.5.8.zip",
-      "sha256": "676ca135ee9b15b8d6866b918d3c8429acd3f462c036f52d97820b169a164636",
+      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.5.9/mcp-sync-hub-2.5.9.zip",
+      "sha256": "c25e9dc2b5a88b4213b170961543fa8795dd869aee945aeee4bd131621721dd4",
       "slots": [],
       "publishedAt": "2026-11-26T07:44:25Z",
-      "updatedAt": "2026-11-29T16:19:37Z",
+      "updatedAt": "2026-11-29T17:31:21Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -928,6 +928,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "2.5.9",
+          "publishedAt": "2026-11-29T17:31:21Z",
+          "notes": "### 🛠️ Antigravity 与全非 VS Code 目标安全键名统一\n- **修复 Antigravity (`agy`) 含 `/` 名称导致工具无法启用的问题**：Antigravity 按 `mcp/<serverName>/<tool>.json` 存储工具 schema，名称中带 `/` 会被拆分为多层嵌套目录，导致连接正常但全部工具处于未启用状态。现将 `namePolicy: \"strict-id\"` 统一覆盖至 **Antigravity、Cursor、CodeBuddy、Kimi、WorkBuddy、Qoder / Qoder CN、ZCode、Hermes、DeepSeek Desktop / Web** 及项目级 `.cursor/mcp.json`（除 VS Code 保留商店原名外，全部 23 个其他内置 AI 目标统一自动映射为 `[A-Za-z0-9_-]` 安全键名，并自动迁移清理旧非法键）。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.5.8...v2.5.9",
+          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.5.9"
+        },
         {
           "version": "2.5.8",
           "publishedAt": "2026-11-29T16:19:37Z",
@@ -951,12 +957,6 @@
           "publishedAt": "2026-11-27T05:56:47Z",
           "notes": "### ✨ 新增功能\n- **支持 DeepSeek Desktop 与 DeepSeek Web（`@deepseek-ai/dsh`）**：自动扫描并同步 `~/.dsh/profiles/desktop/cordis.patch.yml` 与 `~/.dsh/profiles/web/cordis.patch.yml`，内置 AI 配置目标增至 **18 个**。\n- **零依赖 Cordis YAML 局部更新器（`backend/dsh-yaml.mjs`）**：\n  - 按 DeepSeek 官方 `ConfigEditor` / `@deepseek-ai/dsh-mcp-manager` 规范写入 `- id: mcp-manager` (`config.servers.<name>`)，自动完成 `http`/`sse` ↔ `streamable-http` 与 `stdio` 跨格式互转；\n  - 兼容读取并就地更新已有的独立 `- insert:` `@deepseek-ai/dsh-mcp-client` 条目（保留 `id` 及 `toolCallTimeoutMs` 等扩展字段），杜绝 `serverName` 重名冲突；\n  - 逐字节保留无关 Cordis 插件块（`ui-chat`、`llm-pi-ai`、`!!js` 表达式、注释及其他插件配置）。\n- **YAML 生态集成**：支持自动生成/一键恢复 `.yml` 备份文件、AI 配置页与原文查看器展示 `YAML` 格式标签，并接入实时自动同步与 YAML 语法损坏熔断保护。\n\n### 🛠️ 优化与修复\n- **OAuth 本地回调端口安全防护**：回环监听自动规避浏览器/Fetch 禁用端口（如 `6000`、`6665–6669`、`10080`），防止浏览器偶发 `ERR_UNSAFE_PORT`。\n- **YAML 解析与序列化健壮性加固**：收紧纯标量安全正则（避免 `.inf`/`.nan`/`+`/`-`/`@` 误作无引号标量），并在检测 MCP 块前剥离行内注释。\n- **发布流程自动化升级**：新增 `CHANGELOG.md`，GitHub Actions 发布 Release 时自动提取对应版本更新日志写入 Release 正文。\n- **文案与测试完善**：修正多 Profile/多客户端目标的表述为「18 个内置 AI 目标」；新增 DeepSeek YAML 单元与跨 AI 端到端回归测试（共 25 项测试全部通过）。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.5.4...v2.5.5",
           "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.5.5"
-        },
-        {
-          "version": "2.5.4",
-          "publishedAt": "2026-11-27T03:53:36Z",
-          "notes": "**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.5.3...v2.5.4",
-          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.5.4"
         }
       ]
     },
@@ -1446,7 +1446,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 2803,
+      "downloads": 2854,
       "categories": [
         "interface",
         "workflow"
