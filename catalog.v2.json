@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T06:35:45.929Z",
+  "generatedAt": "2026-11-29T06:47:04.237Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -156,7 +156,7 @@
     },
     {
       "id": "claude-style",
-      "version": "1.4.0",
+      "version": "1.4.2",
       "name": {
         "en": "Claude Style",
         "zh-CN": "Claude 风格主题"
@@ -166,8 +166,8 @@
         "zh-CN": "对齐 dsh-claude-style 0.22.1 编辑风配色与内置字体，集成原版像素帧动画小宠物（Clawd/Deepy/鲸娘）、对话大纲导览栏、完成提示音与双端阅读调校。"
       },
       "details": {
-        "en": "### Claude Style (`v1.3.0`)\n\nA unified `manifestVersion: 2` appearance & companion extension built cleanly for **Codex Desktop** and **CodexHost Web** — zero host patching required.\n\n- **6 Editorial Palettes + Host Native**: Tuned after `dsh-claude-style 0.22.1` (**Claude**, **DeepSeek Cobalt**, **Parchment**, **Forest**, **Dusk**, **Rose**, **Host Native**) with optional custom Accent, Light/Dark Canvas, and Code Tint overrides.\n- **Original Pixel-Art Animated Mascots + Vector Fallback**: Ships the original **Clawd Crab**, **Deepy Whale**, and **Whale Girl** sprite sheets driven by hardware-accelerated WAAPI `steps(1)` playback (with left/right poke, rapid-click tickle, waking, and idle extras), plus **Claude Spark** and lightweight SVG mode.\n- **Bundled Editorial Webfonts**: Includes `InterVariable`, `NotoSerifVariable`, `JetBrainsMonoVariable` (regular & italic), and `ClaudeStylePixel` (OFL).\n- **Floating Turn Navigator Rail (`Alt+↑` / `Alt+↓`)**: Right-edge user-turn ticks with an expandable prompt outline drawer, active turn highlighting, 4-step reading widths (`100% / 85% / 70% / 60%`), and Web Audio chimes.",
-        "zh-CN": "### Claude 风格主题（`v1.3.0` 双端统一版）\n\n专为 **Codex Desktop** 与 **CodexHost Web** 打造的 `manifestVersion: 2` 编辑风主题与伴侣插件，无需给宿主运行时打补丁。\n\n- **七套编辑风预设 + 自定义配色**：对齐 `dsh-claude-style 0.22.1` 官方色阶（**Claude 编辑白/墨黑**、**DeepSeek 钴蓝**、**复古羊皮纸**、**苔原森林**、**暮色星澜**、**玫瑰编辑**、**宿主原生**），支持自定义强调色、浅/深主画布与代码块底色。\n- **原版像素帧动画小宠物 + 矢量回退**：内置原版 **Clawd 像素蟹**、**Deepy 小鲸鱼**、**鲸娘** 精灵图，采用硬件加速 WAAPI `steps(1)` 逐帧播放，支持左右戳一戳、连点 4 次挠痒痒、苏醒与随机待机动作，另保留 **星芒火花** 与轻量矢量 SVG 模式。\n- **内置原版编辑风字体**：随包提供 `Inter`、`Noto Serif`、`JetBrains Mono`（常规/斜体）与 `ClaudeStylePixel` 字体，跨平台一致呈现。\n- **右侧对话大纲导览栏（`Alt+↑` / `Alt+↓`）与四档宽度**：支持 `100% / 85% / 70% / 60%` 阅读宽度、侧栏密度、界面缩放、实时耗时计时与 Web Audio 提示音。"
+        "en": "### Claude Style (`v1.4.2`)\n\nA unified `manifestVersion: 2` appearance & companion extension built cleanly for **Codex Desktop** and **CodexHost Web** — zero host patching required.\n\n- **6 Editorial Palettes + Host Native**: Tuned after `dsh-claude-style 0.22.1` (**Claude**, **DeepSeek Cobalt**, **Parchment**, **Forest**, **Dusk**, **Rose**, **Host Native**) with optional custom Accent, Light/Dark Canvas, and Code Tint overrides, plus transparent sidebar wallpaper support.\n- **Original Pixel-Art Animated Mascots + Vector Fallback**: Ships the original **Clawd Crab**, **Deepy Whale**, and **Whale Girl** sprite sheets driven by hardware-accelerated WAAPI `steps(1)` playback (with left/right poke, rapid-click tickle, waking, and idle extras), plus **Claude Spark** and lightweight SVG mode.\n- **Bundled Editorial Webfonts & Surface Craft**: Includes `InterVariable`, `NotoSerifVariable`, `JetBrainsMonoVariable` (regular & italic), and `ClaudeStylePixel` (OFL), paired with calibrated exponential motion, themed selection/caret/scrollbars, and responsive mobile Web polish.\n- **Floating Turn Navigator Rail (`Alt+↑` / `Alt+↓`)**: Right-edge user-turn ticks with an expandable frosted-glass prompt outline drawer, 4-step desktop reading widths (`100% / 85% / 70% / 60%`), and Web Audio chimes.",
+        "zh-CN": "### Claude 风格主题（`v1.4.2` 双端统一版）\n\n专为 **Codex Desktop** 与 **CodexHost Web** 打造的 `manifestVersion: 2` 编辑风主题与伴侣插件，无需给宿主运行时打补丁。\n\n- **七套编辑风预设 + 透明侧栏跟随壁纸**：对齐 `dsh-claude-style 0.22.1` 官方色阶（**Claude 编辑白/墨黑**、**DeepSeek 钴蓝**、**复古羊皮纸**、**苔原森林**、**暮色星澜**、**玫瑰编辑**、**宿主原生**），支持自定义强调色与画布底色，导航栏自动跟随底层背景图片。\n- **原版像素帧动画小宠物 + 矢量回退**：内置原版 **Clawd 像素蟹**、**Deepy 小鲸鱼**、**鲸娘** 精灵图，采用硬件加速 WAAPI `steps(1)` 逐帧播放，支持左右戳一戳、连点 4 次挠痒痒、苏醒与随机待机动作，后台标签页自动暂停省电；另保留 **星芒火花** 与轻量矢量 SVG 模式。\n- **内置编辑风字体与精细动效**：随包提供 `Inter`、`Noto Serif`、`JetBrains Mono` 与 `ClaudeStylePixel` 字体，搭配统一物理减速曲线、主题化选区/光标/滚动条与移动端 Web 深度适配。\n- **右侧对话大纲导览栏（`Alt+↑` / `Alt+↓`）与四档宽度**：支持 `100% / 85% / 70% / 60%` 桌面阅读宽度、侧栏密度、界面缩放与 Web Audio 提示音。"
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
@@ -178,18 +178,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.4.0/icon.png",
+      "icon": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.4.2/icon.png",
       "screenshots": [
-        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.4.0/preview-light.png",
-        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.4.0/preview-dark.png"
+        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.4.2/preview-light.png",
+        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.4.2/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.4.0/claude-style-1.4.0.zip",
-      "sha256": "34efff0a4daf926643364c5585743325c95db171117efb44880ee7420104e3d4",
+      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.4.2/claude-style-1.4.2.zip",
+      "sha256": "fbcb7cb04b7fa35763bb93d6b70be163ff61347db77311530db3dce8286fa176",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-27T14:52:11Z",
-      "updatedAt": "2026-11-29T06:32:16Z",
+      "updatedAt": "2026-11-29T06:45:46Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -201,6 +201,18 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.4.2",
+          "publishedAt": "2026-11-29T06:45:46Z",
+          "notes": "v1.4.2 — Final Hardening & Polish:\n- Filtered MutationObserver callbacks to ignore mutations inside our own overlay/style nodes (eliminates self-triggering refresh loops)\n- Paused background polling and WAAPI mascot loops when document.hidden is true; added popstate/hashchange listeners for instant SPA route response\n- Injected bundled webfonts into the Studio page (page/index.mjs) so headings and previews render with Inter / Noto Serif / JetBrains Mono\n- Extended [data-phone] safe composer/sidebar rules beyond 768px for landscape phone layouts\n- Removed dead code and 4 unreferenced whalegirl sprite PNGs, updated manifest/README, and added zero-dependency scripts/verify.mjs",
+          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.4.2"
+        },
+        {
+          "version": "1.4.1",
+          "publishedAt": "2026-11-29T06:40:30Z",
+          "notes": "v1.4.1 mobile hotfix:\n- Fixed iOS WebKit compositing bug where [data-composer-card] bottom half disappeared/clipped on [data-phone] due to desktop transform/shadow overrides conflicting with backdrop-filter::before (now isolated with solid themed surface + crisp border on mobile)\n- Synced html root background color to active theme canvas so the iOS top status bar safe-area no longer flashes white in dark mode\n- Lifted compact mobile mascot above heroWorkspaceRow so it never overlaps workspace labels",
+          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.4.1"
+        },
         {
           "version": "1.4.0",
           "publishedAt": "2026-11-29T06:32:16Z",
@@ -218,12 +230,6 @@
           "publishedAt": "2026-11-29T06:14:33Z",
           "notes": "v1.3.1 polish:\n- Removed the small action/timer capsule above the composer (only the mascot perches cleanly)\n- Fixed mascot & outline rail staying visible when opening Settings, Plugin Center, or modal dialogs (added route/modal detection + elementFromPoint occlusion check)\n- Made the left sidebar transparent to follow background images/wallpapers and upgraded the right outline rail to frosted translucent glass",
           "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.3.1"
-        },
-        {
-          "version": "1.3.0",
-          "publishedAt": "2026-11-27T14:52:11Z",
-          "notes": "Claude Style v1.3.0 for CodexHost Desktop & Web (manifestVersion 2, pure frontend, zero host patching):\n- 6 editorial palettes aligned with dsh-claude-style 0.22.1 + Host Native & custom color overrides\n- Original pixel-art animated mascots (Clawd Crab, Deepy Whale, Whale Girl) via WAAPI steps(1) with left/right poke, tickle, waking & idle extras, plus Claude Spark & SVG fallback\n- Bundled Inter, Noto Serif, JetBrains Mono & ClaudeStylePixel webfonts (OFL)\n- Floating turn outline rail (Alt+Up/Down), 4-step conversation width (100%/85%/70%/60%), live turn timer & Web Audio chimes",
-          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.3.0"
         }
       ]
     },
@@ -1275,7 +1281,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 2287,
+      "downloads": 2344,
       "categories": [
         "interface",
         "workflow"
@@ -1436,7 +1442,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 105,
+      "downloads": 106,
       "categories": [
         "appearance",
         "interface"
