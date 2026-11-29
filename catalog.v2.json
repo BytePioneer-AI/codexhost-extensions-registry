@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T08:10:46.656Z",
+  "generatedAt": "2026-11-29T08:20:42.960Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 324,
+      "downloads": 326,
       "categories": [
         "analytics",
         "interface"
@@ -156,7 +156,7 @@
     },
     {
       "id": "claude-style",
-      "version": "1.7.2",
+      "version": "1.7.3",
       "name": {
         "en": "Claude Style",
         "zh-CN": "Claude 风格主题"
@@ -172,24 +172,24 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 88,
+      "downloads": 89,
       "categories": [
         "appearance",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.2/icon.png",
+      "icon": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.3/icon.png",
       "screenshots": [
-        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.2/preview-light.png",
-        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.2/preview-dark.png"
+        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.3/preview-light.png",
+        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.3/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.2/claude-style-1.7.2.zip",
-      "sha256": "6db4f011fe23ad656f49e4fcf99554cd4ba72580cc8dabfc127e3ad846008777",
+      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.7.3/claude-style-1.7.3.zip",
+      "sha256": "86e15107c3c1076946492ba39ff16afe13cdaa140280db8e60cda5c9e2d07ddc",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-27T14:52:11Z",
-      "updatedAt": "2026-11-29T08:08:19Z",
+      "updatedAt": "2026-11-29T08:19:18Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -201,6 +201,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.7.3",
+          "publishedAt": "2026-11-29T08:19:18Z",
+          "notes": "### v1.7.3 — Mobile Sidebar & Brand Hotfix\n\n- **Fixed Mobile Sidebar Disappearing & Misplaced Claude Logo**: Tightened brand target matching to strictly exclude structural containers (`aside`, `nav`, `[role=\"dialog\"]`, `[data-cx-region]`) and enforce single-line top-left bounds (`width <= 240px`, `height <= 56px`, `top < 110px`), preventing the mobile sidebar drawer from being hidden (`opacity: 0`) or having the Claude logo centered above the composer.\n- **Mobile Touch Polish**: Disabled `.cs-peek-zone` on mobile/touch viewports (`<= 768px` / `pointer: coarse`).",
+          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.7.3"
+        },
         {
           "version": "1.7.2",
           "publishedAt": "2026-11-29T08:08:19Z",
@@ -224,12 +230,6 @@
           "publishedAt": "2026-11-29T06:32:16Z",
           "notes": "v1.4.0 — Editorial Motion & Surface Craft:\n- Calibrated exponential deceleration curves (--cs-ease-out / --cs-ease-tactile / --cs-ease-exit) with faster exits than entrances and zero blur-in text jank\n- Switched mascot perch positioning from layout left/top transitions to GPU-composited translate3d()\n- Quiet editorial breathing rim for active generation, directional soft composer elevation, and tactile active-press micro-interactions\n- Themed browser surfaces: accent-tinted ::selection, caret-color, prose underline offsets, tabular-nums indices, and palette-tinted scrollbars\n- Elevated Studio page with editorial serif heading, clean border elevation, and full prefers-reduced-motion support",
           "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.4.0"
-        },
-        {
-          "version": "1.3.2",
-          "publishedAt": "2026-11-29T06:17:33Z",
-          "notes": "v1.3.2 mobile Web visual polish:\n- Auto-hide desktop right-edge outline rail on narrow mobile screens (<= 768px) so it never overlaps chat text\n- Compact mascot sizing on mobile with visualViewport tracking & automatic hide when virtual keyboard shrinks viewport height\n- Scope fixed conversation width & page zoom to desktop (>= 769px) to prevent horizontal overflow on phones\n- Frosted translucent mobile sidebar drawer (readable over chat while keeping wallpaper tint), smooth touch code scrolling, and zero focus-jump on mobile composer\n- Responsive mobile Studio page: 2-column preset cards, 16px inputs to prevent iOS Safari auto-zoom, safe-area bottom padding, and larger touch targets",
-          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.3.2"
         }
       ]
     },
@@ -956,7 +956,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 108,
+      "downloads": 109,
       "categories": [
         "workflow",
         "tools"
@@ -1281,7 +1281,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 2437,
+      "downloads": 2438,
       "categories": [
         "interface",
         "workflow"
@@ -1442,7 +1442,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 106,
+      "downloads": 107,
       "categories": [
         "appearance",
         "interface"
