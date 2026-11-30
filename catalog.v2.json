@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T10:39:19.198Z",
+  "generatedAt": "2026-11-30T12:10:53.114Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 159,
+      "downloads": 160,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 404,
+      "downloads": 411,
       "categories": [
         "analytics",
         "interface"
@@ -351,7 +351,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 87,
+      "downloads": 89,
       "categories": [
         "appearance",
         "interface"
@@ -400,7 +400,7 @@
       "author": "Danny",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "tools",
         "workflow"
@@ -448,7 +448,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "workflow",
         "tools"
@@ -578,7 +578,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "interface",
         "tools"
@@ -629,7 +629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 41,
+      "downloads": 42,
       "categories": [
         "tools",
         "workflow"
@@ -843,7 +843,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 167,
+      "downloads": 168,
       "categories": [
         "integrations",
         "tools"
@@ -996,7 +996,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 0,
-      "downloads": 47,
+      "downloads": 48,
       "categories": [
         "interface"
       ],
@@ -1061,7 +1061,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 143,
+      "downloads": 145,
       "categories": [
         "appearance",
         "interface",
@@ -1145,7 +1145,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 124,
+      "downloads": 125,
       "categories": [
         "workflow",
         "tools"
@@ -1351,7 +1351,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 243,
+      "downloads": 247,
       "categories": [
         "workflow",
         "interface"
@@ -1431,7 +1431,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 278,
+      "downloads": 280,
       "categories": [
         "interface",
         "workflow"
@@ -1470,7 +1470,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 3539,
+      "downloads": 3622,
       "categories": [
         "interface",
         "workflow"
@@ -1535,7 +1535,7 @@
     },
     {
       "id": "the-althing",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "name": {
         "en": "The Althing",
         "zh-CN": "议事厅"
@@ -1545,30 +1545,30 @@
         "zh-CN": "在 CodexHost 项目中召集专家议会并发布研究结论。"
       },
       "details": {
-        "en": "### Inside the council\n\n- Type `/althing <topic>` in Desktop or Web chat (just like `/goal`) to convene a council immediately — no multi-step form required.\n- Automatically assigns optimal expert seats, ready CodexHost agents, defaults, and topic-tailored roles, then plans agendas and launches the opening round automatically.\n- Customize seats, models, thinking levels, roles, or protocols anytime in the 1-screen Quick Convene dialog or **Expert roster → Configure roles & agents**.\n- Follow opening statements, peer critiques, and rebuttals in the agenda discussion, or open a delegated thread to inspect live progress.\n- Publish agenda conclusions and final reports, download standalone HTML/Markdown, or transfer councils as portable ZIP archives.",
-        "zh-CN": "### 在议事厅中\n\n- 在桌面或网页聊天框输入 `/althing <主题>`（与 `/goal` 一样直接发送），无需多步向导即可一键召开议会。\n- 自动结合议题与本机已就绪的多 Agent 协作配置，智能分配专家人数、模型、推理强度与研究角色，并自动规划议程、启动首轮讨论。\n- 随时可通过单页快速配置弹窗或「专家名册 → 配置专家与角色」手动微调席位、模型、推理强度、角色与议事协议。\n- 按议程跟进独立分析、交叉质询与反驳，打开子会话查看实时进展。\n- 发布议程结论和总报告，下载独立 HTML/Markdown，或通过 ZIP 跨主机迁移完整议题。"
+        "en": "### Inside the council\n\n- Type your full topic first and append `/althing` (or start with `/althing <topic>`) in Desktop or Web chat to enter **Althing Mode** directly with your brief carried in.\n- Launch immediately with **One-Click Convene** using smart-allocated CodexHost experts, models, thinking levels, and topic-tailored roles — or click **Configure members** right on the same screen to customize every seat, moderator, protocol, and agenda.\n- Follow opening statements, peer critiques, and rebuttals in the agenda discussion, or open a delegated thread to inspect live progress.\n- Publish agenda conclusions and final reports, download standalone HTML/Markdown, or transfer councils as portable ZIP archives.",
+        "zh-CN": "### 在议事厅中\n\n- 在桌面或网页聊天框先输入完整议题再加 `/althing`（或直接输入 `/althing <议题>`），即可携带全文进入 **议事厅模式**。\n- 在议事厅模式中自动展示智能分配的 CodexHost 专家阵容、模型、推理强度与研究角色：可直接 **一键开启会议**，也可点击 **独立配置成员** 在同一界面精细调整每个席位、主持人、议事协议与议程。\n- 按议程跟进独立分析、交叉质询与反驳，打开子会话查看实时进展。\n- 发布议程结论和总报告，下载独立 HTML/Markdown，或通过 ZIP 跨主机迁移完整议题。"
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 330,
+      "downloads": 336,
       "categories": [
         "workflow",
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.2.0/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.3.0/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.2.0/hub.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.2.0/overview.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.2.0/discussion.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.2.0/report-reader.webp"
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.3.0/hub.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.3.0/overview.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.3.0/discussion.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.3.0/report-reader.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.2.0/the-althing.zip",
-      "sha256": "77b36d72104cc8cea9eda3c3f7d8308383b6727b6bb7b0fa82aaaf827a96fd06",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.3.0/the-althing.zip",
+      "sha256": "1c8491c821c7fcad8f2d92d6735c1b7703c5d8e325df019e44f35e6f87f0239f",
       "slots": [],
       "publishedAt": "2026-11-23T04:21:59Z",
-      "updatedAt": "2026-11-25T07:39:52Z",
+      "updatedAt": "2026-11-30T12:08:33Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1581,6 +1581,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.3.0",
+          "publishedAt": "2026-11-30T12:08:33Z",
+          "notes": "## What's Changed\n\n### Write Full Topic First, Then Trigger `/althing`\n- **Trailing & leading slash support**: Type your entire single-line or multi-line topic in Desktop or Web chat first, then append `/althing` (or `/alt` / `/` — plus fullwidth `／althing` and CJK punctuation like `？/althing`). The floating **/althing · Enter Althing Mode** button now appears even when the chat box already contains text.\n- **Preserves your full brief**: Clicking the floating button, pressing `Enter`, or clicking **Send** strips only the slash command (and optional flags) while carrying your complete typed topic cleanly into **Althing Mode**. `Tab` autocomplete works for both leading and trailing `/alt`.\n- **Safe false-positive guards**: Continues to ignore URLs (`https://.../althing`), file paths (`packages/althing`), mid-sentence mentions (`explain /althing command`), and `pros / cons`.\n\n### Dedicated Althing Mode (`议事厅模式`) with One-Click Convene & Member Config\n- **One-Click Convene (`一键开启会议`)**: Entering via `/althing` opens a spacious **Althing Mode** launchpad prefilled with your full brief, active project workspace, protocol switcher, and smart-allocated expert panel (showing each seat's model, thinking level, and role). Click **One-Click Convene** (or press `Cmd/Ctrl+Enter`) to launch immediately with zero extra steps.\n- **Independent Member Configuration (`独立配置成员`)**: Click **Configure members** right on the same Althing Mode screen (or pass `--custom`) to customize every expert's CodexHost Agent, model, thinking level, role, moderator, workspace, protocol, and agendas before starting.\n- **Power-user flag**: Pass `--now` (e.g. `<topic> /althing --now`) to skip the Althing Mode preview and convene straight away.",
+          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.3.0"
+        },
         {
           "version": "1.2.0",
           "publishedAt": "2026-11-25T07:39:52Z",
@@ -1604,12 +1610,6 @@
           "publishedAt": "2026-11-23T08:21:32Z",
           "notes": "Configure experts and the moderator using your live CodexHost collaboration directory. Each ready agent shows its preferred model and thinking level. Add configured agents together, or choose individual models, reasoning levels and roles. Model-specific options include fast variants and readable Cursor thinking levels.\n\nUse **Configure roles & agents** in the expert roster or council actions to change assignments for future rounds. Published contributions keep their attribution. Changing an assignment starts a new thread for that seat on its next round.\n\n本版新增多 Agent 协作目录和会后可编辑的专家及主持人配置。也更新了中英文使用说明、议事厅封面和四张市场截图。",
           "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.0.7"
-        },
-        {
-          "version": "1.0.6",
-          "publishedAt": "2026-11-23T07:32:37Z",
-          "notes": "Desktop hides council groups for projects without topics and uses the native sidebar text size. The top-level entry appears during active councils by default, with always-show and always-hide options.\n\nType `/althing` or `/althing Meeting topic` in CodexHost Desktop or Web chat to choose the workspace, experts and models. The first expert can also chair the council, or you can select a separate moderator. The moderator can propose agendas and sub-agendas before any expert round is dispatched.\n\n在桌面或网页聊天框输入 `/althing 会议主题`，即可选模型、配置主持人并请其规划议程。侧栏自动隐藏空项目的议事厅，顶部入口可在设置中调整。",
-          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.0.6"
         }
       ]
     },
@@ -1631,7 +1631,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 120,
+      "downloads": 121,
       "categories": [
         "appearance",
         "interface"
