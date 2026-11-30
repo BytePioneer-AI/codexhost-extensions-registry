@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T05:05:58.428Z",
+  "generatedAt": "2026-11-30T06:56:01.729Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 151,
+      "downloads": 154,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 382,
+      "downloads": 389,
       "categories": [
         "analytics",
         "interface"
@@ -172,7 +172,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 9,
+      "downloads": 12,
       "categories": [
         "appearance",
         "interface"
@@ -218,7 +218,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 131,
+      "downloads": 136,
       "categories": [
         "appearance",
         "interface"
@@ -297,7 +297,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 7,
+      "downloads": 9,
       "categories": [
         "appearance",
         "interface"
@@ -351,7 +351,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 84,
+      "downloads": 86,
       "categories": [
         "appearance",
         "interface"
@@ -400,7 +400,7 @@
       "author": "Danny",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 18,
+      "downloads": 23,
       "categories": [
         "tools",
         "workflow"
@@ -578,7 +578,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 16,
+      "downloads": 19,
       "categories": [
         "interface",
         "tools"
@@ -629,7 +629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 35,
+      "downloads": 37,
       "categories": [
         "tools",
         "workflow"
@@ -672,7 +672,7 @@
     },
     {
       "id": "github-primer-themes",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "name": {
         "en": "GitHub Primer Themes",
         "zh-CN": "GitHub 官方外观主题"
@@ -688,25 +688,25 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 97,
+      "downloads": 101,
       "categories": [
         "appearance",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.5/icon.png",
+      "icon": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.6/icon.png",
       "screenshots": [
-        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.5/preview-dark.png",
-        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.5/preview-light.png",
-        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.5/preview-widget.png"
+        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.6/preview-dark.png",
+        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.6/preview-light.png",
+        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.6/preview-widget.png"
       ],
-      "downloadUrl": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.5/github-primer-themes-1.2.5.zip",
-      "sha256": "88b902a929fab2070737df1099705018b7ad79cb56b7e1565f1159754ea66168",
+      "downloadUrl": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.6/github-primer-themes-1.2.6.zip",
+      "sha256": "48998ccc537fc8412941321c439ffe713c371719d331548442064a16a8acc2f2",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-24T10:59:53Z",
-      "updatedAt": "2026-11-30T04:59:14Z",
+      "updatedAt": "2026-11-30T06:53:36Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -719,6 +719,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.2.6",
+          "publishedAt": "2026-11-30T06:53:36Z",
+          "notes": "### Fixes\n\n- **Composer `/` slash-command & `@` mention menu theming**: Rebound `--dsw-menu-surface-fill`, `--dsw-specific-menu`, `--dsw-alias-menu-group-header-fill`, and the inner `MenuSurface` `.material` backdrop on `[data-menu-material]:not([class*=\"phoneList\"])`.\n- **Eliminated cross-scheme white-on-white menu bug**: Overrides `MenuView.module.css` hardcoded `rgb(248, 249, 250)` / `rgb(48, 49, 54)` surface colors so slash-command popovers, sticky group headers (`[data-menu-group-heading][data-stuck]`), and overflow fade masks match all 14 official GitHub Primer themes regardless of host native Light/Dark mode.",
+          "url": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/tag/v1.2.6"
+        },
         {
           "version": "1.2.5",
           "publishedAt": "2026-11-30T04:59:14Z",
@@ -757,7 +763,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 90,
+      "downloads": 92,
       "categories": [
         "appearance",
         "interface",
@@ -831,7 +837,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 160,
+      "downloads": 163,
       "categories": [
         "integrations",
         "tools"
@@ -908,7 +914,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 137,
+      "downloads": 139,
       "categories": [
         "integrations",
         "tools",
@@ -984,7 +990,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 0,
-      "downloads": 32,
+      "downloads": 33,
       "categories": [
         "interface"
       ],
@@ -1127,7 +1133,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 120,
+      "downloads": 122,
       "categories": [
         "workflow",
         "tools"
@@ -1180,7 +1186,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 131,
+      "downloads": 132,
       "categories": [
         "workflow",
         "tools"
@@ -1333,7 +1339,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 238,
+      "downloads": 241,
       "categories": [
         "workflow",
         "interface"
@@ -1413,7 +1419,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 277,
+      "downloads": 278,
       "categories": [
         "interface",
         "workflow"
@@ -1452,7 +1458,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 3150,
+      "downloads": 3296,
       "categories": [
         "interface",
         "workflow"
@@ -1486,7 +1492,7 @@
         {
           "version": "0.3.0",
           "publishedAt": "2026-11-30T05:04:45Z",
-          "notes": "- **未读也找得到。** 会话有结果还没看时，插件画的行显示和 Desktop 原生一样的蓝点；父会话收起时，小结加上“N 未读”，例如“3 个子会话 · 1 运行中 · 1 未读”。在 Desktop 里打开会话或标为已读后，蓝点和计数跟着消失。（#4）\n- 正在运行或等待处理的会话照旧显示原来的状态，不显示蓝点，也不计入未读。\n- 未读蓝点需要 codexhost 0.31.0 或更高版本，这一版开始向插件提供 Desktop 的未读状态（BytePioneer-AI/codex-host#1392）。更早的版本上，插件和 0.2.1 一样，不显示未读。\n- 网页端没有变化：网页侧栏的委派树由 codexhost 自己画，本来就显示未读。\n- 已知限制：在 codexhost 0.31.0 上，已经装了旧版本时，用本地 .zip 导入会报“Extension installation changed”。先在插件详情里卸载旧版本，再导入即可。\n- 需要 codexhost 0.24.0 或更高版本；交接连线需要 codexhost 0.29.0 或更高版本。\n\n---\n\n- **Unread Threads are easy to find.** When a Thread has a result you have not read, a row the extension draws shows the same blue dot as Desktop's own rows, and a collapsed parent adds \"N unread\" to its summary, such as \"3 child sessions · 1 running · 1 unread\". Once you open the Thread in Desktop or mark it read, the dot and the count go away. (#4)\n- A running or waiting Thread keeps showing its state; it gets no blue dot and is not counted as unread.\n- Unread marks need codexhost 0.31.0 or later, which reports Desktop's unread state to extensions (BytePioneer-AI/codex-host#1392). On earlier versions the extension shows no unread state, as 0.2.1 does.\n- Web is unchanged: codexhost draws Web's sidebar tree itself, and it already shows unread.\n- Known limitation: on codexhost 0.31.0, importing a local .zip over an installed older version fails with \"Extension installation changed\". Uninstall the older version from the extension's details first, then import.\n- Needs codexhost 0.24.0 or later; handoff links need codexhost 0.29.0 or later.",
+          "notes": "- **未读也找得到。** 会话有结果还没看时，插件画的行显示和 Desktop 原生一样的蓝点；父会话收起时，小结加上“N 未读”，例如“3 个子会话 · 1 运行中 · 1 未读”。在 Desktop 里打开会话或标为已读后，蓝点和计数跟着消失。（#4）\n- 正在运行或等待处理的会话照旧显示原来的状态，不显示蓝点，也不计入未读。\n- 未读蓝点需要 codexhost 0.31.0 或更高版本，这一版开始向插件提供 Desktop 的未读状态（BytePioneer-AI/codex-host#1392）。更早的版本上，插件和 0.2.1 一样，不显示未读。\n- 网页端没有变化：网页侧栏的委派树由 codexhost 自己画，本来就显示未读。\n- 升级：从插件市场装的，直接在插件市场里更新。用本地 .zip 装的，codexhost 不会替它自动更新；在 codexhost 0.31.0 上用新的 .zip 覆盖导入会报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本；交接连线需要 codexhost 0.29.0 或更高版本。\n\n---\n\n- **Unread Threads are easy to find.** When a Thread has a result you have not read, a row the extension draws shows the same blue dot as Desktop's own rows, and a collapsed parent adds \"N unread\" to its summary, such as \"3 child sessions · 1 running · 1 unread\". Once you open the Thread in Desktop or mark it read, the dot and the count go away. (#4)\n- A running or waiting Thread keeps showing its state; it gets no blue dot and is not counted as unread.\n- Unread marks need codexhost 0.31.0 or later, which reports Desktop's unread state to extensions (BytePioneer-AI/codex-host#1392). On earlier versions the extension shows no unread state, as 0.2.1 does.\n- Web is unchanged: codexhost draws Web's sidebar tree itself, and it already shows unread.\n- Updating: if you installed it from the extension marketplace, update it there. A copy installed from a local .zip is not updated by codexhost, and on codexhost 0.31.0 importing a newer .zip over it fails with \"Extension installation changed\": uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later; handoff links need codexhost 0.29.0 or later.",
           "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.3.0"
         },
         {
@@ -1533,7 +1539,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 321,
+      "downloads": 325,
       "categories": [
         "workflow",
         "tools"
@@ -1613,7 +1619,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 115,
+      "downloads": 116,
       "categories": [
         "appearance",
         "interface"
