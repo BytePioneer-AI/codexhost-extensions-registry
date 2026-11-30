@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T07:04:30.228Z",
+  "generatedAt": "2026-11-30T09:15:49.535Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 154,
+      "downloads": 156,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 389,
+      "downloads": 397,
       "categories": [
         "analytics",
         "interface"
@@ -172,7 +172,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 13,
+      "downloads": 14,
       "categories": [
         "appearance",
         "interface"
@@ -297,7 +297,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 9,
+      "downloads": 11,
       "categories": [
         "appearance",
         "interface"
@@ -351,7 +351,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 86,
+      "downloads": 87,
       "categories": [
         "appearance",
         "interface"
@@ -400,7 +400,7 @@
       "author": "Danny",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 23,
+      "downloads": 25,
       "categories": [
         "tools",
         "workflow"
@@ -448,7 +448,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 7,
+      "downloads": 9,
       "categories": [
         "workflow",
         "tools"
@@ -578,7 +578,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 20,
+      "downloads": 21,
       "categories": [
         "interface",
         "tools"
@@ -629,7 +629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 37,
+      "downloads": 41,
       "categories": [
         "tools",
         "workflow"
@@ -688,7 +688,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 102,
+      "downloads": 105,
       "categories": [
         "appearance",
         "interface"
@@ -747,41 +747,41 @@
     },
     {
       "id": "hdd-fairy",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "name": {
         "en": "H.D.D + Fairy Theme",
         "zh-CN": "H.D.D + Fairy 主题与眼徽"
       },
       "description": {
-        "en": "Zenless Zone Zero H.D.D + Fairy unified theme with 3 switchable presets (Amber Black-Gold, Street HUD, Light Archive), 6-panel mix-and-match matrix, Periodic Table model selector, Overdrive effort slider, 12 interaction juice FX, usage telemetry dashboard, and cross-platform animated Fairy eye.",
-        "zh-CN": "绝区零 H.D.D + Fairy 全端视觉扩展：内置黑金重工、新艾利都街头 HUD、绳网高反差浅色三套自动明暗联动预设，支持 6 大面板独立混搭、元素周期表模型选择器、超频胶囊滑轨、12 项机械交互动效、算力用量终端与跨端 Fairy 动态眼徽。"
+        "en": "Zenless Zone Zero H.D.D + Fairy unified theme with 3 switchable presets (Amber Black-Gold, Street HUD, Light Archive), Telegram-inspired chat bubble styles, 6-panel mix-and-match matrix, Periodic Table model selector, Overdrive effort slider, 12 interaction juice FX, usage telemetry dashboard, and cross-platform animated Fairy eye.",
+        "zh-CN": "绝区零 H.D.D + Fairy 全端视觉扩展：内置黑金重工、新艾利都街头 HUD、绳网高反差浅色三套自动明暗联动预设、Telegram 风格护眼聊天气泡预设、6 大面板独立混搭、元素周期表模型选择器、超频胶囊滑轨、12 项机械交互动效、算力用量终端与跨端 Fairy 动态眼徽。"
       },
       "details": {
-        "en": "## Highlights in v2.2.0\n\n- **Three Switchable ZZZ Presets with Auto Light/Dark Linkage**: Switch cleanly between **H.D.D Amber Terminal** (Black-Gold dark), **New Eridu Street HUD** (Acid-Lime dark), and **Random Play Archive** (high-contrast light workspace with obsidian code blocks & dark terminal), or mix and match across 6 independent panel regions (`shell`, `chat`, `composer`, `rightbar`, `settings`, `usage`).\n- **Periodic Table Model Selector & Overdrive Capsule Slider**: Antigravity 2x2 element core cards (`01 H`, `06 C`, `10 Ne`, `18 Ar`) paired with a Codex-style full-width capsule thinking effort slider featuring a pure white circular thumb, smooth Overdrive stardust flow, and zero-flicker stay-open switching.\n- **12-Point ZZZ Interaction Juice & Live Chat Fairy Eye**: Tactile mechanical keycap press, 45-deg metallic sheen, focus hazard march, Telegram-style consecutive assistant grouping, and viewport-only animated Fairy eye badges (auto-paused when hidden, toggleable).\n- **Welcome Usage Telemetry & 26-Week Heatmap**: Collapsible single-line capsule and full KPI / Model / Harness / Quota dashboard reading native CodexHost statistics.\n- **Cross-Platform Fairy Eye Widget & Control Console (`widget` + `page`)**: Silent H.D.D boot animation, draggable Fairy eye across Desktop & Web (auto-disabled on phones), and a zero-emoji 36-icon geometric SVG control page.\n- **Full CodexHost v0.28.1 Compatibility & Mobile 390px Polish**: Native transcript virtualization compatibility, obsidian code fold bar, unified Harness menu skin, watching indicators, remote topology & pairing cards, and elastic mobile composer.\n- **Pure Frontend & Zero Audio**: No backend subprocess, no audio, no prompt mutation; disabling cleanly restores all styles and DOM.",
-        "zh-CN": "## v2.2.0 核心特性\n\n- **三套绝区零风格预设 · 自动明暗联动**：一键切换 **方案 A · H.D.D 黑金重工**、**方案 B · 新艾利都街头 HUD** 与 **方案 C · 绳网高反差白卡（自动切整页浅色，同时保留护眼黑曜石代码块与暗色终端）**；并支持 **6 大面板区域**（左侧栏与顶栏、对话流与工具卡、输入舱与问答审批、右侧工作台、设置与插件中心、新会话算力用量面板）独立启用与跨预设混搭。\n- **Antigravity 元素周期表模型选择器 & 超频胶囊滑轨**：独创 2x2 元素核心矩阵（`01 H` / `06 C` / `10 Ne` / `18 Ar`）与 Codex 风格饱满胶囊思考档位滑轨，纯白圆形滑块配合超频态胶囊内单向流光微粒，切换档位面板原地保持不闪烁。\n- **12 项绝区零交互动效（Juice）与气泡动态眼徽**：覆盖机械键帽按压、45 度金属扫光、输入舱警戒条推进与悬停锁定反馈；连续助手回复自动采用 Telegram 风格头像归组，仅在视口内组尾气泡按需挂载轻量动态 Fairy 眼徽（隐藏窗口自动暂停，支持一键开关）。\n- **新会话算力用量终端**：欢迎页顶部集成可折叠算力胶囊条与展开态统计看板（KPI、26 周热力图、模型/Harness 拆解与模型配额），直接读取 CodexHost 原生统计。\n- **跨端悬浮眼徽与全零 Emoji 控制中心（`widget` + `page`）**：Desktop 与 Web 主窗口共享静音 H.D.D 开机动画与可拖动 Fairy 眼徽（手机端自动停用），全仓 36 枚工业几何单线 SVG 图标零 Emoji 覆盖。\n- **完整适配 CodexHost v0.28.1 与 390px 移动端**：无缝兼容原生对话虚拟滚动、长代码块黑曜石折叠条、统一 Harness 选择器、监听中标识、远程主机拓扑与配对面板，以及手机端抽屉侧栏与弹性底栏。\n- **纯前端 · 零后端 · 无音频**：未声明 `backend`，不启动 Node 子进程、不播放音频、不修改提示词；停用即完整回收全部样式与 DOM 标记。"
+        "en": "## Highlights in v2.2.1\n\n- **Telegram-Inspired Chat Bubble Presets (`chatBubbleStyle`)**: Auto-adapts to preset polarity (TG Dark Gray `#1d2027` + muted deep blue `#2b5278` user bubble in dark presets, crisp light card in Archive), or manually switch between **TG Dark Gray**, **TG Night Blue (Tinted)**, and **ZZZ Classic Blue & White**.\n- **CodexHost v0.29–v0.31 Full Compatibility**: Adapted for Mermaid diagram blocks, NativeGoalBar dock & editor, custom sidebar sections & DnD targets, Activity View, redesigned Plugin Center, video previews, and 3-button sidebar header actions while retaining v0.28+ backward compatibility.\n- **UI Layout Fixes**: Fixed Plugin Center top category tab bar clipping (`nav[class*=\"_navTabs\"]`) and sidebar session header right-edge clipping with 3-button action clusters.\n- **Three Switchable ZZZ Presets & 6-Panel Mix-and-Match**: Switch cleanly between **H.D.D Amber Terminal**, **New Eridu Street HUD**, and **Random Play Archive**, or mix and match across 6 independent panel regions (`shell`, `chat`, `composer`, `rightbar`, `settings`, `usage`).\n- **Periodic Table Model Selector, 12-Point Juice FX & Cross-Platform Fairy Eye**: Antigravity 2x2 element core cards, Overdrive capsule effort slider, welcome usage telemetry, and silent H.D.D boot animation + animated Fairy eye widget (pure frontend, zero audio).",
+        "zh-CN": "## v2.2.1 核心特性\n\n- **Telegram 风格护眼聊天气泡预设（`chatBubbleStyle`）**：默认随预设明暗自动适配（黑金/街头深色模式自动采用 TG 暗夜深灰 `#1d2027` + 低饱和深蓝用户气泡，绳网白卡保持清爽白卡），并支持在控制中心与插件设置中手动切换 **自动适配 / TG 暗夜深灰 / TG 蓝灰夜色 / ZZZ 经典蓝白**。\n- **完整适配 CodexHost v0.29–v0.31（向下兼容 v0.28+）**：全面覆盖 Mermaid 图表块、NativeGoalBar 目标栏与编辑弹窗、侧栏自定义分组与拖拽落点、动态视图、新版插件中心与更新日志、右侧视频预览及 3 按钮会话头。\n- **界面裁切修复**：修复插件中心顶部分类栏被误锁 `204px` 宽度导致显示不全的问题，以及侧栏「会话」右侧 3 按钮工具栏在窄边栏/Mac 端溢出被裁切的问题。\n- **三套绝区零风格预设 · 6 大面板独立混搭**：一键切换 **方案 A · H.D.D 黑金重工**、**方案 B · 新艾利都街头 HUD** 与 **方案 C · 绳网高反差白卡**，6 大面板区域独立启停与跨预设混搭。\n- **元素周期表模型选择器 · 12 项交互动效 · 跨端动态眼徽**：内置 2x2 元素核心矩阵与超频胶囊滑轨、新会话算力用量终端、静音 H.D.D 开机动画与跨端 Fairy 悬浮眼徽（纯前端、零后端、无音频）。"
       },
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 92,
+      "downloads": 94,
       "categories": [
         "appearance",
         "interface",
         "analytics"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/biground/codex-host-theme-hdd-fairy/releases/download/v2.2.0/icon-180.png",
+      "icon": "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/b7b78884a86d62467898e3a2e447bab2cec8858b/assets/icon-180.png",
       "screenshots": [
-        "https://github.com/biground/codex-host-theme-hdd-fairy/releases/download/v2.2.0/01-amber-chat-periodic-slider.png",
-        "https://github.com/biground/codex-host-theme-hdd-fairy/releases/download/v2.2.0/06-street-chat-periodic-slider.png",
-        "https://github.com/biground/codex-host-theme-hdd-fairy/releases/download/v2.2.0/09-archive-chat-periodic-slider.png",
-        "https://github.com/biground/codex-host-theme-hdd-fairy/releases/download/v2.2.0/04-amber-fairy-control.png"
+        "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/b7b78884a86d62467898e3a2e447bab2cec8858b/docs/screenshots/v2.2.0/01-amber-chat-periodic-slider.png",
+        "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/b7b78884a86d62467898e3a2e447bab2cec8858b/docs/screenshots/v2.2.0/06-street-chat-periodic-slider.png",
+        "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/b7b78884a86d62467898e3a2e447bab2cec8858b/docs/screenshots/v2.2.0/09-archive-chat-periodic-slider.png",
+        "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/b7b78884a86d62467898e3a2e447bab2cec8858b/docs/screenshots/v2.2.0/04-amber-fairy-control.png"
       ],
-      "downloadUrl": "https://github.com/biground/codex-host-theme-hdd-fairy/releases/download/v2.2.0/hdd-fairy-2.2.0.zip",
-      "sha256": "69e0c3a335b52718abd09f2240a5ea26c9927f093622547d0f70a165a7f29b3f",
+      "downloadUrl": "https://github.com/biground/codex-host-theme-hdd-fairy/releases/download/v2.2.1/hdd-fairy-2.2.1.zip",
+      "sha256": "f0e757d433a530699502ae558f3f48e53adddd12fbc7cccd1fc72118ab2fdd0d",
       "slots": [],
       "publishedAt": "2026-11-24T09:56:17Z",
-      "updatedAt": "2026-11-27T08:33:05Z",
+      "updatedAt": "2026-11-30T09:13:54Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -793,6 +793,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.2.1",
+          "publishedAt": "2026-11-30T09:13:54Z",
+          "notes": "## v2.2.1 更新内容\n\n### 新特性\n- **Telegram 风格护眼聊天气泡预设（`chatBubbleStyle`）**：\n  - 默认 **`auto`（自动适配）**：黑金重工 / 街头 HUD 等深色预设自动采用 **TG 暗夜深灰**（`#1d2027` 助手气泡 + `#2e5984 -> #25486c` 低饱和深蓝用户气泡）；绳网白卡（`archive`）自动保持浅色白卡。\n  - 支持在 H.D.D 控制中心（`SYS-02` 对话流分组）及插件设置中手动切换 **自动适配 / TG 暗夜深灰 / TG 蓝灰夜色 / ZZZ 经典蓝白**。\n- **完整适配 CodexHost v0.29–v0.31（向下兼容 v0.28+）**：\n  - 适配 Mermaid 图表块、`NativeGoalBar` 目标栏与编辑弹窗、侧栏自定义分组与拖拽落点、动态视图（Activity View）、新版插件中心与更新日志、右侧视频预览及 3 按钮会话头。\n\n### 问题修复\n- 修复插件中心顶部分类栏（`nav[class*=\"_navTabs\"]`）被左侧导航规则误锁 `204px` 宽度导致显示不全的问题。\n- 修复侧栏「会话」右侧 3 按钮工具栏在 v0.31.0 / Mac 端向右溢出被裁切的问题，并补齐活动过滤按钮键帽样式。\n\n### 安装方式\n- 下载附件 `hdd-fairy-2.2.1.zip`，在 CodexHost **设置 → 扩展与插件 → 本地导入** 即可一键升级。",
+          "url": "https://github.com/biground/codex-host-theme-hdd-fairy/releases/tag/v2.2.1"
+        },
         {
           "version": "2.2.0",
           "publishedAt": "2026-11-27T08:33:05Z",
@@ -837,7 +843,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 163,
+      "downloads": 166,
       "categories": [
         "integrations",
         "tools"
@@ -914,7 +920,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 139,
+      "downloads": 142,
       "categories": [
         "integrations",
         "tools",
@@ -990,7 +996,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 0,
-      "downloads": 33,
+      "downloads": 45,
       "categories": [
         "interface"
       ],
@@ -1055,7 +1061,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 141,
+      "downloads": 143,
       "categories": [
         "appearance",
         "interface",
@@ -1139,7 +1145,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 122,
+      "downloads": 124,
       "categories": [
         "workflow",
         "tools"
@@ -1345,7 +1351,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 241,
+      "downloads": 243,
       "categories": [
         "workflow",
         "interface"
@@ -1464,7 +1470,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 3302,
+      "downloads": 3458,
       "categories": [
         "interface",
         "workflow"
@@ -1545,7 +1551,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 325,
+      "downloads": 327,
       "categories": [
         "workflow",
         "tools"
@@ -1625,7 +1631,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 117,
+      "downloads": 120,
       "categories": [
         "appearance",
         "interface"
