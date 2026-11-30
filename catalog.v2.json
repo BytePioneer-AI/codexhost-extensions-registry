@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T01:26:37.626Z",
+  "generatedAt": "2026-11-30T05:00:51.304Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 146,
+      "downloads": 151,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 365,
+      "downloads": 382,
       "categories": [
         "analytics",
         "interface"
@@ -172,7 +172,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 9,
       "categories": [
         "appearance",
         "interface"
@@ -218,7 +218,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 125,
+      "downloads": 131,
       "categories": [
         "appearance",
         "interface"
@@ -297,7 +297,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 7,
       "categories": [
         "appearance",
         "interface"
@@ -351,7 +351,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 82,
+      "downloads": 84,
       "categories": [
         "appearance",
         "interface"
@@ -400,7 +400,7 @@
       "author": "Danny",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 14,
+      "downloads": 18,
       "categories": [
         "tools",
         "workflow"
@@ -448,7 +448,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 5,
+      "downloads": 7,
       "categories": [
         "workflow",
         "tools"
@@ -513,7 +513,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
       "stars": 1,
-      "downloads": 215,
+      "downloads": 216,
       "categories": [
         "tools"
       ],
@@ -578,7 +578,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "interface",
         "tools"
@@ -629,7 +629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 30,
+      "downloads": 35,
       "categories": [
         "tools",
         "workflow"
@@ -672,7 +672,7 @@
     },
     {
       "id": "github-primer-themes",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "name": {
         "en": "GitHub Primer Themes",
         "zh-CN": "GitHub 官方外观主题"
@@ -694,19 +694,19 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.4/icon.png",
+      "icon": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.5/icon.png",
       "screenshots": [
-        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.4/preview-dark.png",
-        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.4/preview-light.png",
-        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.4/preview-widget.png"
+        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.5/preview-dark.png",
+        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.5/preview-light.png",
+        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.5/preview-widget.png"
       ],
-      "downloadUrl": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.4/github-primer-themes-1.2.4.zip",
-      "sha256": "c6c83ee72f4556008bc4396e44143047ea4f523126a692766a63c4ca1ebae2b4",
+      "downloadUrl": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.5/github-primer-themes-1.2.5.zip",
+      "sha256": "88b902a929fab2070737df1099705018b7ad79cb56b7e1565f1159754ea66168",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-24T10:59:53Z",
-      "updatedAt": "2026-11-25T02:31:43Z",
+      "updatedAt": "2026-11-30T04:59:14Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -719,6 +719,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.2.5",
+          "publishedAt": "2026-11-30T04:59:14Z",
+          "notes": "### Fixes\n\n- **CH Web & Codex Desktop Settings Shadow DOM theming**: Added automatic open Shadow DOM theme synchronization in `web/index.mjs` and `desktop/index.js` for codexhost settings pages (`Connections`, `Accounts`, `Multi-Agent Delegation`, `Usage`, `Resources`, `Updates`, `About`) and release announcement dialogs.\n- **Eliminated Light-on-Dark mismatch**: Enforces the active GitHub Primer theme's `color-scheme` inside Settings Shadow Roots (`:host, :host > *`) and maps `--settings-*`, `--dlg-*`, and `--account-*` tokens onto inherited official `@primer/primitives@11.10.0` variables, preventing native light `host.style.colorScheme` from turning cards white or headings black under dark GitHub themes.\n- **Tab-switch resilience & clean teardown**: Automatically re-attaches the Primer `CSSStyleSheet` whenever switching settings tabs resets `shadowRoot.adoptedStyleSheets`, and cleanly detaches observers and stylesheets on extension disable/unload.",
+          "url": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/tag/v1.2.5"
+        },
         {
           "version": "1.2.4",
           "publishedAt": "2026-11-25T02:31:43Z",
@@ -751,7 +757,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 88,
+      "downloads": 90,
       "categories": [
         "appearance",
         "interface",
@@ -825,7 +831,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 155,
+      "downloads": 160,
       "categories": [
         "integrations",
         "tools"
@@ -902,7 +908,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 128,
+      "downloads": 137,
       "categories": [
         "integrations",
         "tools",
@@ -978,7 +984,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 0,
-      "downloads": 29,
+      "downloads": 32,
       "categories": [
         "interface"
       ],
@@ -1037,7 +1043,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 137,
+      "downloads": 141,
       "categories": [
         "appearance",
         "interface",
@@ -1121,7 +1127,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 117,
+      "downloads": 120,
       "categories": [
         "workflow",
         "tools"
@@ -1174,7 +1180,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 128,
+      "downloads": 131,
       "categories": [
         "workflow",
         "tools"
@@ -1251,7 +1257,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 249,
+      "downloads": 250,
       "categories": [
         "tools",
         "workflow"
@@ -1327,7 +1333,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 235,
+      "downloads": 238,
       "categories": [
         "workflow",
         "interface"
@@ -1407,7 +1413,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 274,
+      "downloads": 277,
       "categories": [
         "interface",
         "workflow"
@@ -1446,7 +1452,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 2912,
+      "downloads": 3150,
       "categories": [
         "interface",
         "workflow"
@@ -1527,7 +1533,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 313,
+      "downloads": 321,
       "categories": [
         "workflow",
         "tools"
@@ -1607,7 +1613,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 112,
+      "downloads": 115,
       "categories": [
         "appearance",
         "interface"
