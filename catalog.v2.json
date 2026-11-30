@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T06:56:01.729Z",
+  "generatedAt": "2026-11-30T07:04:30.228Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -172,7 +172,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "appearance",
         "interface"
@@ -218,7 +218,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 136,
+      "downloads": 137,
       "categories": [
         "appearance",
         "interface"
@@ -578,7 +578,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 19,
+      "downloads": 20,
       "categories": [
         "interface",
         "tools"
@@ -688,7 +688,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 101,
+      "downloads": 102,
       "categories": [
         "appearance",
         "interface"
@@ -974,7 +974,7 @@
     },
     {
       "id": "model-tier-picker",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "name": {
         "en": "ThinkShift",
         "zh-CN": "思考换挡"
@@ -995,18 +995,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.1/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.2/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.1/gpt-ultra-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.1/gpt-ultra-light-en.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.1/gemini-3-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.1/haiku-auto-en.png"
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.2/gpt-ultra-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.2/gpt-ultra-light-en.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.2/gemini-3-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.2/haiku-auto-en.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.1/model-tier-picker-0.2.1.zip",
-      "sha256": "71aad4f1116f494ee4f839af1fe2122a445b663a204f07658071e79ffa139064",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.2/model-tier-picker-0.2.2.zip",
+      "sha256": "4074196dde609087444a8951839c1a0c75213acd971123949b0268ffc0d7f5f5",
       "slots": [],
       "publishedAt": "2026-11-28T06:37:19Z",
-      "updatedAt": "2026-11-28T07:29:27Z",
+      "updatedAt": "2026-11-30T07:03:08Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1017,6 +1017,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.2.2",
+          "publishedAt": "2026-11-30T07:03:08Z",
+          "notes": "## 思考换挡 0.2.2\n\n- 修复手机上输入框的档位徽标被挤成半个字母的问题（例如 Max 只剩一截 M）。模型按钮放不下时，现在先缩短模型名，档位徽标保持完整。以 Claude Code 的 Max 为例，宽 384 点及以上的屏幕都能完整显示。更窄的屏幕上，徽标在按钮内加省略号，不会压到旁边的 Harness 按钮。\n- 手机上的模型名改为显示具体型号。插件去掉提供方路径和开头的厂商名，例如 claude-opus-5-5 显示为 opus-5-5，GPT-6.2-Astra 显示为 6.2-Astra。放不下时从末尾省略，型号的开头始终可见。宽 440 点的屏幕能完整显示 opus-5-5 和 Max。\n- 电脑上仍显示完整的模型名，按钮的悬停提示和无障碍名称不变。\n\n## ThinkShift 0.2.2\n\n- Fixed the composer tier badge being squeezed to a sliver on phones, with Max showing only part of the M. When the model button runs out of room, the model name now shortens first and the tier badge stays whole. With Claude Code's Max, screens 384 points wide and up show it in full. On narrower screens the badge ellipsizes inside the button instead of running into the Harness button.\n- On phones the model name now shows the specific model. The provider path and a leading vendor name are dropped, so claude-opus-5-5 reads opus-5-5 and GPT-6.2-Astra reads 6.2-Astra. When even that does not fit, it is cut from the end, so the start of the model name stays visible. A 440-point screen shows opus-5-5 and Max in full.\n- Desktop keeps the full model name, and the button's tooltip and accessible name are unchanged.",
+          "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.2"
+        },
         {
           "version": "0.2.1",
           "publishedAt": "2026-11-28T07:29:27Z",
@@ -1458,7 +1464,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 5,
-      "downloads": 3296,
+      "downloads": 3302,
       "categories": [
         "interface",
         "workflow"
@@ -1619,7 +1625,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 116,
+      "downloads": 117,
       "categories": [
         "appearance",
         "interface"
