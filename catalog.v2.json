@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T09:15:49.535Z",
+  "generatedAt": "2026-11-30T10:39:19.198Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 156,
+      "downloads": 159,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 397,
+      "downloads": 404,
       "categories": [
         "analytics",
         "interface"
@@ -218,7 +218,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 137,
+      "downloads": 140,
       "categories": [
         "appearance",
         "interface"
@@ -578,7 +578,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 21,
+      "downloads": 22,
       "categories": [
         "interface",
         "tools"
@@ -688,7 +688,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 105,
+      "downloads": 106,
       "categories": [
         "appearance",
         "interface"
@@ -763,7 +763,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 94,
+      "downloads": 95,
       "categories": [
         "appearance",
         "interface",
@@ -843,7 +843,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 166,
+      "downloads": 167,
       "categories": [
         "integrations",
         "tools"
@@ -996,7 +996,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 0,
-      "downloads": 45,
+      "downloads": 47,
       "categories": [
         "interface"
       ],
@@ -1275,7 +1275,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 250,
+      "downloads": 251,
       "categories": [
         "tools",
         "workflow"
@@ -1469,8 +1469,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 5,
-      "downloads": 3458,
+      "stars": 6,
+      "downloads": 3539,
       "categories": [
         "interface",
         "workflow"
@@ -1551,7 +1551,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 327,
+      "downloads": 330,
       "categories": [
         "workflow",
         "tools"
