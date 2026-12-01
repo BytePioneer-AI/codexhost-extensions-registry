@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T20:21:02.930Z",
+  "generatedAt": "2026-12-01T20:26:01.767Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -351,7 +351,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 100,
+      "downloads": 101,
       "categories": [
         "appearance",
         "interface"
@@ -629,7 +629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 52,
+      "downloads": 53,
       "categories": [
         "tools",
         "workflow"
@@ -971,7 +971,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 157,
+      "downloads": 158,
       "categories": [
         "integrations",
         "tools",
@@ -1118,7 +1118,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "appearance",
         "workflow",
