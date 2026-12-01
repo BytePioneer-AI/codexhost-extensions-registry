@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T13:10:46.292Z",
+  "generatedAt": "2026-12-01T13:15:49.618Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 453,
+      "downloads": 454,
       "categories": [
         "analytics",
         "interface"
@@ -894,7 +894,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 182,
+      "downloads": 183,
       "categories": [
         "integrations",
         "tools"
@@ -971,7 +971,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 155,
+      "downloads": 156,
       "categories": [
         "integrations",
         "tools",
@@ -1550,7 +1550,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 294,
+      "downloads": 295,
       "categories": [
         "interface",
         "workflow"
@@ -1589,7 +1589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4358,
+      "downloads": 4360,
       "categories": [
         "interface",
         "workflow"
@@ -1670,7 +1670,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 459,
+      "downloads": 460,
       "categories": [
         "workflow",
         "tools"
@@ -1830,7 +1830,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 14,
+      "downloads": 15,
       "categories": [
         "tools",
         "workflow"
