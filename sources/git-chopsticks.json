@@ -1,0 +1,6 @@
+{
+  "id": "git-chopsticks",
+  "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
