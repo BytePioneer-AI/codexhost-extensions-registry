@@ -1,0 +1,6 @@
+{
+  "id": "ultra-quota-cockpit",
+  "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
