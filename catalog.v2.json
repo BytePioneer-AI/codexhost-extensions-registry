@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T14:51:06.074Z",
+  "generatedAt": "2026-12-01T14:56:00.153Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1470,7 +1470,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 294,
+      "downloads": 295,
       "categories": [
         "workflow",
         "interface"
@@ -1589,7 +1589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4445,
+      "downloads": 4446,
       "categories": [
         "interface",
         "workflow"
@@ -1670,7 +1670,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 467,
+      "downloads": 468,
       "categories": [
         "workflow",
         "tools"
@@ -1830,7 +1830,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "tools",
         "workflow"
