@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T15:56:00.264Z",
+  "generatedAt": "2026-12-01T16:01:19.783Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -971,7 +971,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 156,
+      "downloads": 157,
       "categories": [
         "integrations",
         "tools",
@@ -1589,7 +1589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4536,
+      "downloads": 4543,
       "categories": [
         "interface",
         "workflow"
