@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T15:21:08.748Z",
+  "generatedAt": "2026-12-01T15:26:27.787Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1046,8 +1046,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 0,
-      "downloads": 80,
+      "stars": 1,
+      "downloads": 81,
       "categories": [
         "interface"
       ],
@@ -1589,7 +1589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4495,
+      "downloads": 4502,
       "categories": [
         "interface",
         "workflow"
@@ -1670,7 +1670,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 468,
+      "downloads": 469,
       "categories": [
         "workflow",
         "tools"
