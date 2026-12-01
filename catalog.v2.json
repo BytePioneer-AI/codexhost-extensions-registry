@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T13:21:13.033Z",
+  "generatedAt": "2026-12-01T13:26:06.907Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1047,7 +1047,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 0,
-      "downloads": 78,
+      "downloads": 79,
       "categories": [
         "interface"
       ],
@@ -1264,7 +1264,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 135,
+      "downloads": 136,
       "categories": [
         "workflow",
         "tools"
@@ -1470,7 +1470,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 291,
+      "downloads": 292,
       "categories": [
         "workflow",
         "interface"
@@ -1589,7 +1589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4361,
+      "downloads": 4362,
       "categories": [
         "interface",
         "workflow"
