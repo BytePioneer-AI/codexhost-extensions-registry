@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T17:21:01.463Z",
+  "generatedAt": "2026-12-01T17:26:06.675Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1047,7 +1047,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 81,
+      "downloads": 82,
       "categories": [
         "interface"
       ],
@@ -1589,7 +1589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4712,
+      "downloads": 4715,
       "categories": [
         "interface",
         "workflow"
