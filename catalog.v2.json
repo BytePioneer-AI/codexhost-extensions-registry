@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T03:11:21.620Z",
+  "generatedAt": "2026-12-01T04:26:03.945Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 426,
+      "downloads": 428,
       "categories": [
         "analytics",
         "interface"
@@ -172,7 +172,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 18,
+      "downloads": 20,
       "categories": [
         "appearance",
         "interface"
@@ -218,7 +218,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 148,
+      "downloads": 150,
       "categories": [
         "appearance",
         "interface"
@@ -400,7 +400,7 @@
       "author": "Danny",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 29,
+      "downloads": 30,
       "categories": [
         "tools",
         "workflow"
@@ -739,7 +739,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 112,
+      "downloads": 113,
       "categories": [
         "appearance",
         "interface"
@@ -814,7 +814,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 100,
+      "downloads": 102,
       "categories": [
         "appearance",
         "interface",
@@ -894,7 +894,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 176,
+      "downloads": 177,
       "categories": [
         "integrations",
         "tools"
@@ -1047,7 +1047,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 0,
-      "downloads": 56,
+      "downloads": 57,
       "categories": [
         "interface"
       ],
@@ -1174,7 +1174,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 150,
+      "downloads": 151,
       "categories": [
         "appearance",
         "interface",
@@ -1464,7 +1464,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 271,
+      "downloads": 275,
       "categories": [
         "workflow",
         "interface"
@@ -1583,7 +1583,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 3946,
+      "downloads": 3986,
       "categories": [
         "interface",
         "workflow"
@@ -1648,7 +1648,7 @@
     },
     {
       "id": "the-althing",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "name": {
         "en": "The Althing",
         "zh-CN": "议事厅"
@@ -1664,24 +1664,24 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 377,
+      "downloads": 383,
       "categories": [
         "workflow",
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.3.0/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.4.0/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.3.0/hub.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.3.0/overview.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.3.0/discussion.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.3.0/report-reader.webp"
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.4.0/hub.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.4.0/overview.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.4.0/discussion.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.4.0/report-reader.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.3.0/the-althing.zip",
-      "sha256": "1c8491c821c7fcad8f2d92d6735c1b7703c5d8e325df019e44f35e6f87f0239f",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.4.0/the-althing.zip",
+      "sha256": "08c7570604ba54663669dfbb4ece6e737a1fc102b65e07c64a140ca02a7279fa",
       "slots": [],
       "publishedAt": "2026-11-23T04:21:59Z",
-      "updatedAt": "2026-11-30T12:08:33Z",
+      "updatedAt": "2026-12-01T04:21:16Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1694,6 +1694,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.4.0",
+          "publishedAt": "2026-12-01T04:21:16Z",
+          "notes": "## What's New in v1.4.0 — Mobile Companion API (`iCodexHost` / reMU Build 6+)\n\nFull backward-compatible backend API upgrade for mobile & remote clients (`POST /api/ch/v1/rpc` → `codexhost/extensions/backend/invoke`), keeping 100% compatibility with v1.3.0 Desktop, Web, and Mobile callers:\n\n### P0 — Native Report Reading & CardV2 Pagination\n- **Report Markdown persistence & hints (`ReportHeadV2`)**: `reportHead` (returned by `althing/topics/get` and `althing/reports/publish`) now includes `has_markdown` and `has_html`. Semantic HTML-only reports automatically derive clean GitHub-Flavored Markdown (headings, lists, GFM tables) while preserving `source_html` / authored HTML; generated reports unwrap outer Markdown code fences cleanly.\n- **`CardV2` & Pagination**: `althing/topics/list` cards now include `panelist_bindings` (`Record<panelistId, { harnessId, threadId }>`), `has_final_report`, and `latest_report_title` (with automatic upgrade for existing v1.3.0 index caches). Added optional `limit` / `offset` on `althing/topics/list` (still returning `Card[]`) and new `althing/topics/listPage` returning `{ items, total, hasMore }`.\n\n### P1 — Real-Time Council Progress & Batch Body Fetching\n- **Live `MobileRunStatus` snapshots**: Enriched `althing/council/runs` (supports `activeOnly` & `locale`, keeping all existing `Run` fields) and `althing/events/since` (`runs[]`, opt-out via `includeRuns: false`) with `runId`, `panelistId`, `panelistName`, `harnessId`, `threadId`, `roundNumber`, `status`, `startedAt`, `elapsedMs`, and localized `stepSummary`.\n- **Batch body fetch (`althing/topics/bodies`)**: Fetch up to 200 `contribution` / `dispatch` full texts in a single RPC call (`{ topicId, items } → { texts }`) with strict topic isolation.\n\n### P2 — Voice-First Mobile Convene & Chair Interjection\n- **Mobile quick convene (`althing/council/mobile-convene`)**: Accepts `{ prompt, projectCwd?, protocolId?, autoRecommendPanel?, autoStart?, expertCount?, locale? }` and returns `{ topicId, status, panelists, topic, planRun, recommendation }`. Natural-language / voice prompts mentioning ready harnesses (e.g., Codex, Claude, Grok) automatically prioritize those agents in `smart-panel.ts`.\n- **Mid-council chair interjection (`althing/council/interject`)**: Accepts `{ topicId, agendaId?, subAgendaId?, message }`, persists chair guidance durably into the council (automatically injected into subsequent panelist round prompts and moderator synthesis/report context), emits `chair.interjected`, and returns `{ ok: true, seq }` with the exact monotonic event cursor.\n\n### Compatibility & Discovery\n- **`althing/capabilities`**: Now advertises `methods[]` alongside `endpoints` (and mobile feature flags) while staying compliant with `capabilities.schema.json`, `manifestVersion: 2`, and `backend.apiVersion: 1`.",
+          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.4.0"
+        },
         {
           "version": "1.3.0",
           "publishedAt": "2026-11-30T12:08:33Z",
@@ -1717,12 +1723,6 @@
           "publishedAt": "2026-11-23T09:40:28Z",
           "notes": "The workspace, Desktop sidebar, and `/althing` chat suggestion now follow CodexHost in English, Simplified Chinese, Traditional Chinese, Japanese, or Korean. Choose **Interface language** in the plugin settings to override the Host. English is the fallback when the Host has no supported language.\n\nReport controls, contents, and offline council navigation use the same language. Existing report bodies, authored documents and signed scripts are preserved. Japanese and Korean send buttons also work with `/althing`.\n\nThe project now has illustrated English, Chinese, Japanese, and Korean guides, with new English screenshots taken from a sample council. Download **the-althing.zip** for manual installation.",
           "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.0.8"
-        },
-        {
-          "version": "1.0.7",
-          "publishedAt": "2026-11-23T08:21:32Z",
-          "notes": "Configure experts and the moderator using your live CodexHost collaboration directory. Each ready agent shows its preferred model and thinking level. Add configured agents together, or choose individual models, reasoning levels and roles. Model-specific options include fast variants and readable Cursor thinking levels.\n\nUse **Configure roles & agents** in the expert roster or council actions to change assignments for future rounds. Published contributions keep their attribution. Changing an assignment starts a new thread for that seat on its next round.\n\n本版新增多 Agent 协作目录和会后可编辑的专家及主持人配置。也更新了中英文使用说明、议事厅封面和四张市场截图。",
-          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.0.7"
         }
       ]
     },
@@ -1744,7 +1744,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 125,
+      "downloads": 126,
       "categories": [
         "appearance",
         "interface"
@@ -1824,7 +1824,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "tools",
         "workflow"
