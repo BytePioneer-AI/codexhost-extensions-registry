@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T15:26:27.787Z",
+  "generatedAt": "2026-12-01T15:31:05.100Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -400,7 +400,7 @@
       "author": "Danny",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 33,
+      "downloads": 34,
       "categories": [
         "tools",
         "workflow"
@@ -448,7 +448,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 21,
+      "downloads": 22,
       "categories": [
         "workflow",
         "tools"
@@ -1589,7 +1589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4502,
+      "downloads": 4504,
       "categories": [
         "interface",
         "workflow"
