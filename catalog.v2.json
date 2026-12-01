@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T15:31:05.100Z",
+  "generatedAt": "2026-12-01T15:36:20.833Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -172,7 +172,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 26,
+      "downloads": 27,
       "categories": [
         "appearance",
         "interface"
@@ -297,7 +297,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 17,
+      "downloads": 19,
       "categories": [
         "appearance",
         "interface"
@@ -351,7 +351,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 99,
+      "downloads": 100,
       "categories": [
         "appearance",
         "interface"
@@ -1589,7 +1589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4504,
+      "downloads": 4506,
       "categories": [
         "interface",
         "workflow"
@@ -1670,7 +1670,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 469,
+      "downloads": 471,
       "categories": [
         "workflow",
         "tools"
