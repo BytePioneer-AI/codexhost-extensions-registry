@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T23:44:20.825Z",
+  "generatedAt": "2026-12-01T02:41:55.165Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 163,
+      "downloads": 167,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 415,
+      "downloads": 422,
       "categories": [
         "analytics",
         "interface"
@@ -172,7 +172,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 16,
+      "downloads": 17,
       "categories": [
         "appearance",
         "interface"
@@ -218,7 +218,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 143,
+      "downloads": 146,
       "categories": [
         "appearance",
         "interface"
@@ -297,7 +297,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 13,
+      "downloads": 14,
       "categories": [
         "appearance",
         "interface"
@@ -351,7 +351,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 92,
+      "downloads": 97,
       "categories": [
         "appearance",
         "interface"
@@ -400,7 +400,7 @@
       "author": "Danny",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "tools",
         "workflow"
@@ -448,7 +448,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 13,
+      "downloads": 16,
       "categories": [
         "workflow",
         "tools"
@@ -513,7 +513,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
       "stars": 1,
-      "downloads": 217,
+      "downloads": 218,
       "categories": [
         "tools"
       ],
@@ -578,7 +578,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 23,
+      "downloads": 26,
       "categories": [
         "interface",
         "tools"
@@ -629,7 +629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 44,
+      "downloads": 45,
       "categories": [
         "tools",
         "workflow"
@@ -688,7 +688,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 109,
+      "downloads": 112,
       "categories": [
         "appearance",
         "interface"
@@ -763,7 +763,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 95,
+      "downloads": 100,
       "categories": [
         "appearance",
         "interface",
@@ -843,7 +843,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 170,
+      "downloads": 174,
       "categories": [
         "integrations",
         "tools"
@@ -920,7 +920,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 144,
+      "downloads": 148,
       "categories": [
         "integrations",
         "tools",
@@ -996,7 +996,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 0,
-      "downloads": 52,
+      "downloads": 55,
       "categories": [
         "interface"
       ],
@@ -1044,6 +1044,67 @@
       ]
     },
     {
+      "id": "pet-companion",
+      "version": "1.0.11",
+      "name": {
+        "en": "Pet Companion",
+        "zh-CN": "宠物伙伴"
+      },
+      "description": {
+        "en": "Meet the expressive Otter Maid, with the original CodexHost otter also available offline, in a task-aware floating companion window with Web notification avatars.",
+        "zh-CN": "以灵动可爱的水獭女仆作为主展示角色，并保留原版 CodexHost 水獭；在桌面置顶浮窗陪伴任务，在 Web 通知时显示宠物头像。"
+      },
+      "details": {
+        "en": "## Meet the Otter Maid\nThe animated **Otter Maid** is this extension's featured companion. Her dedicated offline scene sheet brings her to life: she blinks at rest, waves when the pet itself is hovered, repairs the server with visible sparks while work runs, celebrates completed tasks and cries when a task fails. The original built-in **CodexHost Otter** remains available offline as an alternate preset.\n\nHover the Desktop pet to open a task center with running, waiting and unread counts. Session rows show each Agent's actual icon, name and task state. Parent cards grow to show dispatched Agents in a compact overlapping stack; parents without children remain compact. Hover or focus an Agent to bring its icon to the front and see its task summary, and click it to open that session. Pin the panel, open the parent session or switch to window preferences. The separate task cards, status pill, Agent details and preferences use translucent night-glass surfaces, soft directional light and restrained champagne highlights.\n\nBrowse **Codex Pets**, **Petdex** and **CodexPets.net** for more animated companions, switch pets at any time, or restore a built-in pet.\n\nOn Web, notifications replace this CodexHost tab's icon with the selected pet's avatar while the document is visible. Acknowledge notifications to restore the original icon.\n\nRequires a host with extension activity, native window and tab-icon services. Market author and supplied license information are retained with downloads.",
+        "zh-CN": "## 与水獭女仆一起工作\n灵动可爱的 **水獭女仆** 是本插件的主展示角色。她使用离线内置的专属动画素材：空闲时眨眼，鼠标悬停宠物本体时挥手；工作时认真维修服务器并显示工具火花，任务完成后开心庆祝，任务失败时伤心大哭。原版内置 **CodexHost 水獭** 也会离线保留，可作为另一款预设随时切换。\n\n悬停桌面宠物即可打开任务中心，分别查看运行中、待处理和未读通知。每条会话展示实际 Agent 的图标、名称和任务状态；父卡片有派发任务时，会在下方将子会话图标逐个水平叠放，没有子会话时保持紧凑。悬停或用键盘聚焦 Agent 图标时，它会浮到最前面并显示对应任务摘要；点击即可打开对应子会话。也可以固定面板、打开父会话或切换到浮窗偏好。独立卡片、状态卡、Agent 摘要与偏好设置采用通透的夜色玻璃材质、柔和方向光和克制的香槟金强调。\n\n也可以浏览 **Codex Pets**、**Petdex** 和 **CodexPets.net** 在线市场，下载更多动画宠物，随时切换角色或恢复内置预设。\n\nWeb 收到通知时，当前可见的 CodexHost 标签页图标会换成所选宠物头像；确认通知或切走页面后恢复原图标。\n\n需要支持扩展任务摘要、原生浮窗与标签页图标接口的新版宿主。下载时保留市场作者和素材包提供的许可信息。"
+      },
+      "author": "dooublemai-boop",
+      "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
+      "stars": 0,
+      "categories": [
+        "appearance",
+        "workflow",
+        "integrations"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.11/icon.png",
+      "screenshots": [
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.11/session-overview.png",
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.11/session-overview-dark.png",
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.11/window-preferences.png",
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.11/market.jpg"
+      ],
+      "downloadUrl": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.11/pet-companion.zip",
+      "sha256": "a05261a9582b004e96e1e6fa13a8e65517b73456a8011fcbaca7c5a99975abbf",
+      "slots": [],
+      "publishedAt": "2026-11-30T09:47:39Z",
+      "updatedAt": "2026-11-30T09:47:39Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.11",
+          "publishedAt": "2026-11-30T09:47:39Z",
+          "notes": "## Pet Companion 1.0.11\n\nThe current release features the expressive Otter Maid as the primary showcased companion, with the original CodexHost Otter still available as an offline preset. The README and all four declared manifest screenshots now show the current interface and the featured maid; historical iteration sections are removed.\n\n- The maid idles, waves on hover, repairs the server during work, cries after task failures, and celebrates completed tasks.\n- Independent glass task cards show parent sessions and actual Agent icons; dispatched child Agent avatars overlap in a horizontal stack and reveal per-session summaries.\n- Desktop and Web share the pet selection and activity status. The visible CodexHost Web tab can use the selected pet avatar for unread notifications.\n\n### Install\n- **Desktop:** Settings → Plugins → Import, then enable Pet Companion.\n- **Web:** Plugins → Plugin Center → Import, then enable the extension. Open its page from the plugin workspace page switcher.\n\nRequires a CodexHost build containing the extension APIs merged in #1332. Native Desktop floating windows require the independent CodexHost Desktop Shell on the Host computer. Wayland uses a compact window without transparent-area click-through.\n\n### Validation\n- `npm test -- --reporter=dot`: 13 test files, 74 tests passed.\n- Isolated import, backend enable/disable, ZIP integrity, built-in pet behavior, bundled WebP decoding and all floating-window resource routes passed.\n- Current screenshot preview was generated with the real bundled maid scene sheet and current management UI. Native operating-system floating-window behavior remains unverified on physical machines.",
+          "url": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/tag/v1.0.11"
+        },
+        {
+          "version": "1.0.10",
+          "publishedAt": "2026-11-30T09:18:51Z",
+          "notes": "## Pet Companion 1.0.10\n\nA standalone CodexHost extension with two offline built-in pets: the original CodexHost otter (selected on first install) and the expressive otter maid. Also includes a persistent desktop companion window, session/child-Agent task cards and Web notification avatars.\n\n### Install\n- **Desktop:** Settings → Plugins → Import, then enable Pet Companion.\n- **Web:** Plugins → Plugin Center → Import, then enable the extension. Open its page from the plugin workspace page switcher.\n\nRequires a CodexHost build with the extension APIs merged in #1332 and the independent CodexHost Desktop Shell for native floating windows. Disabling the extension or exiting the shared Host closes the pet window. The ZIP checksum and icon/screenshots are attached; the checksum file is for `pet-companion.zip`.\n\n### Validation\n- `npm test -- --reporter=dot`: 13 files, 74 tests passed.\n- ZIP import, backend enable/disable, archive integrity, bundled image decoding and built-in pet behavior verified in an isolated Host test environment.\n- Native OS floating-window behavior has not been tested on physical Windows/macOS/Linux hosts.",
+          "url": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/tag/v1.0.10"
+        }
+      ]
+    },
+    {
       "id": "prism-facets",
       "version": "1.2.8",
       "name": {
@@ -1061,7 +1122,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 149,
+      "downloads": 150,
       "categories": [
         "appearance",
         "interface",
@@ -1145,7 +1206,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 126,
+      "downloads": 129,
       "categories": [
         "workflow",
         "tools"
@@ -1198,7 +1259,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 133,
+      "downloads": 136,
       "categories": [
         "workflow",
         "tools"
@@ -1275,7 +1336,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 252,
+      "downloads": 253,
       "categories": [
         "tools",
         "workflow"
@@ -1351,7 +1412,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 253,
+      "downloads": 268,
       "categories": [
         "workflow",
         "interface"
@@ -1431,7 +1492,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 282,
+      "downloads": 288,
       "categories": [
         "interface",
         "workflow"
@@ -1470,7 +1531,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 3888,
+      "downloads": 3931,
       "categories": [
         "interface",
         "workflow"
@@ -1551,7 +1612,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 355,
+      "downloads": 371,
       "categories": [
         "workflow",
         "tools"
@@ -1631,7 +1692,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 123,
+      "downloads": 125,
       "categories": [
         "appearance",
         "interface"
@@ -1690,6 +1751,54 @@
           "publishedAt": "2026-11-27T00:40:01Z",
           "notes": "## Theme Background v1.1.1 / 主题背景 v1.1.1\n\n### What's Updated / 更新内容\n\n- **Marketplace & Manifest Description Refresh / 插件市场介绍文案更新**\n  - Updated bilingual `manifest.json` description & details to accurately reflect the 4 curated suites led by animated **Default · Moonlit Sakurabridge / 默认 · 月夜樱桥** (`Rainy Forest`, `Nordic Minimal`, `Glacial Glass`).\n  - Highlighted high user customizability and extensibility: independent Custom Theme Studio (up to 20 custom themes), local image/video/font import, 30-image rotation pools, generative Mesh/Shader/Pattern backdrops, full HSV/HEX/RGB/eyedropper palette studio, 5-zone surface control (including translucent right-side Changes panel), day/night scheduling, JSON import/export, and the interactive pixel otter composer pet.\n\n### Package Checksum / 安装包校验\n\n- `theme-background-1.1.1.zip` (`7,285,575 bytes`)\n- SHA-256: `beb4a12b0efe34b41f7921b751cf4cd2fc014a0edc4cc1f2e273995be4badbbb`",
           "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v1.1.1"
+        }
+      ]
+    },
+    {
+      "id": "ultra-quota-cockpit",
+      "version": "1.0.0",
+      "name": {
+        "en": "Google AI Ultra Cockpit",
+        "zh-CN": "Google AI Ultra 算力驾驶舱"
+      },
+      "description": {
+        "en": "Native CodexHost telemetry cockpit for Google AI Ultra/Pro: headless GCP $100 billing credits tracker, Antigravity dual-pool (Gemini 4 vs Claude 5.5) monitor & 5h wakeup, Colab L4, Flow credits, AI Studio countdown, and Burn Advisor.",
+        "zh-CN": "原生融入 CodexHost 的 Google AI Ultra/Pro 算力驾驶舱：无头抓取 GCP 赠金余额与到期日（防 100 刀过期）、Antigravity 双池（Gemini 4 vs Claude 5.5）监控与 5h 池一键/定时唤醒、AI Studio 重置倒计时、Colab L4 / Flow 监控与消耗参谋。"
+      },
+      "details": {
+        "en": "## Highlights\n\n- **Headless GCP Billing Credits Tracker ($100 Guard)**: Uses your local Chrome/Edge with an isolated profile via native Chrome DevTools Protocol (zero Python/Playwright download). Sign in once, then silently sync active grants, remaining USD, spent USD, and exact expiry dates.\n- **Antigravity Dual-Pool & 5h Wakeup**: Automatically reads live Language Server RPC when available and seamlessly fuses CodexHost's native `usage-statistics/v8/antigravity.json` (5h & 7d rolling stats for Gemini 4 vs Claude 5.5 / GPT-OSS), plus one-click and scheduled daily 5h rolling-window wakeup via `agy --print`.\n- **Burn Advisor & Multi-Pool Radar**: Computes daily burn targets before expiry/month-end across GCP Credits, Google AI Studio (Pacific midnight reset), Google Colab L4 (`colab usage`), and Google Flow/Genie.\n- **Zero Extra Ports**: Runs natively inside CodexHost's shared extension backend with a full Management Page and a compact floating Widget.",
+        "zh-CN": "## 核心特性\n\n- **GCP 赠金无头探针（100 刀防过期守护）**：基于 Node 原生 CDP 直驱本机 Chrome/Edge 独立配置文件（零 Python/Playwright 额外下载）。首次点击「登录 GCP」完成一次认证后，后续静默无头拉取每笔生效赠金的剩余美元、已扣费用与精确到期日，并支持手动校准兜底。\n- **Antigravity 双池（Gemini 4 / Claude 5.5）与 5h 池唤醒**：有本地 Language Server 时自动直连官方 5h + 7d 实时配额；纯 `codexhost + agy CLI` 场景下无缝聚合 `usage-statistics/v8/antigravity.json` 近 5h/7d 分池用量，支持一键与每日定时通过 `agy --print` 提前唤醒 5h 滚动窗口。\n- **多池雷达与消耗参谋（Burn Advisor）**：汇总 GCP 赠金、AI Studio（太平洋午夜倒计时）、Colab L4（`colab usage`）、Google Flow/Genie 月底清零积分，按剩余天数自动算出日均建议消耗与模型路由建议。\n- **纯原生态零额外端口**：直接运行在 CodexHost 共享扩展后端，提供完整驾驶舱页面 + 右下角轻量悬浮挂件。"
+      },
+      "author": "shaunsheepzzz",
+      "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://raw.githubusercontent.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit/b8bd11351ae1722b79664360f86401805922d070/assets/icon.png",
+      "downloadUrl": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit/releases/download/v1.0.0/ultra-quota-cockpit-v1.0.0.zip",
+      "sha256": "cc46c92d5c0d46e3e431667dfc88dbcf26dedd84fef709dd3ce30bacdd6bfb91",
+      "slots": [],
+      "publishedAt": "2026-11-30T14:04:52Z",
+      "updatedAt": "2026-11-30T14:04:52Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "widget": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-11-30T14:04:52Z",
+          "notes": "# Changelog\n\n## V1.0 (1.0.0) - 2026-11-30\n\n### Highlights\n- **GCP Billing Credits Tracker ($100 / $300 Multi-Grant Guard)**:\n  - One-click open GCP Billing Credits in the OS default browser (reusing existing Google login session).\n  - Smart clipboard parser supporting both Tab-separated and multi-line English/Chinese GCP Billing Credits tables, accurately separating multiple grants (e.g. monthly $100 API credit + $300 Welcome credit) with strict calendar date validation.\n  - Multi-grant manual calibration editor & optional isolated-profile headless CDP sync (supports Microsoft Edge and Google Chrome).\n- **Antigravity Dual-Pool Telemetry & 5h Rolling Wakeup**:\n  - Reads live local Antigravity Language Server RPC when available, and seamlessly aggregates CodexHost's native `usage-statistics/v8/antigravity.json` (5h & 7d rolling turns, tokens, cache hit ratio, and top models) for pure `agy` CLI setups.\n  - One-click and optional daily scheduled 5h rolling-window wakeup via `agy --model <model> --effort low --disable-slash-commands --print`.\n- **Multi-Pool Quick Launch & Burn Advisor**:\n  - Direct launch buttons and clear usage guides for GCP Credits, AI Studio (with exact Pacific midnight reset countdown), Google Colab L4, and Google Flow / Labs FX.\n  - Burn Advisor calculating daily spend targets before expiry and model routing suggestions.\n- **Draggable & Edge-Tucking Floating Widget**:\n  - Free-drag capsule with edge snapping, 34px translucent ear-tuck mode (peeks on hover), and inward-opening quick panel.",
+          "url": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit/releases/tag/v1.0.0"
         }
       ]
     }
