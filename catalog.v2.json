@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T05:46:49.838Z",
+  "generatedAt": "2026-12-01T06:15:58.746Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 168,
+      "downloads": 169,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 432,
+      "downloads": 436,
       "categories": [
         "analytics",
         "interface"
@@ -218,7 +218,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 151,
+      "downloads": 152,
       "categories": [
         "appearance",
         "interface"
@@ -297,7 +297,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "appearance",
         "interface"
@@ -448,7 +448,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "workflow",
         "tools"
@@ -513,7 +513,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
       "stars": 1,
-      "downloads": 219,
+      "downloads": 220,
       "categories": [
         "tools"
       ],
@@ -578,7 +578,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "interface",
         "tools"
@@ -629,7 +629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 45,
+      "downloads": 47,
       "categories": [
         "tools",
         "workflow"
@@ -971,7 +971,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 149,
+      "downloads": 151,
       "categories": [
         "integrations",
         "tools",
@@ -1047,7 +1047,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 0,
-      "downloads": 59,
+      "downloads": 64,
       "categories": [
         "interface"
       ],
@@ -1118,7 +1118,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "appearance",
         "workflow",
@@ -1180,7 +1180,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 152,
+      "downloads": 154,
       "categories": [
         "appearance",
         "interface",
@@ -1264,7 +1264,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 129,
+      "downloads": 132,
       "categories": [
         "workflow",
         "tools"
@@ -1317,7 +1317,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 136,
+      "downloads": 137,
       "categories": [
         "workflow",
         "tools"
@@ -1470,7 +1470,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 276,
+      "downloads": 278,
       "categories": [
         "workflow",
         "interface"
@@ -1550,7 +1550,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 290,
+      "downloads": 292,
       "categories": [
         "interface",
         "workflow"
@@ -1589,7 +1589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4018,
+      "downloads": 4047,
       "categories": [
         "interface",
         "workflow"
@@ -1654,7 +1654,7 @@
     },
     {
       "id": "the-althing",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "name": {
         "en": "The Althing",
         "zh-CN": "议事厅"
@@ -1664,30 +1664,30 @@
         "zh-CN": "在 CodexHost 项目中召集专家议会并发布研究结论。"
       },
       "details": {
-        "en": "### Inside the council\n\n- Type your full topic first and append `/althing` (or start with `/althing <topic>`) in Desktop or Web chat to enter **Althing Mode** directly with your brief carried in.\n- Launch immediately with **One-Click Convene** using smart-allocated CodexHost experts, models, thinking levels, and topic-tailored roles — or click **Configure members** right on the same screen to customize every seat, moderator, protocol, and agenda.\n- Follow opening statements, peer critiques, and rebuttals in the agenda discussion, or open a delegated thread to inspect live progress.\n- Publish agenda conclusions and final reports, download standalone HTML/Markdown, or transfer councils as portable ZIP archives.",
-        "zh-CN": "### 在议事厅中\n\n- 在桌面或网页聊天框先输入完整议题再加 `/althing`（或直接输入 `/althing <议题>`），即可携带全文进入 **议事厅模式**。\n- 在议事厅模式中自动展示智能分配的 CodexHost 专家阵容、模型、推理强度与研究角色：可直接 **一键开启会议**，也可点击 **独立配置成员** 在同一界面精细调整每个席位、主持人、议事协议与议程。\n- 按议程跟进独立分析、交叉质询与反驳，打开子会话查看实时进展。\n- 发布议程结论和总报告，下载独立 HTML/Markdown，或通过 ZIP 跨主机迁移完整议题。"
+        "en": "### Inside the council\n\n- Type your full topic first and append `/althing` (or start with `/althing <topic>`) in Desktop or Web chat to enter **Althing Mode** directly with your brief carried in.\n- Launch immediately with **One-Click Convene** using smart-allocated CodexHost experts, models, thinking levels, and topic-tailored roles — or click **Configure members** right on the same screen to customize every seat, moderator, protocol, and agenda.\n- Fits natively in the narrow Desktop icon rail (icon + compact badge only), replaces the council main thread's icon with The Althing emblem, folds child expert threads under their parent council by default, and groups multiple councils per project into one collapsible Althing entry.\n- Publish agenda conclusions and final reports, download standalone HTML/Markdown, sync with mobile clients via v1.4+ RPCs, or transfer councils as portable ZIP archives.",
+        "zh-CN": "### 在议事厅中\n\n- 在桌面或网页聊天框先输入完整议题再加 `/althing`（或直接输入 `/althing <议题>`），即可携带全文进入 **议事厅模式**。\n- 在议事厅模式中自动展示智能分配的 CodexHost 专家阵容、模型、推理强度与研究角色：可直接 **一键开启会议**，也可点击 **独立配置成员** 在同一界面精细调整每个席位、主持人、议事协议与议程。\n- 完美贴合桌面端窄图标栏（仅显示图标与角标），自动将议事厅主对话图标替换为议事厅徽标，将子专家作为子会话默认折叠收入对应议事下方，并将同一项目下的多个议事折叠归入单个项目议事厅项。\n- 发布议程结论和总报告，下载独立 HTML/Markdown，支持移动端同步 API，或通过 ZIP 跨主机迁移完整议题。"
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 388,
+      "downloads": 396,
       "categories": [
         "workflow",
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.4.0/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.5.0/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.4.0/hub.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.4.0/overview.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.4.0/discussion.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.4.0/report-reader.webp"
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.5.0/hub.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.5.0/overview.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.5.0/discussion.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.5.0/report-reader.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.4.0/the-althing.zip",
-      "sha256": "08c7570604ba54663669dfbb4ece6e737a1fc102b65e07c64a140ca02a7279fa",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.5.0/the-althing.zip",
+      "sha256": "4c7518da877467ff8f482b90ef33259f59760c155738bfc7d110205a3289fe93",
       "slots": [],
       "publishedAt": "2026-11-23T04:21:59Z",
-      "updatedAt": "2026-12-01T04:21:16Z",
+      "updatedAt": "2026-12-01T06:14:55Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1700,6 +1700,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.5.0",
+          "publishedAt": "2026-12-01T06:14:55Z",
+          "notes": "## What's New in v1.5.0 — Compact Desktop Rail, Native Child Sub-Agents & Council Icon\n\n### Compact Icon-Only Navigation Rail\n- Automatically detects Codex Desktop's narrow icon rail (`nav[data-app-navigation-rail]` / `≤ 56px` icon-only rail buttons) and renders a clean **`36×36px` icon + tiny top-right corner badge** matching native rail items (Home, Automations, MCP, Plugins, CodexHost) — zero text overflow or wasted horizontal space, with localized hover tooltip (`aria-label` / `title`).\n\n### Child Expert Threads Nested Under Their Council (Default Collapsed)\n- **Native CodexHost delegation tree**: The first moderator run (`plan` / chair) establishes `council_thread_id` with a clean human-readable `taskName` (the council title); all panelist sub-agents and follow-up moderator steps (`synthesis`, `agenda_conclusion`, `report`) now delegate with `parentThreadId: council_thread_id` (and `watch: false` to prevent unintended watch loops), so CodexHost's thread tree natively nests them under the council's main thread (collapsed by default).\n- **Desktop sidebar cleanliness**: Cards expose `council_thread_id` and `sub_threads` (auto-upgraded for existing councils too). Redundant top-level sub-agent rows are folded out of the project's top-level thread list (without interfering with `sidebar-thread-tree` or active threads), and each council row includes a compact default-collapsed `› N` drawer to inspect and jump directly to any child expert conversation.\n\n### Althing Emblem on Council Main Threads\n- Automatically replaces the host Agent icon on each council's main thread row (`council_thread_id`) with **The Althing emblem** via non-invasive CSS/DOM decoration (leaving CodexHost's native icon node intact to prevent MutationObserver loops, and restoring cleanly on dispose).\n\n### Project-Level Folded Council Group\n- Multiple councils within the same project collapse into **one compact project-level Althing entry** (`icon + label + count badge`, default collapsed), expanding to list each council and its nested collapsible expert sub-threads.",
+          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.5.0"
+        },
         {
           "version": "1.4.0",
           "publishedAt": "2026-12-01T04:21:16Z",
@@ -1723,12 +1729,6 @@
           "publishedAt": "2026-11-24T07:43:08Z",
           "notes": "## What's New in v1.1.0 — Zero-Friction Instant Convene\n\n- **Direct `/althing <topic>` launch (like `/goal`)**: Enter `/althing <topic>` (single-line or multi-line) in Desktop or Web chat and press **Enter** or click **Send** to convene immediately with zero multi-step forms. Includes `Tab` autocomplete (`/alt` → `/althing `), active workspace detection, and optional flags (`--debate`, `--rapid`, `--standard`, `--experts N`, `--custom`).\n- **Smart seat, role, count & protocol allocation**: Automatically selects optimal panel size, diverse ready CodexHost collaboration agents (with your Host model & thinking defaults), and domain-aware roles — then refines each seat's role during AI agenda planning in the same turn.\n- **Automatic Round 1 kickoff & live Kickoff Card**: Automatically dispatches the opening round once agendas are planned (configurable via **Auto-dispatch opening round after AI planning** in plugin settings or paused anytime on the live Kickoff Card).\n- **1-Screen Quick Convene modal & Hub Quick Convene bar**: Replaced the 3-step forced wizard with a single-screen Quick Convene modal (smart preview + collapsible manual customization) and added an inline Quick Convene bar on the Council Hub.\n- **Full 5-language `i18n` & updated multilingual guides**: All new flows localized in English (default), Simplified Chinese, Traditional Chinese, Japanese, and Korean.",
           "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.1.0"
-        },
-        {
-          "version": "1.0.8",
-          "publishedAt": "2026-11-23T09:40:28Z",
-          "notes": "The workspace, Desktop sidebar, and `/althing` chat suggestion now follow CodexHost in English, Simplified Chinese, Traditional Chinese, Japanese, or Korean. Choose **Interface language** in the plugin settings to override the Host. English is the fallback when the Host has no supported language.\n\nReport controls, contents, and offline council navigation use the same language. Existing report bodies, authored documents and signed scripts are preserved. Japanese and Korean send buttons also work with `/althing`.\n\nThe project now has illustrated English, Chinese, Japanese, and Korean guides, with new English screenshots taken from a sample council. Download **the-althing.zip** for manual installation.",
-          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.0.8"
         }
       ]
     },
@@ -1830,7 +1830,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 4,
       "categories": [
         "tools",
         "workflow"
