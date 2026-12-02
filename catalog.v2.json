@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T07:56:01.037Z",
+  "generatedAt": "2026-12-02T08:01:03.033Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 176,
+      "downloads": 177,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 477,
+      "downloads": 478,
       "categories": [
         "analytics",
         "interface"
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 5590,
+      "downloads": 5610,
       "categories": [
         "interface",
         "workflow"
@@ -1666,7 +1666,7 @@
     },
     {
       "id": "the-althing",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "name": {
         "en": "The Althing",
         "zh-CN": "议事厅"
@@ -1676,8 +1676,8 @@
         "zh-CN": "在 CodexHost 项目中召集专家议会并发布研究结论。"
       },
       "details": {
-        "en": "### Inside the council\n\n- Type your full topic first and append `/althing` (or start with `/althing <topic>`) in Desktop or Web chat to enter **Althing Mode** directly with your brief carried in.\n- Launch immediately with **One-Click Convene** using smart-allocated CodexHost experts, models, thinking levels, and topic-tailored roles — or click **Configure members** right on the same screen to customize every seat, moderator, protocol, and agenda.\n- Fits natively in the narrow Desktop icon rail (icon + compact badge only), replaces the council main thread's icon with The Althing emblem, folds child expert threads under their parent council by default, and groups multiple councils per project into one collapsible Althing entry.\n- Rich, CSP-safe Markdown & report rendering: fixes CJK bold flanking (`**“...”**`, `**「...」**`, `**...（UID）**`), renders Mermaid flowcharts/state/sequence diagrams to theme-aware SVG with source drawers, preserves `<br>` in tables and monospace ASCII diagrams, and resolves internal `#anchor` links cleanly.\n- Smooth mouse-wheel scrolling and single-scrollport ergonomics across CodexHost Page, Desktop settings page, Desktop overlay, Web panel, and Report Reader modals.",
-        "zh-CN": "### 在议事厅中\n\n- 在桌面或网页聊天框先输入完整议题再加 `/althing`（或直接输入 `/althing <议题>`），即可携带全文进入 **议事厅模式**。\n- 在议事厅模式中自动展示智能分配的 CodexHost 专家阵容、模型、推理强度与研究角色：可直接 **一键开启会议**，也可点击 **独立配置成员** 在同一界面精细调整每个席位、主持人、议事协议与议程。\n- 完美贴合桌面端窄图标栏（仅显示图标与角标），自动将议事厅主对话图标替换为议事厅徽标，将子专家作为子会话默认折叠收入对应议事下方，并将同一项目下的多个议事折叠归入单个项目议事厅项。\n- 完整支持议事厅输出格式渲染：修复中英文标点加粗（`**“...”**`、`**「...」**`、`**...（UID）**`）、内置 CSP 安全的 Mermaid SVG 渲染（流程图/状态图/时序图，附源码折叠查看）、表格 `<br>` 与等宽 ASCII 架构图排版，以及报告与正文内 `#锚点` 跳转。\n- 修复 CodexHost 插件页、桌面端叠加层、Web 主面板与报告阅读弹窗中的鼠标滚轮滚动与交互细节。"
+        "en": "### Inside the council\n\n- Type your full topic first and append `/althing` (or start with `/althing <topic>`) in Desktop or Web chat to enter **Althing Mode** directly with your brief carried in.\n- Launch immediately with **One-Click Convene** using smart-allocated CodexHost experts, models, thinking levels, and topic-tailored roles — or click **Configure members** right on the same screen to customize every seat, moderator, protocol, and agenda.\n- **Full-council auto-advance** (`full_council` mode by default, pause/resume anytime): automatically drives `plan -> opening -> critique / rebuttal -> synthesis -> agenda conclusions -> final report` across parallel roots and DAG dependencies.\n- **Resilient orchestration**: respects `thinkingOptionsScope: \"activeModel\"` with automatic HTTP 400 Auto fallback, reloads updated seat configs on Retry, supports waiving failed seats to unblock synthesis, transparently retries transient empty cold-starts (`totalTurns: 0`), demotes recently failing harnesses from smart allocation, and surfaces persistent Overview failure alerts.\n- Rich, CSP-safe Markdown & report rendering (CJK bold, Mermaid SVG diagrams, table `<br>`, ASCII architecture blocks, `#anchor` jumps) with smooth mouse-wheel scrolling and 16 MiB+ multi-round topic scaling.",
+        "zh-CN": "### 在议事厅中\n\n- 在桌面或网页聊天框先输入完整议题再加 `/althing`（或直接输入 `/althing <议题>`），即可携带全文进入 **议事厅模式**。\n- 在议事厅模式中自动展示智能分配的 CodexHost 专家阵容、模型、推理强度与研究角色：可直接 **一键开启会议**，也可点击 **独立配置成员** 在同一界面精细调整每个席位、主持人、议事协议与议程。\n- **全流程自动推进引擎**（默认 `full_council` 托管模式，支持随时暂停/恢复）：自动完成 `议程规划 -> 并行首轮 -> 交叉质询/反驳 -> 子议题综述 -> 议程结论 -> 终稿报告` 全链路流转。\n- **高可靠容错调度**：严格遵循 `thinkingOptionsScope: \"activeModel\"` 并内置 HTTP 400 自动降级重试；更换专家后「重试」即时生效；支持豁免/跳过失败席位解除综述死锁；自动重试瞬态空回包（`totalTurns: 0`）；智能选席自动降权近期异常 Harness，并在首页常驻告警直达恢复操作。\n- 完整支持议事厅输出格式渲染（中文标点加粗、CSP 安全 Mermaid SVG 渲染、表格 `<br>` 与 `#锚点` 跳转），流畅滚轮体验，并支持大型多轮长议题稳定读取与归档。"
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
@@ -1688,18 +1688,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.6.0/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.0/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.6.0/hub.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.6.0/overview.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.6.0/discussion.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.6.0/report-reader.webp"
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.0/hub.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.0/overview.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.0/discussion.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.0/report-reader.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.6.0/the-althing.zip",
-      "sha256": "eed846a0544635a1a4d990b00cab2407a2481a64c03eb8312c67024bb3243ebc",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.0/the-althing.zip",
+      "sha256": "b63148e30989e9aa8f880b321e91da74e3a3a66bcda48b82ae44a092f6b2e5e1",
       "slots": [],
       "publishedAt": "2026-11-23T04:21:59Z",
-      "updatedAt": "2026-12-01T09:43:04Z",
+      "updatedAt": "2026-12-02T08:00:42Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1712,6 +1712,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.7.0",
+          "publishedAt": "2026-12-02T08:00:42Z",
+          "notes": "### Fixes & Enhancements (v1.7.0)\n\n- **P0-1 Full-Council Auto-Advance Engine**: Upgraded `auto_dispatch` to `auto_mode: \"full_council\" | \"opening_only\" | \"off\"` (configurable via `autoCouncilMode`, default `full_council`) with an idempotent `advanceCouncil()` state machine driving `plan -> parallel roots -> opening -> critique / rebuttal -> synthesis -> agenda_conclusion -> final report -> completed`.\n- **P0-2 `thinkingOptionsScope: \"activeModel\"` & HTTP 400 Fallback**: Fixed `agent-directory.ts` and `shared/agents.ts` so `newThread` thinking preferences never cross-pollute a different `delegation` model, returning `\"\"` / `[]` when `thinkingOptionsScope === \"activeModel\"` does not match `catalogDefaultModel`; added automatic HTTP 400 `thought_level` / `thinkingOptionId` Auto-downgrade retry in `Orchestrator.advance()`.\n- **P0-3 Live Config Retry & Failure Waiver**: Fixed `retry()` to reload the latest `panelist_threads`, `moderator_config`, and `panelists` attribution (plus optional `overrideConfig`); added `allowFailedSlots` on `council/synthesize-sub-agenda` and `council/waive-run` RPC + UI buttons so a failed seat never permanently deadlocks synthesis.\n- **P1-4 Transient Empty-Response Retry & Same-Harness Stagger**: Automatically retries cold-start empty completions (`totalTurns: 0` / `turn: null`) up to 2 times with backoff and fresh `requestId`, and spaces same-harness launches slightly to prevent CLI contention.\n- **P1-5 Harness Health Demotion & Overview Failure Alert**: Added persistent local `HarnessHealthTracker` cooldown on `nativeFailure` / billing / auth / 400 failures, `excludedHarnesses` setting, smart-panel demotion, and a persistent Overview failure alert bar with direct **Retry**, **Skip seat & continue**, and **Swap / configure experts** actions.\n- **P2-6 Large Multi-Round Topic Scaling**: Raised `storage.ts` `load()` and archive native JSON parse threshold to 16 MiB, avoided redundant dispatch-contribution copies in `topicSummary()` / print fetches, and verified 5+ MiB topics end-to-end.",
+          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.7.0"
+        },
         {
           "version": "1.6.0",
           "publishedAt": "2026-12-01T09:43:04Z",
@@ -1735,12 +1741,6 @@
           "publishedAt": "2026-11-30T12:08:33Z",
           "notes": "## What's Changed\n\n### Write Full Topic First, Then Trigger `/althing`\n- **Trailing & leading slash support**: Type your entire single-line or multi-line topic in Desktop or Web chat first, then append `/althing` (or `/alt` / `/` — plus fullwidth `／althing` and CJK punctuation like `？/althing`). The floating **/althing · Enter Althing Mode** button now appears even when the chat box already contains text.\n- **Preserves your full brief**: Clicking the floating button, pressing `Enter`, or clicking **Send** strips only the slash command (and optional flags) while carrying your complete typed topic cleanly into **Althing Mode**. `Tab` autocomplete works for both leading and trailing `/alt`.\n- **Safe false-positive guards**: Continues to ignore URLs (`https://.../althing`), file paths (`packages/althing`), mid-sentence mentions (`explain /althing command`), and `pros / cons`.\n\n### Dedicated Althing Mode (`议事厅模式`) with One-Click Convene & Member Config\n- **One-Click Convene (`一键开启会议`)**: Entering via `/althing` opens a spacious **Althing Mode** launchpad prefilled with your full brief, active project workspace, protocol switcher, and smart-allocated expert panel (showing each seat's model, thinking level, and role). Click **One-Click Convene** (or press `Cmd/Ctrl+Enter`) to launch immediately with zero extra steps.\n- **Independent Member Configuration (`独立配置成员`)**: Click **Configure members** right on the same Althing Mode screen (or pass `--custom`) to customize every expert's CodexHost Agent, model, thinking level, role, moderator, workspace, protocol, and agendas before starting.\n- **Power-user flag**: Pass `--now` (e.g. `<topic> /althing --now`) to skip the Althing Mode preview and convene straight away.",
           "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.3.0"
-        },
-        {
-          "version": "1.2.0",
-          "publishedAt": "2026-11-25T07:39:52Z",
-          "notes": "## What's Changed\n\n### Embedded Codex Desktop (`codex-desktop` 26.1120 + CodexHost 0.26.1)\n- **Top-level sidebar entry always visible by default**: Mounts **The Althing / 议事厅** persistently right below **New chat / 新聊天** and **Bot (Automations)**, strictly above **Pinned / 置顶** (with native typography/radius alignment and `sidebarEntryVisibility` setting defaulting to `\"always\"`).\n- **Reliable per-project council display**: Matches Codex Desktop `26.1120` project headers (`[data-sidebar-cycle-item]`, collapsed projects with leading `<svg>` icons, horizontal flex header bars with `+` buttons), excludes the **Pinned / 置顶** section from hijacking project matches, normalizes `codex://threads/<id>` / `local:<id>` IDs, dynamically refreshes Host threads/projects, and maps subdirectory councils to their parent sidebar project.\n- **Native Electron polish**: Adds `-webkit-app-region: no-drag` to overlay & sidebar buttons, syncs `data-theme=\"dark\" | \"light\"`, highlights active state with `aria-current=\"page\"`, and cleanly yields overlay focus when clicking **New chat / 新聊天**, **Bot**, or **Skills / 技能**.\n\n### Reliable `/althing` Command in ProseMirror & External Harnesses\n- **ProseMirror compatibility**: Supports `.ProseMirror[contenteditable=\"true\"]` even with internal `contenteditable=\"false\"` decoration/widget nodes, `Text` node event targets, and fullwidth `／althing`.\n- **Zero composer-tree interference**: Floats the `/althing` command pill on `document.body` (tracked via `api.dom.mount`) above the composer instead of mutating inside `[data-codex-composer-root]`, with `mousedown.preventDefault()` so clicking never blurs ProseMirror.\n- **Reliable clearing & capture**: Clears ProseMirror via native selection + `execCommand(\"selectAll\")` / `execCommand(\"delete\")` / `ClipboardEvent(\"paste\")` (while preserving Lexical `beforeinput` support) and intercepts `Enter` / `Tab` on `window` capture before CodexHost's `document` capture handlers or native `/` menus.\n- **Active project detection**: Reads `[data-above-composer-conversation-id]` and `[data-app-action-sidebar-thread-active]` so `/althing` targets the currently open project automatically.\n\n### Backend Stability\n- Raised CodexHost bridge timeouts (`delegate/start` & `thread/send` to 30s, `harness/inspect` to 10s, default RPCs to 12s) to prevent premature failures when cold-starting or resuming external harnesses.",
-          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.2.0"
         }
       ]
     },
