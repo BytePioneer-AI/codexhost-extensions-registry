@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T11:21:08.013Z",
+  "generatedAt": "2026-12-02T11:22:20.844Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -758,7 +758,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 118,
+      "downloads": 119,
       "categories": [
         "appearance",
         "interface"
@@ -833,7 +833,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 106,
+      "downloads": 107,
       "categories": [
         "appearance",
         "interface",
@@ -1608,7 +1608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6046,
+      "downloads": 6060,
       "categories": [
         "interface",
         "workflow"
