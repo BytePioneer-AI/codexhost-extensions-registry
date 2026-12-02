@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T02:31:01.827Z",
+  "generatedAt": "2026-12-02T02:36:04.996Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -448,7 +448,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "workflow",
         "tools"
@@ -1047,7 +1047,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 86,
+      "downloads": 87,
       "categories": [
         "interface"
       ],
