@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T12:31:05.821Z",
+  "generatedAt": "2026-12-02T12:36:11.942Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 492,
+      "downloads": 493,
       "categories": [
         "analytics",
         "interface"
@@ -1608,7 +1608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6097,
+      "downloads": 6098,
       "categories": [
         "interface",
         "workflow"
@@ -1689,7 +1689,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 552,
+      "downloads": 553,
       "categories": [
         "workflow",
         "tools"
