@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T03:06:02.851Z",
+  "generatedAt": "2026-12-02T03:15:47.173Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 468,
+      "downloads": 469,
       "categories": [
         "analytics",
         "interface"
@@ -983,7 +983,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 159,
+      "downloads": 160,
       "categories": [
         "integrations",
         "tools",
@@ -1130,7 +1130,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "appearance",
         "workflow",
@@ -1482,7 +1482,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 297,
+      "downloads": 298,
       "categories": [
         "workflow",
         "interface"
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4935,
+      "downloads": 4937,
       "categories": [
         "interface",
         "workflow"
@@ -1682,7 +1682,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 499,
+      "downloads": 501,
       "categories": [
         "workflow",
         "tools"
