@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T10:21:02.714Z",
+  "generatedAt": "2026-12-02T10:37:10.494Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1192,7 +1192,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 159,
+      "downloads": 160,
       "categories": [
         "appearance",
         "interface",
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 5953,
+      "downloads": 5991,
       "categories": [
         "interface",
         "workflow"
