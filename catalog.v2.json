@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T06:05:57.555Z",
+  "generatedAt": "2026-12-02T06:16:05.090Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1562,7 +1562,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 298,
+      "downloads": 299,
       "categories": [
         "interface",
         "workflow"
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 5392,
+      "downloads": 5395,
       "categories": [
         "interface",
         "workflow"
@@ -1682,7 +1682,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 515,
+      "downloads": 516,
       "categories": [
         "workflow",
         "tools"
