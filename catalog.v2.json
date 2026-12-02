@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T07:36:17.888Z",
+  "generatedAt": "2026-12-02T07:41:21.955Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1482,7 +1482,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 302,
+      "downloads": 303,
       "categories": [
         "workflow",
         "interface"
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 5546,
+      "downloads": 5568,
       "categories": [
         "interface",
         "workflow"
