@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T11:06:19.597Z",
+  "generatedAt": "2026-12-02T11:16:06.570Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 490,
+      "downloads": 491,
       "categories": [
         "analytics",
         "interface"
@@ -700,7 +700,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "tools",
         "workflow"
@@ -1066,7 +1066,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 93,
+      "downloads": 94,
       "categories": [
         "interface"
       ],
@@ -1608,7 +1608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6039,
+      "downloads": 6041,
       "categories": [
         "interface",
         "workflow"
