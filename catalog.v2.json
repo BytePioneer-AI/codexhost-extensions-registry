@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T12:36:11.942Z",
+  "generatedAt": "2026-12-02T12:41:09.841Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -700,7 +700,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "tools",
         "workflow"
@@ -1489,7 +1489,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 306,
+      "downloads": 307,
       "categories": [
         "workflow",
         "interface"
@@ -1569,7 +1569,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 301,
+      "downloads": 302,
       "categories": [
         "interface",
         "workflow"
@@ -1689,7 +1689,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 553,
+      "downloads": 554,
       "categories": [
         "workflow",
         "tools"
