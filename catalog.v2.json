@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T03:35:56.561Z",
+  "generatedAt": "2026-12-02T03:40:58.265Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1406,7 +1406,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 256,
+      "downloads": 257,
       "categories": [
         "tools",
         "workflow"
@@ -1482,7 +1482,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 299,
+      "downloads": 300,
       "categories": [
         "workflow",
         "interface"
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 5067,
+      "downloads": 5071,
       "categories": [
         "interface",
         "workflow"
@@ -1682,7 +1682,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 502,
+      "downloads": 503,
       "categories": [
         "workflow",
         "tools"
