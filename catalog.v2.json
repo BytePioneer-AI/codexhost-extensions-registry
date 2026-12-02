@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T14:26:31.320Z",
+  "generatedAt": "2026-12-02T14:53:06.029Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 494,
+      "downloads": 496,
       "categories": [
         "analytics",
         "interface"
@@ -151,6 +151,56 @@
           "publishedAt": "2026-11-24T02:07:14Z",
           "notes": "## ch-context v0.3.3\n\n### Highlights\n- **`dsh-context`-inspired Apple Neutral UI**:\n  - Dedicated **Context Stats** card (5 summary wells + 2×2 clickable category ledger).\n  - Paired **Token Stats** donut card and **Performance & Cache** card with a loaded-window chronological activity sequence strip.\n  - Refactored **Current Context** card (large occupancy hero, hatched ≥75% caution reference zone, integrated live observation sparkline) and **Activity Timeline** (clickable turn strip + 3-row Step Brief).\n  - **Inline-expandable Context Browser**: category accordions with subtle corner tinting, in-place structured tool-call argument tables (`→ tool`) and nested result cards (`● OK / ● Error`, line counts, `Rendered | Raw text`).\n  - Dedicated full-width **File Activity**, full-width 2-pane **Command Executions** (summary KPIs, attention callouts, searchable program bars, inline output previews), and visual **Session Network** node tree.\n- **New Productivity Features (100% read-only & honest to CodexHost data)**:\n  - **Find-in-Record** match highlighting with Unicode-safe offsets and prev/next navigation.\n  - **Character-Volume Treemap** toggle for the loaded history window (strictly text characters, never estimated tokens).\n  - Scoped keyboard shortcuts (`/` search, `[` / `]` step filtered records, `Esc` clear).\n  - **One-click Diagnostic Report export**: copy Markdown or download `.md` / `.json`.\n  - **Overview Dashboard upgrades**: 2×3 KPIs, queried-session usage comparison chart, aggregate token distribution (honest 4-part / 2-part fallback), 8-week updated-date activity heatmap, workspace/harness breakdowns, high-context & relation quick filters, and up to 3-session side-by-side comparison.\n\n### Verification\n- `npm run check`: strict `tsc`, 75/75 unit tests, legacy + native builds, package & Shadow DOM verification.\n- `npm run test:browser`: full E2E + 16 EN/ZH × Light/Dark × 375–1920px zero-overflow captures.\n- `npm run test:market`: 13/13 native `WebExtensionApi` / Shadow DOM / settings / lifecycle tests.\n\n### Checksum\n`68ec797ddde38c873486f881610586c9e7e28abb304d25a51945fb56fe8c6387  ch-context-0.3.3.zip`",
           "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.3.3"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-codex-tabs",
+      "version": "1.0.0",
+      "name": {
+        "en": "Codex Tabs",
+        "zh-CN": "Codex 标签栏"
+      },
+      "description": {
+        "en": "Browser-style tabs above the chat: one per open thread, with its agent's logo.",
+        "zh-CN": "在对话上方加一排浏览器式标签，每个打开的对话一个，标签上带它的 Agent 图标。"
+      },
+      "details": {
+        "en": "Open a thread in the sidebar and it gets a tab. Press ⌘1 to ⌘8 to switch, ⌘9 for the last tab. Drag tabs to reorder them; the order survives restarts. Right-click a tab to close it, the others, or the ones to its right, or to open the sidebar's own thread menu. Closing a tab never deletes or archives the thread. A blue dot marks a thread that is still running. The labels follow the app's language.\n\nIf you installed the LaunchAgent version from the repository before, you can remove it with python3 uninstall.py. Left in place, it steps aside while this extension is on.",
+        "zh-CN": "在侧栏打开一个对话，它就有了自己的标签。⌘1 到 ⌘8 切换，⌘9 跳到最后一个。拖动标签可以调整顺序，重启后顺序还在。右键标签可以关闭它、关闭其他或关闭右侧标签，也能打开侧栏原本的对话菜单。关标签不会删除或归档对话。对话还在运行时，标签上有个蓝点。界面文字跟随应用语言。\n\n如果之前装过仓库里的 LaunchAgent 版，可以用 python3 uninstall.py 卸掉。不卸也行，这个扩展开着时它会自动让开。"
+      },
+      "author": "yuanruoyu515",
+      "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
+      "stars": 3,
+      "categories": [
+        "interface",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.0.0/icon.png",
+      "screenshots": [
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.0.0/tabs-light.png",
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.0.0/tab-menu-en-light.png",
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.0.0/tab-menu-zh-dark.png"
+      ],
+      "downloadUrl": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.0.0/chatgpt-codex-tabs-1.0.0.zip",
+      "sha256": "a9eb01246eb35defc65f31f95d625e71313f4c8547b2e1bc1338cd306a06a6f1",
+      "slots": [],
+      "publishedAt": "2026-12-02T14:50:16Z",
+      "updatedAt": "2026-12-02T14:50:16Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop"
+      ],
+      "apis": {
+        "desktop": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-02T14:50:16Z",
+          "notes": "First release as a CodexHost extension. Install it from CodexHost's plugin market, or import chatgpt-codex-tabs-1.0.0.zip in Settings → Plugins. The LaunchAgent install in the repository works as before.",
+          "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.0.0"
         }
       ]
     },
@@ -351,7 +401,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 107,
+      "downloads": 108,
       "categories": [
         "appearance",
         "interface"
@@ -460,7 +510,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 29,
+      "downloads": 30,
       "categories": [
         "workflow",
         "tools"
@@ -688,7 +738,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 59,
+      "downloads": 60,
       "categories": [
         "tools",
         "workflow"
@@ -960,7 +1010,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 190,
+      "downloads": 191,
       "categories": [
         "integrations",
         "tools"
@@ -1037,7 +1087,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 163,
+      "downloads": 164,
       "categories": [
         "integrations",
         "tools",
@@ -1113,7 +1163,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 96,
+      "downloads": 97,
       "categories": [
         "interface"
       ],
@@ -1246,7 +1296,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 161,
+      "downloads": 163,
       "categories": [
         "appearance",
         "interface",
@@ -1330,7 +1380,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 144,
+      "downloads": 145,
       "categories": [
         "workflow",
         "tools"
@@ -1383,7 +1433,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 144,
+      "downloads": 145,
       "categories": [
         "workflow",
         "tools"
@@ -1460,7 +1510,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 258,
+      "downloads": 259,
       "categories": [
         "tools",
         "workflow"
@@ -1536,7 +1586,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 307,
+      "downloads": 309,
       "categories": [
         "workflow",
         "interface"
@@ -1616,7 +1666,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 303,
+      "downloads": 304,
       "categories": [
         "interface",
         "workflow"
@@ -1655,7 +1705,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6311,
+      "downloads": 6335,
       "categories": [
         "interface",
         "workflow"
@@ -1736,7 +1786,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 565,
+      "downloads": 575,
       "categories": [
         "workflow",
         "tools"
@@ -1885,7 +1935,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 133,
+      "downloads": 134,
       "categories": [
         "appearance",
         "interface"
