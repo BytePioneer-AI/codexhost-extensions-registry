@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T07:11:02.683Z",
+  "generatedAt": "2026-12-02T07:16:06.396Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1130,7 +1130,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 14,
+      "downloads": 15,
       "categories": [
         "appearance",
         "workflow",
@@ -1482,7 +1482,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 301,
+      "downloads": 302,
       "categories": [
         "workflow",
         "interface"
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 5533,
+      "downloads": 5536,
       "categories": [
         "interface",
         "workflow"
