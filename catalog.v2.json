@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T12:26:01.929Z",
+  "generatedAt": "2026-12-02T12:31:05.821Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -400,7 +400,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 46,
+      "downloads": 47,
       "categories": [
         "tools",
         "workflow"
@@ -1199,7 +1199,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 160,
+      "downloads": 161,
       "categories": [
         "appearance",
         "interface",
@@ -1283,7 +1283,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 142,
+      "downloads": 143,
       "categories": [
         "workflow",
         "tools"
@@ -1608,7 +1608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6095,
+      "downloads": 6097,
       "categories": [
         "interface",
         "workflow"
