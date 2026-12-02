@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T08:05:52.272Z",
+  "generatedAt": "2026-12-02T08:11:19.560Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 5617,
+      "downloads": 5637,
       "categories": [
         "interface",
         "workflow"
@@ -1910,7 +1910,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 19,
+      "downloads": 20,
       "categories": [
         "tools",
         "workflow"
