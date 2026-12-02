@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T13:35:59.738Z",
+  "generatedAt": "2026-12-02T13:41:01.928Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 493,
+      "downloads": 494,
       "categories": [
         "analytics",
         "interface"
@@ -400,7 +400,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 47,
+      "downloads": 48,
       "categories": [
         "tools",
         "workflow"
@@ -1283,7 +1283,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 143,
+      "downloads": 144,
       "categories": [
         "workflow",
         "tools"
@@ -1608,7 +1608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6192,
+      "downloads": 6233,
       "categories": [
         "interface",
         "workflow"
@@ -1689,7 +1689,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 560,
+      "downloads": 562,
       "categories": [
         "workflow",
         "tools"
@@ -1918,7 +1918,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "tools",
         "workflow"
