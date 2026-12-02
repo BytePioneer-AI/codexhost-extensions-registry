@@ -6,15 +6,18 @@ import {
   queryDashboardOverview,
   readBoundedJson,
   readExtensionStatsD1,
+  readRoleLikesD1,
   readWorkerMetaD1,
   recordExtensionInstallD1,
   recordHeartbeat,
+  recordRoleLikeD1,
   verifyDashboardToken,
   writeWorkerMetaD1,
 } from "./telemetry.js";
 import { renderDashboardHtml } from "./dashboard-html.js";
 
 const prefix = "count:";
+const roleLikePrefix = "role-like:";
 const syncMetaKey = "meta:last-sync-check";
 const statsSnapshotKey = "meta:stats-snapshot";
 const syncMetaWriteIntervalMs = 15 * 60 * 1000;
@@ -29,6 +32,7 @@ const graphqlRepoBatchSize = 40;
 const statsCacheControl = "public, max-age=300, s-maxage=300";
 
 const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/u;
+const roleSlugPattern = /^[a-z0-9][a-z0-9-]{0,63}$/u;
 const repoSlugPattern = /^([A-Za-z0-9_.-]+)\/([A-Za-z0-9_.-]+)$/u;
 const githubRepoPattern =
   /^https:\/\/github\.com\/([A-Za-z0-9_.-]+)\/([A-Za-z0-9_.-]+?)(?:\.git)?\/?$/u;
@@ -463,6 +467,27 @@ async function snapshot(kv) {
   }
 }
 
+async function snapshotRoleLikes(kv) {
+  const likes = Object.create(null);
+  let cursor;
+  while (true) {
+    const page = await kv.list({ prefix: roleLikePrefix, cursor });
+    const keys = page.keys
+      .map(({ name }) => name)
+      .filter((key) => roleSlugPattern.test(key.slice(roleLikePrefix.length)));
+    // KV bulk reads accept at most 100 keys per call.
+    for (let offset = 0; offset < keys.length; offset += 100) {
+      const values = await kv.get(keys.slice(offset, offset + 100));
+      for (const [key, value] of values) {
+        const count = readCount(value);
+        if (count !== undefined) likes[key.slice(roleLikePrefix.length)] = count;
+      }
+    }
+    if (page.list_complete) return likes;
+    cursor = page.cursor;
+  }
+}
+
 function normalizeDownloadsMap(raw) {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
   const downloads = Object.create(null);
@@ -772,6 +797,70 @@ export default {
           }
         }
         return response;
+      }
+      if (method === "GET" && pathname === "/roles/likes.json") {
+        const cache = getDefaultCache();
+        const cacheKey = new Request(`${url.origin}/roles/likes.json`, { method: "GET" });
+        if (cache) {
+          try {
+            const cached = await cache.match(cacheKey);
+            if (cached) return cached;
+          } catch {
+            // Fall through to storage if Edge Cache is unavailable.
+          }
+        }
+        let payload;
+        if (db) {
+          payload = await readRoleLikesD1(db);
+        } else if (kv) {
+          payload = {
+            generatedAt: new Date().toISOString(),
+            likes: await snapshotRoleLikes(kv),
+          };
+        } else {
+          return json({ error: "Stats unavailable" }, 503);
+        }
+        const response = json(payload, 200, {
+          "Cache-Control": statsCacheControl,
+        });
+        if (cache) {
+          const putPromise = Promise.resolve(cache.put(cacheKey, response.clone())).catch(() => {});
+          if (ctx?.waitUntil) {
+            ctx.waitUntil(putPromise);
+          } else {
+            await putPromise;
+          }
+        }
+        return response;
+      }
+      if (method === "POST" && pathname === "/roles/like") {
+        const parsedBody = await readBoundedJson(request, 1024);
+        if (!parsedBody.ok) return json({ error: parsedBody.error }, parsedBody.status);
+        const body = parsedBody.body;
+        if (!body || typeof body !== "object" || Array.isArray(body)) {
+          return json({ error: "Invalid JSON object" }, 400);
+        }
+        const slug = body.slug;
+        if (typeof slug !== "string" || !roleSlugPattern.test(slug)) {
+          return json({ error: "Invalid role slug" }, 400);
+        }
+        const delta = body.delta === undefined ? 1 : body.delta;
+        if (typeof delta !== "number" || !Number.isSafeInteger(delta) || delta < 1 || delta > 5) {
+          return json({ error: "Invalid like delta" }, 400);
+        }
+        if (db) {
+          const result = await recordRoleLikeD1(db, slug, delta);
+          return json(result, 200, { "Cache-Control": "no-store" });
+        }
+        if (kv) {
+          const key = `${roleLikePrefix}${slug}`;
+          // KV read-modify-write is approximate: concurrent likes can race.
+          const likes = (readCount(await kv.get(key)) ?? 0) + delta;
+          if (!Number.isSafeInteger(likes)) throw new Error("Counter overflow");
+          await kv.put(key, String(likes));
+          return json({ ok: true, slug, likes }, 200, { "Cache-Control": "no-store" });
+        }
+        return json({ error: "Stats unavailable" }, 503);
       }
       return json({ error: "Not found" }, 404);
     } catch {

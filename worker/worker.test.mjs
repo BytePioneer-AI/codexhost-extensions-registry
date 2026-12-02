@@ -1140,3 +1140,88 @@ test("POST /sync returns 503 with sanitized error when GitHub check fails", asyn
     },
   );
 });
+
+test("/roles/likes.json uses Edge Cache to avoid repeated KV scans and POST /roles/like updates counts", async () => {
+  const kv = createMockKv({
+    "role-like:security-auditor": "12",
+    "role-like:Invalid_Slug": "99",
+    "count:hdd-fairy": "42",
+  });
+  const edgeCache = createMockEdgeCache();
+
+  await withMockedGlobals(
+    {
+      cachesValue: { default: edgeCache },
+    },
+    async () => {
+      const env = { STATS_KV: kv };
+
+      // First GET /roles/likes.json -> cache miss, scans KV once, populates normalized cache key.
+      const ctx1 = makeCtx();
+      const res1 = await worker.fetch(
+        new Request("https://stats.example.com/roles/likes.json?v=1"),
+        env,
+        ctx1,
+      );
+      await ctx1.flush();
+      assert.equal(res1.status, 200);
+      assert.equal(res1.headers.get("Cache-Control"), "public, max-age=300, s-maxage=300");
+      assert.equal(res1.headers.get("Access-Control-Allow-Origin"), "*");
+      const body1 = await res1.json();
+      assert.deepEqual(body1.likes, { "security-auditor": 12 });
+      assert.equal(kv.stats.listCalls, 1);
+      assert.equal(edgeCache.stats.putCalls, 1);
+      assert.equal(edgeCache.stats.keys[0], "https://stats.example.com/roles/likes.json");
+
+      // Second GET /roles/likes.json with different query string -> cache hit, zero new kv.list() calls.
+      const res2 = await worker.fetch(
+        new Request("https://stats.example.com/roles/likes.json?v=2&utm=test"),
+        env,
+      );
+      assert.equal(res2.status, 200);
+      assert.deepEqual(await res2.json(), body1);
+      assert.equal(kv.stats.listCalls, 1);
+
+      // POST /roles/like increments with default delta=1 and explicit delta=3.
+      const post1 = await worker.fetch(
+        new Request("https://stats.example.com/roles/like", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ slug: "security-auditor" }),
+        }),
+        env,
+      );
+      assert.equal(post1.status, 200);
+      assert.equal(post1.headers.get("Cache-Control"), "no-store");
+      assert.deepEqual(await post1.json(), { ok: true, slug: "security-auditor", likes: 13 });
+
+      const post2 = await worker.fetch(
+        new Request("https://stats.example.com/roles/like", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ slug: "code-reviewer", delta: 3 }),
+        }),
+        env,
+      );
+      assert.equal(post2.status, 200);
+      assert.deepEqual(await post2.json(), { ok: true, slug: "code-reviewer", likes: 3 });
+
+      // Invalid slug and out-of-range delta return 400.
+      for (const badPayload of [
+        { slug: "Invalid_Slug" },
+        { slug: "code-reviewer", delta: 0 },
+        { slug: "code-reviewer", delta: 6 },
+      ]) {
+        const badRes = await worker.fetch(
+          new Request("https://stats.example.com/roles/like", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(badPayload),
+          }),
+          env,
+        );
+        assert.equal(badRes.status, 400);
+      }
+    },
+  );
+});

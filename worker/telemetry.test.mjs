@@ -413,3 +413,164 @@ test("Dashboard cookie auth rejects invalid tokens and grants signed session coo
   const html = await htmlRes.text();
   assert.ok(html.includes('"authenticated":true'));
 });
+
+test("D1 role likes lazily create role_likes table, enforce validation, and cache GET /roles/likes.json", async () => {
+  const db = createSqliteD1();
+  // Simulate a pre-migration D1 database where role_likes does not exist yet.
+  db.sqlite.exec("DROP TABLE role_likes");
+
+  let d1SelectCount = 0;
+  const originalPrepare = db.prepare.bind(db);
+  const countingDb = {
+    ...db,
+    prepare(sql) {
+      if (/^\s*SELECT\s+slug,\s*likes\s+FROM\s+role_likes\b/iu.test(sql)) {
+        d1SelectCount += 1;
+      }
+      return originalPrepare(sql);
+    },
+  };
+
+  const cacheEntries = new Map();
+  const mockCache = {
+    async match(req) {
+      const key = typeof req === "string" ? req : req.url;
+      const hit = cacheEntries.get(key);
+      return hit ? hit.clone() : undefined;
+    },
+    async put(req, res) {
+      const key = typeof req === "string" ? req : req.url;
+      cacheEntries.set(key, res.clone());
+    },
+  };
+
+  const hasCaches = Object.hasOwn(globalThis, "caches");
+  const originalCaches = globalThis.caches;
+  Object.defineProperty(globalThis, "caches", {
+    value: { default: mockCache },
+    configurable: true,
+    writable: true,
+  });
+
+  try {
+    const env = { STATS_DB: countingDb };
+    const ctx = makeCtx();
+
+    // 1. Empty table returns empty likes map and populates Edge Cache.
+    const emptyRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/roles/likes.json?v=1", { method: "GET" }),
+      env,
+      ctx,
+    );
+    await ctx.flush();
+    assert.equal(emptyRes.status, 200);
+    assert.equal(emptyRes.headers.get("cache-control"), "public, max-age=300, s-maxage=300");
+    assert.deepEqual((await emptyRes.json()).likes, {});
+    assert.equal(d1SelectCount, 1);
+
+    // 2. Second GET with different query string hits Edge Cache (zero new D1 queries).
+    const cachedRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/roles/likes.json?v=2", { method: "GET" }),
+      env,
+      ctx,
+    );
+    assert.equal(cachedRes.status, 200);
+    assert.deepEqual((await cachedRes.json()).likes, {});
+    assert.equal(d1SelectCount, 1);
+
+    // 3. POST /roles/like with default delta = 1 and explicit delta = 3.
+    const like1 = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/roles/like", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ slug: "security-auditor" }),
+      }),
+      env,
+      ctx,
+    );
+    assert.equal(like1.status, 200);
+    assert.equal(like1.headers.get("cache-control"), "no-store");
+    assert.deepEqual(await like1.json(), { ok: true, slug: "security-auditor", likes: 1 });
+
+    const like2 = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/roles/like", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ slug: "security-auditor", delta: 3 }),
+      }),
+      env,
+      ctx,
+    );
+    assert.equal(like2.status, 200);
+    assert.deepEqual(await like2.json(), { ok: true, slug: "security-auditor", likes: 4 });
+
+    // 4. Reject invalid slugs and out-of-range deltas.
+    for (const badBody of [
+      { slug: "Bad_Slug" },
+      { slug: "-leading-dash" },
+      { slug: "" },
+      { slug: "security-auditor", delta: 0 },
+      { slug: "security-auditor", delta: 6 },
+      { slug: "security-auditor", delta: 1.5 },
+      { slug: "security-auditor", delta: "2" },
+    ]) {
+      const badRes = await worker.fetch(
+        new Request("https://ext-stats.chost.dev/roles/like", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(badBody),
+        }),
+        env,
+        ctx,
+      );
+      assert.equal(badRes.status, 400);
+    }
+
+    // 5. After cache expiry, GET /roles/likes.json reflects updated D1 totals.
+    cacheEntries.clear();
+    const updatedRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/roles/likes.json", { method: "GET" }),
+      env,
+      ctx,
+    );
+    await ctx.flush();
+    assert.equal(updatedRes.status, 200);
+    assert.deepEqual((await updatedRes.json()).likes, { "security-auditor": 4 });
+    assert.equal(d1SelectCount, 2);
+
+    // 6. Missing storage bindings return 503.
+    const unavailGet = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/roles/likes.json?fresh=1", { method: "GET" }),
+      {},
+      ctx,
+    );
+    assert.equal(unavailGet.status, 200); // Still served from cache while warm
+    cacheEntries.clear();
+    const unavailGetCold = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/roles/likes.json", { method: "GET" }),
+      {},
+      ctx,
+    );
+    assert.equal(unavailGetCold.status, 503);
+    const unavailPost = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/roles/like", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ slug: "security-auditor" }),
+      }),
+      {},
+      ctx,
+    );
+    assert.equal(unavailPost.status, 503);
+  } finally {
+    if (hasCaches) {
+      Object.defineProperty(globalThis, "caches", {
+        value: originalCaches,
+        configurable: true,
+        writable: true,
+      });
+    } else {
+      delete globalThis.caches;
+    }
+  }
+});

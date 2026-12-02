@@ -1,13 +1,13 @@
 name: Submit a Curated Role / 投稿精选角色
-description: Submit an Agent Role to the CodexHost Curated Role Catalog. / 向 CodexHost 精选角色库投稿自定义 Agent Role。
+description: Submit a battle-tested Agent Role for manual review and curation in CodexHost. / 投稿在真实工作中打磨好用的 Agent Role（人工审阅实测，择优上架）。
 title: "[Role] "
 body:
   - type: markdown
     attributes:
       value: |
-        感谢向 CodexHost 精选角色库投稿！角色名称与简介须同时提供中英文，角色指令正文可使用任意语言（中文、英文或双语均可）。审核通过后会以 `roles/<slug>.md` 合入本仓库并发布到 `roles-catalog.json`。
+        我们只收录在真实工作中反复打磨、确实好用的角色。每一份投稿我们都会人工审阅并实测，择优上架到精选角色库。角色名称与简介须同时提供中英文，角色指令正文可使用任意语言（中文、英文或双语均可），通过后会以 `roles/<slug>.md` 合入本仓库并发布到 `roles-catalog.json`。
 
-        Thanks for contributing to the CodexHost Curated Role Catalog! Both Chinese (`zh-CN`) and English (`en`) are required for the role name and description. The role instructions body may be written in any language.
+        We only curate roles proven in real daily work. Every submission is manually reviewed and tested before being listed in the Curated Role Catalog. Both Chinese (`zh-CN`) and English (`en`) are required for the role name and description, while the role instructions body may be written in any language.
 
   - type: input
     id: slug
@@ -51,6 +51,14 @@ body:
       label: English Description (en) / 英文简介
       description: Concise summary of what this role excels at and when to use it. / 英文简介。
       placeholder: Focused on security code audits, vulnerability triage, and trust-boundary review.
+    validations:
+      required: true
+
+  - type: textarea
+    id: real_world_usage
+    attributes:
+      label: 真实使用场景与心得 / Real-world usage
+      description: 你在什么工作流里用它？为什么觉得好用？（帮助我们了解它的实际价值） / What real workflow do you use it in, and why does it work well?
     validations:
       required: true
 

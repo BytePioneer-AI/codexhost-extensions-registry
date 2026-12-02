@@ -17,6 +17,7 @@
  */
 
 export const EXTENSION_ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/u;
+export const ROLE_SLUG_PATTERN = /^[a-z0-9][a-z0-9-]{0,63}$/u;
 const VERSION_PATTERN = /^[0-9A-Za-z._+-]{1,40}$/u;
 const COUNTRY_PATTERN = /^[A-Z]{2}$/u;
 
@@ -367,6 +368,67 @@ export async function readExtensionStatsD1(db, nowMs = Date.now()) {
     generatedAt: new Date(nowMs).toISOString(),
     downloads,
   };
+}
+
+const roleLikesTableReady = new WeakSet();
+
+export async function ensureRoleLikesTableD1(db) {
+  if (roleLikesTableReady.has(db)) return;
+  await db
+    .prepare(
+      `CREATE TABLE IF NOT EXISTS role_likes (
+        slug TEXT PRIMARY KEY,
+        likes INTEGER NOT NULL DEFAULT 0,
+        updated_at TEXT NOT NULL
+      )`,
+    )
+    .run();
+  roleLikesTableReady.add(db);
+}
+
+export async function readRoleLikesD1(db, nowMs = Date.now()) {
+  await ensureRoleLikesTableD1(db);
+  const result = await db
+    .prepare(`SELECT slug, likes FROM role_likes ORDER BY slug ASC`)
+    .all();
+  const likes = Object.create(null);
+  for (const row of result?.results ?? []) {
+    if (
+      typeof row?.slug === "string" &&
+      ROLE_SLUG_PATTERN.test(row.slug) &&
+      typeof row.likes === "number" &&
+      Number.isSafeInteger(row.likes) &&
+      row.likes >= 0
+    ) {
+      likes[row.slug] = row.likes;
+    }
+  }
+  return {
+    generatedAt: new Date(nowMs).toISOString(),
+    likes,
+  };
+}
+
+export async function recordRoleLikeD1(db, slug, delta = 1, nowMs = Date.now()) {
+  if (typeof slug !== "string" || !ROLE_SLUG_PATTERN.test(slug)) {
+    throw new Error("Invalid role slug");
+  }
+  if (typeof delta !== "number" || !Number.isSafeInteger(delta) || delta < 1 || delta > 5) {
+    throw new Error("Invalid like delta");
+  }
+  await ensureRoleLikesTableD1(db);
+  const nowIso = new Date(nowMs).toISOString();
+  const [, row] = await db.batch([
+    db
+      .prepare(
+        `INSERT INTO role_likes (slug, likes, updated_at) VALUES (?, ?, ?)
+         ON CONFLICT(slug) DO UPDATE SET likes = likes + excluded.likes, updated_at = excluded.updated_at`,
+      )
+      .bind(slug, delta, nowIso),
+    db.prepare(`SELECT likes FROM role_likes WHERE slug = ?`).bind(slug),
+  ]);
+  const likes = Number(row?.results?.[0]?.likes ?? delta);
+  return { ok: true, slug, likes };
 }
 
 export async function readWorkerMetaD1(db, key) {

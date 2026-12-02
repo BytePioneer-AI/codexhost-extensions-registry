@@ -46,3 +46,9 @@ CREATE TABLE IF NOT EXISTS worker_meta (
   value TEXT NOT NULL,
   updated_at TEXT NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS role_likes (
+  slug TEXT PRIMARY KEY,
+  likes INTEGER NOT NULL DEFAULT 0,
+  updated_at TEXT NOT NULL
+);
