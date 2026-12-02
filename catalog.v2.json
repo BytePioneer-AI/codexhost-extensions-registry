@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T08:11:19.560Z",
+  "generatedAt": "2026-12-02T08:16:03.530Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 478,
+      "downloads": 479,
       "categories": [
         "analytics",
         "interface"
@@ -1130,7 +1130,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 17,
+      "downloads": 18,
       "categories": [
         "appearance",
         "workflow",
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 5637,
+      "downloads": 5644,
       "categories": [
         "interface",
         "workflow"
@@ -1682,7 +1682,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 520,
+      "downloads": 521,
       "categories": [
         "workflow",
         "tools"
