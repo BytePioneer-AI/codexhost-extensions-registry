@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T13:49:13.281Z",
+  "generatedAt": "2026-12-02T14:26:31.320Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 181,
+      "downloads": 182,
       "categories": [
         "workflow",
         "tools"
@@ -218,7 +218,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 173,
+      "downloads": 177,
       "categories": [
         "appearance",
         "interface"
@@ -297,7 +297,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "appearance",
         "interface"
@@ -586,6 +586,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-focus-todo",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "workflow",
         "tools"
@@ -804,7 +805,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 119,
+      "downloads": 120,
       "categories": [
         "appearance",
         "interface"
@@ -1112,7 +1113,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 95,
+      "downloads": 96,
       "categories": [
         "interface"
       ],
@@ -1654,7 +1655,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6234,
+      "downloads": 6311,
       "categories": [
         "interface",
         "workflow"
@@ -1719,7 +1720,7 @@
     },
     {
       "id": "the-althing",
-      "version": "1.7.1",
+      "version": "1.7.2",
       "name": {
         "en": "The Althing",
         "zh-CN": "议事厅"
@@ -1735,24 +1736,24 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 562,
+      "downloads": 565,
       "categories": [
         "workflow",
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.1/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.2/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.1/hub.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.1/overview.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.1/discussion.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.1/report-reader.webp"
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.2/hub.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.2/overview.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.2/discussion.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.2/report-reader.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.1/the-althing.zip",
-      "sha256": "7be24174efb8b6486c1ae32d3a7e7f825579bc69c0b827835591da429dcfdf25",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.2/the-althing.zip",
+      "sha256": "c7b03c0d69a4aa85264487f243046fb77ed37954df03b582517c472c3d57ae2f",
       "slots": [],
       "publishedAt": "2026-11-23T04:21:59Z",
-      "updatedAt": "2026-12-02T09:12:08Z",
+      "updatedAt": "2026-12-02T14:23:56Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1765,6 +1766,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.7.2",
+          "publishedAt": "2026-12-02T14:23:56Z",
+          "notes": "### Bug Fixes in v1.7.2\n\n- **Never Fail with `Resource ID already exists` on Planning or Creation**:\n  - Automatically detects cross-topic, intra-topic, and intra-batch ID collisions (e.g. LLM-generated `agenda-1`, `sub-1-1` colliding with earlier councils in global `index.resourceIds`) across AI planning (`plan`), `council/convene`, `topics/create`, `agendas/create`, `sub-agendas/create`, `dispatches/create`, `contributions/create`, and `reports/publish`.\n  - Transparently mints readable globally-unique IDs (`<slug>-<8hex>`) and remaps every `depends_on` reference so DAG dependencies stay 100% intact (and sanitizes invalid/duplicate LLM IDs and panelist IDs).\n- **Clean Planning Prompts**:\n  - Stopped passing `failed_slots` and failed-slot attribution instructions into `plan` prompts, and restricted `failed_slots` in synthesis/conclusion/report prompts strictly to unresolved `panelist` runs (never failed `plan` runs).\n- **Zero-Click Automatic Recovery for Previously Stuck Councils**:\n  - On startup (`Orchestrator.resume()`), automatically detects `in_progress` councils with `0` agendas whose `plan` run failed with `Resource ID already exists`, reads the already-completed moderator plan thread without re-running the model, ingests all agendas with collision-free remapped IDs, waives duplicate failed retries, and launches Round 1 immediately.",
+          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.7.2"
+        },
         {
           "version": "1.7.1",
           "publishedAt": "2026-12-02T09:12:08Z",
@@ -1788,12 +1795,6 @@
           "publishedAt": "2026-12-01T06:14:55Z",
           "notes": "## What's New in v1.5.0 — Compact Desktop Rail, Native Child Sub-Agents & Council Icon\n\n### Compact Icon-Only Navigation Rail\n- Automatically detects Codex Desktop's narrow icon rail (`nav[data-app-navigation-rail]` / `≤ 56px` icon-only rail buttons) and renders a clean **`36×36px` icon + tiny top-right corner badge** matching native rail items (Home, Automations, MCP, Plugins, CodexHost) — zero text overflow or wasted horizontal space, with localized hover tooltip (`aria-label` / `title`).\n\n### Child Expert Threads Nested Under Their Council (Default Collapsed)\n- **Native CodexHost delegation tree**: The first moderator run (`plan` / chair) establishes `council_thread_id` with a clean human-readable `taskName` (the council title); all panelist sub-agents and follow-up moderator steps (`synthesis`, `agenda_conclusion`, `report`) now delegate with `parentThreadId: council_thread_id` (and `watch: false` to prevent unintended watch loops), so CodexHost's thread tree natively nests them under the council's main thread (collapsed by default).\n- **Desktop sidebar cleanliness**: Cards expose `council_thread_id` and `sub_threads` (auto-upgraded for existing councils too). Redundant top-level sub-agent rows are folded out of the project's top-level thread list (without interfering with `sidebar-thread-tree` or active threads), and each council row includes a compact default-collapsed `› N` drawer to inspect and jump directly to any child expert conversation.\n\n### Althing Emblem on Council Main Threads\n- Automatically replaces the host Agent icon on each council's main thread row (`council_thread_id`) with **The Althing emblem** via non-invasive CSS/DOM decoration (leaving CodexHost's native icon node intact to prevent MutationObserver loops, and restoring cleanly on dispose).\n\n### Project-Level Folded Council Group\n- Multiple councils within the same project collapse into **one compact project-level Althing entry** (`icon + label + count badge`, default collapsed), expanding to list each council and its nested collapsible expert sub-threads.",
           "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.5.0"
-        },
-        {
-          "version": "1.4.0",
-          "publishedAt": "2026-12-01T04:21:16Z",
-          "notes": "## What's New in v1.4.0 — Mobile Companion API (`iCodexHost` / reMU Build 6+)\n\nFull backward-compatible backend API upgrade for mobile & remote clients (`POST /api/ch/v1/rpc` → `codexhost/extensions/backend/invoke`), keeping 100% compatibility with v1.3.0 Desktop, Web, and Mobile callers:\n\n### P0 — Native Report Reading & CardV2 Pagination\n- **Report Markdown persistence & hints (`ReportHeadV2`)**: `reportHead` (returned by `althing/topics/get` and `althing/reports/publish`) now includes `has_markdown` and `has_html`. Semantic HTML-only reports automatically derive clean GitHub-Flavored Markdown (headings, lists, GFM tables) while preserving `source_html` / authored HTML; generated reports unwrap outer Markdown code fences cleanly.\n- **`CardV2` & Pagination**: `althing/topics/list` cards now include `panelist_bindings` (`Record<panelistId, { harnessId, threadId }>`), `has_final_report`, and `latest_report_title` (with automatic upgrade for existing v1.3.0 index caches). Added optional `limit` / `offset` on `althing/topics/list` (still returning `Card[]`) and new `althing/topics/listPage` returning `{ items, total, hasMore }`.\n\n### P1 — Real-Time Council Progress & Batch Body Fetching\n- **Live `MobileRunStatus` snapshots**: Enriched `althing/council/runs` (supports `activeOnly` & `locale`, keeping all existing `Run` fields) and `althing/events/since` (`runs[]`, opt-out via `includeRuns: false`) with `runId`, `panelistId`, `panelistName`, `harnessId`, `threadId`, `roundNumber`, `status`, `startedAt`, `elapsedMs`, and localized `stepSummary`.\n- **Batch body fetch (`althing/topics/bodies`)**: Fetch up to 200 `contribution` / `dispatch` full texts in a single RPC call (`{ topicId, items } → { texts }`) with strict topic isolation.\n\n### P2 — Voice-First Mobile Convene & Chair Interjection\n- **Mobile quick convene (`althing/council/mobile-convene`)**: Accepts `{ prompt, projectCwd?, protocolId?, autoRecommendPanel?, autoStart?, expertCount?, locale? }` and returns `{ topicId, status, panelists, topic, planRun, recommendation }`. Natural-language / voice prompts mentioning ready harnesses (e.g., Codex, Claude, Grok) automatically prioritize those agents in `smart-panel.ts`.\n- **Mid-council chair interjection (`althing/council/interject`)**: Accepts `{ topicId, agendaId?, subAgendaId?, message }`, persists chair guidance durably into the council (automatically injected into subsequent panelist round prompts and moderator synthesis/report context), emits `chair.interjected`, and returns `{ ok: true, seq }` with the exact monotonic event cursor.\n\n### Compatibility & Discovery\n- **`althing/capabilities`**: Now advertises `methods[]` alongside `endpoints` (and mobile feature flags) while staying compliant with `capabilities.schema.json`, `manifestVersion: 2`, and `backend.apiVersion: 1`.",
-          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.4.0"
         }
       ]
     },
@@ -1884,7 +1885,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 132,
+      "downloads": 133,
       "categories": [
         "appearance",
         "interface"
@@ -1964,7 +1965,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 23,
+      "downloads": 25,
       "categories": [
         "tools",
         "workflow"
