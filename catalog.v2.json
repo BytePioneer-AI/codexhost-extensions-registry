@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T13:16:14.923Z",
+  "generatedAt": "2026-12-02T13:21:12.521Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -172,7 +172,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 36,
+      "downloads": 37,
       "categories": [
         "appearance",
         "interface"
@@ -1608,7 +1608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6156,
+      "downloads": 6168,
       "categories": [
         "interface",
         "workflow"
@@ -1689,7 +1689,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 557,
+      "downloads": 559,
       "categories": [
         "workflow",
         "tools"
