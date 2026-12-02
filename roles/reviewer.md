@@ -8,12 +8,13 @@ description:
   zh-CN: "高信噪比静态代码审查，严控误报，按 P0–P3 定位可复现缺陷与正确性结论。"
 avatar: builtin:reviewer-otter
 accentColor: sage
+recommendedHarnessId: codex
 author: codexhost
 authorUrl: https://github.com/BytePioneer-AI/codex-host
 sourceUrl: https://github.com/openai/codex/blob/main/codex-rs/prompts/templates/review/rubric.md
 license: Apache-2.0
 official: true
-updatedAt: "2026-12-02T15:00:00.000Z"
+updatedAt: "2026-12-02T15:30:00.000Z"
 ---
 
 <!-- Adapted from openai/codex (codex-rs/prompts/templates/review/rubric.md), Apache-2.0; raw JSON schema replaced with Markdown output for conversational review -->

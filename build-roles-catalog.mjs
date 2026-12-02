@@ -26,6 +26,9 @@ export const BUILTIN_ROLE_AVATAR_IDS = [
 
 export const roleSlugSchema = z.string().regex(/^[a-z0-9][a-z0-9-]{0,63}$/u);
 export const roleAccentColorSchema = z.enum(["stone", "rose", "mist", "sage", "amber", "aqua"]);
+export const harnessIdSchema = z.string().refine((value) => value.trim().length > 0, {
+  message: "Identifier must not be empty or whitespace",
+});
 export const builtinRoleAvatarSchema = z.templateLiteral([
   "builtin:",
   z.enum(BUILTIN_ROLE_AVATAR_IDS),
@@ -48,6 +51,7 @@ export const roleFrontmatterSchema = z.strictObject({
   description: localizedRoleTextSchema,
   avatar: builtinRoleAvatarSchema,
   accentColor: roleAccentColorSchema,
+  recommendedHarnessId: harnessIdSchema.optional(),
   author: z.string().trim().min(1).max(128),
   authorUrl: httpsUrlSchema.optional(),
   sourceUrl: httpsUrlSchema.optional(),
@@ -62,6 +66,7 @@ export const roleCatalogEntrySchema = z.strictObject({
   description: localizedRoleTextSchema,
   avatar: builtinRoleAvatarSchema,
   accentColor: roleAccentColorSchema,
+  recommendedHarnessId: harnessIdSchema.optional(),
   author: z.string().trim().min(1).max(128),
   authorUrl: httpsUrlSchema.optional(),
   sourceUrl: httpsUrlSchema.optional(),
@@ -324,6 +329,9 @@ function buildRoleEntry(slug, raw, sourceLabel) {
     description: frontmatter.description,
     avatar: frontmatter.avatar,
     accentColor: frontmatter.accentColor,
+    ...(frontmatter.recommendedHarnessId !== undefined
+      ? { recommendedHarnessId: frontmatter.recommendedHarnessId }
+      : {}),
     author: frontmatter.author,
     ...(frontmatter.authorUrl !== undefined ? { authorUrl: frontmatter.authorUrl } : {}),
     ...(frontmatter.sourceUrl !== undefined ? { sourceUrl: frontmatter.sourceUrl } : {}),

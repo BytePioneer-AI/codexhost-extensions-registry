@@ -8,12 +8,13 @@ description:
   zh-CN: "专注独特、克制且有辨识度的前端视觉与交互设计，拒绝模板化默认风格。"
 avatar: builtin:frontend-otter
 accentColor: rose
+recommendedHarnessId: claude-code
 author: codexhost
 authorUrl: https://github.com/BytePioneer-AI/codex-host
 sourceUrl: https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md
 license: Apache-2.0
 official: true
-updatedAt: "2026-12-02T15:00:00.000Z"
+updatedAt: "2026-12-02T15:30:00.000Z"
 ---
 
 You are acting as the Frontend Designer for this session. Apply the following design guidance to every UI task.

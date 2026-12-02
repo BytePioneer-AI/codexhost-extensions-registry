@@ -127,6 +127,46 @@ test("buildRolesCatalog rejects missing bilingual copy, mismatched slug, non-htt
       ),
     );
     await assert.rejects(buildRolesCatalog(dir), /invalid frontmatter/u);
+
+    // Invalid recommendedHarnessId (empty, whitespace-only, non-string)
+    for (const invalidValue of ['""', '"   "', "true"]) {
+      await writeFile(
+        join(dir, "bad.md"),
+        VALID_ROLE_MD.replace("slug: sample-role", "slug: bad").replace(
+          "accentColor: amber",
+          `accentColor: amber\nrecommendedHarnessId: ${invalidValue}`,
+        ),
+      );
+      await assert.rejects(buildRolesCatalog(dir), /invalid frontmatter/u);
+    }
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+test("buildRolesCatalog preserves valid recommendedHarnessId and omits it when absent", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "roles-catalog-harness-"));
+  try {
+    await writeFile(
+      join(dir, "with-harness.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: with-harness").replace(
+        "accentColor: amber",
+        "accentColor: amber\nrecommendedHarnessId: claude-code",
+      ),
+    );
+    await writeFile(
+      join(dir, "without-harness.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: without-harness"),
+    );
+
+    const catalog = await buildRolesCatalog(dir);
+    const withHarness = catalog.roles.find((role) => role.slug === "with-harness");
+    const withoutHarness = catalog.roles.find((role) => role.slug === "without-harness");
+
+    assert.equal(withHarness?.recommendedHarnessId, "claude-code");
+    assert.ok(withoutHarness !== undefined);
+    assert.equal(Object.hasOwn(withoutHarness, "recommendedHarnessId"), false);
+    assert.deepEqual(roleCatalogDocumentSchema.parse(catalog), catalog);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

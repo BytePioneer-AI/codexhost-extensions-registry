@@ -95,6 +95,15 @@ body:
       required: true
 
   - type: input
+    id: recommended_harness_id
+    attributes:
+      label: Recommended Harness (optional) / 推荐 Harness（可选）
+      description: Optional Harness ID that works best with this role. Leave blank if the role is Harness-agnostic. / 可选，填写最适配该角色的 Harness ID；通用角色请留空。
+      placeholder: codex / claude-code / antigravity / pi ...
+    validations:
+      required: false
+
+  - type: input
     id: author
     attributes:
       label: Author / 作者名称
