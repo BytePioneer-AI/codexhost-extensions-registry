@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T10:41:05.672Z",
+  "generatedAt": "2026-12-02T10:46:13.838Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -684,7 +684,7 @@
     },
     {
       "id": "git-chopsticks",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "en": "Git Chopsticks",
         "zh-CN": "Git 筷子"
@@ -700,20 +700,21 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/biground/codexhost-plugin-git-chopsticks/cbc3d58766b4b807c27bcd1fbee3d5960b5bf4c5/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/biground/codexhost-plugin-git-chopsticks/a295fc39486900b48e91a4bf6fd5977b158695fc/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/biground/codexhost-plugin-git-chopsticks/cbc3d58766b4b807c27bcd1fbee3d5960b5bf4c5/assets/preview.png"
+        "https://raw.githubusercontent.com/biground/codexhost-plugin-git-chopsticks/a295fc39486900b48e91a4bf6fd5977b158695fc/assets/preview.png"
       ],
-      "downloadUrl": "https://github.com/biground/codexhost-plugin-git-chopsticks/releases/download/v1.0.0/git-chopsticks-1.0.0.zip",
-      "sha256": "d643c196c891e38d6ac996f58ead0b5af39879fb801280eeb1735908ee4c14d5",
+      "downloadUrl": "https://github.com/biground/codexhost-plugin-git-chopsticks/releases/download/v1.0.1/git-chopsticks-1.0.1.zip",
+      "sha256": "60a4336ef37157f52fbd751f0517ba1cc4ed2eab075069b011c2f40c36209e2a",
       "slots": [],
       "publishedAt": "2026-12-01T03:04:57Z",
-      "updatedAt": "2026-12-01T03:04:57Z",
+      "updatedAt": "2026-12-02T10:42:48Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -726,9 +727,15 @@
       },
       "changelog": [
         {
+          "version": "1.0.1",
+          "publishedAt": "2026-12-02T10:42:48Z",
+          "notes": "Repackage and bump version to v1.0.1 so the CodexHost extensions registry picks up a fresh release archive with a matching SHA-256 checksum.",
+          "url": "https://github.com/biground/codexhost-plugin-git-chopsticks/releases/tag/v1.0.1"
+        },
+        {
           "version": "1.0.0",
           "publishedAt": "2026-12-01T03:04:57Z",
-          "notes": "## Git Chopsticks (`git-chopsticks` / Git 筷子) v1.0.0\n\nFork-inspired Git commit graph, inline commit diff, working tree changes, Submodules/Worktrees navigation, and Composer Git status pill for CodexHost (`manifestVersion: 2`).\n\n### Highlights\n- **Composer Status Pill & Recent 10 Commits Popover (Web)**: VS Code-style `[branch* ↓↑]` status pill beside the Composer dock with right-click Copy Hash / Commit Info menu and one-click jump to the right sidebar Git tree.\n- **Fork-Inspired Three-Pane Layout (Desktop & Web)**: Resizable sidebar with Worktrees, collapsible Branches/Remotes trees (`Pin / Filter / Hide`), Tags, Stashes, Submodules; compact multi-lane commit graph; inline expandable commit diffs with `Expand All`.\n- **VS Code Dark+ / Light+ Palette**: Classic VS Code interface theme with vivid 8-color branch graph lanes.\n- **Multi-Repo Discovery & Read-Only Safety**: Auto-discovers child Git repositories in multi-repo workspaces; zero external runtime dependencies; read-only `execFile(\"git\", ...)` only.\n\n### Checksum\n- `git-chopsticks-1.0.0.zip` SHA-256: `d643c196c891e38d6ac996f58ead0b5af39879fb801280eeb1735908ee4c14d5`",
+          "notes": "## Git Chopsticks (`git-chopsticks` / Git 筷子) v1.0.0\n\nFork-inspired Git commit graph, inline commit diff, working tree changes, Submodules/Worktrees navigation, and Composer Git status pill for CodexHost (`manifestVersion: 2`).\n\n### Highlights\n- **Composer Status Pill & Recent 10 Commits Popover (Web)**: VS Code-style `[branch* ↓↑]` status pill beside the Composer dock with right-click Copy Hash / Commit Info menu and one-click jump to the right sidebar Git tree.\n- **Fork-Inspired Three-Pane Layout (Desktop & Web)**: Resizable sidebar with Worktrees, collapsible Branches/Remotes trees (`Pin / Filter / Hide`), Tags, Stashes, Submodules; compact multi-lane commit graph; inline expandable commit diffs with `Expand All`.\n- **VS Code Dark+ / Light+ Palette**: Classic VS Code interface theme with vivid 8-color branch graph lanes.\n- **Multi-Repo Discovery & Read-Only Safety**: Auto-discovers child Git repositories in multi-repo workspaces; zero external runtime dependencies; read-only `execFile(\"git\", ...)` only.\n\n### Checksum\n- `git-chopsticks-1.0.0.zip` SHA-256: `0b269b653da54d0f3000d46d338282eff587d3f22192e219bc5df7c64386a241`",
           "url": "https://github.com/biground/codexhost-plugin-git-chopsticks/releases/tag/v1.0.0"
         }
       ]
@@ -1601,7 +1608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6005,
+      "downloads": 6006,
       "categories": [
         "interface",
         "workflow"
