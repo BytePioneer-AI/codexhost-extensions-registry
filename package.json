@@ -4,6 +4,11 @@
   "engines": {
     "node": ">=24"
   },
+  "scripts": {
+    "build:roles": "node build-roles-catalog.mjs",
+    "check:roles": "node build-roles-catalog.mjs --check",
+    "test:roles": "node --test build-roles-catalog.test.mjs"
+  },
   "dependencies": {
     "zod": "4.4.3"
   }

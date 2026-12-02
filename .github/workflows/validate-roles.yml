@@ -1,0 +1,53 @@
+name: Curated roles catalog
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'roles/**'
+      - roles-catalog.json
+      - build-roles-catalog.mjs
+      - build-roles-catalog.test.mjs
+      - package.json
+      - package-lock.json
+      - .github/workflows/validate-roles.yml
+  push:
+    branches: [main]
+    paths:
+      - 'roles/**'
+      - roles-catalog.json
+      - build-roles-catalog.mjs
+      - build-roles-catalog.test.mjs
+      - package.json
+      - package-lock.json
+      - .github/workflows/validate-roles.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: node --test build-roles-catalog.test.mjs
+      - run: node build-roles-catalog.mjs --check
+      - name: Purge jsDelivr cache on main push
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          sleep 10
+          url="https://purge.jsdelivr.net/gh/${{ github.repository }}@main/roles-catalog.json"
+          body=$(curl --max-time 15 -sS -w '\n%{http_code}' "$url" || true)
+          status="${body##*$'\n'}"
+          payload="${body%$'\n'*}"
+          echo "jsDelivr purge roles-catalog.json (HTTP ${status:-error}): ${payload}"
+          if [ "$status" != "200" ]; then
+            echo "::warning::jsDelivr purge for roles-catalog.json returned HTTP ${status:-error}"
+          fi

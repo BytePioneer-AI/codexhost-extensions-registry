@@ -1,0 +1,148 @@
+name: Submit a Curated Role / 投稿精选角色
+description: Submit an Agent Role to the CodexHost Curated Role Catalog. / 向 CodexHost 精选角色库投稿自定义 Agent Role。
+title: "[Role] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢向 CodexHost 精选角色库投稿！角色名称与简介须同时提供中英文，角色指令正文可使用任意语言（中文、英文或双语均可）。审核通过后会以 `roles/<slug>.md` 合入本仓库并发布到 `roles-catalog.json`。
+
+        Thanks for contributing to the CodexHost Curated Role Catalog! Both Chinese (`zh-CN`) and English (`en`) are required for the role name and description. The role instructions body may be written in any language.
+
+  - type: input
+    id: slug
+    attributes:
+      label: Role Slug / 角色标识
+      description: Lowercase letters, digits, and hyphens only (`^[a-z0-9][a-z0-9-]{0,63}$`). / 仅限小写字母、数字和连字符（如 `security-auditor`）。
+      placeholder: security-auditor
+    validations:
+      required: true
+
+  - type: input
+    id: name_zh
+    attributes:
+      label: Chinese Name (zh-CN) / 中文名称
+      description: Short display name in Simplified Chinese. / 简短的中文角色名称。
+      placeholder: 安全审计员
+    validations:
+      required: true
+
+  - type: input
+    id: name_en
+    attributes:
+      label: English Name (en) / 英文名称
+      description: Short display name in English. / 简短的英文角色名称。
+      placeholder: Security Auditor
+    validations:
+      required: true
+
+  - type: textarea
+    id: description_zh
+    attributes:
+      label: Chinese Description (zh-CN) / 中文简介
+      description: Concise summary of what this role excels at and when to use it. / 简要说明该角色的专长与适用场景。
+      placeholder: 专注代码安全审计、依赖漏洞排查与权限边界审查。
+    validations:
+      required: true
+
+  - type: textarea
+    id: description_en
+    attributes:
+      label: English Description (en) / 英文简介
+      description: Concise summary of what this role excels at and when to use it. / 英文简介。
+      placeholder: Focused on security code audits, vulnerability triage, and trust-boundary review.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: avatar
+    attributes:
+      label: Avatar / 内置头像
+      description: Choose a built-in CodexHost role avatar (`builtin:<id>`). / 选择一个内置角色头像。
+      options:
+        - builtin:pm-otter
+        - builtin:frontend-otter
+        - builtin:backend-otter
+        - builtin:reviewer-otter
+        - builtin:idea-otter
+        - builtin:researcher-otter
+        - builtin:writer-otter
+        - builtin:architect-otter
+        - builtin:debugger-otter
+        - builtin:tester-otter
+        - builtin:classic-otter
+        - builtin:ops-otter
+        - builtin:security-otter
+        - builtin:audio-otter
+        - builtin:scholar-otter
+        - builtin:data-otter
+    validations:
+      required: true
+
+  - type: dropdown
+    id: accent_color
+    attributes:
+      label: Accent Color / 主题强调色
+      description: Choose the card accent color. / 选择角色卡片的强调色。
+      options:
+        - stone
+        - rose
+        - mist
+        - sage
+        - amber
+        - aqua
+    validations:
+      required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: Author / 作者名称
+      description: Your GitHub handle or display name (max 128 chars). / 你的 GitHub 用户名或署名（最多 128 字符）。
+      placeholder: your-github-handle
+    validations:
+      required: true
+
+  - type: input
+    id: author_url
+    attributes:
+      label: Author URL (optional) / 作者主页（可选）
+      description: Optional `https://` link to your GitHub profile or homepage. / 可选，必须以 `https://` 开头。
+      placeholder: https://github.com/your-github-handle
+    validations:
+      required: false
+
+  - type: input
+    id: source_url
+    attributes:
+      label: Source URL (optional) / 来源链接（可选）
+      description: Optional `https://` link to the original prompt, skill, or repository. / 可选，如有改编自上游开源提示词或仓库请填写 `https://` 链接。
+      placeholder: https://github.com/owner/repo/blob/main/PROMPT.md
+    validations:
+      required: false
+
+  - type: input
+    id: license
+    attributes:
+      label: License (optional) / 开源协议（可选）
+      description: SPDX identifier (e.g. `MIT`, `Apache-2.0`, `CC-BY-4.0`). / 推荐填写 SPDX 协议标识。
+      placeholder: MIT
+    validations:
+      required: false
+
+  - type: textarea
+    id: instructions
+    attributes:
+      label: Role Instructions (Markdown) / 角色指令正文（Markdown）
+      description: Full system/role instructions in Markdown (any language, up to 100,000 chars). / 完整的 Markdown 角色指令正文，语言不限（最多 100,000 字符）。
+      render: markdown
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Attribution & License Confirmation / 原创与协议确认
+      options:
+        - label: I confirm these role instructions are my original work or properly attributed under a compatible open-source license, and contain no secrets, private endpoints, or proprietary confidential material. / 我确认该角色指令为本人原创或已在兼容开源协议下正确署名来源，且不包含密钥、私有内网地址或机密信息。
+          required: true

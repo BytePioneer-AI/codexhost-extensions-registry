@@ -4,7 +4,7 @@
 
 本仓库**仅维护审核通过的扩展来源清单与自动生成的市场目录**，不托管、不编译第三方源码。
 
-- **快速导航**：[工作原理](#工作原理) · [投稿上架](#投稿上架) · [发布版本更新](#发布版本更新) · [扩展包与校验要求](#扩展包与校验要求) · [仓库结构与目录地址](#仓库结构与目录地址) · [维护者指南](#维护者指南) · [English Guide](#english-guide)
+- **快速导航**：[工作原理](#工作原理) · [投稿上架](#投稿上架) · [发布版本更新](#发布版本更新) · [扩展包与校验要求](#扩展包与校验要求) · [精选角色库](#精选角色库) · [仓库结构与目录地址](#仓库结构与目录地址) · [维护者指南](#维护者指南) · [English Guide](#english-guide)
 
 ---
 
@@ -133,6 +133,18 @@ CodexHost Desktop / CH Web 插件中心展示列表与更新提示
 
 ---
 
+## 精选角色库
+
+本仓库同时维护 CodexHost 精选 Agent 角色库：每个角色以带 YAML Frontmatter 的 Markdown 文件存放在 `roles/<slug>.md`，经 `build-roles-catalog.mjs` 校验后生成 `roles-catalog.json`。
+
+- **投稿角色**：打开 [**投稿精选角色 Issue 表单**](https://github.com/BytePioneer-AI/codexhost-extensions-registry/issues/new?template=submit-role.yml)，或直接新增 `roles/<slug>.md` 并运行 `npm run build:roles` 后提 PR（CI 会通过 `npm run check:roles` 校验字段契约与目录一致性）。
+- **字段要求**：`name` 与 `description` 须同时提供非空 `en` 与 `zh-CN` 双语文案，`avatar` 须为内置 `builtin:<id>`，Markdown 指令正文语言不限。
+- **公开读取地址**：
+  - **GitHub Raw**：`https://raw.githubusercontent.com/BytePioneer-AI/codexhost-extensions-registry/main/roles-catalog.json`
+  - **jsDelivr 镜像**：`https://cdn.jsdelivr.net/gh/BytePioneer-AI/codexhost-extensions-registry@main/roles-catalog.json`
+
+---
+
 ## 仓库结构与目录地址
 
 ```text
@@ -140,18 +152,25 @@ CodexHost Desktop / CH Web 插件中心展示列表与更新提示
 ├── sources/                         # 审核通过的扩展来源（每个扩展一个 <id>.json）
 ├── catalog.v2.json                  # 自动生成：v2 统一扩展目录（Desktop + Web）
 ├── catalog.json                     # 自动生成：v1 兼容扩展目录
-├── validate-and-build-catalog.mjs   # 来源校验、安全扫描与目录生成脚本
+├── roles/                           # 精选 Agent 角色源码（每个角色一个 <slug>.md）
+├── roles-catalog.json               # 自动生成：精选角色目录（formatVersion: 1）
+├── validate-and-build-catalog.mjs   # 扩展来源校验、安全扫描与目录生成脚本
+├── build-roles-catalog.mjs          # 角色 Frontmatter 校验与 roles-catalog.json 生成脚本
 ├── runtime.mjs                      # 由 codexhost 导出的契约校验与 ZIP 解析器
 ├── scripts/
 │   ├── issue-to-pr.mjs              # Issue 表单自动校验、分级判定与转 PR 脚本
 │   └── check-worker-health.mjs      # Worker 健康检查与自动开/关告警 Issue 脚本
 ├── worker/                          # Cloudflare Worker（下载量统计、5 分钟批量更新检测与 POST /sync）
 └── .github/
-    ├── ISSUE_TEMPLATE/submit-extension.yml
+    ├── ISSUE_TEMPLATE/
+    │   ├── submit-extension.yml
+    │   ├── manual-review.yml
+    │   └── submit-role.yml
     └── workflows/
         ├── deploy-worker.yml        # Worker 单测与自动部署到 Cloudflare
         ├── issue-to-pr.yml          # 投稿 Issue 自动校验、分级自动合并或建 PR
-        └── registry-sync.yml        # PR 检查、同步目录、清缓存与 Worker 健康告警
+        ├── registry-sync.yml        # 扩展 PR 检查、同步目录、清缓存与 Worker 健康告警
+        └── validate-roles.yml       # 角色目录校验、单测与主分支 jsDelivr 清缓存
 ```
 
 客户端公开读取地址（支持 GitHub Raw 与 jsDelivr 并发竞速）：
@@ -243,3 +262,10 @@ npx wrangler deploy --keep-vars
 - **Fallback (Default Branch)**: If your repo has no Release, bump `version` and push built files to the default branch.
 - The Cloudflare Worker checks for updates every **5 minutes** via GraphQL batching (with a staggered GitHub Actions schedule as fallback) and purges jsDelivr after GitHub propagates the commit. Authors who want near-instant sync (~1 min) can optionally call `curl -fsS -X POST https://ext-stats.chost.dev/sync` (60s cooldown). Clients refresh on demand or after their 5-minute local cache expires.
 - **Note**: Registry updates never auto-install or auto-update extensions on user devices.
+
+### Curated Role Catalog
+
+This repository also hosts CodexHost's Curated Agent Role Catalog under `roles/<slug>.md`, compiled into `roles-catalog.json` via `build-roles-catalog.mjs`:
+
+- **Submit a Role**: Open the [**Submit a Curated Role Issue Form**](https://github.com/BytePioneer-AI/codexhost-extensions-registry/issues/new?template=submit-role.yml) or open a PR adding `roles/<slug>.md` and regenerating `roles-catalog.json` (`npm run build:roles` / `npm run check:roles`).
+- **Catalog URLs**: `https://raw.githubusercontent.com/BytePioneer-AI/codexhost-extensions-registry/main/roles-catalog.json` (and jsDelivr mirror `https://cdn.jsdelivr.net/gh/BytePioneer-AI/codexhost-extensions-registry@main/roles-catalog.json`).
