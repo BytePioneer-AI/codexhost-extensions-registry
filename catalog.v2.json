@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T11:51:09.343Z",
+  "generatedAt": "2026-12-02T11:56:01.191Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -641,7 +641,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 58,
+      "downloads": 59,
       "categories": [
         "tools",
         "workflow"
@@ -700,7 +700,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "tools",
         "workflow"
@@ -1608,7 +1608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6086,
+      "downloads": 6087,
       "categories": [
         "interface",
         "workflow"
