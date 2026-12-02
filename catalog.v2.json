@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T22:12:30.729Z",
+  "generatedAt": "2026-12-02T22:19:33.711Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 183,
+      "downloads": 184,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 511,
+      "downloads": 512,
       "categories": [
         "analytics",
         "interface"
@@ -156,7 +156,7 @@
     },
     {
       "id": "chatgpt-codex-tabs",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "name": {
         "en": "Codex Tabs",
         "zh-CN": "Codex 标签栏"
@@ -178,18 +178,17 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.1/icon.png",
+      "icon": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.2/icon.png",
       "screenshots": [
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.1/tabs-light.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.1/web-windows.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.1/web-menu.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.1/tab-menu-en-light.png"
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.2/web-windows.png",
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.2/web-menu.png",
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.2/codex-menu.png"
       ],
-      "downloadUrl": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.1/chatgpt-codex-tabs.zip",
-      "sha256": "f8bf0c037b3d9c765dafde58ee96767a225cfe0f798d587c12166b76bbfb5786",
+      "downloadUrl": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.2/chatgpt-codex-tabs.zip",
+      "sha256": "3ed6ef3257c474b682646028174c54a7c95595a6df84199be282f02cf28d787e",
       "slots": [],
       "publishedAt": "2026-12-02T14:50:16Z",
-      "updatedAt": "2026-12-02T22:11:06Z",
+      "updatedAt": "2026-12-02T22:18:11Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -200,6 +199,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.2",
+          "publishedAt": "2026-12-02T22:18:11Z",
+          "notes": "The plugin listing now has three screenshots at one size, each labeled with the app it shows: Codex App or CodexHost Web. The code is the same as 1.1.0.\n\n插件市场的介绍图统一成三张同尺寸的图，每张都标明是 Codex App 还是 CodexHost 网页版。代码和 1.1.0 相同。\n\n**Downloads / 下载**\n- `chatgpt-codex-tabs.zip`: the CodexHost plugin / CodexHost 插件\n- `chatgpt-codex-tabs-standalone.tar.gz`: the install without CodexHost / 不用 CodexHost 时的独立安装包",
+          "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.1.2"
+        },
         {
           "version": "1.1.1",
           "publishedAt": "2026-12-02T22:11:06Z",
@@ -754,7 +759,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 60,
+      "downloads": 61,
       "categories": [
         "tools",
         "workflow"
@@ -1103,7 +1108,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 167,
+      "downloads": 168,
       "categories": [
         "integrations",
         "tools",
@@ -1396,7 +1401,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 149,
+      "downloads": 150,
       "categories": [
         "workflow",
         "tools"
@@ -1721,7 +1726,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6667,
+      "downloads": 6668,
       "categories": [
         "interface",
         "workflow"
@@ -1802,7 +1807,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 606,
+      "downloads": 607,
       "categories": [
         "workflow",
         "tools"
@@ -2031,7 +2036,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 29,
+      "downloads": 30,
       "categories": [
         "tools",
         "workflow"
