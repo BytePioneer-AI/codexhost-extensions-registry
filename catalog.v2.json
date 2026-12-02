@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T13:21:12.521Z",
+  "generatedAt": "2026-12-02T13:26:12.472Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1569,7 +1569,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 302,
+      "downloads": 303,
       "categories": [
         "interface",
         "workflow"
@@ -1608,7 +1608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6168,
+      "downloads": 6180,
       "categories": [
         "interface",
         "workflow"
