@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T03:20:59.789Z",
+  "generatedAt": "2026-12-02T03:26:40.889Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 174,
+      "downloads": 175,
       "categories": [
         "workflow",
         "tools"
@@ -400,7 +400,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 40,
+      "downloads": 41,
       "categories": [
         "tools",
         "workflow"
@@ -906,7 +906,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 186,
+      "downloads": 187,
       "categories": [
         "integrations",
         "tools"
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4962,
+      "downloads": 4982,
       "categories": [
         "interface",
         "workflow"
