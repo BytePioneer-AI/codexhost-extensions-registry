@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T03:01:13.332Z",
+  "generatedAt": "2026-12-02T03:06:02.851Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -400,7 +400,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 35,
+      "downloads": 36,
       "categories": [
         "tools",
         "workflow"
@@ -826,7 +826,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 105,
+      "downloads": 106,
       "categories": [
         "appearance",
         "interface",
@@ -906,7 +906,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 185,
+      "downloads": 186,
       "categories": [
         "integrations",
         "tools"
@@ -1059,7 +1059,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 88,
+      "downloads": 89,
       "categories": [
         "interface"
       ],
@@ -1130,7 +1130,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "appearance",
         "workflow",
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4932,
+      "downloads": 4935,
       "categories": [
         "interface",
         "workflow"
