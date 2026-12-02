@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T13:46:07.798Z",
+  "generatedAt": "2026-12-02T13:49:13.281Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -569,6 +569,52 @@
           "publishedAt": "2026-11-22T03:06:34Z",
           "notes": "A floating timer and workspace page with synchronized countdowns, task notes, and daily completion counts. No backend is required. Download focus-pomodoro.zip to install.",
           "url": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro/releases/tag/v1.1.0"
+        }
+      ]
+    },
+    {
+      "id": "focus-todo",
+      "version": "1.0.0",
+      "name": {
+        "en": "Focus Todo",
+        "zh-CN": "专注待办"
+      },
+      "description": {
+        "en": "A small to-do list with an edge-docking capsule and shared Host storage.",
+        "zh-CN": "带贴边胶囊和独立页面的轻量待办清单，数据保存在共享 Host。"
+      },
+      "author": "hhucz",
+      "repository": "https://github.com/hhucz/codexhost-focus-todo",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "tools"
+      ],
+      "trustTier": "community",
+      "screenshots": [
+        "https://github.com/hhucz/codexhost-focus-todo/releases/download/v1.0.0/preview-light.png",
+        "https://github.com/hhucz/codexhost-focus-todo/releases/download/v1.0.0/preview-dark.png"
+      ],
+      "downloadUrl": "https://github.com/hhucz/codexhost-focus-todo/releases/download/v1.0.0/focus-todo-1.0.0.zip",
+      "sha256": "e1d729efeb3a31fd9753d1fbb1bf09dc93471d279dd628cc2549f92eb4c320a7",
+      "slots": [],
+      "publishedAt": "2026-12-02T12:49:22Z",
+      "updatedAt": "2026-12-02T12:49:22Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "widget": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-02T12:49:22Z",
+          "notes": "专注待办的首个版本：可拖动贴边胶囊和独立清单页，支持新增、编辑、勾选、恢复和删除。任务保存在共享 CodexHost Host，界面跟随浅深色。\n\n在 CodexHost 插件中心导入 `focus-todo-1.0.0.zip`。需要支持 `manifestVersion: 2` page/widget 的 CodexHost；已在 Windows CH Web 0.32.1 验证。\n\nInitial release: dockable checklist, a dedicated page, Host-backed storage, and light/dark themes.",
+          "url": "https://github.com/hhucz/codexhost-focus-todo/releases/tag/v1.0.0"
         }
       ]
     },
