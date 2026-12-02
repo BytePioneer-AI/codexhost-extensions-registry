@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T05:50:56.382Z",
+  "generatedAt": "2026-12-02T05:55:18.122Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 5357,
+      "downloads": 5366,
       "categories": [
         "interface",
         "workflow"
@@ -1741,6 +1741,74 @@
           "publishedAt": "2026-11-25T07:39:52Z",
           "notes": "## What's Changed\n\n### Embedded Codex Desktop (`codex-desktop` 26.1120 + CodexHost 0.26.1)\n- **Top-level sidebar entry always visible by default**: Mounts **The Althing / 议事厅** persistently right below **New chat / 新聊天** and **Bot (Automations)**, strictly above **Pinned / 置顶** (with native typography/radius alignment and `sidebarEntryVisibility` setting defaulting to `\"always\"`).\n- **Reliable per-project council display**: Matches Codex Desktop `26.1120` project headers (`[data-sidebar-cycle-item]`, collapsed projects with leading `<svg>` icons, horizontal flex header bars with `+` buttons), excludes the **Pinned / 置顶** section from hijacking project matches, normalizes `codex://threads/<id>` / `local:<id>` IDs, dynamically refreshes Host threads/projects, and maps subdirectory councils to their parent sidebar project.\n- **Native Electron polish**: Adds `-webkit-app-region: no-drag` to overlay & sidebar buttons, syncs `data-theme=\"dark\" | \"light\"`, highlights active state with `aria-current=\"page\"`, and cleanly yields overlay focus when clicking **New chat / 新聊天**, **Bot**, or **Skills / 技能**.\n\n### Reliable `/althing` Command in ProseMirror & External Harnesses\n- **ProseMirror compatibility**: Supports `.ProseMirror[contenteditable=\"true\"]` even with internal `contenteditable=\"false\"` decoration/widget nodes, `Text` node event targets, and fullwidth `／althing`.\n- **Zero composer-tree interference**: Floats the `/althing` command pill on `document.body` (tracked via `api.dom.mount`) above the composer instead of mutating inside `[data-codex-composer-root]`, with `mousedown.preventDefault()` so clicking never blurs ProseMirror.\n- **Reliable clearing & capture**: Clears ProseMirror via native selection + `execCommand(\"selectAll\")` / `execCommand(\"delete\")` / `ClipboardEvent(\"paste\")` (while preserving Lexical `beforeinput` support) and intercepts `Enter` / `Tab` on `window` capture before CodexHost's `document` capture handlers or native `/` menus.\n- **Active project detection**: Reads `[data-above-composer-conversation-id]` and `[data-app-action-sidebar-thread-active]` so `/althing` targets the currently open project automatically.\n\n### Backend Stability\n- Raised CodexHost bridge timeouts (`delegate/start` & `thread/send` to 30s, `harness/inspect` to 10s, default RPCs to 12s) to prevent premature failures when cold-starting or resuming external harnesses.",
           "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.2.0"
+        }
+      ]
+    },
+    {
+      "id": "the-museion",
+      "version": "0.1.2",
+      "name": {
+        "en": "The Museion",
+        "zh-CN": "缪斯殿"
+      },
+      "description": {
+        "en": "Silent meeting & lecture companion with non-LLM slide capture, local transcription, and CodexHost multi-agent notes.",
+        "zh-CN": "无感旁路会议与听课助手：零大模型换页截图、本地语音转写、OCR 术语对齐与 CodexHost 多席位笔记追问。"
+      },
+      "details": {
+        "en": "### Inside The Museion\n\n- Type `/museion` (with optional `--lab`, `--talk`, `--lecture`, or `--training`) in Desktop or Web chat, or open a new session from **The Museion** workspace.\n- Captures only the window and audio tracks you authorize, detects slide transitions and Q&A revisits without LLMs, aligns local OCR terms with real-time speech transcription, and delegates fast/reasoning Harness seats for per-slide notes, questions, Q&A, and printable reports.",
+        "zh-CN": "### 在缪斯殿中\n\n- 在桌面或网页聊天框输入 `/museion`（可选 `--组会` / `--报告` / `--听课` / `--培训`）或直接在 **缪斯殿** 工作区发起旁听。\n- 仅旁路采集你授权的窗口画面与音轨，零大模型完成换页防抖与 Q&A 回访归并，在本地完成实时语音转写与 OCR 术语对齐，并编排快慢分层 CodexHost 席位形成分页笔记、追问溯源与可打印总报告。"
+      },
+      "author": "mythezone",
+      "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.2/icon.png",
+      "screenshots": [
+        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.2/hub-light.webp",
+        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.2/hub-dark.webp",
+        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.2/workspace.webp",
+        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.2/report-reader.webp"
+      ],
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.2/the-museion.zip",
+      "sha256": "74ffc441f26eb2583790578184aa2a2947b88a1d7594920895aa3eff665d511f",
+      "slots": [],
+      "publishedAt": "2026-12-01T15:01:02Z",
+      "updatedAt": "2026-12-01T15:01:02Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "widget": 1,
+        "desktop": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.1.2",
+          "publishedAt": "2026-12-01T15:01:02Z",
+          "notes": "### 修复与新增亮点\n\n- **无需预先授予录屏权限即可先浏览/选择应用窗口**：macOS Helper (`MuseionHelper v0.1.2`) 在尚未获得 Screen Recording 权限时自动回退至 `CGWindowListCopyWindowInfo` + `NSRunningApplication`，并优先置顶识别出的会议/演示应用（如 **腾讯会议 `com.tencent.meeting`**、Zoom、Teams、飞书、钉钉、Keynote、PowerPoint、Preview、Safari）。\n- **点击「开始旁听」直达可视化选窗弹窗**：修复此前快速创建默认直接走 `mic_only` 的问题，现在点击「开始旁听 / Start Listening」或「选择窗口 / 音源」均会弹出居中的选窗配置弹窗，支持关键词搜索与直接选中腾讯会议等窗口。\n- **Shadow DOM 弹窗居中修复与工作台动态切换**：将 `<dialog open>` 替换为固定视口遮罩（`.modal-backdrop > .modal-card`），并在工作台顶部与工具栏新增当前窗口徽标、`选窗口 / Window` 按钮、录屏权限一键打开系统设置按钮（`--open-settings`）及 `bundleId` 窗口重连兜底。\n- **离线工作区回退保护**：修复无本地 Host 连接时 `codexhost/projects` 触发 HTTP 400 导致项目工作区下拉框为空的问题。\n\n### 校验信息\n- 唯一扩展包：`the-museion.zip` (`SHA-256: 74ffc441f26eb2583790578184aa2a2947b88a1d7594920895aa3eff665d511f`)\n- 如本机已安装旧版 Helper，更新窗口发现与权限引导能力请重新运行一次：`cd packages/macos-helper && ./scripts/install-helper.sh`",
+          "url": "https://github.com/mythezone/codexhost-ext-the-museion/releases/tag/v0.1.2"
+        },
+        {
+          "version": "0.1.1",
+          "publishedAt": "2026-12-01T14:26:07Z",
+          "notes": "## The Museion · 缪斯殿 v0.1.1\n\n### Fixes & Improvements / 修复与改进\n- **修复「开始旁听」与设置保存边界报错（`invalid_union`）**：新增 `sanitizeJsonValue`，在前端 `RpcClient.call` 与后端 `activate` IPC 出入口递归过滤 `undefined` 可选属性与非有限数值，确保通过 CodexHost Desktop/Web 的严格 Zod `jsonValueSchema` 与 IPC 校验；同时显式展示原生采集助手缺失或未授权时的温和提示，不阻断进入会议工作台。\n- **补充市场与仓库预览截图**：新增 4 张脱敏 WebP 预览图（浅色编辑纸页、深色黑曜之夜、三栏会议工作台、可回跳 `[P01]` 锚点总报告阅读器），并写入 `manifest.json` 的 `screenshots` 与中英文 README。\n- **自动校验**：扩展 8/8 单元测试（含严格 `jsonValueSchema` 回归测试）与原生 Helper 5/5 Swift 测试全部通过；隔离环境中「开始旁听」真实点击无报错进入工作台。\n\n### Checksums (SHA-256)\n- `the-museion.zip`: `bbc9a2712773e813b1c7eb5121d6e740141e0411c2f7ee74f60137c7383ef408`\n- `icon.png`: `7d2566808f37ea755720a4277ae741f41000d32d09336cf28760ab95bd1ed2b0`",
+          "url": "https://github.com/mythezone/codexhost-ext-the-museion/releases/tag/v0.1.1"
+        },
+        {
+          "version": "0.1.0",
+          "publishedAt": "2026-12-01T14:06:37Z",
+          "notes": "## The Museion · 缪斯殿 v0.1.0\n\n为 **CodexHost**（Desktop & Web）打造的「议事厅」同源无感会议与听课助手扩展。\n\n### 核心特性 / Highlights\n- **无感旁路采集**：人不交出会议客户端操作权，原生 Helper（macOS 26+）仅采集授权窗口画面与音轨，离线导入也可独立运行。\n- **零大模型换页与回访合并**：4 Hz 分块差分 + pHash 防抖 + ROI 遮罩，Q&A 回翻自动合并至原页新访问时段（`PageVisit`），内置冻结（`⌥⇧F`）、手截（`⌥⇧S`）、分章（`⌥⇧C`）、标星（`⌥⇧Q`）、撤销自动页（`⌥⇧Z`）快捷控制。\n- **端侧语音转写 + OCR 术语对齐**：Apple `SpeechAnalyzer` + `Vision` OCR 同音纠偏高亮。\n- **四大会议预设**：`lab-meeting`（组会）、`academic-talk`（学术报告）、`lecture`（听课）、`training-notice`（培训/通知），支持快速与深度推理席位分层调度、带 `[P01]` 溯源锚点的即时追问与总报告导出（Markdown / 可打印 HTML）。\n\n### 通过 GitHub 仓库直接安装 / Install via GitHub Repository URL\n在 CodexHost Desktop（「设置 → 插件 → 导入插件」）或 Web（「插件中心 → 导入插件」）填入：\n```text\nhttps://github.com/mythezone/codexhost-ext-the-museion\n```\n\n### 校验和 / Checksums (SHA-256)\n- `the-museion.zip`: `67693eb953006b45537fecab986ef8444708dc3f822deb308baab5edc2496949`\n- `icon.png`: `7d2566808f37ea755720a4277ae741f41000d32d09336cf28760ab95bd1ed2b0`",
+          "url": "https://github.com/mythezone/codexhost-ext-the-museion/releases/tag/v0.1.0"
         }
       ]
     },
