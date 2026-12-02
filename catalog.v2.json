@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T11:45:56.329Z",
+  "generatedAt": "2026-12-02T11:51:09.343Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -297,7 +297,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "appearance",
         "interface"
@@ -1066,7 +1066,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 94,
+      "downloads": 95,
       "categories": [
         "interface"
       ],
@@ -1608,7 +1608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6083,
+      "downloads": 6086,
       "categories": [
         "interface",
         "workflow"
