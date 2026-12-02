@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T09:46:14.115Z",
+  "generatedAt": "2026-12-02T09:51:19.661Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -351,7 +351,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 106,
+      "downloads": 107,
       "categories": [
         "appearance",
         "interface"
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 5883,
+      "downloads": 5903,
       "categories": [
         "interface",
         "workflow"
