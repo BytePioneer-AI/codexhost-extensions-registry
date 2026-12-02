@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T03:15:47.173Z",
+  "generatedAt": "2026-12-02T03:20:59.789Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 173,
+      "downloads": 174,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 469,
+      "downloads": 470,
       "categories": [
         "analytics",
         "interface"
@@ -400,7 +400,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 36,
+      "downloads": 40,
       "categories": [
         "tools",
         "workflow"
@@ -460,7 +460,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "workflow",
         "tools"
@@ -590,7 +590,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 35,
+      "downloads": 36,
       "categories": [
         "interface",
         "tools"
@@ -641,7 +641,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 56,
+      "downloads": 57,
       "categories": [
         "tools",
         "workflow"
@@ -983,7 +983,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 160,
+      "downloads": 161,
       "categories": [
         "integrations",
         "tools",
@@ -1059,7 +1059,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 89,
+      "downloads": 90,
       "categories": [
         "interface"
       ],
@@ -1329,7 +1329,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 140,
+      "downloads": 141,
       "categories": [
         "workflow",
         "tools"
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4937,
+      "downloads": 4962,
       "categories": [
         "interface",
         "workflow"
