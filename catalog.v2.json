@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T04:45:52.943Z",
+  "generatedAt": "2026-12-02T04:50:52.952Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -172,7 +172,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 31,
+      "downloads": 32,
       "categories": [
         "appearance",
         "interface"
@@ -400,7 +400,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 43,
+      "downloads": 44,
       "categories": [
         "tools",
         "workflow"
@@ -983,7 +983,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 162,
+      "downloads": 163,
       "categories": [
         "integrations",
         "tools",
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 5251,
+      "downloads": 5258,
       "categories": [
         "interface",
         "workflow"
@@ -1682,7 +1682,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 506,
+      "downloads": 507,
       "categories": [
         "workflow",
         "tools"
