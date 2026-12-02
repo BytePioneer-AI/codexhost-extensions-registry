@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T13:26:12.472Z",
+  "generatedAt": "2026-12-02T13:31:05.575Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1608,7 +1608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6180,
+      "downloads": 6187,
       "categories": [
         "interface",
         "workflow"
@@ -1689,7 +1689,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 559,
+      "downloads": 560,
       "categories": [
         "workflow",
         "tools"
