@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T02:01:05.247Z",
+  "generatedAt": "2026-12-02T02:06:05.437Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 465,
+      "downloads": 466,
       "categories": [
         "analytics",
         "interface"
@@ -172,7 +172,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 29,
+      "downloads": 30,
       "categories": [
         "appearance",
         "interface"
@@ -297,7 +297,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 19,
+      "downloads": 20,
       "categories": [
         "appearance",
         "interface"
@@ -351,7 +351,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 101,
+      "downloads": 102,
       "categories": [
         "appearance",
         "interface"
@@ -578,7 +578,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 34,
+      "downloads": 35,
       "categories": [
         "interface",
         "tools"
@@ -814,7 +814,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 104,
+      "downloads": 105,
       "categories": [
         "appearance",
         "interface",
@@ -1470,7 +1470,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 296,
+      "downloads": 297,
       "categories": [
         "workflow",
         "interface"
@@ -1550,7 +1550,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 295,
+      "downloads": 296,
       "categories": [
         "interface",
         "workflow"
@@ -1589,7 +1589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4894,
+      "downloads": 4895,
       "categories": [
         "interface",
         "workflow"
@@ -1670,7 +1670,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 493,
+      "downloads": 494,
       "categories": [
         "workflow",
         "tools"
@@ -1750,7 +1750,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 129,
+      "downloads": 130,
       "categories": [
         "appearance",
         "interface"
