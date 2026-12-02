@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T15:14:06.551Z",
+  "generatedAt": "2026-12-02T21:56:12.799Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 182,
+      "downloads": 183,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 497,
+      "downloads": 511,
       "categories": [
         "analytics",
         "interface"
@@ -156,46 +156,55 @@
     },
     {
       "id": "chatgpt-codex-tabs",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "Codex Tabs",
         "zh-CN": "Codex 标签栏"
       },
       "description": {
-        "en": "Browser-style tabs above the chat: one per open thread, with its agent's logo.",
-        "zh-CN": "在对话上方加一排浏览器式标签，每个打开的对话一个，标签上带它的 Agent 图标。"
+        "en": "Browser-style tabs above the chat, in the Codex desktop app and in CodexHost's own app and Web UI.",
+        "zh-CN": "在对话上方加一排浏览器式标签，Codex 桌面版和 CodexHost 自己的桌面版、网页版都能用。"
       },
       "details": {
-        "en": "Open a thread in the sidebar and it gets a tab. Press ⌘1 to ⌘8 to switch, ⌘9 for the last tab. Drag tabs to reorder them; the order survives restarts. Right-click a tab to close it, the others, or the ones to its right, or to open the sidebar's own thread menu. Closing a tab never deletes or archives the thread. A blue dot marks a thread that is still running. The labels follow the app's language.\n\nIf you installed the LaunchAgent version from the repository before, you can remove it with python3 uninstall.py. Left in place, it steps aside while this extension is on.",
-        "zh-CN": "在侧栏打开一个对话，它就有了自己的标签。⌘1 到 ⌘8 切换，⌘9 跳到最后一个。拖动标签可以调整顺序，重启后顺序还在。右键标签可以关闭它、关闭其他或关闭右侧标签，也能打开侧栏原本的对话菜单。关标签不会删除或归档对话。对话还在运行时，标签上有个蓝点。界面文字跟随应用语言。\n\n如果之前装过仓库里的 LaunchAgent 版，可以用 python3 uninstall.py 卸掉。不卸也行，这个扩展开着时它会自动让开。"
+        "en": "Open a thread and it gets a tab. Press ⌘1 to ⌘8 to switch, ⌘9 for the last tab. Drag tabs to reorder them; the order survives restarts. Right-click a tab to close it, the others, or the ones to its right. Closing a tab never deletes or archives the thread. A blue dot marks a thread that is still running, an orange one a thread waiting for you. The labels follow the app's language.\n\nIn the Codex desktop app each tab carries its agent's logo, and the tab menu also opens the sidebar's own thread menu.\n\nIn CodexHost's Web UI you can move a tab into its own window: drag it off the bar, or right-click it and choose Open in new window. In a browser this opens a popup window. CodexHost's desktop app does not let pages open windows, so there this needs the local build with a backend (see the repository); without it the option is hidden.\n\nIf you installed the LaunchAgent version from the repository before, you can remove it with python3 uninstall.py. Left in place, it steps aside while this extension is on.",
+        "zh-CN": "打开一个对话，它就有了自己的标签。⌘1 到 ⌘8 切换，⌘9 跳到最后一个。拖动标签可以调整顺序，重启后顺序还在。右键标签可以关闭它、关闭其他或关闭右侧标签。关标签不会删除或归档对话。对话还在运行时标签上有个蓝点，等你处理时是橙点。界面文字跟随应用语言。\n\n在 Codex 桌面版里，标签上带着各自 Agent 的图标，右键菜单还能打开侧栏原本的对话菜单。\n\n在 CodexHost 网页版里，标签可以拆成单独的窗口：把它拖出标签栏，或者右键选“在新窗口中打开”。浏览器里会开一个弹出窗口。CodexHost 自己的桌面版不让网页开新窗口，要用带后端的本地构建版才行（见仓库说明），没装时这个选项不显示。\n\n如果之前装过仓库里的 LaunchAgent 版，可以用 python3 uninstall.py 卸掉。不卸也行，这个扩展开着时它会自动让开。"
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
+      "downloads": 7,
       "categories": [
         "interface",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.0.0/icon.png",
+      "icon": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.0/icon.png",
       "screenshots": [
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.0.0/tabs-light.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.0.0/tab-menu-en-light.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.0.0/tab-menu-zh-dark.png"
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.0/tabs-light.png",
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.0/tab-menu-en-light.png",
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.0/tab-menu-zh-dark.png"
       ],
-      "downloadUrl": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.0.0/chatgpt-codex-tabs-1.0.0.zip",
-      "sha256": "a9eb01246eb35defc65f31f95d625e71313f4c8547b2e1bc1338cd306a06a6f1",
+      "downloadUrl": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.1.0/chatgpt-codex-tabs.zip",
+      "sha256": "191560fdc8cac07a3ce8302bad8f8b798bf3a68f48308b2dfddb98e88726701f",
       "slots": [],
       "publishedAt": "2026-12-02T14:50:16Z",
-      "updatedAt": "2026-12-02T14:50:16Z",
+      "updatedAt": "2026-12-02T21:54:14Z",
       "format": "codexhost",
       "targets": [
-        "desktop"
+        "desktop",
+        "web"
       ],
       "apis": {
-        "desktop": 1
+        "desktop": 1,
+        "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-02T21:54:14Z",
+          "notes": "The tab bar now runs in CodexHost's own UI as well: CH Web in a browser and the CodexHost desktop app. Before, it only ran in the Codex desktop app.\n\n**New**\n- Pop a tab out into its own window. Drag it off the bar, or right-click it and pick **Open in new window**. The window shows just that thread, with no sidebar. Browsers open it as a popup. In the CodexHost desktop app this needs the local build with a backend (`python3 build_extension.py --windows`), because the plugin market won't take a package that starts processes.\n- An orange dot marks a thread that's waiting for you. Blue still means running.\n- Tabs in CodexHost's UI show each agent's icon and follow the app's colors.\n\n**Downloads**\n- `chatgpt-codex-tabs.zip`: the CodexHost plugin. Import it in the plugin center, or install **Codex Tabs** from the plugin market.\n- `chatgpt-codex-tabs-standalone.tar.gz`: the install for the Codex desktop app without CodexHost. Unpack it and run `python3 install.py --standalone`.\n\nNothing changes for people who use the standalone install in the Codex desktop app.\n\n---\n\n标签栏现在也能在 CodexHost 自己的界面里用了：浏览器里的 CH Web，以及 CodexHost 桌面版。以前只有 Codex 桌面版能用。\n\n**新功能**\n- 标签可以拆成独立窗口：把它拖出标签栏，或者右键选「在新窗口中打开」。新窗口只显示这一个对话，没有侧栏。浏览器里会开一个弹出窗口；CodexHost 桌面版里要用带后端的本地构建版（`python3 build_extension.py --windows`），因为插件市场不收会启动进程的包。\n- 对话在等你处理时，标签上是橙点；蓝点还是表示正在运行。\n- CodexHost 界面里的标签带各自的 Agent 图标，颜色跟着 App 走。\n\n**下载**\n- `chatgpt-codex-tabs.zip`：CodexHost 插件。在插件中心导入，或者直接在插件市场装 **Codex 标签栏**。\n- `chatgpt-codex-tabs-standalone.tar.gz`：不用 CodexHost 时给 Codex 桌面版用的安装包。解压后运行 `python3 install.py --standalone`。\n\n只在 Codex 桌面版里用独立安装的话，用法和以前一样。",
+          "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.1.0"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-02T14:50:16Z",
@@ -222,7 +231,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 38,
+      "downloads": 41,
       "categories": [
         "appearance",
         "interface"
@@ -268,7 +277,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 179,
+      "downloads": 181,
       "categories": [
         "appearance",
         "interface"
@@ -347,7 +356,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 26,
+      "downloads": 27,
       "categories": [
         "appearance",
         "interface"
@@ -450,7 +459,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 48,
+      "downloads": 51,
       "categories": [
         "tools",
         "workflow"
@@ -575,7 +584,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
       "stars": 1,
-      "downloads": 222,
+      "downloads": 223,
       "categories": [
         "tools"
       ],
@@ -636,7 +645,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-focus-todo",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 3,
       "categories": [
         "workflow",
         "tools"
@@ -687,7 +696,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 38,
+      "downloads": 39,
       "categories": [
         "interface",
         "tools"
@@ -797,7 +806,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 6,
       "categories": [
         "tools",
         "workflow"
@@ -855,7 +864,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 120,
+      "downloads": 121,
       "categories": [
         "appearance",
         "interface"
@@ -930,7 +939,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 108,
+      "downloads": 109,
       "categories": [
         "appearance",
         "interface",
@@ -1010,7 +1019,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 193,
+      "downloads": 196,
       "categories": [
         "integrations",
         "tools"
@@ -1087,7 +1096,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 164,
+      "downloads": 167,
       "categories": [
         "integrations",
         "tools",
@@ -1163,7 +1172,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 97,
+      "downloads": 99,
       "categories": [
         "interface"
       ],
@@ -1234,7 +1243,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "appearance",
         "workflow",
@@ -1296,7 +1305,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 163,
+      "downloads": 166,
       "categories": [
         "appearance",
         "interface",
@@ -1380,7 +1389,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 145,
+      "downloads": 149,
       "categories": [
         "workflow",
         "tools"
@@ -1433,7 +1442,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 145,
+      "downloads": 150,
       "categories": [
         "workflow",
         "tools"
@@ -1510,7 +1519,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 259,
+      "downloads": 262,
       "categories": [
         "tools",
         "workflow"
@@ -1586,7 +1595,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 309,
+      "downloads": 315,
       "categories": [
         "workflow",
         "interface"
@@ -1666,7 +1675,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 304,
+      "downloads": 308,
       "categories": [
         "interface",
         "workflow"
@@ -1705,7 +1714,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6382,
+      "downloads": 6666,
       "categories": [
         "interface",
         "workflow"
@@ -1786,7 +1795,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 581,
+      "downloads": 606,
       "categories": [
         "workflow",
         "tools"
@@ -1935,7 +1944,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 134,
+      "downloads": 136,
       "categories": [
         "appearance",
         "interface"
@@ -2015,7 +2024,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 25,
+      "downloads": 29,
       "categories": [
         "tools",
         "workflow"
