@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T01:01:02.469Z",
+  "generatedAt": "2026-12-02T01:05:51.766Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1180,7 +1180,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 157,
+      "downloads": 158,
       "categories": [
         "appearance",
         "interface",
@@ -1394,7 +1394,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 254,
+      "downloads": 255,
       "categories": [
         "tools",
         "workflow"
@@ -1670,7 +1670,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 486,
+      "downloads": 487,
       "categories": [
         "workflow",
         "tools"
