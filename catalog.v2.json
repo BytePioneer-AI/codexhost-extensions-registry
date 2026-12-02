@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T06:16:05.090Z",
+  "generatedAt": "2026-12-02T06:25:55.660Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -906,7 +906,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 187,
+      "downloads": 188,
       "categories": [
         "integrations",
         "tools"
@@ -1601,7 +1601,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 5395,
+      "downloads": 5403,
       "categories": [
         "interface",
         "workflow"
