@@ -138,7 +138,7 @@ CodexHost Desktop / CH Web 插件中心展示列表与更新提示
 本仓库同时维护 CodexHost 精选 Agent 角色库：每个角色以带 YAML Frontmatter 的 Markdown 文件存放在 `roles/<slug>.md`，经 `build-roles-catalog.mjs` 校验后生成 `roles-catalog.json`。
 
 - **投稿角色**：打开 [**投稿精选角色 Issue 表单**](https://github.com/BytePioneer-AI/codexhost-extensions-registry/issues/new?template=submit-role.yml)，或直接新增 `roles/<slug>.md` 并运行 `npm run build:roles` 后提 PR（CI 会通过 `npm run check:roles` 校验字段契约与目录一致性）。
-- **字段要求**：`name` 与 `description` 须同时提供非空 `en` 与 `zh-CN` 双语文案，`avatar` 须为内置 `builtin:<id>`，Markdown 指令正文语言不限。
+- **字段要求**：`roles/<slug>.md` 中的 `name` 与 `description` 须提供非空 `en` 与 `zh-CN` 双语文案（通过 Issue 表单投稿时填写中文或英文均可，由维护者审阅补全），`avatar` 支持内置 `builtin:<id>` 或自定义 `catalog:<filename>`（对应 `roles/assets/<filename>`，PNG/JPG/WebP 且 ≤ 2 MiB），Markdown 指令正文语言不限。
 - **公开读取地址**：
   - **GitHub Raw**：`https://raw.githubusercontent.com/BytePioneer-AI/codexhost-extensions-registry/main/roles-catalog.json`
   - **jsDelivr 镜像**：`https://cdn.jsdelivr.net/gh/BytePioneer-AI/codexhost-extensions-registry@main/roles-catalog.json`

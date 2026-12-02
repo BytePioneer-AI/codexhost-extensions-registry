@@ -1,14 +1,21 @@
 import assert from "node:assert/strict";
-import { mkdtemp, rm, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 import {
+  MAX_CATALOG_AVATAR_BYTES,
   buildRolesCatalog,
   parseRoleMarkdown,
   roleCatalogDocumentSchema,
   serializeRolesCatalog,
 } from "./build-roles-catalog.mjs";
+
+const PNG_HEADER = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0x00, 0x00, 0x00, 0x0d]);
+const JPEG_HEADER = Buffer.from([0xff, 0xd8, 0xff, 0xe0, 0x00, 0x10, 0x4a, 0x46, 0x49, 0x46, 0x00, 0x01]);
+const WEBP_HEADER = Buffer.from([
+  0x52, 0x49, 0x46, 0x46, 0x1a, 0x00, 0x00, 0x00, 0x57, 0x45, 0x42, 0x50, 0x56, 0x50, 0x38, 0x20,
+]);
 
 const VALID_ROLE_MD = `---
 slug: sample-role
@@ -167,6 +174,130 @@ test("buildRolesCatalog preserves valid recommendedHarnessId and omits it when a
     assert.ok(withoutHarness !== undefined);
     assert.equal(Object.hasOwn(withoutHarness, "recommendedHarnessId"), false);
     assert.deepEqual(roleCatalogDocumentSchema.parse(catalog), catalog);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+test("buildRolesCatalog supports valid catalog:<filename> custom avatars (PNG, JPEG, WebP)", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "roles-catalog-custom-avatar-"));
+  try {
+    const assetsDir = join(dir, "assets");
+    await mkdir(assetsDir, { recursive: true });
+    await writeFile(join(assetsDir, "custom-png.png"), PNG_HEADER);
+    await writeFile(join(assetsDir, "custom_jpg.jpg"), JPEG_HEADER);
+    await writeFile(join(assetsDir, "custom-webp.webp"), WEBP_HEADER);
+
+    await writeFile(
+      join(dir, "png-role.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: png-role").replace(
+        "builtin:idea-otter",
+        "catalog:custom-png.png",
+      ),
+    );
+    await writeFile(
+      join(dir, "jpg-role.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: jpg-role").replace(
+        "builtin:idea-otter",
+        "catalog:custom_jpg.jpg",
+      ),
+    );
+    await writeFile(
+      join(dir, "webp-role.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: webp-role").replace(
+        "builtin:idea-otter",
+        "catalog:custom-webp.webp",
+      ),
+    );
+
+    const catalog = await buildRolesCatalog(dir);
+    assert.deepEqual(
+      catalog.roles.map((role) => [role.slug, role.avatar]),
+      [
+        ["jpg-role", "catalog:custom_jpg.jpg"],
+        ["png-role", "catalog:custom-png.png"],
+        ["webp-role", "catalog:custom-webp.webp"],
+      ],
+    );
+    assert.deepEqual(roleCatalogDocumentSchema.parse(catalog), catalog);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+test("buildRolesCatalog rejects invalid, missing, traversal, mismatched, and oversized catalog avatars", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "roles-catalog-custom-avatar-invalid-"));
+  try {
+    const assetsDir = join(dir, "assets");
+    await mkdir(assetsDir, { recursive: true });
+
+    // Missing roles/assets/<file>
+    await writeFile(
+      join(dir, "bad.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: bad").replace(
+        "builtin:idea-otter",
+        "catalog:missing.png",
+      ),
+    );
+    await assert.rejects(buildRolesCatalog(dir), /missing custom avatar asset/u);
+
+    // Path traversal
+    for (const traversal of ["catalog:../secret.png", "catalog:nested/avatar.png", "catalog:bad.gif"]) {
+      await writeFile(
+        join(dir, "bad.md"),
+        VALID_ROLE_MD.replace("slug: sample-role", "slug: bad").replace(
+          "builtin:idea-otter",
+          traversal,
+        ),
+      );
+      await assert.rejects(buildRolesCatalog(dir), /invalid frontmatter/u);
+    }
+
+    // Empty file
+    await writeFile(join(assetsDir, "empty.png"), Buffer.alloc(0));
+    await writeFile(
+      join(dir, "bad.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: bad").replace(
+        "builtin:idea-otter",
+        "catalog:empty.png",
+      ),
+    );
+    await assert.rejects(buildRolesCatalog(dir), /must not be empty/u);
+
+    // Bad magic bytes
+    await writeFile(join(assetsDir, "corrupt.png"), Buffer.from("not an image at all"));
+    await writeFile(
+      join(dir, "bad.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: bad").replace(
+        "builtin:idea-otter",
+        "catalog:corrupt.png",
+      ),
+    );
+    await assert.rejects(buildRolesCatalog(dir), /does not have a valid PNG, JPEG, or WebP header/u);
+
+    // Extension mismatch (PNG bytes with .webp extension)
+    await writeFile(join(assetsDir, "mismatch.webp"), PNG_HEADER);
+    await writeFile(
+      join(dir, "bad.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: bad").replace(
+        "builtin:idea-otter",
+        "catalog:mismatch.webp",
+      ),
+    );
+    await assert.rejects(buildRolesCatalog(dir), /does not match detected png image header/u);
+
+    // Oversized (> 2 MiB)
+    const oversized = Buffer.alloc(MAX_CATALOG_AVATAR_BYTES + 1);
+    PNG_HEADER.copy(oversized, 0);
+    await writeFile(join(assetsDir, "huge.png"), oversized);
+    await writeFile(
+      join(dir, "bad.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: bad").replace(
+        "builtin:idea-otter",
+        "catalog:huge.png",
+      ),
+    );
+    await assert.rejects(buildRolesCatalog(dir), /exceeds 2097152 bytes/u);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

@@ -24,6 +24,10 @@ export const BUILTIN_ROLE_AVATAR_IDS = [
   "data-otter",
 ];
 
+export const CATALOG_ROLE_AVATAR_PREFIX = "catalog:";
+export const CATALOG_ROLE_AVATAR_FILENAME_RE = /^[a-zA-Z0-9_-]{1,64}\.(png|jpg|jpeg|webp)$/u;
+export const MAX_CATALOG_AVATAR_BYTES = 2 * 1024 * 1024;
+
 export const roleSlugSchema = z.string().regex(/^[a-z0-9][a-z0-9-]{0,63}$/u);
 export const roleAccentColorSchema = z.enum(["stone", "rose", "mist", "sage", "amber", "aqua"]);
 export const harnessIdSchema = z.string().refine((value) => value.trim().length > 0, {
@@ -33,6 +37,10 @@ export const builtinRoleAvatarSchema = z.templateLiteral([
   "builtin:",
   z.enum(BUILTIN_ROLE_AVATAR_IDS),
 ]);
+export const catalogRoleAvatarSchema = z
+  .string()
+  .regex(/^catalog:[a-zA-Z0-9_-]{1,64}\.(png|jpg|jpeg|webp)$/u);
+export const roleAvatarSchema = z.union([builtinRoleAvatarSchema, catalogRoleAvatarSchema]);
 
 const httpsUrlSchema = z
   .string()
@@ -49,7 +57,7 @@ export const roleFrontmatterSchema = z.strictObject({
   slug: roleSlugSchema.optional(),
   name: localizedRoleTextSchema,
   description: localizedRoleTextSchema,
-  avatar: builtinRoleAvatarSchema,
+  avatar: roleAvatarSchema,
   accentColor: roleAccentColorSchema,
   recommendedHarnessId: harnessIdSchema.optional(),
   author: z.string().trim().min(1).max(128),
@@ -64,7 +72,7 @@ export const roleCatalogEntrySchema = z.strictObject({
   slug: roleSlugSchema,
   name: localizedRoleTextSchema,
   description: localizedRoleTextSchema,
-  avatar: builtinRoleAvatarSchema,
+  avatar: roleAvatarSchema,
   accentColor: roleAccentColorSchema,
   recommendedHarnessId: harnessIdSchema.optional(),
   author: z.string().trim().min(1).max(128),
@@ -348,6 +356,82 @@ function buildRoleEntry(slug, raw, sourceLabel) {
   }
 }
 
+function detectImageFormat(bytes) {
+  if (bytes.length >= 8 && bytes.subarray(0, 8).toString("hex") === "89504e470d0a1a0a") {
+    return "png";
+  }
+  if (bytes.length >= 3 && bytes.subarray(0, 3).toString("hex") === "ffd8ff") {
+    return "jpeg";
+  }
+  if (
+    bytes.length >= 12 &&
+    bytes.subarray(0, 4).toString("ascii") === "RIFF" &&
+    bytes.subarray(8, 12).toString("ascii") === "WEBP"
+  ) {
+    return "webp";
+  }
+  return null;
+}
+
+async function validateCatalogAvatarAsset(rolesDirPath, avatar, sourceLabel) {
+  if (!avatar.startsWith(CATALOG_ROLE_AVATAR_PREFIX)) return;
+
+  const filename = avatar.slice(CATALOG_ROLE_AVATAR_PREFIX.length);
+  const match = filename.match(CATALOG_ROLE_AVATAR_FILENAME_RE);
+  if (!match) {
+    throw new Error(`${sourceLabel}: invalid catalog avatar filename "${filename}"`);
+  }
+
+  const ext = match[1];
+  const expectedFormat = ext === "jpg" ? "jpeg" : ext;
+  const assetPath = join(rolesDirPath, "assets", filename);
+
+  let info;
+  try {
+    info = await lstat(assetPath);
+  } catch (error) {
+    throw new Error(
+      `${sourceLabel}: missing custom avatar asset "roles/assets/${filename}"`,
+      { cause: error },
+    );
+  }
+
+  if (!info.isFile()) {
+    throw new Error(
+      `${sourceLabel}: custom avatar asset "roles/assets/${filename}" must be a regular file`,
+    );
+  }
+  if (info.size === 0) {
+    throw new Error(
+      `${sourceLabel}: custom avatar asset "roles/assets/${filename}" must not be empty`,
+    );
+  }
+  if (info.size > MAX_CATALOG_AVATAR_BYTES) {
+    throw new Error(
+      `${sourceLabel}: custom avatar asset "roles/assets/${filename}" exceeds ${MAX_CATALOG_AVATAR_BYTES} bytes (${info.size} bytes)`,
+    );
+  }
+
+  const bytes = await readFile(assetPath);
+  if (bytes.length === 0 || bytes.length > MAX_CATALOG_AVATAR_BYTES) {
+    throw new Error(
+      `${sourceLabel}: custom avatar asset "roles/assets/${filename}" has invalid size (${bytes.length} bytes)`,
+    );
+  }
+
+  const detectedFormat = detectImageFormat(bytes);
+  if (detectedFormat === null) {
+    throw new Error(
+      `${sourceLabel}: custom avatar asset "roles/assets/${filename}" does not have a valid PNG, JPEG, or WebP header`,
+    );
+  }
+  if (detectedFormat !== expectedFormat) {
+    throw new Error(
+      `${sourceLabel}: custom avatar asset "roles/assets/${filename}" extension ".${ext}" does not match detected ${detectedFormat} image header`,
+    );
+  }
+}
+
 export async function buildRolesCatalog(rolesDir = new URL("roles/", import.meta.url)) {
   const dirPath = resolve(rolesDir instanceof URL ? fileURLToPath(rolesDir) : rolesDir);
   const dirInfo = await lstat(dirPath);
@@ -376,7 +460,9 @@ export async function buildRolesCatalog(rolesDir = new URL("roles/", import.meta
 
     const filePath = join(dirPath, entry.name);
     const raw = await readFile(filePath, "utf8");
-    roles.push(buildRoleEntry(slug, raw, `roles/${entry.name}`));
+    const roleEntry = buildRoleEntry(slug, raw, `roles/${entry.name}`);
+    await validateCatalogAvatarAsset(dirPath, roleEntry.avatar, `roles/${entry.name}`);
+    roles.push(roleEntry);
   }
 
   roles.sort(compareRoleEntries);

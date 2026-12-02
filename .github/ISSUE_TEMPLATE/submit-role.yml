@@ -5,9 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        我们只收录在真实工作中反复打磨、确实好用的角色。每一份投稿我们都会人工审阅并实测，择优上架到精选角色库。角色名称与简介须同时提供中英文，角色指令正文可使用任意语言（中文、英文或双语均可），通过后会以 `roles/<slug>.md` 合入本仓库并发布到 `roles-catalog.json`。
+        我们只收录在真实工作中反复打磨、确实好用的角色。每一份投稿我们都会人工审阅并实测，择优上架到精选角色库。角色名称与简介填写中文或英文均可（维护者会在审阅上架时补全另一种语言），支持选用内置头像或上传自定义头像图片，角色指令正文可使用任意语言，通过后会以 `roles/<slug>.md` 合入本仓库并发布到 `roles-catalog.json`。
 
-        We only curate roles proven in real daily work. Every submission is manually reviewed and tested before being listed in the Curated Role Catalog. Both Chinese (`zh-CN`) and English (`en`) are required for the role name and description, while the role instructions body may be written in any language.
+        We only curate roles proven in real daily work. Every submission is manually reviewed and tested before being listed in the Curated Role Catalog. Either Chinese or English is accepted for the role name and description (maintainers will complete the second language during review), custom avatar images are supported, and the role instructions body may be written in any language.
 
   - type: input
     id: slug
@@ -19,38 +19,20 @@ body:
       required: true
 
   - type: input
-    id: name_zh
+    id: name
     attributes:
-      label: Chinese Name (zh-CN) / 中文名称
-      description: Short display name in Simplified Chinese. / 简短的中文角色名称。
-      placeholder: 安全审计员
-    validations:
-      required: true
-
-  - type: input
-    id: name_en
-    attributes:
-      label: English Name (en) / 英文名称
-      description: Short display name in English. / 简短的英文角色名称。
-      placeholder: Security Auditor
+      label: Role Name / 角色名称
+      description: Short display name in either Chinese or English (maintainers will complete the second language during curation review). / 简短的角色名称，填写中文或英文均可（维护者会在审阅上架时补全双语）。
+      placeholder: Security Auditor / 安全审计员
     validations:
       required: true
 
   - type: textarea
-    id: description_zh
+    id: description
     attributes:
-      label: Chinese Description (zh-CN) / 中文简介
-      description: Concise summary of what this role excels at and when to use it. / 简要说明该角色的专长与适用场景。
-      placeholder: 专注代码安全审计、依赖漏洞排查与权限边界审查。
-    validations:
-      required: true
-
-  - type: textarea
-    id: description_en
-    attributes:
-      label: English Description (en) / 英文简介
-      description: Concise summary of what this role excels at and when to use it. / 英文简介。
-      placeholder: Focused on security code audits, vulnerability triage, and trust-boundary review.
+      label: Role Description / 角色简介
+      description: Concise summary of what this role excels at and when to use it, in either Chinese or English (maintainers will complete the second language during curation review). / 简要说明该角色的专长与适用场景，填写中文或英文均可（维护者会在审阅上架时补全双语）。
+      placeholder: Focused on security code audits, vulnerability triage, and trust-boundary review. / 专注代码安全审计、依赖漏洞排查与权限边界审查。
     validations:
       required: true
 
@@ -65,9 +47,10 @@ body:
   - type: dropdown
     id: avatar
     attributes:
-      label: Avatar / 内置头像
-      description: Choose a built-in CodexHost role avatar (`builtin:<id>`). / 选择一个内置角色头像。
+      label: Avatar / 角色头像
+      description: Choose `custom` to paste/attach your own avatar image below, or pick a built-in CodexHost role avatar (`builtin:<id>`). / 选择 `custom` 在下方粘贴或上传自定义头像，或选择一个内置角色头像。
       options:
+        - "custom (paste or attach image below / 在下方粘贴或上传头像图片)"
         - builtin:pm-otter
         - builtin:frontend-otter
         - builtin:backend-otter
@@ -86,6 +69,14 @@ body:
         - builtin:data-otter
     validations:
       required: true
+
+  - type: textarea
+    id: custom_avatar
+    attributes:
+      label: Custom Avatar Image (optional) / 自定义头像（可选）
+      description: If you selected `custom` above, paste (`Cmd+V` / `Ctrl+V`) or drag-and-drop your PNG/JPG/WebP portrait image here (≤ 2 MB). Maintainers will store it in `roles/assets/<slug>.<ext>` when curating. / 如上方选择了 `custom`，请在此处粘贴（`Cmd+V` / `Ctrl+V`）或拖入 PNG/JPG/WebP 头像图片（≤ 2 MB）；维护者将在审阅上架时将其保存至 `roles/assets/<slug>.<ext>`。
+    validations:
+      required: false
 
   - type: dropdown
     id: accent_color
