@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T02:21:04.071Z",
+  "generatedAt": "2026-12-02T02:25:51.752Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -971,7 +971,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 158,
+      "downloads": 159,
       "categories": [
         "integrations",
         "tools",
@@ -1589,7 +1589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 4901,
+      "downloads": 4902,
       "categories": [
         "interface",
         "workflow"
@@ -1670,7 +1670,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 495,
+      "downloads": 496,
       "categories": [
         "workflow",
         "tools"
