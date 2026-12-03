@@ -1,0 +1,6 @@
+{
+  "id": "background-shells",
+  "repository": "https://github.com/SgAlice/codexhost-background-shells",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
