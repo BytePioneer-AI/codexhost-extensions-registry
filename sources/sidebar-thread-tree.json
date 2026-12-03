@@ -1,5 +1,7 @@
 {
   "id": "sidebar-thread-tree",
   "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-  "trustTier": "community"
+  "trustTier": "community",
+  "featured": true,
+  "featuredOrder": 1
 }

@@ -1,8 +1,13 @@
 import assert from "node:assert/strict";
+import { mkdtemp, rm, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import test from "node:test";
 import {
+  applySourceCuration,
   extractChangelogFromReleases,
   extractFallbackChangelogFromFiles,
+  loadSources,
   normalizeChangelogNotes,
   resolveCatalogImageUrl,
 } from "./validate-and-build-catalog.mjs";
@@ -157,4 +162,54 @@ test("resolveCatalogImageUrl prefers matching Release asset, falls back to pinne
     }),
     /Published icon differs from ZIP/,
   );
+});
+
+test("loadSources validates featured metadata and applySourceCuration projects or clears it on v2 entries", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "codexhost-registry-featured-"));
+  try {
+    await writeFile(
+      join(dir, "sample-ext.json"),
+      JSON.stringify({
+        id: "sample-ext",
+        repository: "https://github.com/owner/sample-ext",
+        trustTier: "community",
+        featured: true,
+        featuredOrder: 1,
+      }),
+    );
+    const loaded = await loadSources(dir);
+    assert.deepEqual(loaded, [
+      {
+        id: "sample-ext",
+        repository: "https://github.com/owner/sample-ext",
+        trustTier: "community",
+        featured: true,
+        featuredOrder: 1,
+      },
+    ]);
+
+    await writeFile(
+      join(dir, "bad-order.json"),
+      JSON.stringify({
+        id: "bad-order",
+        repository: "https://github.com/owner/bad-order",
+        featured: true,
+        featuredOrder: -1,
+      }),
+    );
+    await assert.rejects(() => loadSources(dir), /bad-order\.json/u);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+
+  const promoted = applySourceCuration(
+    { id: "sample", version: "1.0.0" },
+    { featured: true, featuredOrder: 2 },
+  );
+  assert.deepEqual(promoted, { id: "sample", version: "1.0.0", featured: true, featuredOrder: 2 });
+
+  const demoted = applySourceCuration(promoted, {});
+  assert.deepEqual(demoted, { id: "sample", version: "1.0.0" });
+  assert.equal("featured" in demoted, false);
+  assert.equal("featuredOrder" in demoted, false);
 });

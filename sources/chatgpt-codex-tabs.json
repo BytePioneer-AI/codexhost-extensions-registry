@@ -1,5 +1,7 @@
 {
   "id": "chatgpt-codex-tabs",
   "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
-  "trustTier": "community"
+  "trustTier": "community",
+  "featured": true,
+  "featuredOrder": 3
 }

@@ -235,6 +235,12 @@ export function evaluateAutoApproval({
       "Source enables allowChildProcess exemption",
     );
   }
+  if (source?.featured || source?.featuredOrder !== undefined) {
+    addReason(
+      "配置了精选推荐字段（featured / featuredOrder）",
+      "Source sets featured curation metadata",
+    );
+  }
 
   if (!files) {
     addReason(

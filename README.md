@@ -67,6 +67,8 @@ CodexHost Desktop / CH Web 插件中心展示列表与更新提示
 | `trustTier` | 否 | 默认 `community`；`official` 仅由维护者授予官方维护来源。 |
 | `minCodexHostVersion` | 否 | 可选最低兼容的 CodexHost 版本号。 |
 | `allowChildProcess` | 否 | 默认 `false`；仅由维护者人工审计后显式设为 `true`，为声明了 `backend` 的扩展放行非前端文件中的 `child_process` 静态检查（并在 `safety-report.md` 中列明豁免文件）。 |
+| `featured` | 否 | 仅由维护者配置；设为 `true` 时写入 `catalog.v2.json` 并展示在插件市场首页「精选推荐」区（不影响 `catalog.json` v1 契约）。 |
+| `featuredOrder` | 否 | 仅由维护者配置；非负整数，决定 `featured: true` 扩展在精选区的升序排列顺序。 |
 
 ---
 

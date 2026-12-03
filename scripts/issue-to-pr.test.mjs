@@ -296,6 +296,20 @@ describe("evaluateAutoApproval", () => {
     );
     assert.equal(childProcessResult.eligible, false);
     assert.match(childProcessResult.reasons.join("\n"), /allowChildProcess/u);
+
+    const featuredResult = evaluateAutoApproval(
+      makeBaseInput({
+        source: {
+          id: "alice-theme",
+          repository: "https://github.com/alice/alice-theme",
+          trustTier: "community",
+          featured: true,
+          featuredOrder: 1,
+        },
+      }),
+    );
+    assert.equal(featuredResult.eligible, false);
+    assert.match(featuredResult.reasons.join("\n"), /featured/u);
   });
 });
 

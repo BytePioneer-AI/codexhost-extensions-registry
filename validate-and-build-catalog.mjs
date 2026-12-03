@@ -36,6 +36,8 @@ const sourceSchema = z.strictObject({
   trustTier: z.enum(["official", "community"]).default("community"),
   minCodexHostVersion: z.string().min(1).optional(),
   allowChildProcess: z.boolean().optional(),
+  featured: z.boolean().optional(),
+  featuredOrder: z.int().nonnegative().optional(),
 });
 const legacySourcesSchema = z.strictObject({
   schemaVersion: z.literal(1),
@@ -680,17 +682,29 @@ async function validateSource(source, previous, starsByRepository, downloads) {
     files,
     date,
   });
-  const v2Entry = {
-    ...baseEntry,
-    format: "codexhost",
-    targets,
-    apis,
-    ...(changelog ? { changelog } : {}),
-  };
+  const v2Entry = applySourceCuration(
+    {
+      ...baseEntry,
+      format: "codexhost",
+      targets,
+      apis,
+      ...(changelog ? { changelog } : {}),
+    },
+    source,
+  );
   return {
     v1Entry: manifest.manifestVersion === 1 ? baseEntry : undefined,
     v2Entry,
     exemptedChildProcessFiles,
+  };
+}
+
+export function applySourceCuration(entry, source) {
+  const { featured: _prevFeatured, featuredOrder: _prevFeaturedOrder, ...rest } = entry;
+  return {
+    ...rest,
+    ...(source.featured !== undefined ? { featured: source.featured } : {}),
+    ...(source.featuredOrder !== undefined ? { featuredOrder: source.featuredOrder } : {}),
   };
 }
 
@@ -760,6 +774,13 @@ export async function buildCatalog({
         if (v1Entry) entries.push(v1Entry);
         entriesV2.push(v2Entry);
         const notes = [];
+        if (source.featured) {
+          notes.push(
+            source.featuredOrder !== undefined
+              ? `featured (#${source.featuredOrder})`
+              : "featured",
+          );
+        }
         if (source.allowChildProcess) {
           notes.push(
             exemptedChildProcessFiles.length
@@ -775,7 +796,7 @@ export async function buildCatalog({
         const prevV2 = existingV2.get(source.id);
         if (!checkOnly && (prevV1 || prevV2)) {
           if (prevV1) entries.push(prevV1);
-          if (prevV2) entriesV2.push(prevV2);
+          if (prevV2) entriesV2.push(applySourceCuration(prevV2, source));
           const preservedVersion = (prevV2 ?? prevV1).version;
           const warning = `- WARN — ${inline(source.id)}: ${inline(error.message)} (preserved previous ${inline(preservedVersion)})`;
           report.push(warning);

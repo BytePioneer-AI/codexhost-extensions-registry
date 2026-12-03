@@ -1,5 +1,7 @@
 {
   "id": "model-tier-picker",
   "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-  "trustTier": "community"
+  "trustTier": "community",
+  "featured": true,
+  "featuredOrder": 2
 }
