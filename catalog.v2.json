@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T06:31:22.004Z",
+  "generatedAt": "2026-12-03T06:43:08.683Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 195,
+      "downloads": 198,
       "categories": [
         "workflow",
         "tools"
@@ -179,7 +179,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 554,
+      "downloads": 559,
       "categories": [
         "analytics",
         "interface"
@@ -253,7 +253,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 62,
+      "downloads": 70,
       "categories": [
         "interface",
         "workflow"
@@ -332,7 +332,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 46,
+      "downloads": 47,
       "categories": [
         "appearance",
         "interface"
@@ -378,7 +378,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 198,
+      "downloads": 200,
       "categories": [
         "appearance",
         "interface"
@@ -457,7 +457,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "appearance",
         "interface"
@@ -573,7 +573,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 120,
+      "downloads": 122,
       "categories": [
         "appearance",
         "interface"
@@ -958,18 +958,18 @@
     },
     {
       "id": "git-branch-status",
-      "version": "0.3.3",
+      "version": "0.4.0",
       "name": {
         "en": "Git Branch Status",
         "zh-CN": "Git 分支状态"
       },
       "description": {
-        "en": "Show live read-only Git branch, sync status, and changed files below the Web composer",
-        "zh-CN": "在 Web 输入框下方实时展示只读 Git 分支、同步状态与变更文件清单"
+        "en": "Live read-only Git branch, sync status, diff preview, worktrees, and commit log below the Web composer",
+        "zh-CN": "在 Web 输入框下方实时展示只读 Git 分支、同步状态、Diff 预览、Worktree 与提交记录"
       },
       "details": {
-        "en": "Displays the active local session's Git branch, worktree/rebase/merge indicators, upstream ahead/behind counts, and changed file list in the Web composer dock with one-click copy. Uses a sandboxed read-only Git backend that never executes repository filters, hooks, or network requests.",
-        "zh-CN": "在 Web 输入框下方实时展示当前本地会话的 Git 分支、Worktree/Rebase/Merge 状态徽标、上游领先/落后计数与变更文件列表，支持一键复制分支/提交/路径。后台采用隔离的只读 Git 检查机制，绝不执行仓库 filter、hook 或网络请求。"
+        "en": "Displays the active local session's Git branch, worktree/rebase/merge/stash indicators, upstream ahead/behind counts, last commit summary, interactive changed file filters, on-demand read-only diff preview, recent commit log, and remote links in the Web composer dock. Uses a sandboxed read-only Git backend that never executes repository filters, diff drivers, hooks, or network requests.",
+        "zh-CN": "在 Web 输入框下方实时展示当前本地会话的 Git 分支、Worktree/Rebase/Merge/Stash 状态徽标、上游领先/落后计数、最近提交摘要、可筛选变更文件清单、按需只读 Diff 预览、近期提交记录与远端链接。后台采用隔离的只读 Git 检查机制，绝不执行仓库 filter、diff driver、hook 或网络请求。"
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
@@ -980,12 +980,12 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status/releases/download/v0.3.3/icon.png",
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status/releases/download/v0.3.3/codexhost-git-branch-status-v0.3.3.zip",
-      "sha256": "5214eac7c9c357e5a2dc301ec278f23ecf548d65538325cbe8e3776a2f4c5966",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status/releases/download/v0.4.0/icon.png",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status/releases/download/v0.4.0/codexhost-git-branch-status-v0.4.0.zip",
+      "sha256": "48a0fa3d75d63cd5bc931f638d6e3049463b8c8466ed43f3fca668f4426de4b2",
       "slots": [],
       "publishedAt": "2026-11-28T05:57:15Z",
-      "updatedAt": "2026-12-03T06:27:32Z",
+      "updatedAt": "2026-12-03T06:39:55Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -995,6 +995,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.4.0",
+          "publishedAt": "2026-12-03T06:39:55Z",
+          "notes": "### Highlights in v0.4.0\n\n- **On-demand read-only Diff preview (`gitDiff`)**:\n  - Click any changed file in the popover to expand an inline unified diff preview (`+N -M`, color-coded lines, copy diff, binary detection, capped at 200 lines / 64 KiB).\n  - Reuses the persistent allowlisted sandbox `GIT_DIR` with `--no-ext-diff --no-textconv -c diff.external=` so untrusted repository diff drivers, textconv filters, or hooks can never execute.\n- **Interactive 4-way stats filter & expanded changed files list**:\n  - Click Staged / Unstaged / Untracked / Conflicted stat cards to filter changed files directly in place (zero extra Git calls).\n  - One-click **Copy all changed file paths** button in the changed files header for quick pasting into Agent prompts.\n  - Supports up to 200 returned files with a default 30-file view and one-click expand button.\n- **Zero-spawn Git context enrichments**:\n  - **Last commit summary + relative time** right under metadata (piggybacked on cached `for-each-ref`, 0 extra steady-state spawns).\n  - **Stash count badge (`Stash N`)** via pure-fs reflog reading (0 Git spawns).\n  - **Worktree relative activity timestamps** in the Worktrees switcher.\n  - **Safe remote quick-open links** for GitHub, GitLab, Gitee, and Bitbucket (strictly validated `https://` URLs with `rel=\"noopener noreferrer\"`).\n- **On-demand Recent Commits (`gitLog`)**:\n  - Collapsible **Recent commits** section in the popover showing the last 5 commits with short SHA, subject, relative time, and one-click full SHA copy.\n- **Compact pill mode & smart branch truncation**:\n  - Long branch names middle-truncate while preserving prefix + distinctive tail (`feature/…worktree-switcher`).\n  - New `compactPill` setting (`Compact pill mode` / `紧凑胶囊模式`) keeps the composer pill narrower when multiple dock extensions are active.\n\n### Assets\n\n- `codexhost-git-branch-status-v0.4.0.zip` — installable CodexHost v2 extension bundle (`sha256: 48a0fa3d75d63cd5bc931f638d6e3049463b8c8466ed43f3fca668f4426de4b2`)\n- `icon.png` — standalone icon asset matching `assets/icon.png` in the ZIP",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status/releases/tag/v0.4.0"
+        },
         {
           "version": "0.3.3",
           "publishedAt": "2026-12-03T06:27:32Z",
@@ -1329,7 +1335,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 184,
+      "downloads": 185,
       "categories": [
         "integrations",
         "tools",
@@ -1405,7 +1411,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 134,
+      "downloads": 142,
       "categories": [
         "interface"
       ],
@@ -1546,7 +1552,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 168,
+      "downloads": 169,
       "categories": [
         "appearance",
         "interface",
@@ -1630,7 +1636,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 160,
+      "downloads": 162,
       "categories": [
         "workflow",
         "tools"
@@ -1683,7 +1689,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 155,
+      "downloads": 157,
       "categories": [
         "workflow",
         "tools"
@@ -1760,7 +1766,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 267,
+      "downloads": 268,
       "categories": [
         "tools",
         "workflow"
@@ -1836,7 +1842,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 330,
+      "downloads": 332,
       "categories": [
         "workflow",
         "interface"
@@ -1916,7 +1922,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 316,
+      "downloads": 318,
       "categories": [
         "interface",
         "workflow"
@@ -1955,7 +1961,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 7437,
+      "downloads": 7459,
       "categories": [
         "interface",
         "workflow"
@@ -2038,7 +2044,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 653,
+      "downloads": 655,
       "categories": [
         "workflow",
         "tools"
@@ -2118,7 +2124,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "workflow",
         "tools"
@@ -2187,7 +2193,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 142,
+      "downloads": 143,
       "categories": [
         "appearance",
         "interface"
