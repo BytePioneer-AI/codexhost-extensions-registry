@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T13:32:32.050Z",
+  "generatedAt": "2026-12-03T13:53:56.704Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -377,8 +377,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 0,
-      "downloads": 231,
+      "stars": 1,
+      "downloads": 232,
       "categories": [
         "appearance",
         "interface"
@@ -1471,7 +1471,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 222,
+      "downloads": 224,
       "categories": [
         "interface"
       ],
@@ -1701,8 +1701,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 0,
-      "downloads": 174,
+      "stars": 1,
+      "downloads": 178,
       "categories": [
         "workflow",
         "tools"
@@ -2033,7 +2033,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 8400,
+      "downloads": 8447,
       "categories": [
         "interface",
         "workflow"
@@ -2116,7 +2116,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 672,
+      "downloads": 673,
       "categories": [
         "workflow",
         "tools"
