@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T06:46:54.951Z",
+  "generatedAt": "2026-12-03T06:56:23.543Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -179,7 +179,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 560,
+      "downloads": 565,
       "categories": [
         "analytics",
         "interface"
@@ -253,7 +253,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 71,
+      "downloads": 75,
       "categories": [
         "interface",
         "workflow"
@@ -378,7 +378,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 200,
+      "downloads": 202,
       "categories": [
         "appearance",
         "interface"
@@ -511,7 +511,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "appearance",
         "interface"
@@ -573,7 +573,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 122,
+      "downloads": 123,
       "categories": [
         "appearance",
         "interface"
@@ -697,7 +697,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 34,
+      "downloads": 35,
       "categories": [
         "workflow",
         "tools"
@@ -811,7 +811,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
       "stars": 1,
-      "downloads": 223,
+      "downloads": 224,
       "categories": [
         "tools"
       ],
@@ -923,7 +923,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 43,
+      "downloads": 44,
       "categories": [
         "interface",
         "tools"
@@ -974,7 +974,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 67,
+      "downloads": 69,
       "categories": [
         "tools",
         "workflow"
@@ -1335,7 +1335,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 185,
+      "downloads": 188,
       "categories": [
         "integrations",
         "tools",
@@ -1411,7 +1411,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 142,
+      "downloads": 144,
       "categories": [
         "interface"
       ],
@@ -1636,7 +1636,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 162,
+      "downloads": 163,
       "categories": [
         "workflow",
         "tools"
@@ -1842,7 +1842,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 332,
+      "downloads": 333,
       "categories": [
         "workflow",
         "interface"
@@ -1961,7 +1961,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 7499,
+      "downloads": 7588,
       "categories": [
         "interface",
         "workflow"
@@ -2108,7 +2108,7 @@
     },
     {
       "id": "the-museion",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "name": {
         "en": "The Museion",
         "zh-CN": "缪斯殿"
@@ -2130,18 +2130,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.2/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.3/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.2/hub-light.webp",
-        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.2/hub-dark.webp",
-        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.2/workspace.webp",
-        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.2/report-reader.webp"
+        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.3/hub-light.webp",
+        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.3/hub-dark.webp",
+        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.3/workspace.webp",
+        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.3/report-reader.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.2/the-museion.zip",
-      "sha256": "74ffc441f26eb2583790578184aa2a2947b88a1d7594920895aa3eff665d511f",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.3/the-museion.zip",
+      "sha256": "4d6d94d459401a69cc1d55d49eaf0f9c33331c786617590e805de97aef91533e",
       "slots": [],
       "publishedAt": "2026-12-01T15:01:02Z",
-      "updatedAt": "2026-12-01T15:01:02Z",
+      "updatedAt": "2026-12-03T06:51:38Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2155,6 +2155,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.1.3",
+          "publishedAt": "2026-12-03T06:51:38Z",
+          "notes": "### 安全加固更新（落实官方上架复核非阻断建议）\n\n1. **独立 HTML 报告导出净化与 CSP 加固（`src/backend/export.ts`）**：\n   - 在 `marked` 解析阶段启用受限自定义 Renderer（过滤非 `<br />` 的原始 HTML、校验 `http:/https:/mailto:/#` 链接与 `https:/data:image/(png|jpeg|webp|gif);base64` 图片来源、补充 `rel=\"noopener noreferrer\"`），并叠加白名单标签与属性二次净化 `sanitizeExportedHtml()`（剥离 `<script>/<style>/<iframe>/<svg>/<object>`、事件处理属性及畸形嵌套）。\n   - 在独立导出文档 `<head>` 注入 `<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; img-src data: https:; object-src 'none'; base-uri 'none'; form-action 'none';\" />`。\n2. **`meetingId` 格式与目录边界校验 + 图片魔数校验（`src/backend/storage.ts`, `src/backend/rpc.ts`）**：\n   - 全量收紧 `meetingId` 格式（`^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$`）与 `meetingsDir` / `audio` / `slides` `path.resolve` 前缀边界。\n   - `deleteAudioSegmentsOnly`、`meetings/delete-audio` 与 `meetings/import-slide` 均在任何磁盘写入或 `rmSync` 前先核验数据库记录存在。\n   - `meetings/import-slide` 改为基于二进制头魔数校验真实图片格式（PNG / JPEG / WebP）并按真实格式规范扩展名，拒绝伪装内容与不存在会议的写入。\n\n### 校验信息\n- 唯一扩展包：`the-museion.zip`（`SHA-256: 4d6d94d459401a69cc1d55d49eaf0f9c33331c786617590e805de97aef91533e`）\n- 测试：`npm run typecheck && npm run build && npm run pack && npm test`（9/9 通过）；`dist/` 静态扫描仅 `backend/index.mjs` 引用 `child_process`，前端零危险模式命中。",
+          "url": "https://github.com/mythezone/codexhost-ext-the-museion/releases/tag/v0.1.3"
+        },
         {
           "version": "0.1.2",
           "publishedAt": "2026-12-01T15:01:02Z",
