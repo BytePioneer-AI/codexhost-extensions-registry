@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T03:37:42.311Z",
+  "generatedAt": "2026-12-03T04:51:19.434Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 189,
+      "downloads": 191,
       "categories": [
         "workflow",
         "tools"
@@ -98,6 +98,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "workflow",
         "tools",
@@ -178,7 +179,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 525,
+      "downloads": 527,
       "categories": [
         "analytics",
         "interface"
@@ -252,7 +253,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 42,
+      "downloads": 47,
       "categories": [
         "interface",
         "workflow"
@@ -331,7 +332,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 45,
+      "downloads": 46,
       "categories": [
         "appearance",
         "interface"
@@ -377,7 +378,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 191,
+      "downloads": 193,
       "categories": [
         "appearance",
         "interface"
@@ -510,6 +511,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "appearance",
         "interface"
@@ -555,45 +557,54 @@
     },
     {
       "id": "codexhost-chat-width",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "name": {
         "en": "Island for Codex",
         "zh-CN": "Island · Codex 界面优化"
       },
       "description": {
-        "en": "A cleaner Codex workspace with floating panels, custom colors, and adjustable chat width.",
-        "zh-CN": "把 Codex 界面整理成简洁的悬浮岛，自定义面板配色，并随手调整对话宽度。"
+        "en": "Floating panels, custom colors, and adjustable chat width for Codex. Edit and sync CLI instructions from native settings.",
+        "zh-CN": "简洁的悬浮岛、自定义配色和可调对话宽度。也可以在 Codex 原生设置里编辑和同步 CLI 的全局指令。"
       },
       "details": {
-        "en": "In Settings → Appearance → Theme → Custom themes, choose island 毛玻璃. The theme follows light and dark mode, and you can customize the window, conversation list, chat area, and right panel separately. Drag either edge of the conversation to adjust its width, or double-click to reset.",
-        "zh-CN": "在「设置 → 外观 → 主题 → 自定义主题」中选择「island 毛玻璃」。主题适配浅色和深色模式，可分别设置窗口底色、左侧会话栏、中间对话区和右侧面板的颜色。靠近聊天内容两侧可拖动调宽，双击恢复默认宽度。"
+        "en": "Choose Island Frosted Glass in Settings → Appearance → Theme → Custom themes. The layout follows light and dark mode, supports four independent panel colors, and lets you drag either edge of the chat to resize it. Under Personalization → Custom instructions, switch between supported CLI instruction files and sync the global Codex AGENTS.md on demand. Island follows Codex's display language, with English as the fallback.",
+        "zh-CN": "在「设置 → 外观 → 主题 → 自定义主题」选择「island 毛玻璃」。主题适配浅色和深色模式，支持四个区域单独配色，拖动对话两侧可调宽。在「个性化 → 自定义指令」里切换受支持的 CLI 指令文件，并按需同步 Codex 的全局 AGENTS.md。界面文案跟随 Codex 的语言设置。"
       },
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
-      "stars": 0,
-      "downloads": 112,
+      "stars": 1,
+      "downloads": 113,
       "categories": [
         "appearance",
         "interface"
       ],
       "trustTier": "community",
+      "icon": "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.1/island-icon.png",
       "screenshots": [
-        "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.0/island-dark.png",
-        "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.0/island-light.png"
+        "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.1/island-cover.png",
+        "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.1/island-dark.png",
+        "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.1/island-light.png"
       ],
-      "downloadUrl": "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.0/codexhost-island-0.1.0.zip",
-      "sha256": "767bc7552df18cb6f736e09c312abcb92a0a7c6feb0bd097de8ebc1323395dee",
+      "downloadUrl": "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.1/codexhost-island-0.1.1.zip",
+      "sha256": "9dd8038a84b37e55c21a62eac40de3c86fb99418feb4f9c9bc4e47f56177b5ac",
       "slots": [],
       "publishedAt": "2026-11-27T03:28:00Z",
-      "updatedAt": "2026-11-27T03:28:00Z",
+      "updatedAt": "2026-12-03T04:47:56Z",
       "format": "codexhost",
       "targets": [
         "desktop"
       ],
       "apis": {
-        "desktop": 1
+        "desktop": 1,
+        "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.1.1",
+          "publishedAt": "2026-12-03T04:47:56Z",
+          "notes": "## Island 0.1.1\n\n- 在 Codex 的「个性化 → 自定义指令」中编辑受支持 CLI 的全局指令，按需同步 Codex 的 AGENTS.md。重复同步只更新同步段。\n- 插件文案随 Codex 的界面语言切换，支持中文和英文。\n- 统一悬浮岛间距，去掉标题栏和侧栏交界处残留的分隔线。\n- 更新市场封面和图标。\n\n## English\n\n- Edit supported CLI instruction files from Codex's native Personalization settings. Sync updates a marked block while preserving the rest of the file.\n- Island follows Codex's display language in Chinese and English.\n- Consistent panel spacing and fewer visible dividers.\n- New marketplace cover and icon.",
+          "url": "https://github.com/NIU-001-LIU/codexhost-island/releases/tag/v0.1.1"
+        },
         {
           "version": "0.1.0",
           "publishedAt": "2026-11-27T03:28:00Z",
@@ -620,7 +631,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 53,
+      "downloads": 54,
       "categories": [
         "tools",
         "workflow"
@@ -745,6 +756,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "interface",
         "workflow"
@@ -1228,7 +1240,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 202,
+      "downloads": 203,
       "categories": [
         "integrations",
         "tools"
@@ -1305,7 +1317,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 171,
+      "downloads": 172,
       "categories": [
         "integrations",
         "tools",
@@ -1381,7 +1393,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 114,
+      "downloads": 120,
       "categories": [
         "interface"
       ],
@@ -1454,7 +1466,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 20,
+      "downloads": 26,
       "categories": [
         "appearance",
         "workflow",
@@ -1606,7 +1618,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 155,
+      "downloads": 158,
       "categories": [
         "workflow",
         "tools"
@@ -1659,7 +1671,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 151,
+      "downloads": 154,
       "categories": [
         "workflow",
         "tools"
@@ -1736,7 +1748,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 263,
+      "downloads": 266,
       "categories": [
         "tools",
         "workflow"
@@ -1812,7 +1824,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 323,
+      "downloads": 328,
       "categories": [
         "workflow",
         "interface"
@@ -1892,7 +1904,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 313,
+      "downloads": 314,
       "categories": [
         "interface",
         "workflow"
@@ -1931,7 +1943,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 7133,
+      "downloads": 7260,
       "categories": [
         "interface",
         "workflow"
@@ -2014,7 +2026,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 635,
+      "downloads": 640,
       "categories": [
         "workflow",
         "tools"
@@ -2094,7 +2106,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "workflow",
         "tools"
@@ -2163,7 +2175,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 139,
+      "downloads": 140,
       "categories": [
         "appearance",
         "interface"
@@ -2243,7 +2255,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 33,
+      "downloads": 34,
       "categories": [
         "tools",
         "workflow"
