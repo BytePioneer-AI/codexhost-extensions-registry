@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T11:36:07.113Z",
+  "generatedAt": "2026-12-03T11:37:32.209Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1964,7 +1964,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 8182,
+      "downloads": 8170,
       "categories": [
         "interface",
         "workflow"
