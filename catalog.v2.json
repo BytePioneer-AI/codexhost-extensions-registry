@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T08:11:18.490Z",
+  "generatedAt": "2026-12-03T09:01:33.653Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 201,
+      "downloads": 206,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
       "stars": 0,
-      "downloads": 8,
+      "downloads": 9,
       "categories": [
         "workflow",
         "tools",
@@ -178,8 +178,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 1,
-      "downloads": 582,
+      "stars": 3,
+      "downloads": 592,
       "categories": [
         "analytics",
         "interface"
@@ -253,7 +253,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 84,
+      "downloads": 91,
       "categories": [
         "interface",
         "workflow"
@@ -332,7 +332,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 48,
+      "downloads": 49,
       "categories": [
         "appearance",
         "interface"
@@ -378,7 +378,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 219,
+      "downloads": 223,
       "categories": [
         "appearance",
         "interface"
@@ -570,7 +570,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 123,
+      "downloads": 124,
       "categories": [
         "appearance",
         "interface"
@@ -634,7 +634,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 59,
+      "downloads": 62,
       "categories": [
         "tools",
         "workflow"
@@ -694,7 +694,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 35,
+      "downloads": 37,
       "categories": [
         "workflow",
         "tools"
@@ -759,7 +759,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "interface",
         "workflow"
@@ -971,7 +971,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 80,
+      "downloads": 84,
       "categories": [
         "tools",
         "workflow"
@@ -1041,8 +1041,8 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
-      "stars": 0,
-      "downloads": 9,
+      "stars": 1,
+      "downloads": 10,
       "categories": [
         "tools",
         "workflow"
@@ -1255,7 +1255,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 212,
+      "downloads": 214,
       "categories": [
         "integrations",
         "tools"
@@ -1332,7 +1332,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 192,
+      "downloads": 194,
       "categories": [
         "integrations",
         "tools",
@@ -1392,7 +1392,7 @@
     },
     {
       "id": "model-tier-picker",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "name": {
         "en": "ThinkShift",
         "zh-CN": "思考换挡"
@@ -1408,23 +1408,23 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 155,
+      "downloads": 180,
       "categories": [
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.5/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.6/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.5/gpt-ultra-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.5/gpt-ultra-light-en.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.5/gemini-3-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.5/haiku-auto-en.png"
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.6/gpt-ultra-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.6/gpt-ultra-light-en.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.6/gemini-3-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.6/haiku-auto-en.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.5/model-tier-picker-0.2.5.zip",
-      "sha256": "d09ce002199f51b705dc8fdbcd14e62d3c2da8b1984d148a7540b0ae589bdfd5",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.6/model-tier-picker-0.2.6.zip",
+      "sha256": "fc26f930d1e4d1d833bb01993e0845bd6e48f2e68fbf5daf9f9d77637812644f",
       "slots": [],
       "publishedAt": "2026-11-28T06:37:19Z",
-      "updatedAt": "2026-12-03T08:05:52Z",
+      "updatedAt": "2026-12-03T08:59:42Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1435,6 +1435,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.2.6",
+          "publishedAt": "2026-12-03T08:59:42Z",
+          "notes": "## 思考换挡 0.2.6\n\n- 修复 Web 模型列表的两处显示问题（[#1](https://github.com/sduhantao-maker/codexhost-thinkshift/issues/1)）：\n  - 选中行的高亮原来只盖住模型名，右侧星标另有一块浅色底。现在选中和悬停的底色铺满整行，星标和模型名在同一块高亮里。\n  - 搜索框的占位文字原来贴着左边缘。现在搜索框保留左右留白，不再被宿主样式清零。\n\n## ThinkShift 0.2.6\n\n- Fixed two display problems in the Web model list ([#1](https://github.com/sduhantao-maker/codexhost-thinkshift/issues/1)):\n  - The selected row's highlight covered only the model name, and the star on the right sat on a separate lighter patch. Selected and hover fills now span the whole row, so the star shares the name's highlight.\n  - The search placeholder touched the left edge of the field. The search field now keeps its side padding, and the host's styles no longer reset it.",
+          "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.6"
+        },
         {
           "version": "0.2.5",
           "publishedAt": "2026-12-03T08:05:52Z",
@@ -1458,12 +1464,6 @@
           "publishedAt": "2026-11-28T07:29:27Z",
           "notes": "## 思考换挡 0.2.1\n\n- 修复新对话中切换档位时面板闪动。宿主在选档期间会把 Harness 图标换成加载圈，插件不再因此重建滑杆，滑块不会跳回旧档位，说明文字和面板高度保持不变。\n- 输入框信号格不再显示灰色。还没展开过菜单的模型（例如 Antigravity 的 Gemini 4 Carbon）按同一 Harness 其他模型的档位或通用强度顺序估计格数；展开一次后改用实际刻度。\n- 已记住的档位只增不清。刷新模型目录、查看其他模型都不再清空记录。使用常见档位名称的提供方（如 DeepSeek）也会显示档位说明。\n\n## ThinkShift 0.2.1\n\n- Fixed the panel flickering when changing tiers in a new conversation. The host shows a spinner instead of the Harness icon while a selection is pending; the picker no longer rebuilds its slider, snaps the thumb back or drops the description.\n- The composer signal is no longer gray. Models whose menu has not been opened yet, such as Gemini 4 Carbon in Antigravity, are ranked from the same Harness's other models or the usual strength order until their own stops are read.\n- Remembered tiers only grow or get corrected. A model directory reload or reading another model no longer clears them. Providers that use the usual tier names, such as DeepSeek, also show tier descriptions.",
           "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.1"
-        },
-        {
-          "version": "0.2.0",
-          "publishedAt": "2026-11-28T06:37:19Z",
-          "notes": "## 思考换挡 0.2.0\n\n提交到 CodexHost 插件市场的第一个版本。\n\n- 更名为「思考换挡」（ThinkShift），换用新图标，补充市场详情介绍。\n- 修复新开对话、发送首条消息后或刷新页面后，输入框信号格变灰、需要重新展开模型菜单才恢复的问题。核实过的档位按主机共享，并保存在本机浏览器存储中。\n- 扩展 ID 仍为 `model-tier-picker`，旧版「模型档位选择」可以直接升级。\n\n安装：在 CodexHost 插件中心搜索「思考换挡」；或下载下方的 `model-tier-picker-0.2.0.zip`，在插件中心导入本地 .zip。\n\n## ThinkShift 0.2.0\n\nThe first version submitted to the CodexHost extension market.\n\n- Renamed to ThinkShift with a new icon and store details.\n- Fixed the composer signal turning gray in new conversations, after the first message or after a page reload until the model menu was opened again. Verified tiers are now shared per Host and kept in local browser storage.\n- The extension ID stays `model-tier-picker`, so Model Tier Picker installs upgrade in place.\n\nInstall: search for ThinkShift in the CodexHost extension center, or download `model-tier-picker-0.2.0.zip` below and import it as a local .zip.",
-          "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.0"
         }
       ],
       "featured": true,
@@ -1639,7 +1639,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 166,
+      "downloads": 167,
       "categories": [
         "workflow",
         "tools"
@@ -1692,7 +1692,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 157,
+      "downloads": 160,
       "categories": [
         "workflow",
         "tools"
@@ -1769,7 +1769,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 269,
+      "downloads": 270,
       "categories": [
         "tools",
         "workflow"
@@ -1845,7 +1845,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 337,
+      "downloads": 340,
       "categories": [
         "workflow",
         "interface"
@@ -1925,7 +1925,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 319,
+      "downloads": 320,
       "categories": [
         "interface",
         "workflow"
@@ -1964,7 +1964,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 7703,
+      "downloads": 7754,
       "categories": [
         "interface",
         "workflow"
@@ -2047,7 +2047,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 660,
+      "downloads": 666,
       "categories": [
         "workflow",
         "tools"
@@ -2202,7 +2202,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 144,
+      "downloads": 147,
       "categories": [
         "appearance",
         "interface"
