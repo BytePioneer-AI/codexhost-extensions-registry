@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T06:43:08.683Z",
+  "generatedAt": "2026-12-03T06:46:54.951Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -179,7 +179,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 559,
+      "downloads": 560,
       "categories": [
         "analytics",
         "interface"
@@ -253,7 +253,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 70,
+      "downloads": 71,
       "categories": [
         "interface",
         "workflow"
@@ -362,7 +362,7 @@
     },
     {
       "id": "claude-style",
-      "version": "1.8.1",
+      "version": "1.9.1",
       "name": {
         "en": "Claude Style",
         "zh-CN": "Claude 风格主题"
@@ -384,18 +384,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.8.1/icon.png",
+      "icon": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.9.1/icon.png",
       "screenshots": [
-        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.8.1/preview-light.png",
-        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.8.1/preview-dark.png"
+        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.9.1/preview-light.png",
+        "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.9.1/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.8.1/claude-style-1.8.1.zip",
-      "sha256": "c2c4782e638d6c2a7771b4340e44646611a6030a46e4886f9233f9f012e51271",
+      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.9.1/claude-style-1.9.1.zip",
+      "sha256": "ebd855c77ac9782507d2d14f301b1906dec9e84bab446a798aaee3a70354dfff",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-27T14:52:11Z",
-      "updatedAt": "2026-12-02T13:42:23Z",
+      "updatedAt": "2026-12-03T06:42:29Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -407,6 +407,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.9.1",
+          "publishedAt": "2026-12-03T06:42:29Z",
+          "notes": "## What's New in v1.9.1\n\n- **Sidebar Frosted & Liquid Glass**: Dedicated non-scrolling `::before` GPU backdrop plate with custom enable toggle, blur slider (`8–36px`), airy **Frosted Matte Glass**, and optical **Liquid Glass** (SVG `feTurbulence` + `feDisplacementMap` refraction + specular rim), plus Frosted Menus & Popovers (`frostedMenus`), High-Contrast mode (`highContrast`), Corner Style presets (`sharp` / `default` / `soft`), and compact collapsed-sidebar Claude sunburst mark.\n- **Built-in Ambient Theme Backgrounds**: 4 adaptive light/dark ambient gradients (`warm-aurora`, `prism-mist`, `forest-glass`, `midnight-silk`) + local wallpaper upload + blur slider, defaulting to `none` for full compatibility with `theme-background`.\n- **8 Typography Presets & Font Weight Control**: Added Humanist Sans, Classic Songti, Calligraphic WenKai, and Soft Rounded presets, expanded 3-role recommended font chips, and added custom **Font Weight** (`300` / `400` / `500` / `600`).\n- **Studio JSON Export/Import & Freeform Storage**: Removed restrictive `settingsSchema` whitelist (matching `theme-background`) so all 40+ Studio settings persist reliably on Web & Desktop, with one-click JSON export/import.\n- **Critical Bug Fixes**:\n  - Fixed infinite upward scroll-jumping when opening existing long conversations (defaulted `rowSkip` to `false` and guarded offscreen skipping to measured rows only).\n  - Eliminated screen flicker by splitting static overlay/font/dynamic `<style>` nodes with diff caching and removing blanket `opacity: 0` turn entrance animations.\n  - Added modal hit-testing so the top-left Claude brand overlay hides cleanly beneath Settings/dialogs.",
+          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.1"
+        },
         {
           "version": "1.8.1",
           "publishedAt": "2026-12-02T13:42:23Z",
@@ -430,12 +436,6 @@
           "publishedAt": "2026-11-29T08:24:22Z",
           "notes": "### v1.7.4 — Desktop Brand & Mobile Sidebar Stability\n\n- **Restored Desktop Top-Left Claude Logo**: Relaxed brand target matching to allow `div` / `svg` / `header` wrappers within top-left bounds (`width <= 320px`, `height <= 96px`, `top < 120px`).\n- **Protected Mobile Sidebar Drawer**: Enforced container guards excluding `aside`, `nav`, `[role=\"dialog\"]`, `[data-cx-region=\"sidebar\"]`, and any element containing conversation list items (`treeitem`, `listitem`, `chat-turn`), ensuring mobile sidebar drawers open normally without overlap or hiding.",
           "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.7.4"
-        },
-        {
-          "version": "1.7.3",
-          "publishedAt": "2026-11-29T08:19:18Z",
-          "notes": "### v1.7.3 — Mobile Sidebar & Brand Hotfix\n\n- **Fixed Mobile Sidebar Disappearing & Misplaced Claude Logo**: Tightened brand target matching to strictly exclude structural containers (`aside`, `nav`, `[role=\"dialog\"]`, `[data-cx-region]`) and enforce single-line top-left bounds (`width <= 240px`, `height <= 56px`, `top < 110px`), preventing the mobile sidebar drawer from being hidden (`opacity: 0`) or having the Claude logo centered above the composer.\n- **Mobile Touch Polish**: Disabled `.cs-peek-zone` on mobile/touch viewports (`<= 768px` / `pointer: coarse`).",
-          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.7.3"
         }
       ]
     },
@@ -974,7 +974,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 64,
+      "downloads": 67,
       "categories": [
         "tools",
         "workflow"
@@ -1961,7 +1961,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 7459,
+      "downloads": 7499,
       "categories": [
         "interface",
         "workflow"
@@ -2044,7 +2044,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 655,
+      "downloads": 656,
       "categories": [
         "workflow",
         "tools"
