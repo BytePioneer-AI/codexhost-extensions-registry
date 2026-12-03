@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T03:06:08.161Z",
+  "generatedAt": "2026-12-03T03:27:20.145Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -81,6 +81,86 @@
       ]
     },
     {
+      "id": "background-shells",
+      "version": "1.4.0",
+      "name": {
+        "en": "Shell Background Panel",
+        "zh-CN": "Shell后台面板"
+      },
+      "description": {
+        "en": "See what a Claude Code agent left running after the turn “finished”: background shells (status, runtime, command, live output, stop) and scheduled prompts from CronCreate / ScheduleWakeup (next run countdown, fired / cancelled / lost). CLI-style “· 1 shell · ⏰ 1 scheduled ·” pill under the composer, plus a page across sessions.",
+        "zh-CN": "查看 Claude Code Agent 在一轮「已完成」后仍在后台进行的事情：后台 Shell（状态、运行时长、命令、实时输出、停止）以及 CronCreate / ScheduleWakeup 创建的定时任务（下次执行倒计时、已执行 / 已取消 / 已丢失）。输入框下方显示与 CLI 类似的「· 1 shell · ⏰ 1 个定时 ·」标记，另有跨会话汇总页面。"
+      },
+      "details": {
+        "en": "### Why\n\nWhen a Claude Code agent starts a long command with `run_in_background` (or a command is moved to the background after the 2‑minute timeout), codexhost shows the turn as **finished** — but the shell is still running and nothing on screen says so. The Claude Code CLI shows `· 1 shell ·` and a *Shell details* dialog for this; this plugin brings the same view to codexhost.\n\n### Features\n\n- **Composer pill (CH Web)**: `· 1 shell · running ·` appears under the input box of the current conversation while its shells run (and for 15 minutes after they finish, configurable).\n- **Shell details**, like the CLI: status (`running` / `completed (exit 0)` / `failed (exit 128)` / `killed`), live runtime, command, description, start time, completion summary, PIDs and the **live output tail** (ANSI colours stripped, `\\r` progress lines collapsed). Keys: `↑/↓` `Enter` `←` `Esc` and `x` to stop.\n- **Stop** a running shell (two-step confirm). The process group that owns the shell's output file receives `SIGTERM`; the agent then gets the normal completion notice.\n- **Independent page** (Desktop and Web): every background shell across all sessions, grouped by conversation, filter *Running / 24 hours / 7 days*.\n- **Desktop widget**: a small badge in the corner while any shell is running.\n\n### Scheduled tasks (1.1)\n\nReminders and loops created with `CronCreate` (one-shot or recurring) and `ScheduleWakeup` are listed too: cron expression, **next run with a live countdown**, fire history, 7‑day expiry of recurring jobs, and whether the session's Claude process is still alive. Session-only jobs die with that process — the plugin marks them **lost** so you know they will not fire. `CronDelete` shows as *cancelled*.\n\n### Timers (1.2–1.3)\n\nAgents often wait with a background shell instead of a cron job. Shells that only wait are shown as **timers**: `sleep 300`, `caffeinate -t 300`, `perl -e 'select(undef,undef,undef,300)'`, `python3 -c 'import time; time.sleep(300)'`, `node -e 'setTimeout(()=>{},300000)'`, `ping -c 301 -i 1 127.0.0.1`, `timeout 300 tail -f /dev/null`, or a shell described as “Wait 5 minutes” / “5分待つ” / “等待5分钟”. Timers: they count as scheduled in the pill (`· ⏱ 1 scheduled · next in 3m 25s ·`), and the list and details show when they end with a live countdown. You can stop them like any shell.\n\n### How it works\n\nA small Node backend (one shared instance, no dependencies) tails the Claude Code transcripts in `~/.claude/projects` incrementally, maps codexhost threads to Claude Code sessions through codexhost's mapping store, reads the output files Claude Code writes under `/tmp/claude-<uid>/…/tasks/*.output`, and asks `lsof` (or `/proc` on Linux) whether a shell is still alive. Nothing is sent anywhere; all reads are local and read-only except the explicit *Stop* action.\n\n### Limits\n\n- Only **Claude Code** sessions. Codex sessions are not covered yet.\n- Shells of **remote** sessions are not visible (the backend reads local files).\n- Windows is not supported for live status / stop (no `lsof`).",
+        "zh-CN": "### 为什么需要\n\nClaude Code Agent 用 `run_in_background` 启动长时间命令（或命令超过 2 分钟被自动转入后台）时，codexhost 会把这一轮显示为**已完成**，但 Shell 其实还在运行，界面上完全看不出来。Claude Code CLI 会显示 `· 1 shell ·` 和「Shell details」对话框；本插件把同样的视图带到 codexhost。\n\n### 功能\n\n- **输入框标记（CH Web）**：当前会话有后台 Shell 运行时，在输入框下方显示 `· 1 shell · 运行中 ·`（结束后仍保留 15 分钟，可设置）。\n- **Shell 详情**（与 CLI 一致）：状态（`运行中` / `已完成 (exit 0)` / `失败 (exit 128)` / `已停止`）、实时运行时长、命令、说明、开始时间、完成摘要、PID 以及**实时输出末尾**（去除 ANSI 颜色，合并 `\\r` 进度行）。快捷键：`↑/↓` `Enter` `←` `Esc`，`x` 停止。\n- **停止** 正在运行的 Shell（需二次确认）：向持有该 Shell 输出文件的进程组发送 `SIGTERM`，Agent 随后会收到正常的结束通知。\n- **独立页面**（Desktop 与 Web）：按会话分组列出所有会话的后台 Shell，可筛选「运行中 / 24 小时 / 7 天」。\n- **Desktop 挂件**：有 Shell 运行时在窗口角落显示小标记。\n\n### 定时任务（1.1）\n\n`CronCreate`（一次性或循环）和 `ScheduleWakeup` 创建的提醒与循环也会列出：cron 表达式、**下次执行时间与实时倒计时**、执行记录、循环任务 7 天过期时间，以及本会话的 Claude 进程是否仍在运行。仅本会话的任务会随进程结束而消失——插件会标记为**已丢失**，让你知道它不会再执行。`CronDelete` 显示为「已取消」。\n\n### 计时器（1.2–1.3）\n\nAgent 经常用后台 Shell 代替 cron 来等待。只用于等待的 Shell 会显示为**计时器**：`sleep 300`、`caffeinate -t 300`、`perl -e 'select(undef,undef,undef,300)'`、`python3 -c 'import time; time.sleep(300)'`、`node -e 'setTimeout(()=>{},300000)'`、`ping -c 301 -i 1 127.0.0.1`、`timeout 300 tail -f /dev/null`，或说明为「Wait 5 minutes / 5分待つ / 等待5分钟」的 Shell。计时器：在标记中计入定时（`· ⏱ 1 个定时 · 3m 25s 后执行 ·`），列表与详情显示结束时间和实时倒计时，也可以像普通 Shell 一样停止。\n\n### 工作原理\n\n一个无依赖的单实例 Node 后端增量读取 `~/.claude/projects` 下的 Claude Code 会话记录，通过 codexhost 的映射存储把 Thread 对应到 Claude Code 会话，读取 Claude Code 写在 `/tmp/claude-<uid>/…/tasks/*.output` 的输出文件，并用 `lsof`（Linux 下用 `/proc`）判断 Shell 是否仍在运行。不会向外发送任何数据；除了手动「停止」以外全部是本机只读操作。\n\n### 限制\n\n- 仅支持 **Claude Code** 会话；暂不支持 Codex 会话。\n- **远程**会话的 Shell 不可见（后端读取的是本机文件）。\n- Windows 不支持实时状态与停止（没有 `lsof`）。"
+      },
+      "author": "SgAlice",
+      "repository": "https://github.com/SgAlice/codexhost-background-shells",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "tools",
+        "interface"
+      ],
+      "trustTier": "community",
+      "icon": "https://raw.githubusercontent.com/SgAlice/codexhost-background-shells/824eda14f1e60cc78f2e0f1de61414efc0d205c8/assets/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/SgAlice/codexhost-background-shells/824eda14f1e60cc78f2e0f1de61414efc0d205c8/assets/preview-list.png",
+        "https://raw.githubusercontent.com/SgAlice/codexhost-background-shells/824eda14f1e60cc78f2e0f1de61414efc0d205c8/assets/preview-schedule.png",
+        "https://raw.githubusercontent.com/SgAlice/codexhost-background-shells/824eda14f1e60cc78f2e0f1de61414efc0d205c8/assets/preview-popover.png",
+        "https://raw.githubusercontent.com/SgAlice/codexhost-background-shells/824eda14f1e60cc78f2e0f1de61414efc0d205c8/assets/preview-page.png"
+      ],
+      "downloadUrl": "https://github.com/SgAlice/codexhost-background-shells/releases/download/v1.4.0/background-shells-1.4.0.zip",
+      "sha256": "fb919db8098145d15fedab6d15b7c44031da8b5bc997694040f9e9f833e514c3",
+      "slots": [],
+      "publishedAt": "2026-12-02T17:39:01Z",
+      "updatedAt": "2026-12-02T17:39:01Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "widget": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.4.0",
+          "publishedAt": "2026-12-02T17:39:01Z",
+          "notes": "## 1.4.0\n\n- Renamed to **Shell后台面板 / Shell Background Panel**. The extension ID stays `background-shells`, so existing installs update in place.\n\n### 中文\n- 插件更名为 **Shell后台面板**。扩展 ID 仍为 `background-shells`，已安装的副本可直接更新。",
+          "url": "https://github.com/SgAlice/codexhost-background-shells/releases/tag/v1.4.0"
+        },
+        {
+          "version": "1.3.0",
+          "publishedAt": "2026-12-02T17:25:31Z",
+          "notes": "## 1.3.0\n\n- **More timers recognised.** Besides `sleep N`, these wait-only shells now show as timers with a countdown:\n  - `caffeinate -t N`\n  - `perl -e 'select(undef,undef,undef,N)'`, and `perl` / `ruby -e 'sleep N'`\n  - `python3 -c 'import time; time.sleep(N)'`\n  - `node -e 'setTimeout(()=>{},MS)'`\n  - `ping -c N -i I` to localhost, or a ping lasting 30 s or more\n  - `timeout N tail -f /dev/null`\n- When the command is not recognised, the agent's description can still mark a shell as a timer, for example \"Wait 5 minutes\", \"5分待つ\" or \"等待5分钟\".\n- Timer labels no longer say \"sleep\": `⏱ 5m · Timer`.\n\n### 中文\n- **识别更多计时器**：除了 `sleep N`，以下只用于等待的 Shell 现在也会显示为带倒计时的计时器：`caffeinate -t N`、perl/ruby/python/node 的定时等待、ping 本机（或持续 30 秒以上的 ping），以及 `timeout N tail -f /dev/null`。\n- 命令无法识别时，也会根据 Agent 写的说明判断，例如「Wait 5 minutes」「5分待つ」「等待5分钟」。\n- 计时器标签不再显示「sleep」：`⏱ 5m · 计时器`。",
+          "url": "https://github.com/SgAlice/codexhost-background-shells/releases/tag/v1.3.0"
+        },
+        {
+          "version": "1.2.4",
+          "publishedAt": "2026-12-02T17:19:49Z",
+          "notes": "## 1.2.4\n\n- **Fixed:** shells that an agent stopped with `TaskStop` were shown as \"exited (unreported)\". Claude Code sends no completion notice for `TaskStop`; it only writes `[killed]` at the end of the output file. The plugin now reads that marker and the `[exited with code N]` marker, so these shells show correctly as **stopped**, **completed** or **failed**.\n- Clearer wording for shells whose result really is unknown: \"ended (result unknown)\".\n\n### 中文\n- **修复**：Agent 用 `TaskStop` 停止的 Shell 以前会显示为「已退出（未上报）」。Claude Code 对 `TaskStop` 不发送完成通知，只会在输出文件末尾写入 `[killed]`。现在插件会读取这个标记以及 `[exited with code N]`，正确显示为**已停止**、**已完成**或**失败**。\n- 结果确实未知的 Shell 改为显示「已结束（结果未知）」，含义更清楚。",
+          "url": "https://github.com/SgAlice/codexhost-background-shells/releases/tag/v1.2.4"
+        },
+        {
+          "version": "1.2.3",
+          "publishedAt": "2026-12-02T17:06:18Z",
+          "notes": "## 1.2.3\n\n- With the plain pill style (the default), the status dot now stays grey in every state. Before this fix, it still turned red for failed shells. The pill never changes colour, whatever happens: errors, lost or missed schedules, and so on. Colours only appear if you choose *Accent colours*.\n\n### 中文\n- 使用朴素标记样式（默认）时，状态圆点在任何状态下都保持灰色。修复前，Shell 失败时圆点仍会变红。现在无论出现错误、任务丢失还是未执行，标记的颜色都不会改变；只有在设置中选择「彩色强调」时才会显示颜色。",
+          "url": "https://github.com/SgAlice/codexhost-background-shells/releases/tag/v1.2.3"
+        },
+        {
+          "version": "1.2.2",
+          "publishedAt": "2026-12-02T17:03:03Z",
+          "notes": "## 1.2.2\n\n- By default, the composer pill now looks exactly like CH Web's own stats next to it. It uses the same font, size and grey text colour, has no background or border, and has the same hover highlight. All colours are removed.\n- The clock and timer icons are monochrome line icons instead of colour emoji.\n- New setting **Pill style**: *Plain* (default) or *Accent colours* (the coloured look of 1.1.1).\n\n### 中文\n- 默认情况下，输入框下方的标记现在与旁边 CH Web 自带的状态信息完全一致：相同的字体、字号和灰色文字，没有背景和边框，悬停效果也相同。所有颜色都已去掉。\n- 时钟和计时器图标改为单色线条图标，不再使用彩色 emoji。\n- 新增设置「标记样式」：朴素（默认）/ 彩色强调（即 1.1.1 的彩色样式）。",
+          "url": "https://github.com/SgAlice/codexhost-background-shells/releases/tag/v1.2.2"
+        }
+      ]
+    },
+    {
       "id": "ch-context",
       "version": "1.1.0",
       "name": {
@@ -98,7 +178,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 522,
+      "downloads": 525,
       "categories": [
         "analytics",
         "interface"
@@ -172,7 +252,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 35,
+      "downloads": 40,
       "categories": [
         "interface",
         "workflow"
@@ -297,7 +377,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 190,
+      "downloads": 191,
       "categories": [
         "appearance",
         "interface"
@@ -413,6 +493,67 @@
       ]
     },
     {
+      "id": "claude-ui",
+      "version": "1.6.46",
+      "name": {
+        "en": "Claude UI",
+        "zh-CN": "Claude UI"
+      },
+      "description": {
+        "en": "A Claude-inspired appearance for CodexHost: warm light/dark palette, the original Claude lockup, a pixel companion, Chinese permission copy, and resilient host-control compatibility.",
+        "zh-CN": "为 CodexHost 提供 Claude 风格外观：暖色明暗主题、原版 Claude 标识、像素宠物、中文权限文案与宿主控件兼容层。"
+      },
+      "details": {
+        "en": "### Highlights\n- Claude-style palette, typography, icons, and dialog surfaces for light and dark themes.\n- Original Claude sunburst and serif wordmark in the sidebar; a compact mark follows the collapsed rail and conversation title.\n- A pixel companion perched on the composer, with idle/working/approval/error states, drag and click interactions, and sidebar-follow behavior.\n- Companion hides on Context Insights, including the shadow-DOM composer dock and full page.\n- Localized Chinese permission labels, descriptions, and choices.\n- Settings page for appearance, typography, pet, compatibility status, and theme restore.\n\n### Compatibility\n- Web and Desktop surfaces.\n- Compatibility registry for host controls with fallbacks and a settings status card.\n- File-change cards, composer adornments, queues, popovers, and right-bar seams are isolated from the companion anchor.\n- Frontend-only; no backend, telemetry, or external network calls.\n\nClaude and the Claude logo are trademarks of Anthropic. This is an unofficial community theme and is not affiliated with Anthropic.",
+        "zh-CN": "### 主要功能\n- Claude 风格配色、字体、图标与对话框，支持明暗主题。\n- 侧栏原版 Claude 太阳芒与衬线字标；收起侧栏时使用紧凑标记并跟随会话标题。\n- 像素宠物停在输入框上沿，支持待命/工作/审批/错误状态、拖拽与点击互动、侧栏跟随。\n- 打开上下文洞察时隐藏宠物，覆盖 shadow DOM 的 composer dock 与完整页面。\n- 中文权限标签、说明与选项。\n- 设置页：外观、字体、宠物、兼容状态与主题恢复。\n\n### 兼容性\n- 支持 Web 与 Desktop 表面。\n- 宿主控件兼容注册表，带 fallback 与设置页状态卡。\n- 文件变更卡、composer 附饰、队列、popover 与右栏接缝不参与宠物锚点。\n- 纯前端；无 backend、无遥测、无外部网络请求。\n\nClaude 与 Claude 标志是 Anthropic 的商标；本项目为社区非官方主题，与 Anthropic 无隶属关系。"
+      },
+      "author": "CodexHost Claude UI",
+      "repository": "https://github.com/JraveCary/ch-claude-ui",
+      "stars": 0,
+      "categories": [
+        "appearance",
+        "interface"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/JraveCary/ch-claude-ui/releases/download/v1.6.46/icon.png",
+      "screenshots": [
+        "https://github.com/JraveCary/ch-claude-ui/releases/download/v1.6.46/composer.png",
+        "https://github.com/JraveCary/ch-claude-ui/releases/download/v1.6.46/thread.png",
+        "https://github.com/JraveCary/ch-claude-ui/releases/download/v1.6.46/permission.png"
+      ],
+      "downloadUrl": "https://github.com/JraveCary/ch-claude-ui/releases/download/v1.6.46/claude-ui-1.6.46.zip",
+      "sha256": "cc9df3e4f9d7d845f4bd20163fd99b3227eeac6fcba7f635ad87859846007566",
+      "slots": [],
+      "publishedAt": "2026-12-02T09:54:38Z",
+      "updatedAt": "2026-12-02T09:54:38Z",
+      "minCodexHostVersion": "0.31.0",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "widget": 1,
+        "desktop": 1,
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "1.6.46",
+          "publishedAt": "2026-12-02T09:54:38Z",
+          "notes": "**Full Changelog**: https://github.com/JraveCary/ch-claude-ui/compare/v1.6.45...v1.6.46",
+          "url": "https://github.com/JraveCary/ch-claude-ui/releases/tag/v1.6.46"
+        },
+        {
+          "version": "1.6.45",
+          "publishedAt": "2026-12-02T08:21:21Z",
+          "notes": "**Full Changelog**: https://github.com/JraveCary/ch-claude-ui/commits/v1.6.45",
+          "url": "https://github.com/JraveCary/ch-claude-ui/releases/tag/v1.6.45"
+        }
+      ]
+    },
+    {
       "id": "codexhost-chat-width",
       "version": "0.1.0",
       "name": {
@@ -430,7 +571,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 0,
-      "downloads": 111,
+      "downloads": 112,
       "categories": [
         "appearance",
         "interface"
@@ -716,7 +857,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 42,
+      "downloads": 43,
       "categories": [
         "interface",
         "tools"
@@ -767,7 +908,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 61,
+      "downloads": 62,
       "categories": [
         "tools",
         "workflow"
@@ -826,7 +967,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 0,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "tools",
         "workflow"
@@ -1039,7 +1180,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 201,
+      "downloads": 202,
       "categories": [
         "integrations",
         "tools"
@@ -1192,7 +1333,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 110,
+      "downloads": 113,
       "categories": [
         "interface"
       ],
@@ -1265,7 +1406,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 19,
+      "downloads": 20,
       "categories": [
         "appearance",
         "workflow",
@@ -1298,7 +1439,7 @@
         {
           "version": "1.0.13",
           "publishedAt": "2026-12-03T02:55:45Z",
-          "notes": "## Pet Companion 1.0.13\n\nThis release updates the standalone Pet Companion extension with the desktop status bubble and compact completion cards, while keeping the real Agent icons, names, task states, and parent/child session interactions in the task center.\n\n### Install\n\n- Desktop: Settings ? Plugins ? Import, then choose pet-companion.zip.\n- Web: Plugins ? Plugin Center ? Import, then choose pet-companion.zip.\n\nThe extension requires a Host build with extension activity, native window, and tab-icon services (including the APIs from CodexHost #1332). Session titles are supplied by the Host activity summary; when the Host supplies no title, the extension shows its localized untitled-session fallback. Restoring a preview-derived title requires the corresponding Host update as well.\n\nAssets include the install ZIP, SHA-256 checksum, extension icon, and the four screenshots listed by manifest.json.",
+          "notes": "## Pet Companion 1.0.13\n\nThis release updates the standalone Pet Companion extension with the desktop status bubble and compact completion cards, while keeping the real Agent icons, names, task states, and parent/child session interactions in the task center.\n\n### Install\n\n- Desktop: Settings > Plugins > Import, then choose pet-companion.zip.\n- Web: Plugins > Plugin Center > Import, then choose pet-companion.zip.\n\nThe extension requires a Host build with extension activity, native window, and tab-icon services (including the APIs from CodexHost #1332). Session titles are supplied by the Host activity summary; when the Host supplies no title, the extension shows its localized untitled-session fallback. Restoring a preview-derived title requires the corresponding Host update as well.\n\nAssets include the install ZIP, SHA-256 checksum, extension icon, and the four screenshots listed by manifest.json.",
           "url": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/tag/v1.0.13"
         },
         {
@@ -1703,7 +1844,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 312,
+      "downloads": 313,
       "categories": [
         "interface",
         "workflow"
@@ -1742,7 +1883,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 6899,
+      "downloads": 7072,
       "categories": [
         "interface",
         "workflow"
@@ -1825,7 +1966,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 628,
+      "downloads": 635,
       "categories": [
         "workflow",
         "tools"
@@ -2054,7 +2195,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 32,
+      "downloads": 33,
       "categories": [
         "tools",
         "workflow"
