@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T03:27:20.145Z",
+  "generatedAt": "2026-12-03T03:37:42.311Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -252,7 +252,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 40,
+      "downloads": 42,
       "categories": [
         "interface",
         "workflow"
@@ -724,6 +724,54 @@
           "publishedAt": "2026-11-26T14:17:42Z",
           "notes": "### 新变化\n\n- 独立页面改用《张张设计规范》1.2 的浅色主题：分段筛选、卡片式列表、标签胶囊，编辑和删除改为悬停出现的图标按钮。\n- 删除待办前会先弹出确认框，删除后有提示。\n- 加载时显示骨架屏，读取失败显示错误卡片和“重试”，保存失败弹出提示。\n- Codex Desktop 或 CH Web 切到深色主题时，页面保持浅色。\n\n### 安装\n\n下载 `DoThings-1.3.0.zip`，在插件中心「导入插件 → 本地 .zip」导入并开启。已装旧版时直接导入即可升级，待办数据会保留。",
           "url": "https://github.com/zxd-666/codexhost-dothings/releases/tag/v1.3.0"
+        }
+      ]
+    },
+    {
+      "id": "dual-session",
+      "version": "1.0.0",
+      "name": {
+        "en": "Dual Session",
+        "zh-CN": "会话双开"
+      },
+      "description": {
+        "en": "Add an \"Open in Side Pane\" action to the sidebar session menu so you can view two sessions side by side and swap them with one click.",
+        "zh-CN": "在左侧会话右键/更多菜单中添加「在侧栏中打开」，支持桌面端双开两个会话并一键互换主副工作区。"
+      },
+      "details": {
+        "en": "## Features\n\n- **Open in Side Pane**: Adds an **Open in Side Pane** option to every session's right-click and `...` More menu in the left sidebar on desktop viewports.\n- **Single Reusable Side Pane**: Keeps at most one secondary session pane open at a time. Opening another session seamlessly replaces the side pane content without recreating the frame.\n- **One-Click Swap**: Swap the main workspace session and the side pane session in place with a single click.\n- **Resizable Side-by-Side Layout**: Drag the left divider to resize the side pane; your preferred width is remembered automatically.\n\n## Notes\n\n- Designed for CodexHost Web on desktop screens (automatically disabled on narrow/mobile viewports).",
+        "zh-CN": "## 核心功能\n\n- **在侧栏中打开**：在左侧会话的右键菜单与 `...` 更多菜单中添加 **「在侧栏中打开」**，点击后在右侧展开副窗对照查看。\n- **单副窗无缝复用**：全页仅保留 1 个副窗；再次对其他会话点击「在侧栏中打开」时直接无刷新替换副窗内容，轻量不卡顿。\n- **一键互换主副工作区**：点击副窗顶栏的 **「互换主副」** 按钮，即可原地交换主工作区与副窗中的两个会话。\n- **自由拖拽调宽**：拖动副窗左边缘分割线即可调整宽度，并自动记忆偏好宽度。\n\n## 说明\n\n- 仅面向 CodexHost Web 桌面端（窄屏/手机端自动禁用，不注入菜单也不显示侧栏）。"
+      },
+      "author": "biground",
+      "repository": "https://github.com/biground/codexhost-plugin-dual-session",
+      "stars": 0,
+      "categories": [
+        "interface",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/biground/codexhost-plugin-dual-session/releases/download/v1.0.0/icon.png",
+      "screenshots": [
+        "https://github.com/biground/codexhost-plugin-dual-session/releases/download/v1.0.0/preview.png"
+      ],
+      "downloadUrl": "https://github.com/biground/codexhost-plugin-dual-session/releases/download/v1.0.0/dual-session-1.0.0.zip",
+      "sha256": "f1c8885b9162fe446884f945164022a35ff3b3c6708bbfa1d7881862df0d106d",
+      "slots": [],
+      "publishedAt": "2026-12-02T11:02:42Z",
+      "updatedAt": "2026-12-02T11:02:42Z",
+      "format": "codexhost",
+      "targets": [
+        "web"
+      ],
+      "apis": {
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-02T11:02:42Z",
+          "notes": "Initial release of Dual Session (会话双开) for CodexHost Web.\n\n- Add Open in Side Pane to sidebar session context / More menus (desktop >= 960px)\n- Single reusable side pane with instant session switching\n- One-click swap between main workspace and side pane\n- Resizable split layout with persisted width preference",
+          "url": "https://github.com/biground/codexhost-plugin-dual-session/releases/tag/v1.0.0"
         }
       ]
     },
@@ -1333,7 +1381,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 113,
+      "downloads": 114,
       "categories": [
         "interface"
       ],
@@ -1764,7 +1812,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 322,
+      "downloads": 323,
       "categories": [
         "workflow",
         "interface"
@@ -1883,7 +1931,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 7072,
+      "downloads": 7133,
       "categories": [
         "interface",
         "workflow"
@@ -2099,7 +2147,7 @@
     },
     {
       "id": "theme-background",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "name": {
         "en": "Theme Background",
         "zh-CN": "主题背景"
@@ -2121,19 +2169,19 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.5/icon.png",
+      "icon": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.6/icon.png",
       "screenshots": [
-        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.5/preview-dark.webp",
-        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.5/preview-settings.webp",
-        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.5/preview-light.webp"
+        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.6/preview-dark.webp",
+        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.6/preview-settings.webp",
+        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.6/preview-light.webp"
       ],
-      "downloadUrl": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.5/theme-background-1.1.5.zip",
-      "sha256": "6371721639b01c8fa99421e13f9620c16f0a75fd22edccf22e380ecf3cc36602",
+      "downloadUrl": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.6/theme-background-1.1.6.zip",
+      "sha256": "16379c16d43cf3fc0777ca71bb867f6dce6ac5cd42ad1f8fcda8be302626d43c",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-25T13:42:26Z",
-      "updatedAt": "2026-11-28T20:27:30Z",
+      "updatedAt": "2026-12-03T03:35:38Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2145,6 +2193,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.6",
+          "publishedAt": "2026-12-03T03:35:38Z",
+          "notes": "## Theme Background v1.1.6 / 主题背景 v1.1.6\n\n### What's Updated / 本次更新内容\n\n- **Streaming Scroll Performance Optimization / 任务执行期滚动流畅度深度优化**\n  - Replaced all root/shell/column descendant `:has()` selectors across Desktop and CH Web with lightweight JS host marks to eliminate Blink `RecalcStyle` storms during streaming output.\n  - Cached hot host/flow/composer/running DOM references with O(1) streaming subtree skips in `MutationObserver`, split lightweight pet/column/layout sync paths, and promoted CH Web conversation/sidebar backdrops onto GPU layers (`translateZ(0)`) without affecting sticky headers.\n  - Baked static non-animated wallpaper blur (`blur > 0`) once onto an offscreen Canvas instead of running live per-frame CSS `filter: blur()` during scroll (dynamic wallpapers retain full `2048px` resolution at `60fps`).\n  - Switched the otter's working screen pulse to stepped pixel frames, scoped `will-change` strictly to active working elements, and added manual `wheel`-initiated scroll muting (`180ms` debounce) so manual scrolling pauses `100ms` timer writes without breaking auto-tail-follow timing.\n  - 移除 Desktop 与 CH Web 根级/壳层/列容器上的后代 `:has()` 选择器并改用轻量 JS 标记，大幅降低流式输出期样式重算；缓存高频 DOM 引用并在 `MutationObserver` 中 O(1) 跳过流式消息子树；静态壁纸模糊改为单次 Canvas 离屏烘焙（动态壁纸保留 `2048px / 60fps` 无损渲染）；水獭执行态改为步进帧并新增手动滚轮 180ms 静默防抖。\n\n- **Composer Typing Smoothness Optimization / 输入框打字流畅度深度优化**\n  - Cached composer editor nodes and skipped Lexical/editor internal DOM mutations and CH Web editor `data-phase` toggles in `MutationObserver` (zero DOM queries per keystroke), with a 4-sibling tail fast-path for Desktop activity checks.\n  - Split `input` vs `keydown` listeners, reused a single timer extension flag instead of recreating timers on every keystroke, eliminated redundant dataset writes, and restricted click submit probes to `<button>` targets.\n  - Synchronized all 6 otter typing SVG child animations onto a unified `280ms` harmonic pixel clock (`350ms` in working mode) with `contain: layout style`, plus `translateZ(0)` compositor isolation on CH Web `[data-composer-card]::before` and `contain: style` on `[data-input-scroll]`.\n  - 缓存输入框编辑器节点并在 `MutationObserver` 中跳过打字期内部 DOM 与 `data-phase` 变更（每次击键零 DOM 查询）；拆分 `input`/`keydown` 并复用单定时器避免频繁重建；将水獭打字态 6 组 SVG 动画对齐到 `280ms` 同频像素时钟并补齐输入框底板 GPU 合成层隔离。\n\n- **Compact Otter Thinking Timer Bubble / 紧凑型水獭思考计时气泡**\n  - Removed redundant `\"思考中\" / \"已完成\"` text labels from the otter's thinking bubble, keeping the crisp `[3×3 pixel-matrix orbit/checkmark + tabular clock]` pill neatly on the otter's left so it stays clear of CodexHost's centered `ChangesDock` (\"查看变更\") pill above the composer.\n  - 精简水獭思考气泡，去掉冗余状态文字仅保留 `[3×3 像素点阵动效/绿勾 + 等宽计时]` 紧凑胶囊并收紧偏移，彻底避免与输入框上方居中的「查看变更」胶囊遮挡。\n\n### Package Checksum / 安装包校验\n\n- `theme-background-1.1.6.zip` (`1,377,920 bytes`)\n- SHA-256: `16379c16d43cf3fc0777ca71bb867f6dce6ac5cd42ad1f8fcda8be302626d43c`",
+          "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v1.1.6"
+        },
         {
           "version": "1.1.5",
           "publishedAt": "2026-11-28T20:27:30Z",
@@ -2168,12 +2222,6 @@
           "publishedAt": "2026-11-27T01:22:17Z",
           "notes": "## Theme Background v1.1.2 / 主题背景 v1.1.2\n\n### What's Improved / 更新内容\n\n- **Smooth Static HD Built-in Wallpapers (Zero Frame Drops) / 内置默认壁纸改回高清静态图（丝滑零掉帧）**\n  - Replaced the animated WebP built-in `default.webp` with a crisp `1920×1080` static WebP (`240 KiB`) rendered once onto canvas with zero ongoing frame decoding or frame drops, trimming the extension package by **81%** (`7.28 MiB → 1.29 MiB`).\n  - Restored strict `512 KiB` per-preset budgets while keeping full user support for local GIF/MP4/WebM uploads in the Custom Theme Studio.\n- **Non-Intrusive Enable (Opt-In Presets) / 启用无打扰，方案完全由用户自主挑选**\n  - Freshly enabling the extension now preserves the native Host appearance untouched (`source: none`, `accent: null`, `schemeOverride: auto`) instead of forcing a built-in theme immediately.\n  - All 4 curated static HD suites (**Default · Moonlit Sakurabridge**, **Rainy Forest**, **Nordic Minimal**, **Glacial Glass**) remain one click away alongside the independent Custom Theme Studio.\n\n### Package Checksum / 安装包校验\n\n- `theme-background-1.1.2.zip` (`1,357,049 bytes`)\n- SHA-256: `0326eb46d0119558d7e206baf17ce55ad79f5a263d42a079ca262ee88e05135c`",
           "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v1.1.2"
-        },
-        {
-          "version": "1.1.1",
-          "publishedAt": "2026-11-27T00:40:01Z",
-          "notes": "## Theme Background v1.1.1 / 主题背景 v1.1.1\n\n### What's Updated / 更新内容\n\n- **Marketplace & Manifest Description Refresh / 插件市场介绍文案更新**\n  - Updated bilingual `manifest.json` description & details to accurately reflect the 4 curated suites led by animated **Default · Moonlit Sakurabridge / 默认 · 月夜樱桥** (`Rainy Forest`, `Nordic Minimal`, `Glacial Glass`).\n  - Highlighted high user customizability and extensibility: independent Custom Theme Studio (up to 20 custom themes), local image/video/font import, 30-image rotation pools, generative Mesh/Shader/Pattern backdrops, full HSV/HEX/RGB/eyedropper palette studio, 5-zone surface control (including translucent right-side Changes panel), day/night scheduling, JSON import/export, and the interactive pixel otter composer pet.\n\n### Package Checksum / 安装包校验\n\n- `theme-background-1.1.1.zip` (`7,285,575 bytes`)\n- SHA-256: `beb4a12b0efe34b41f7921b751cf4cd2fc014a0edc4cc1f2e273995be4badbbb`",
-          "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v1.1.1"
         }
       ]
     },
