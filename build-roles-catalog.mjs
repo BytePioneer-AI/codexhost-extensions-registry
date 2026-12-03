@@ -22,6 +22,10 @@ export const BUILTIN_ROLE_AVATAR_IDS = [
   "audio-otter",
   "scholar-otter",
   "data-otter",
+  "advisor-otter",
+  "builder-otter",
+  "wizard-otter",
+  "sailor-otter",
 ];
 
 export const CATALOG_ROLE_AVATAR_PREFIX = "catalog:";

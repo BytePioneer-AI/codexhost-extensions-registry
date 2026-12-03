@@ -67,6 +67,10 @@ body:
         - builtin:audio-otter
         - builtin:scholar-otter
         - builtin:data-otter
+        - builtin:advisor-otter
+        - builtin:builder-otter
+        - builtin:wizard-otter
+        - builtin:sailor-otter
     validations:
       required: true
 
