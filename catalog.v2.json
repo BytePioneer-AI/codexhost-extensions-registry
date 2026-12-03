@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T01:09:38.325Z",
+  "generatedAt": "2026-12-03T01:39:24.824Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 184,
+      "downloads": 185,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 515,
+      "downloads": 517,
       "categories": [
         "analytics",
         "interface"
@@ -172,7 +172,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 8,
+      "downloads": 11,
       "categories": [
         "interface",
         "workflow"
@@ -229,7 +229,9 @@
           "notes": "First release as a CodexHost extension. Install it from CodexHost's plugin market, or import chatgpt-codex-tabs-1.0.0.zip in Settings → Plugins. The LaunchAgent install in the repository works as before.",
           "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.0.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 3
     },
     {
       "id": "claude-brand",
@@ -249,7 +251,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 41,
+      "downloads": 42,
       "categories": [
         "appearance",
         "interface"
@@ -295,7 +297,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 182,
+      "downloads": 183,
       "categories": [
         "appearance",
         "interface"
@@ -477,7 +479,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 51,
+      "downloads": 52,
       "categories": [
         "tools",
         "workflow"
@@ -663,7 +665,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-focus-todo",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "workflow",
         "tools"
@@ -957,7 +959,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 110,
+      "downloads": 111,
       "categories": [
         "appearance",
         "interface",
@@ -1190,7 +1192,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 100,
+      "downloads": 101,
       "categories": [
         "interface"
       ],
@@ -1241,7 +1243,9 @@
           "notes": "## 思考换挡 0.2.0\n\n提交到 CodexHost 插件市场的第一个版本。\n\n- 更名为「思考换挡」（ThinkShift），换用新图标，补充市场详情介绍。\n- 修复新开对话、发送首条消息后或刷新页面后，输入框信号格变灰、需要重新展开模型菜单才恢复的问题。核实过的档位按主机共享，并保存在本机浏览器存储中。\n- 扩展 ID 仍为 `model-tier-picker`，旧版「模型档位选择」可以直接升级。\n\n安装：在 CodexHost 插件中心搜索「思考换挡」；或下载下方的 `model-tier-picker-0.2.0.zip`，在插件中心导入本地 .zip。\n\n## ThinkShift 0.2.0\n\nThe first version submitted to the CodexHost extension market.\n\n- Renamed to ThinkShift with a new icon and store details.\n- Fixed the composer signal turning gray in new conversations, after the first message or after a page reload until the model menu was opened again. Verified tiers are now shared per Host and kept in local browser storage.\n- The extension ID stays `model-tier-picker`, so Model Tier Picker installs upgrade in place.\n\nInstall: search for ThinkShift in the CodexHost extension center, or download `model-tier-picker-0.2.0.zip` below and import it as a local .zip.",
           "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 2
     },
     {
       "id": "pet-companion",
@@ -1407,7 +1411,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 151,
+      "downloads": 152,
       "categories": [
         "workflow",
         "tools"
@@ -1732,7 +1736,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 6,
-      "downloads": 6685,
+      "downloads": 6722,
       "categories": [
         "interface",
         "workflow"
@@ -1793,7 +1797,9 @@
           "notes": "- **Every child row can be archived and deleted again.** A delegated Thread that Desktop does not list in the sidebar, such as one started in a folder that is not a project, used to offer nothing on hover or right-click (#2). It now shows a **Chat actions** button, and right-click does the same: the Thread opens, and Desktop's own **Chat actions** menu appears, with rename, pin, archive and delete. The menu opens only once the main view shows that Thread.\n- Opening such a child now marks it as the open row and expands its parents, as for any other row.\n\n---\n\n- **每个子会话都能归档和删除了。** Desktop 侧栏里没有列出的子会话（比如在非项目文件夹里启动的委派会话），以前悬停和右键都没有任何操作（#2）。现在它会显示「聊天操作」按钮，右键也一样：插件打开这个会话，再弹出 Desktop 自己的「聊天操作」菜单，里面有重命名、置顶、归档和删除。菜单只在主界面已经显示这个会话后才弹出。\n- 打开这样的子会话时，它也会像其他行一样标为当前会话，上级自动展开。",
           "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.1.5"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 1
     },
     {
       "id": "the-althing",
@@ -1813,7 +1819,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 614,
+      "downloads": 617,
       "categories": [
         "workflow",
         "tools"
@@ -1962,7 +1968,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 137,
+      "downloads": 138,
       "categories": [
         "appearance",
         "interface"
