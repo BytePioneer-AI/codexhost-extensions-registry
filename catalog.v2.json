@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T04:59:52.083Z",
+  "generatedAt": "2026-12-03T05:26:10.535Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -163,7 +163,7 @@
     },
     {
       "id": "ch-context",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "name": {
         "en": "Context Insights",
         "zh-CN": "上下文洞察"
@@ -179,22 +179,22 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 527,
+      "downloads": 528,
       "categories": [
         "analytics",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.1.0/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.2.0/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.1.0/preview.png",
-        "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.1.0/preview-dark.png"
+        "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.2.0/preview.png",
+        "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.2.0/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.1.0/ch-context-1.1.0.zip",
-      "sha256": "87d5b72ca3de76e66cef9b711e70c4735c19543f0509ed60fd4d8a22dd4d3bf5",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/ch-context/releases/download/v1.2.0/ch-context-1.2.0.zip",
+      "sha256": "3de0555a26428f5cb48d18debb1240c52682bba597e384169efd2dc9902e116b",
       "slots": [],
       "publishedAt": "2026-11-23T15:06:28Z",
-      "updatedAt": "2026-11-29T04:44:13Z",
+      "updatedAt": "2026-12-03T05:22:58Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -203,6 +203,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-12-03T05:22:58Z",
+          "notes": "## ch-context v1.2.0 — Dock Badge, Drawer Overlay, Diff Viewer & Deeper Diagnostics / 水位徽标、抽屉模式、Diff 视图与深度诊断\n\nUpgrade in-conversation inspection, code diff readability, reasoning visibility, and multi-page session overview — while keeping zero idle background requests by default and full native Shadow DOM isolation.\n\n全面升级会话内交互、代码变更 Diff 阅读、推理过程分析与多页总览体验，默认保持零空闲请求与独立 Shadow DOM 隔离。\n\n### What's New / 更新亮点\n\n- **In-conversation Dock Occupancy Badge & Drawer Mode / 会话内占用徽标与右侧抽屉模式**\n  - Displays observed context occupancy percentage and status indicator directly on the composer-dock trigger (green / amber / red), with detailed usage and cost tooltip.\n  - Adds an opt-in **Dock occupancy badge** setting (`dockLiveBadge`) to auto-fetch active-thread usage and refresh when a running turn finishes.\n  - Adds a **Drawer / Full** toggle in the overlay header and settings (auto-hidden on narrow viewports `<920px`), plus global `Alt+Shift+I` shortcut to toggle the overlay.\n- **Code Diff Viewer & Reasoning Split / 工具调用 Diff 视图与推理过程拆分**\n  - Dedicated **Diff** tab (defaulting automatically for diff-bearing tool calls) for `apply_patch`, unified diffs, `old_string`/`new_string`, `old_str`/`new_str`, `Target`/`Replacement`, and multi-edit calls with `+N / -M` summaries.\n  - Splits `reasoning` blocks separately with collapsible preview, chevron indicator, character-share ratio, and window-level reasoning volume, plus explicit non-text block counts (e.g. `image ×2`).\n- **Enhanced Window Diagnostics & Compaction Milestones / 窗口诊断线索与压缩里程碑**\n  - Detects consecutive tool error loops, host-clipped / truncated tool outputs, and context compaction/summary events, with purple **Compaction** milestone pins on the Activity Timeline and full parity in exported Markdown/JSON reports.\n- **Cumulative History, Persisted Sparklines & Overview Filters / 追加历史、趋势持久化与总览升级**\n  - Persists up to 120 observed context samples per thread in `sessionStorage` so sparklines survive overlay close/reopen and reloads.\n  - Adds **Append older** cumulative history loading (up to 600 records), Overview date-range quick filters (**All / Today / 7d / 30d**), and **Load more** multi-page merging (up to 150 sessions).\n  - Expands explicit-path file tool recognition (`create_file`, `delete_file`, `replace_file_content`, `multi_replace_file_content`, `notebook_edit`, `list_dir`, `find_by_name`, `grep_search`, `LS`) and throttles DOM `MutationObserver` reconciliations via `requestAnimationFrame`.\n\n### Verification / 校验记录\n\n- Verified with `tsc --noEmit`, 107 unit tests, 18 native Playwright market tests, full browser E2E suite, and native v2 manifest / Shadow CSS static validation.\n- Full history in [`CHANGELOG.md`](https://github.com/ABC-xiaoxuan/ch-context/blob/v1.2.0/CHANGELOG.md).\n\n### Package Checksum\n\n```text\n3de0555a26428f5cb48d18debb1240c52682bba597e384169efd2dc9902e116b  ch-context-1.2.0.zip\n```",
+          "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v1.2.0"
+        },
         {
           "version": "1.1.0",
           "publishedAt": "2026-11-29T04:44:13Z",
@@ -226,12 +232,6 @@
           "publishedAt": "2026-11-26T03:31:12Z",
           "notes": "## What's Changed in v0.3.4\n\nFocused runtime performance, caching, rendering, and CSS optimization release with zero UI or data-honesty regressions.\n\n### Networking, Caching & Live Sync\n- **Overview batch coalescing & bounded LRU cache**: Batches overview `inspectUsage` updates (`120ms / 8 items`, concurrency 4) to reduce full-tree re-renders from up to 50 down to 6–7, and caches verified snapshots by `(sessionId, updatedAt, revision)` for 60s (never caching transient RPC failures) for instant 0-RPC Overview ↔ Inspector round trips.\n- **Session page cache & dormant background hooks**: Caches visited session list pages per revision and suspends Inspector `useUsage` / `useHistory` / SSE connections while browsing Overview.\n- **Incremental history short-circuit (`historySince`)**: Skips `session/page` fetches when `session/projections` reports an unchanged `asOfSeq`, separates explicit loads from live background sync, eliminates initial double `inspectUsage` on first SSE connect, switches NDJSON framing to linear O(n) scanning, and defers background refreshes while `document.visibilityState === 'hidden'`.\n\n### Rendering, Indexing & Algorithms\n- **Single-pass record pre-indexing**: Pre-parses `tool/call` JSON arguments, labels, and lowercased search text once per history window; shares deferred filtered results between `Inspector` and `RecordBrowser`.\n- **Fine-grained `React.memo` isolation**: Memoizes all Inspector cards, `RecordRow`, `FileRow`, `CommandRow` (with cached shell token highlighting), and `OverviewSessionCard`, and reuses `summary` across Inspector and diagnostic report export.\n- **Static SVG timeline & accessible SVG activity strip**: Caches the 200-bar static SVG timeline layer while updating only the cursor/highlight overlays, and consolidates the Performance card's up-to-200 `<button>` strip into a single keyboard-accessible SVG slider (`role=\"slider\"`).\n- **Fast paths**: Direct `indexOf` fast path in `findTextMatches` (retaining full Unicode case-expansion fallback), single-sort Treemap `packRects`, and O(1) Map lookup in `relatedSessions`.\n\n### CSS & Assets\n- **Minified CSS output**: Minifies both `web/style.css` (`79.8 KB → 67.2 KB`, `-15.8%`) and embedded CSS in `lib/client.js`.\n- **Rendering containment**: Adds `flex-shrink: 0` + `content-visibility: auto; contain-intrinsic-block-size: auto 31px` on collapsed scrollable list items and `contain: layout style` on Overview cards.\n\n### Package Checksum\n- `ch-context-0.3.4.zip` SHA-256: `7bf78124d0a79dd0c92d380522c6d995551429d941bac30e5a81aff1a4566e6c`",
           "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.3.4"
-        },
-        {
-          "version": "0.3.3",
-          "publishedAt": "2026-11-24T02:07:14Z",
-          "notes": "## ch-context v0.3.3\n\n### Highlights\n- **`dsh-context`-inspired Apple Neutral UI**:\n  - Dedicated **Context Stats** card (5 summary wells + 2×2 clickable category ledger).\n  - Paired **Token Stats** donut card and **Performance & Cache** card with a loaded-window chronological activity sequence strip.\n  - Refactored **Current Context** card (large occupancy hero, hatched ≥75% caution reference zone, integrated live observation sparkline) and **Activity Timeline** (clickable turn strip + 3-row Step Brief).\n  - **Inline-expandable Context Browser**: category accordions with subtle corner tinting, in-place structured tool-call argument tables (`→ tool`) and nested result cards (`● OK / ● Error`, line counts, `Rendered | Raw text`).\n  - Dedicated full-width **File Activity**, full-width 2-pane **Command Executions** (summary KPIs, attention callouts, searchable program bars, inline output previews), and visual **Session Network** node tree.\n- **New Productivity Features (100% read-only & honest to CodexHost data)**:\n  - **Find-in-Record** match highlighting with Unicode-safe offsets and prev/next navigation.\n  - **Character-Volume Treemap** toggle for the loaded history window (strictly text characters, never estimated tokens).\n  - Scoped keyboard shortcuts (`/` search, `[` / `]` step filtered records, `Esc` clear).\n  - **One-click Diagnostic Report export**: copy Markdown or download `.md` / `.json`.\n  - **Overview Dashboard upgrades**: 2×3 KPIs, queried-session usage comparison chart, aggregate token distribution (honest 4-part / 2-part fallback), 8-week updated-date activity heatmap, workspace/harness breakdowns, high-context & relation quick filters, and up to 3-session side-by-side comparison.\n\n### Verification\n- `npm run check`: strict `tsc`, 75/75 unit tests, legacy + native builds, package & Shadow DOM verification.\n- `npm run test:browser`: full E2E + 16 EN/ZH × Light/Dark × 375–1920px zero-overflow captures.\n- `npm run test:market`: 13/13 native `WebExtensionApi` / Shadow DOM / settings / lifecycle tests.\n\n### Checksum\n`68ec797ddde38c873486f881610586c9e7e28abb304d25a51945fb56fe8c6387  ch-context-0.3.3.zip`",
-          "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.3.3"
         }
       ]
     },
@@ -253,7 +253,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 47,
+      "downloads": 50,
       "categories": [
         "interface",
         "workflow"
@@ -378,7 +378,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 193,
+      "downloads": 195,
       "categories": [
         "appearance",
         "interface"
@@ -573,7 +573,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 113,
+      "downloads": 116,
       "categories": [
         "appearance",
         "interface"
@@ -974,7 +974,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 62,
+      "downloads": 63,
       "categories": [
         "tools",
         "workflow"
@@ -1166,7 +1166,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 112,
+      "downloads": 113,
       "categories": [
         "appearance",
         "interface",
@@ -1323,7 +1323,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 173,
+      "downloads": 179,
       "categories": [
         "integrations",
         "tools",
@@ -1399,7 +1399,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 120,
+      "downloads": 122,
       "categories": [
         "interface"
       ],
@@ -1677,7 +1677,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 154,
+      "downloads": 155,
       "categories": [
         "workflow",
         "tools"
@@ -1830,7 +1830,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 328,
+      "downloads": 329,
       "categories": [
         "workflow",
         "interface"
@@ -1949,7 +1949,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 7263,
+      "downloads": 7332,
       "categories": [
         "interface",
         "workflow"
@@ -2032,7 +2032,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 640,
+      "downloads": 641,
       "categories": [
         "workflow",
         "tools"
@@ -2261,7 +2261,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 34,
+      "downloads": 35,
       "categories": [
         "tools",
         "workflow"
