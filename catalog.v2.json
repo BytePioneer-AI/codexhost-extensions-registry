@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T13:29:25.011Z",
+  "generatedAt": "2026-12-03T13:32:32.050Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1239,7 +1239,7 @@
     },
     {
       "id": "intelligence-picker",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "name": {
         "en": "Codex-style Model Picker",
         "zh-CN": "Codex 风格模型选择器"
@@ -1259,17 +1259,17 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.0/icon.png",
+      "icon": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.1/icon.png",
       "screenshots": [
-        "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.0/screenshot-slider.png",
-        "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.0/screenshot-maximum.png",
-        "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.0/screenshot-models.png"
+        "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.1/screenshot-slider.png",
+        "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.1/screenshot-maximum.png",
+        "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.1/screenshot-models.png"
       ],
-      "downloadUrl": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.0/intelligence-picker-0.4.0.zip",
-      "sha256": "4f6896848890e706683dd6aa4f01698de00268314276d4fa9565a2c579d4d286",
+      "downloadUrl": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.1/intelligence-picker-0.4.1.zip",
+      "sha256": "bde0512c5a7f833b14324c3431443ff3009079ca7b768932a414955773a7ac1f",
       "slots": [],
       "publishedAt": "2026-12-03T12:50:37Z",
-      "updatedAt": "2026-12-03T13:28:21Z",
+      "updatedAt": "2026-12-03T13:31:26Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1280,6 +1280,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.4.1",
+          "publishedAt": "2026-12-03T13:31:26Z",
+          "notes": "## Codex 风格模型选择器 0.4.1\n\n### 新增\n- 支持 CodexHost 桌面端与 Web 浏览器：所有会话输入框里的模型控件都换成同一个 Codex 风格弹层（新增 `web` 入口）。Codex Desktop 端行为不变。\n\n### 修复\n- 思考强度顺序：能识别的档位一律从低到高排列，无法识别的选项（如 OpenCode 的 Default、Claude Code 的 Auto）保持原位置。\n  - OpenCode 原先按字母序显示（high 在 low 前面），现在为 Default, low, high, max…\n  - Cursor 的 Optimize For 原先从高到低（Intelligence, Balance, Cost），现在为 Cost, Balance, Intelligence。\n  - Copilot、Grok、Kiro、DeepSeek 等按模型合并出的选项也统一按档位排序。\n\n### 安装\n在插件市场更新；或下载下方 `intelligence-picker-0.4.1.zip`，在「设置 → 插件」导入并启用。请勿与 ThinkShift（model-tier-picker）同时启用。\n\n---\n\n## Codex-style Model Picker 0.4.1\n\n- New: CodexHost desktop app and Web UI support (new `web` entry). Codex Desktop behavior is unchanged.\n- Fix: recognised thinking tiers are always ordered low to high; unknown options such as Default or Auto keep their place. Fixes OpenCode variants in alphabetical order and Cursor's Optimize For in high-to-low order.\n\nTested with CodexHost 0.33.0.",
+          "url": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/tag/v0.4.1"
+        },
         {
           "version": "0.4.0",
           "publishedAt": "2026-12-03T13:28:21Z",
@@ -2027,7 +2033,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 8397,
+      "downloads": 8400,
       "categories": [
         "interface",
         "workflow"
