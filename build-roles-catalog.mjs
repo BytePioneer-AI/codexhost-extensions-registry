@@ -27,6 +27,7 @@ export const BUILTIN_ROLE_AVATAR_IDS = [
 export const CATALOG_ROLE_AVATAR_PREFIX = "catalog:";
 export const CATALOG_ROLE_AVATAR_FILENAME_RE = /^[a-zA-Z0-9_-]{1,64}\.(png|jpg|jpeg|webp)$/u;
 export const MAX_CATALOG_AVATAR_BYTES = 2 * 1024 * 1024;
+export const GITHUB_USERNAME_RE = /^@?[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?$/u;
 
 export const roleSlugSchema = z.string().regex(/^[a-z0-9][a-z0-9-]{0,63}$/u);
 export const roleAccentColorSchema = z.enum(["stone", "rose", "mist", "sage", "amber", "aqua"]);
@@ -316,6 +317,15 @@ export function compareRoleEntries(a, b) {
   return a.slug.localeCompare(b.slug, "en");
 }
 
+export function resolveAuthorUrl(author, authorUrl) {
+  if (authorUrl !== undefined) return authorUrl;
+  if (GITHUB_USERNAME_RE.test(author)) {
+    const handle = author.startsWith("@") ? author.slice(1) : author;
+    return `https://github.com/${handle}`;
+  }
+  return undefined;
+}
+
 function buildRoleEntry(slug, raw, sourceLabel) {
   const { frontmatter: rawFrontmatter, instructions } = parseRoleMarkdown(raw, sourceLabel);
   let frontmatter;
@@ -331,6 +341,8 @@ function buildRoleEntry(slug, raw, sourceLabel) {
     );
   }
 
+  const resolvedAuthorUrl = resolveAuthorUrl(frontmatter.author, frontmatter.authorUrl);
+
   const candidate = {
     slug,
     name: frontmatter.name,
@@ -341,7 +353,7 @@ function buildRoleEntry(slug, raw, sourceLabel) {
       ? { recommendedHarnessId: frontmatter.recommendedHarnessId }
       : {}),
     author: frontmatter.author,
-    ...(frontmatter.authorUrl !== undefined ? { authorUrl: frontmatter.authorUrl } : {}),
+    ...(resolvedAuthorUrl !== undefined ? { authorUrl: resolvedAuthorUrl } : {}),
     ...(frontmatter.sourceUrl !== undefined ? { sourceUrl: frontmatter.sourceUrl } : {}),
     ...(frontmatter.license !== undefined ? { license: frontmatter.license } : {}),
     ...(frontmatter.official !== undefined ? { official: frontmatter.official } : {}),

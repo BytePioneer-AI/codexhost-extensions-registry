@@ -105,18 +105,9 @@ body:
   - type: input
     id: author
     attributes:
-      label: Author / 作者名称
-      description: Your GitHub handle or display name (max 128 chars). / 你的 GitHub 用户名或署名（最多 128 字符）。
+      label: Author GitHub Username (optional) / 作者 GitHub 用户名（可选）
+      description: GitHub username (optional — leave blank to automatically credit the GitHub account that opened this issue). / GitHub 用户名（可选；留空将自动署名并链接到提交本 Issue 的 GitHub 账号）。
       placeholder: your-github-handle
-    validations:
-      required: true
-
-  - type: input
-    id: author_url
-    attributes:
-      label: Author URL (optional) / 作者主页（可选）
-      description: Optional `https://` link to your GitHub profile or homepage. / 可选，必须以 `https://` 开头。
-      placeholder: https://github.com/your-github-handle
     validations:
       required: false
 

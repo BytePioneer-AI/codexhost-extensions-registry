@@ -9,8 +9,8 @@ description:
 avatar: builtin:frontend-otter
 accentColor: rose
 recommendedHarnessId: claude-code
-author: codexhost
-authorUrl: https://github.com/BytePioneer-AI/codex-host
+author: Anthropic
+authorUrl: https://github.com/anthropics
 sourceUrl: https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md
 license: Apache-2.0
 official: true

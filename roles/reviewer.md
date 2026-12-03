@@ -9,8 +9,8 @@ description:
 avatar: builtin:reviewer-otter
 accentColor: sage
 recommendedHarnessId: codex
-author: codexhost
-authorUrl: https://github.com/BytePioneer-AI/codex-host
+author: OpenAI
+authorUrl: https://github.com/openai
 sourceUrl: https://github.com/openai/codex/blob/main/codex-rs/prompts/templates/review/rubric.md
 license: Apache-2.0
 official: true

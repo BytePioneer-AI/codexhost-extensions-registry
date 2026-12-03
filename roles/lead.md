@@ -8,9 +8,8 @@ description:
   zh-CN: "作者自用。适合并行多任务时作为主会话，帮你拆解任务、协调委派多个不同会话并跟进验收。"
 avatar: builtin:pm-otter
 accentColor: mist
-author: codexhost
-authorUrl: https://github.com/BytePioneer-AI/codex-host
-sourceUrl: https://github.com/BytePioneer-AI/codexhost-extensions-registry/blob/main/roles/lead.md
+author: BytePioneer-AI
+authorUrl: https://github.com/BytePioneer-AI
 license: MIT
 official: true
 updatedAt: "2026-12-02T15:00:00.000Z"

@@ -302,3 +302,53 @@ test("buildRolesCatalog rejects invalid, missing, traversal, mismatched, and ove
     await rm(dir, { recursive: true, force: true });
   }
 });
+
+test("buildRolesCatalog auto-derives GitHub authorUrl when omitted and preserves explicit authorUrl", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "roles-catalog-author-url-"));
+  try {
+    await writeFile(
+      join(dir, "github-handle.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: github-handle")
+        .replace("author: contributor", "author: octocat")
+        .replace("authorUrl: https://github.com/example\n", ""),
+    );
+    await writeFile(
+      join(dir, "at-github-handle.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: at-github-handle")
+        .replace("author: contributor", 'author: "@BytePioneer-AI"')
+        .replace("authorUrl: https://github.com/example\n", ""),
+    );
+    await writeFile(
+      join(dir, "explicit-url.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: explicit-url")
+        .replace("author: contributor", "author: OpenAI")
+        .replace("authorUrl: https://github.com/example", "authorUrl: https://github.com/openai"),
+    );
+    await writeFile(
+      join(dir, "display-name.md"),
+      VALID_ROLE_MD.replace("slug: sample-role", "slug: display-name")
+        .replace("author: contributor", 'author: "Jane Doe"')
+        .replace("authorUrl: https://github.com/example\n", ""),
+    );
+
+    const catalog = await buildRolesCatalog(dir);
+    const bySlug = new Map(catalog.roles.map((role) => [role.slug, role]));
+
+    assert.equal(bySlug.get("github-handle")?.author, "octocat");
+    assert.equal(bySlug.get("github-handle")?.authorUrl, "https://github.com/octocat");
+
+    assert.equal(bySlug.get("at-github-handle")?.author, "@BytePioneer-AI");
+    assert.equal(bySlug.get("at-github-handle")?.authorUrl, "https://github.com/BytePioneer-AI");
+
+    assert.equal(bySlug.get("explicit-url")?.author, "OpenAI");
+    assert.equal(bySlug.get("explicit-url")?.authorUrl, "https://github.com/openai");
+
+    const displayNameRole = bySlug.get("display-name");
+    assert.equal(displayNameRole?.author, "Jane Doe");
+    assert.equal(Object.hasOwn(displayNameRole, "authorUrl"), false);
+
+    assert.deepEqual(roleCatalogDocumentSchema.parse(catalog), catalog);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
