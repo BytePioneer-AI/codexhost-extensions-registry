@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T13:21:12.353Z",
+  "generatedAt": "2026-12-03T13:29:25.011Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1239,18 +1239,18 @@
     },
     {
       "id": "intelligence-picker",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "name": {
         "en": "Codex-style Model Picker",
         "zh-CN": "Codex 风格模型选择器"
       },
       "description": {
-        "en": "Replace the External Harness Model menu with Codex's popover: a Thinking slider and a Model list in one place.",
-        "zh-CN": "把外部 Harness 的模型菜单换成 Codex 原生样式的弹层：思考强度滑杆与模型列表在同一个弹层里切换。"
+        "en": "Replace the Model menu with Codex's popover: a Thinking slider and a Model list in one place. Works in Codex Desktop, CodexHost Desktop and the Web browser.",
+        "zh-CN": "把模型菜单换成 Codex 原生样式的弹层：思考强度滑杆与模型列表在同一个弹层里切换。适用于 Codex Desktop、CodexHost 桌面端与 Web 浏览器。"
       },
       "details": {
-        "en": "### Behavior\n\n- One popover, two views: the Thinking slider opens first; click the model name to switch to the Model list, and selecting a model returns to the slider.\n- Drag, click a tick, use Left/Right, Home/End or the wheel. Keyboard changes commit once after a 320 ms pause. The maximum tier is purple.\n- Thinking options are always ordered low to high.\n- Fast moves into the popover; when it is on, a bolt appears before the model name.\n- The Model list keeps favorites first, offers search above 8 models and keeps the refresh button.\n\n### How it works\n\nFrontend only. It reads CodexHost's own Model control and clicks its options, so selection, favorites and errors stay with CodexHost. Native Codex sessions are not affected.",
-        "zh-CN": "### 行为\n\n- 一个弹层、两个视图：默认显示思考强度滑杆；点模型名切换到模型列表，选中模型后回到滑杆。\n- 可拖动、点刻度、左右方向键、Home/End、滚轮；键盘调整停顿约 320 ms 才提交一次；最高档显示为紫色。\n- 思考强度一律从低到高排列。\n- Fast 移入弹层；开启后触发按钮的模型名前显示闪电。\n- 模型列表收藏置顶，超过 8 个模型显示搜索框，保留刷新按钮。\n\n### 实现方式\n\n纯前端扩展：读取 CodexHost 自带模型控件的状态，选择时点击它的选项，选择、收藏与错误提示仍由 CodexHost 负责。原生 Codex 会话不受影响。"
+        "en": "### Behavior\n\n- One popover, two views: the Thinking slider opens first; click the model name to switch to the Model list, and selecting a model returns to the slider.\n- Drag, click a tick, use Left/Right, Home/End or the wheel. Keyboard changes commit once after a 320 ms pause. The maximum tier is purple.\n- Thinking options are always ordered low to high.\n- Fast moves into the popover; when it is on, a bolt appears before the model name.\n- The Model list keeps favorites first, offers search above 8 models and keeps the refresh button.\n\n### Where it works\n\n- **Codex Desktop**: External Harness sessions (Claude Code and others). Native Codex sessions are not affected.\n- **CodexHost Desktop and Web browser**: the composer model control of every session.\n\n### How it works\n\nFrontend only. It reads CodexHost's own Model control and clicks its options, so selection, favorites and errors stay with CodexHost. In CodexHost Desktop and the Web browser the official menu is opened invisibly for a moment to read or select.",
+        "zh-CN": "### 行为\n\n- 一个弹层、两个视图：默认显示思考强度滑杆；点模型名切换到模型列表，选中模型后回到滑杆。\n- 可拖动、点刻度、左右方向键、Home/End、滚轮；键盘调整停顿约 320 ms 才提交一次；最高档显示为紫色。\n- 思考强度一律从低到高排列。\n- Fast 移入弹层；开启后触发按钮的模型名前显示闪电。\n- 模型列表收藏置顶，超过 8 个模型显示搜索框，保留刷新按钮。\n\n### 适用范围\n\n- **Codex Desktop**：外部 Harness 会话（Claude Code 等），原生 Codex 会话不受影响。\n- **CodexHost 桌面端与 Web 浏览器**：所有会话输入框中的模型控件。\n\n### 实现方式\n\n纯前端扩展：读取 CodexHost 自带模型控件的状态，选择时点击它的选项，选择、收藏与错误提示仍由 CodexHost 负责。在 CodexHost 桌面端与 Web 浏览器中，读取或选择时会短暂地在后台打开官方菜单（不可见）。"
       },
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
@@ -1259,25 +1259,33 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.3.0/icon.png",
+      "icon": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.0/icon.png",
       "screenshots": [
-        "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.3.0/screenshot-slider.png",
-        "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.3.0/screenshot-maximum.png",
-        "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.3.0/screenshot-models.png"
+        "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.0/screenshot-slider.png",
+        "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.0/screenshot-maximum.png",
+        "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.0/screenshot-models.png"
       ],
-      "downloadUrl": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.3.0/intelligence-picker-0.3.0.zip",
-      "sha256": "28a09970c6d3275dd34532524624792e83d1bb47aab9907ab8ad93b0168f55b9",
+      "downloadUrl": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/download/v0.4.0/intelligence-picker-0.4.0.zip",
+      "sha256": "4f6896848890e706683dd6aa4f01698de00268314276d4fa9565a2c579d4d286",
       "slots": [],
       "publishedAt": "2026-12-03T12:50:37Z",
-      "updatedAt": "2026-12-03T12:50:37Z",
+      "updatedAt": "2026-12-03T13:28:21Z",
       "format": "codexhost",
       "targets": [
-        "desktop"
+        "desktop",
+        "web"
       ],
       "apis": {
-        "desktop": 1
+        "desktop": 1,
+        "web": 1
       },
       "changelog": [
+        {
+          "version": "0.4.0",
+          "publishedAt": "2026-12-03T13:28:21Z",
+          "notes": "## Codex 风格模型选择器 0.4.0\n\n### 新增\n- 支持 CodexHost 桌面端与 Web 浏览器：所有会话输入框里的模型控件都换成同一个 Codex 风格弹层（新增 `web` 入口）。Codex Desktop 端行为不变。\n\n### 修复\n- 思考强度顺序：能识别的档位一律从低到高排列，无法识别的选项（如 OpenCode 的 Default、Claude Code 的 Auto）保持原位置。\n  - OpenCode 原先按字母序显示（high 在 low 前面），现在为 Default, low, high, max…\n  - Cursor 的 Optimize For 原先从高到低（Intelligence, Balance, Cost），现在为 Cost, Balance, Intelligence。\n  - Copilot、Grok、Kiro、DeepSeek 等按模型合并出的选项也统一按档位排序。\n\n### 安装\n在插件市场更新；或下载下方 `intelligence-picker-0.4.0.zip`，在「设置 → 插件」导入并启用。请勿与 ThinkShift（model-tier-picker）同时启用。\n\n---\n\n## Codex-style Model Picker 0.4.0\n\n- New: CodexHost desktop app and Web UI support (new `web` entry). Codex Desktop behavior is unchanged.\n- Fix: recognised thinking tiers are always ordered low to high; unknown options such as Default or Auto keep their place. Fixes OpenCode variants in alphabetical order and Cursor's Optimize For in high-to-low order.\n\nTested with CodexHost 0.33.0.",
+          "url": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/tag/v0.4.0"
+        },
         {
           "version": "0.3.0",
           "publishedAt": "2026-12-03T12:50:37Z",
