@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T03:01:17.505Z",
+  "generatedAt": "2026-12-03T03:06:08.161Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -98,7 +98,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 521,
+      "downloads": 522,
       "categories": [
         "analytics",
         "interface"
@@ -172,7 +172,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 33,
+      "downloads": 35,
       "categories": [
         "interface",
         "workflow"
@@ -959,7 +959,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 111,
+      "downloads": 112,
       "categories": [
         "appearance",
         "interface",
@@ -1192,7 +1192,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 107,
+      "downloads": 110,
       "categories": [
         "interface"
       ],
@@ -1249,18 +1249,18 @@
     },
     {
       "id": "pet-companion",
-      "version": "1.0.11",
+      "version": "1.0.13",
       "name": {
         "en": "Pet Companion",
         "zh-CN": "宠物伙伴"
       },
       "description": {
-        "en": "Meet the expressive Otter Maid, with the original CodexHost otter also available offline, in a task-aware floating companion window with Web notification avatars.",
+        "en": "Meet the expressive Otter Maid and original CodexHost otter. The Desktop pet shows a passive Chinese status bubble and compact completion cards.",
         "zh-CN": "以灵动可爱的水獭女仆作为主展示角色，并保留原版 CodexHost 水獭；在桌面置顶浮窗陪伴任务，在 Web 通知时显示宠物头像。"
       },
       "details": {
-        "en": "## Meet the Otter Maid\nThe animated **Otter Maid** is this extension's featured companion. Her dedicated offline scene sheet brings her to life: she blinks at rest, waves when the pet itself is hovered, repairs the server with visible sparks while work runs, celebrates completed tasks and cries when a task fails. The original built-in **CodexHost Otter** remains available offline as an alternate preset.\n\nHover the Desktop pet to open a task center with running, waiting and unread counts. Session rows show each Agent's actual icon, name and task state. Parent cards grow to show dispatched Agents in a compact overlapping stack; parents without children remain compact. Hover or focus an Agent to bring its icon to the front and see its task summary, and click it to open that session. Pin the panel, open the parent session or switch to window preferences. The separate task cards, status pill, Agent details and preferences use translucent night-glass surfaces, soft directional light and restrained champagne highlights.\n\nBrowse **Codex Pets**, **Petdex** and **CodexPets.net** for more animated companions, switch pets at any time, or restore a built-in pet.\n\nOn Web, notifications replace this CodexHost tab's icon with the selected pet's avatar while the document is visible. Acknowledge notifications to restore the original icon.\n\nRequires a host with extension activity, native window and tab-icon services. Market author and supplied license information are retained with downloads.",
-        "zh-CN": "## 与水獭女仆一起工作\n灵动可爱的 **水獭女仆** 是本插件的主展示角色。她使用离线内置的专属动画素材：空闲时眨眼，鼠标悬停宠物本体时挥手；工作时认真维修服务器并显示工具火花，任务完成后开心庆祝，任务失败时伤心大哭。原版内置 **CodexHost 水獭** 也会离线保留，可作为另一款预设随时切换。\n\n悬停桌面宠物即可打开任务中心，分别查看运行中、待处理和未读通知。每条会话展示实际 Agent 的图标、名称和任务状态；父卡片有派发任务时，会在下方将子会话图标逐个水平叠放，没有子会话时保持紧凑。悬停或用键盘聚焦 Agent 图标时，它会浮到最前面并显示对应任务摘要；点击即可打开对应子会话。也可以固定面板、打开父会话或切换到浮窗偏好。独立卡片、状态卡、Agent 摘要与偏好设置采用通透的夜色玻璃材质、柔和方向光和克制的香槟金强调。\n\n也可以浏览 **Codex Pets**、**Petdex** 和 **CodexPets.net** 在线市场，下载更多动画宠物，随时切换角色或恢复内置预设。\n\nWeb 收到通知时，当前可见的 CodexHost 标签页图标会换成所选宠物头像；确认通知或切走页面后恢复原图标。\n\n需要支持扩展任务摘要、原生浮窗与标签页图标接口的新版宿主。下载时保留市场作者和素材包提供的许可信息。"
+        "en": "## Meet the Otter Maid\nThe animated **Otter Maid** is this extension's featured companion. Her dedicated offline scene sheet brings her to life: she blinks at rest, waves when the pet itself is hovered, repairs the server with visible sparks while work runs, celebrates completed tasks and cries when a task fails. The original built-in **CodexHost Otter** remains available offline as an alternate preset.\n\nHover the Desktop pet to open a task center with running, waiting and unread counts. Its passive Chinese status bubble sits above the pet and, while tasks run, shows 正在努力, the live running count and a softly pulsing light. Completion cards open in a compact stack below the pet with a clear gap. Session rows show each Agent's actual icon, name and task state. Parent cards grow to show dispatched Agents in a compact overlapping stack; parents without children remain compact. Hover or focus an Agent to bring its icon to the front and see its task summary, and click it to open that session. Pin the panel, open the parent session or switch to window preferences. The task cards, status bubble, Agent details and preferences use translucent night-glass surfaces, soft directional light and restrained champagne highlights.\n\nBrowse **Codex Pets**, **Petdex** and **CodexPets.net** for more animated companions, switch pets at any time, or restore a built-in pet.\n\nOn Web, notifications replace this CodexHost tab's icon with the selected pet's avatar while the document is visible. Acknowledge notifications to restore the original icon.\n\nRequires a host with extension activity, native window and tab-icon services. Market author and supplied license information are retained with downloads.",
+        "zh-CN": "## 与水獭女仆一起工作\n灵动可爱的 **水獭女仆** 是本插件的主展示角色。她使用离线内置的专属动画素材：空闲时眨眼，鼠标悬停宠物本体时挥手；工作时认真维修服务器并显示工具火花，任务完成后开心庆祝，任务失败时伤心大哭。原版内置 **CodexHost 水獭** 也会离线保留，可作为另一款预设随时切换。\n\n悬停桌面宠物即可打开任务中心，分别查看运行中、待处理和未读通知。每条会话展示实际 Agent 的图标、名称和任务状态；父卡片有派发任务时，会在下方将子会话图标逐个水平叠放，没有子会话时保持紧凑。悬停或用键盘聚焦 Agent 图标时，它会浮到最前面并显示对应任务摘要；点击即可打开对应子会话。也可以固定面板、打开父会话或切换到浮窗偏好。任务卡片、状态气泡、Agent 摘要与偏好设置采用通透的夜色玻璃材质、柔和方向光和克制的香槟金强调。宠物上方的被动状态气泡在任务运行时显示“正在努力”、实时运行数量和柔和呼吸灯。完成通知在宠物下方留出间距后紧凑叠放。\n\n也可以浏览 **Codex Pets**、**Petdex** 和 **CodexPets.net** 在线市场，下载更多动画宠物，随时切换角色或恢复内置预设。\n\nWeb 收到通知时，当前可见的 CodexHost 标签页图标会换成所选宠物头像；确认通知或切走页面后恢复原图标。\n\n需要支持扩展任务摘要、原生浮窗与标签页图标接口的新版宿主。下载时保留市场作者和素材包提供的许可信息。"
       },
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
@@ -1272,18 +1272,18 @@
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.11/icon.png",
+      "icon": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.13/icon.png",
       "screenshots": [
-        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.11/session-overview.png",
-        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.11/session-overview-dark.png",
-        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.11/window-preferences.png",
-        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.11/market.jpg"
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.13/session-overview.png",
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.13/session-overview-dark.png",
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.13/window-preferences.png",
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.13/market.jpg"
       ],
-      "downloadUrl": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.11/pet-companion.zip",
-      "sha256": "a05261a9582b004e96e1e6fa13a8e65517b73456a8011fcbaca7c5a99975abbf",
+      "downloadUrl": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.13/pet-companion.zip",
+      "sha256": "278b761cebe548c69c911f02d09b68e6f3c56f5059c37593c70630349431cef8",
       "slots": [],
       "publishedAt": "2026-11-30T09:47:39Z",
-      "updatedAt": "2026-11-30T09:47:39Z",
+      "updatedAt": "2026-12-03T02:55:45Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1295,6 +1295,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.13",
+          "publishedAt": "2026-12-03T02:55:45Z",
+          "notes": "## Pet Companion 1.0.13\n\nThis release updates the standalone Pet Companion extension with the desktop status bubble and compact completion cards, while keeping the real Agent icons, names, task states, and parent/child session interactions in the task center.\n\n### Install\n\n- Desktop: Settings ? Plugins ? Import, then choose pet-companion.zip.\n- Web: Plugins ? Plugin Center ? Import, then choose pet-companion.zip.\n\nThe extension requires a Host build with extension activity, native window, and tab-icon services (including the APIs from CodexHost #1332). Session titles are supplied by the Host activity summary; when the Host supplies no title, the extension shows its localized untitled-session fallback. Restoring a preview-derived title requires the corresponding Host update as well.\n\nAssets include the install ZIP, SHA-256 checksum, extension icon, and the four screenshots listed by manifest.json.",
+          "url": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/tag/v1.0.13"
+        },
         {
           "version": "1.0.11",
           "publishedAt": "2026-11-30T09:47:39Z",
@@ -1411,7 +1417,7 @@
       "author": "vastsa & codexhost community",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 0,
-      "downloads": 154,
+      "downloads": 155,
       "categories": [
         "workflow",
         "tools"
@@ -1617,7 +1623,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 321,
+      "downloads": 322,
       "categories": [
         "workflow",
         "interface"
@@ -1736,7 +1742,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 6870,
+      "downloads": 6899,
       "categories": [
         "interface",
         "workflow"
@@ -1819,7 +1825,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 627,
+      "downloads": 628,
       "categories": [
         "workflow",
         "tools"
