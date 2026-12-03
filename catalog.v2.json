@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T07:51:14.022Z",
+  "generatedAt": "2026-12-03T08:11:18.490Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -178,8 +178,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 0,
-      "downloads": 578,
+      "stars": 1,
+      "downloads": 582,
       "categories": [
         "analytics",
         "interface"
@@ -253,7 +253,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 81,
+      "downloads": 84,
       "categories": [
         "interface",
         "workflow"
@@ -378,7 +378,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 216,
+      "downloads": 219,
       "categories": [
         "appearance",
         "interface"
@@ -634,7 +634,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 57,
+      "downloads": 59,
       "categories": [
         "tools",
         "workflow"
@@ -759,7 +759,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "interface",
         "workflow"
@@ -971,7 +971,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 78,
+      "downloads": 80,
       "categories": [
         "tools",
         "workflow"
@@ -1175,7 +1175,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 114,
+      "downloads": 116,
       "categories": [
         "appearance",
         "interface",
@@ -1255,7 +1255,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 211,
+      "downloads": 212,
       "categories": [
         "integrations",
         "tools"
@@ -1332,7 +1332,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 191,
+      "downloads": 192,
       "categories": [
         "integrations",
         "tools",
@@ -1392,7 +1392,7 @@
     },
     {
       "id": "model-tier-picker",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "name": {
         "en": "ThinkShift",
         "zh-CN": "思考换挡"
@@ -1402,29 +1402,29 @@
         "zh-CN": "用滑杆给模型换挡，调节思考强度。每一档都有轻微吸附，模型名旁的信号格随时显示当前档位。"
       },
       "details": {
-        "en": "### Shift gears while you think\n\n- **Stops that follow the model**: The slider shows the tiers the current model actually offers, from three to seven or more. Custom tiers keep their native names.\n- **A tier you can feel**: The thumb catches briefly at each stop. A dotted wave follows your drag, and rainbow dots flow along the track.\n- **Release to apply, keep adjusting**: The badge in the upper right names the tier as you drag. The panel stays open after each selection. Click outside or press Esc to close it. Arrow keys, Home and End also select tiers.\n- **Signal bars in the composer**: Four bars beside the model name and a badge show the confirmed tier, and stay purple in new conversations and after a reload. For a model whose menu you have not opened yet, the bars are estimated from the Harness's other models or the usual strength order; opening the menu once switches to the model's own stops.\n- **Consistent model names & stacked phone layout**: Regardless of API, subscription or proxy naming, the composer button displays one canonical name on desktop (such as `Opus 5.5`, `GPT-6.2 Astra`, `DeepSeek V4.1 Flash`). On phones, it drops the leading vendor word when a model word remains and stacks the short name (12.5px / 15px line height) above a compact tier badge (10px / 12px line height, 1px gap) inside the 28px button height, keeping the toolbar height unchanged. Model menus, tooltips, accessible names and cached tier directories keep each provider's original names so different sources never share tiers.\n\n### Where it works\n\n- CodexHost Web and its desktop window, and external Harness sessions in Codex Desktop, such as Claude Code, DeepSeek and Pi.\n- Native Codex sessions in Codex Desktop keep their native Power picker.\n- Models without reasoning tiers keep the native menu.\n\n### Privacy\n\nFrontend only: no background process, no network requests, and no access to conversation text. Verified tier lists stay in local browser storage without conversation content or IDs. With Reduce Motion enabled, the animations stop.",
-        "zh-CN": "### 一边思考，一边换挡\n\n- **刻度跟着模型走**：滑杆只显示当前模型实际提供的档位，三档到七档都适用；自定义档位保留原名。\n- **每一档都有手感**：滑块经过刻度时会轻轻吸附；点阵波浪随手势推进、折返，彩虹网点沿轨道流动。\n- **松手即生效，可以接着调**：拖动时右上角实时显示档位名；选好后面板保持打开，点击面板外或按 Esc 收起。方向键、Home 和 End 也能选档。\n- **输入框信号格**：模型名旁的四格信号和徽标显示已确认的档位，新开对话、刷新页面后也保持紫色。还没展开过菜单的模型，按同一 Harness 其他模型的档位或通用强度顺序估计格数；展开一次后改用它的实际刻度。\n- **输入框模型名统一与手机两行叠放**：同一个模型不管来自 API、订阅还是代理，电脑输入框都统一显示规范全名（例如 `Opus 5.5`、`GPT-6.2 Astra`、`DeepSeek V4.1 Flash`）。手机上在规范名基础上去掉开头厂商词，并改为上下两行叠放：上方模型简称（12.5px / 行高 15px），下方档位小字徽标（10px / 行高 12px，间距 1px），收在原 28px 按钮高内，工具栏高度不变。模型选择菜单、悬停提示、无障碍名称和档位缓存仍保留各来源原名，不同来源的档位互不混用。\n\n### 适用范围\n\n- CodexHost Web 及其桌面窗口，以及 Codex Desktop 中的外部 Harness 会话，例如 Claude Code、DeepSeek 和 Pi。\n- Codex Desktop 原生 Codex 会话保留原生的 Power 选择器。\n- 没有思考档位的模型保留原生菜单。\n\n### 隐私\n\n纯前端扩展：没有后台进程，不联网，不读取对话正文。核实过的档位列表只保存在本机浏览器存储中，不含对话内容或会话 ID。开启「减少动态效果」后动画停止。"
+        "en": "### Shift gears while you think\n\n- **Stops that follow the model**: The slider shows the tiers the current model actually offers, from three to seven or more. Custom tiers keep their native names.\n- **A tier you can feel**: The thumb catches briefly at each stop. A dotted wave follows your drag, and rainbow dots flow along the track.\n- **Release to apply, keep adjusting**: The badge in the upper right names the tier as you drag. The panel stays open after each selection. Click outside or press Esc to close it. Arrow keys, Home and End also select tiers.\n- **Signal bars in the composer**: Four bars beside the model name and a badge show the confirmed tier, and stay purple in new conversations and after a reload. For a model whose menu you have not opened yet, the bars are estimated from the Harness's other models or the usual strength order; opening the menu once switches to the model's own stops.\n- **Consistent model names, Role support & adaptive phone layout**: Regardless of API, subscription or proxy naming, the composer button displays one canonical name on desktop (such as `Opus 5.5`, `GPT-6.2 Astra`, `DeepSeek V4.1 Flash`) and works with bound Role buttons. On phones, it drops the leading vendor word when a model word remains, stacks the short name above a compact tier badge inside the 28px button height, and allocates the toolbar width automatically: keeping the full model name first (hiding the redundant signal bars only when needed), then letting the Role button drop its avatar, switch to a short name or ellipsize (never avatar-only), restoring the chevron when room remains, and always keeping at least the 15px signal bars. Model menus, tooltips, accessible names and cached tier directories keep each provider's and role's original names.\n\n### Where it works\n\n- CodexHost Web and its desktop window, and external Harness sessions in Codex Desktop, such as Claude Code, DeepSeek and Pi.\n- Native Codex sessions in Codex Desktop keep their native Power picker.\n- Models without reasoning tiers keep the native menu.\n\n### Privacy\n\nFrontend only: no background process, no network requests, and no access to conversation text. Verified tier lists stay in local browser storage without conversation content or IDs. With Reduce Motion enabled, the animations stop.",
+        "zh-CN": "### 一边思考，一边换挡\n\n- **刻度跟着模型走**：滑杆只显示当前模型实际提供的档位，三档到七档都适用；自定义档位保留原名。\n- **每一档都有手感**：滑块经过刻度时会轻轻吸附；点阵波浪随手势推进、折返，彩虹网点沿轨道流动。\n- **松手即生效，可以接着调**：拖动时右上角实时显示档位名；选好后面板保持打开，点击面板外或按 Esc 收起。方向键、Home 和 End 也能选档。\n- **输入框信号格**：模型名旁的四格信号和徽标显示已确认的档位，新开对话、刷新页面后也保持紫色。还没展开过菜单的模型，按同一 Harness 其他模型的档位或通用强度顺序估计格数；展开一次后改用它的实际刻度。\n- **模型名统一、角色兼容与手机自适应布局**：同一个模型不管来自 API、订阅还是代理，电脑输入框都统一显示规范全名（例如 `Opus 5.5`、`GPT-6.2 Astra`、`DeepSeek V4.1 Flash`），并兼容绑定角色的输入框按钮。手机上在规范名基础上去掉开头厂商词，上下两行叠放在 28px 按钮高内，并按剩余空间自动分配：优先保住完整模型名（仅在必要时去掉重复的信号格），再由角色按钮依次去掉头像、改用简称或截断（不收成只剩头像），有空余时补回箭头，最窄仍保留可点击的 15px 信号格。模型菜单、悬停提示、无障碍名称和档位缓存保留各来源和角色的原始名称。\n\n### 适用范围\n\n- CodexHost Web 及其桌面窗口，以及 Codex Desktop 中的外部 Harness 会话，例如 Claude Code、DeepSeek 和 Pi。\n- Codex Desktop 原生 Codex 会话保留原生的 Power 选择器。\n- 没有思考档位的模型保留原生菜单。\n\n### 隐私\n\n纯前端扩展：没有后台进程，不联网，不读取对话正文。核实过的档位列表只保存在本机浏览器存储中，不含对话内容或会话 ID。开启「减少动态效果」后动画停止。"
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 152,
+      "downloads": 155,
       "categories": [
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.4/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.5/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.4/gpt-ultra-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.4/gpt-ultra-light-en.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.4/gemini-3-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.4/haiku-auto-en.png"
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.5/gpt-ultra-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.5/gpt-ultra-light-en.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.5/gemini-3-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.5/haiku-auto-en.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.4/model-tier-picker-0.2.4.zip",
-      "sha256": "ec6a712c32b9adfdfd7042c947a6b760648d94b3fa1e5cb5f69df2f0285a7b2d",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.5/model-tier-picker-0.2.5.zip",
+      "sha256": "d09ce002199f51b705dc8fdbcd14e62d3c2da8b1984d148a7540b0ae589bdfd5",
       "slots": [],
       "publishedAt": "2026-11-28T06:37:19Z",
-      "updatedAt": "2026-12-01T05:45:44Z",
+      "updatedAt": "2026-12-03T08:05:52Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1435,6 +1435,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.2.5",
+          "publishedAt": "2026-12-03T08:05:52Z",
+          "notes": "## 思考换挡 0.2.5\n\n- 适配 codexhost 0.33.0 的“角色”。对话绑定角色后，输入框原来只剩宿主原样的模型名。现在电脑和手机上的信号格、规范模型名、档位徽标和滑杆都恢复正常。\n- 手机工具栏按实际剩余空间自动排版。\n  - 先保证模型名完整。必要时去掉信号格，档位徽标仍显示档位。\n  - 再让角色按钮依次让位：去掉头像，改用简称（例如“总控工程师”显示为“总控”），最后截断。角色按钮不会只剩头像。\n  - 有空余时补回箭头。\n  - 空间再小，模型按钮也至少保留信号格，保证点得到。\n- 角色按钮的悬停提示和无障碍名称保持完整角色名。电脑端单行布局不变，Codex Desktop 不受影响。\n\n## ThinkShift 0.2.5\n\n- Supports Roles in codexhost 0.33.0. When a conversation was bound to a Role, the composer fell back to the host's plain model name. Signal bars, canonical model names, tier badges and the slider now work again on desktop and phones.\n- The phone toolbar now lays itself out from the space actually left.\n  - The model keeps its full name first. The signal bars drop only when needed, and the tier badge still shows the tier.\n  - The Role button then gives way in steps: it drops its avatar, switches to a short name (such as “总控” for “总控工程师”), and finally truncates. It never shrinks to an avatar alone.\n  - The chevron returns when room is left.\n  - Even in the narrowest space, the model button keeps its signal bars so it stays tappable.\n- The Role button keeps its full name in its tooltip and accessible name. Desktop keeps its single row, and Codex Desktop is unchanged.",
+          "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.5"
+        },
         {
           "version": "0.2.4",
           "publishedAt": "2026-12-01T05:45:44Z",
@@ -1481,7 +1487,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "appearance",
         "workflow",
@@ -1549,7 +1555,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 172,
+      "downloads": 173,
       "categories": [
         "appearance",
         "interface",
@@ -1839,7 +1845,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 336,
+      "downloads": 337,
       "categories": [
         "workflow",
         "interface"
@@ -1958,7 +1964,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 7689,
+      "downloads": 7703,
       "categories": [
         "interface",
         "workflow"
@@ -2041,7 +2047,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 658,
+      "downloads": 660,
       "categories": [
         "workflow",
         "tools"
@@ -2121,7 +2127,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "workflow",
         "tools"
@@ -2276,7 +2282,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 35,
+      "downloads": 36,
       "categories": [
         "tools",
         "workflow"
