@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-03T07:01:46.355Z",
+  "generatedAt": "2026-12-03T07:06:11.908Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -179,7 +179,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 0,
-      "downloads": 565,
+      "downloads": 567,
       "categories": [
         "analytics",
         "interface"
@@ -332,7 +332,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 47,
+      "downloads": 48,
       "categories": [
         "appearance",
         "interface"
@@ -378,7 +378,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 0,
-      "downloads": 202,
+      "downloads": 203,
       "categories": [
         "appearance",
         "interface"
@@ -958,7 +958,7 @@
     },
     {
       "id": "git-branch-status",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "name": {
         "en": "Git Branch Status",
         "zh-CN": "Git 分支状态"
@@ -980,12 +980,12 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status/releases/download/v0.4.0/icon.png",
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status/releases/download/v0.4.0/codexhost-git-branch-status-v0.4.0.zip",
-      "sha256": "48a0fa3d75d63cd5bc931f638d6e3049463b8c8466ed43f3fca668f4426de4b2",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status/releases/download/v0.4.1/icon.png",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status/releases/download/v0.4.1/codexhost-git-branch-status-v0.4.1.zip",
+      "sha256": "20d0255e6cbdabb3c5d4d013f0548873c8c2cc9316663498e8f8b69c1e9d8dbd",
       "slots": [],
       "publishedAt": "2026-11-28T05:57:15Z",
-      "updatedAt": "2026-12-03T06:39:55Z",
+      "updatedAt": "2026-12-03T07:04:58Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -995,6 +995,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.4.1",
+          "publishedAt": "2026-12-03T07:04:58Z",
+          "notes": "### Highlights in v0.4.1\n\n- **Manual Refresh syncs open details**:\n  - Clicking **Refresh** in the popover now also re-fetches the currently expanded inline Diff preview and Recent Commits list (updating in place even when line count is unchanged), and automatically closes the diff drawer if the file is no longer modified.\n\n### Assets\n\n- `codexhost-git-branch-status-v0.4.1.zip` — installable CodexHost v2 extension bundle (`sha256: 20d0255e6cbdabb3c5d4d013f0548873c8c2cc9316663498e8f8b69c1e9d8dbd`)\n- `icon.png` — standalone icon asset matching `assets/icon.png` in the ZIP",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status/releases/tag/v0.4.1"
+        },
         {
           "version": "0.4.0",
           "publishedAt": "2026-12-03T06:39:55Z",
@@ -1018,12 +1024,6 @@
           "publishedAt": "2026-11-28T05:57:15Z",
           "notes": "### Fixes & Improvements in \u000b0.3.1\n- **Fast branch switch detection (<= 2s, zero git spawns)**: Added a lightweight gitHead backend RPC that reads .git/HEAD, active operation markers, and ref/index mtime directly via \fs/promises (0 subprocesses, 0 persistent directory handles — safe for git worktree remove on Windows). Even when full git status is backed off on slow Windows repos, switching branches (git checkout / git switch), committing, staging, or entering merge/rebase updates the pill immediately and triggers a full status refresh.\n- **Instant cache invalidation on HEAD changes**: WorkspaceGitStatusReader.read() checks .git/HEAD content/mtime before returning a cached entry, so branch switches immediately bypass the 2-second TTL cache.\n- **Windows-friendly backoff & fresh refocus**: Raised full-status backoff thresholds (1.5s / 3.0s) and forced fresh refresh on tab focus, visibility return, and session change.\n- **Compat mode polish**: Inherit ancestor cwd for subagent sessions and ignore nested embedded [data-conversation-session] elements in DOM fallback mode.\n\n### Assets\n- codexhost-git-branch-status-v0.3.1.zip — installable CodexHost v2 extension bundle (sha256: 2bddd16460ec5e6002427137db4d124368ca4d18a776fc50eab09cdc99153978)\n- icon.png — standalone icon asset matching \u0007ssets/icon.png in the ZIP",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status/releases/tag/v0.3.1"
-        },
-        {
-          "version": "0.3.0",
-          "publishedAt": "2026-11-28T05:43:46Z",
-          "notes": "Initial public release of **Git Branch Status** (git-branch-status v0.3.0) for CodexHost CH Web (manifestVersion: 2, web + \backend, zero runtime dependencies).\n\n### Highlights\n- Live read-only Git branch pill below the Web composer (\branch / detached HEAD, WT worktree badge, in-progress operation badges, upstream ↑/↓ counts, changed/conflicted file count).\n- Accessible detail popover with 4-way stats, up to 30 changed files with rename display & one-click copy, scan duration, and manual refresh.\n- Performance-hardened steady-state polling (1 git status spawn per poll via pure-file HEAD + mtime-cached layout/config/refs + persistent sandboxed GIT_DIR, adaptive backoff for large repos and idle tabs).\n- Hardened read-only sandboxed GIT_DIR backend that never executes repository \filter.*, include.path/includeIf, .git/info/attributes, core.fsmonitor, hooks, or submodule filters.\n- Automatic compatibility with both upcoming \u0007pi.session + composer-dock region and current CodexHost \u000b0.27.x/\u000b0.28.x Web builds.\n\n### Assets\n- codexhost-git-branch-status-v0.3.0.zip — installable CodexHost v2 extension bundle (sha256: f82fe6a937af0e414d6da109c88e4b8ce8800d4dc7c6fb1b4c00d1ef66f62b95)\n- icon.png — standalone icon asset matching \u0007ssets/icon.png in the ZIP",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status/releases/tag/v0.3.0"
         }
       ]
     },
@@ -1411,7 +1411,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 144,
+      "downloads": 145,
       "categories": [
         "interface"
       ],
@@ -1961,7 +1961,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 7603,
+      "downloads": 7620,
       "categories": [
         "interface",
         "workflow"
@@ -2199,7 +2199,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 0,
-      "downloads": 143,
+      "downloads": 144,
       "categories": [
         "appearance",
         "interface"
