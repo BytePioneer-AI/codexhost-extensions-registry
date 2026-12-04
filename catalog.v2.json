@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T14:49:56.946Z",
+  "generatedAt": "2026-12-04T14:52:22.671Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -2124,7 +2124,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1108,
+      "downloads": 1117,
       "categories": [
         "interface",
         "workflow"
