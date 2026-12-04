@@ -95,12 +95,14 @@ jobs:
           gh issue comment "$ISSUE_NUMBER" --body "❌ Duplicate extension ID \`$EXTENSION_ID\`: \`sources/$EXTENSION_ID.json\` already belongs to $EXISTING_REPOSITORY_URL. Use a different ID in your manifest and edit this issue to retry."
           exit 1
 
-      - name: Validate sources directory
+      - name: Validate submitted extension source
         id: validate
         if: steps.prepare.outputs.status == 'prepared'
         continue-on-error: true
         shell: bash
-        run: node validate-and-build-catalog.mjs --check-only 2>&1 | tee validate.log
+        env:
+          EXTENSION_ID: ${{ steps.prepare.outputs.extension_id }}
+        run: node validate-and-build-catalog.mjs --check-only --sources "sources/$EXTENSION_ID.json" 2>&1 | tee validate.log
 
       - name: Publish safety report summary
         if: always() && hashFiles('safety-report.md') != ''
