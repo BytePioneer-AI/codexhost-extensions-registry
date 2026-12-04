@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T15:21:26.894Z",
+  "generatedAt": "2026-12-04T15:26:17.133Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -508,7 +508,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 14,
+      "downloads": 15,
       "categories": [
         "appearance",
         "interface"
@@ -2041,7 +2041,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 8969,
+      "downloads": 8974,
       "categories": [
         "interface",
         "workflow"
