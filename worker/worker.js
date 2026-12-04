@@ -488,11 +488,16 @@ async function snapshotRoleLikes(kv) {
   }
 }
 
-function normalizeDownloadsMap(raw) {
+function normalizeDownloadsMap(raw, { positiveOnly = false } = {}) {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
   const downloads = Object.create(null);
   for (const [id, count] of Object.entries(raw)) {
-    if (idPattern.test(id) && typeof count === "number" && Number.isSafeInteger(count) && count >= 0) {
+    if (
+      idPattern.test(id) &&
+      typeof count === "number" &&
+      Number.isSafeInteger(count) &&
+      (positiveOnly ? count > 0 : count >= 0)
+    ) {
       downloads[id] = count;
     }
   }
@@ -518,7 +523,9 @@ async function readStoredStatsSnapshot(kv) {
     const parsed = JSON.parse(raw);
     const downloads = normalizeDownloadsMap(parsed?.downloads);
     if (!downloads || typeof parsed?.generatedAt !== "string") return null;
-    return { generatedAt: parsed.generatedAt, downloads };
+    const downloads7d =
+      normalizeDownloadsMap(parsed?.downloads7d, { positiveOnly: true }) ?? Object.create(null);
+    return { generatedAt: parsed.generatedAt, downloads, downloads7d };
   } catch {
     return null;
   }
@@ -546,8 +553,12 @@ export async function refreshStatsSnapshot(kv, { nowMs = Date.now(), force = fal
   }
 
   const downloads = await snapshot(kv);
-  const payload = { generatedAt: new Date(nowMs).toISOString(), downloads };
-  const changed = !existing || !downloadsEqual(existing.downloads, downloads);
+  const downloads7d = Object.create(null);
+  const payload = { generatedAt: new Date(nowMs).toISOString(), downloads, downloads7d };
+  const changed =
+    !existing ||
+    !downloadsEqual(existing.downloads, downloads) ||
+    !downloadsEqual(existing.downloads7d, downloads7d);
   const heartbeatDue = !Number.isFinite(existingTime) || nowMs - existingTime >= statsSnapshotHeartbeatMs;
 
   lastStatsSnapshotAtMs = nowMs;

@@ -1,7 +1,5 @@
 {
   "id": "sidebar-thread-tree-lite",
   "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-  "trustTier": "official",
-  "featured": true,
-  "featuredOrder": 0
+  "trustTier": "official"
 }
