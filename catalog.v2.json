@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T14:56:17.675Z",
+  "generatedAt": "2026-12-04T15:01:24.514Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1472,7 +1472,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 293,
+      "downloads": 294,
       "categories": [
         "interface"
       ],
@@ -1550,7 +1550,7 @@
       },
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
-      "stars": 0,
+      "stars": 1,
       "downloads": 51,
       "categories": [
         "appearance",
@@ -2041,7 +2041,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 8961,
+      "downloads": 8964,
       "categories": [
         "interface",
         "workflow"
@@ -2124,7 +2124,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1167,
+      "downloads": 1190,
       "categories": [
         "interface",
         "workflow"
