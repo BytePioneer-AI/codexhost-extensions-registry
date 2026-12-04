@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T15:51:12.629Z",
+  "generatedAt": "2026-12-04T15:56:27.188Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -378,7 +378,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 271,
+      "downloads": 272,
       "categories": [
         "appearance",
         "interface"
@@ -2124,7 +2124,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1229,
+      "downloads": 1230,
       "categories": [
         "interface",
         "workflow"
