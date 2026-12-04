@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T16:31:27.492Z",
+  "generatedAt": "2026-12-04T16:41:43.804Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -179,7 +179,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 683,
+      "downloads": 684,
       "categories": [
         "analytics",
         "interface"
@@ -2124,7 +2124,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1250,
+      "downloads": 1255,
       "categories": [
         "interface",
         "workflow"
