@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T03:11:20.314Z",
+  "generatedAt": "2026-12-04T06:17:50.912Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 213,
+      "downloads": 214,
       "categories": [
         "workflow",
         "tools"
@@ -98,7 +98,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
       "stars": 0,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "workflow",
         "tools",
@@ -179,7 +179,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 647,
+      "downloads": 656,
       "categories": [
         "analytics",
         "interface"
@@ -253,7 +253,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 156,
+      "downloads": 179,
       "categories": [
         "interface",
         "workflow"
@@ -378,7 +378,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 251,
+      "downloads": 256,
       "categories": [
         "appearance",
         "interface"
@@ -570,7 +570,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 129,
+      "downloads": 130,
       "categories": [
         "appearance",
         "interface"
@@ -1042,7 +1042,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 1,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "tools",
         "workflow"
@@ -1175,7 +1175,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 120,
+      "downloads": 121,
       "categories": [
         "appearance",
         "interface",
@@ -1319,7 +1319,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 222,
+      "downloads": 227,
       "categories": [
         "integrations",
         "tools"
@@ -1396,7 +1396,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 208,
+      "downloads": 209,
       "categories": [
         "integrations",
         "tools",
@@ -1472,7 +1472,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 270,
+      "downloads": 278,
       "categories": [
         "interface"
       ],
@@ -1551,7 +1551,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 36,
+      "downloads": 38,
       "categories": [
         "appearance",
         "workflow",
@@ -1703,7 +1703,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 194,
+      "downloads": 197,
       "categories": [
         "workflow",
         "tools"
@@ -1762,7 +1762,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 165,
+      "downloads": 166,
       "categories": [
         "workflow",
         "tools"
@@ -1915,7 +1915,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 354,
+      "downloads": 357,
       "categories": [
         "workflow",
         "interface"
@@ -1995,7 +1995,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 332,
+      "downloads": 333,
       "categories": [
         "interface",
         "workflow"
@@ -2034,7 +2034,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 8861,
+      "downloads": 8901,
       "categories": [
         "interface",
         "workflow"
@@ -2101,7 +2101,7 @@
     },
     {
       "id": "sidebar-thread-tree-lite",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "name": {
         "en": "Sidebar Thread Tree (Lite)",
         "zh-CN": "侧栏委派树（轻量版）"
@@ -2117,27 +2117,27 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 296,
+      "downloads": 504,
       "categories": [
         "interface",
         "workflow"
       ],
       "trustTier": "official",
-      "icon": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.2/icon.png",
+      "icon": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.3/icon.png",
       "screenshots": [
-        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.2/expanded.png",
-        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.2/collapsed.png",
-        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.2/hover.png",
-        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.2/dark.png"
+        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.3/expanded.png",
+        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.3/collapsed.png",
+        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.3/hover.png",
+        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.3/dark.png"
       ],
-      "downloadUrl": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.2/sidebar-thread-tree-lite.zip",
-      "sha256": "e14525b565e3083027fff93789f2ecfb73eb51ce3c4b82a41185cf089a51f913",
+      "downloadUrl": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.3/sidebar-thread-tree-lite.zip",
+      "sha256": "341fb5e16dde83e44a2b98857177a50db9b0baa16eac6d9145ce547b63c3a424",
       "slots": [
         "sidebar.thread-badge",
         "sidebar.thread-layout"
       ],
       "publishedAt": "2026-12-03T16:50:13Z",
-      "updatedAt": "2026-12-04T02:13:56Z",
+      "updatedAt": "2026-12-04T06:15:42Z",
       "format": "codexhost",
       "targets": [
         "desktop"
@@ -2146,6 +2146,12 @@
         "desktop": 1
       },
       "changelog": [
+        {
+          "version": "0.1.3",
+          "publishedAt": "2026-12-04T06:15:42Z",
+          "notes": "Performance optimization release (zero visual changes):\n\n- Replaced all 6 `:has()` selectors in `desktop.css` with host-managed markers written during `apply()` (-90.7% extension `RecalcStyle` overhead; 0 computed-style diffs across 12 verified states in Headless Chrome).\n- Batched toggle placement measurements before DOM writes (`measureSidebarThreadTreeRows`), cutting first-frame `apply()` on 40 parent rows from `22.2 ms` to `5.0 ms` (4.44× faster).\n- Cached list metrics and row styles with targeted invalidation (`resize`, `ResizeObserver`, theme/color-scheme changes, and agent-icon attribute mutations) and deduplicated per-`apply()` visibility reads (`752 → 14` reads/apply, -98.1%).\n\nLightweight Codex Desktop-only edition of Sidebar Thread Tree (based on [sduhantao-maker/codexhost-sidebar-thread-tree](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) `v0.1.5`, GNU LGPL-3.0).",
+          "url": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/tag/v0.1.3"
+        },
         {
           "version": "0.1.2",
           "publishedAt": "2026-12-04T02:13:56Z",
@@ -2186,7 +2192,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 691,
+      "downloads": 694,
       "categories": [
         "workflow",
         "tools"
@@ -2340,8 +2346,8 @@
       },
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
-      "stars": 0,
-      "downloads": 152,
+      "stars": 1,
+      "downloads": 153,
       "categories": [
         "appearance",
         "interface"
