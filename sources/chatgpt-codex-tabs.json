@@ -3,5 +3,6 @@
   "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
   "trustTier": "community",
   "featured": true,
-  "featuredOrder": 3
+  "featuredOrder": 3,
+  "allowChildProcess": true
 }
