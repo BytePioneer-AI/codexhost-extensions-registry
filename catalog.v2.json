@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T08:39:45.871Z",
+  "generatedAt": "2026-12-04T09:36:30.329Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 216,
+      "downloads": 217,
       "categories": [
         "workflow",
         "tools"
@@ -179,7 +179,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 665,
+      "downloads": 668,
       "categories": [
         "analytics",
         "interface"
@@ -253,7 +253,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 197,
+      "downloads": 204,
       "categories": [
         "interface",
         "workflow"
@@ -378,7 +378,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 265,
+      "downloads": 266,
       "categories": [
         "appearance",
         "interface"
@@ -570,7 +570,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 132,
+      "downloads": 133,
       "categories": [
         "appearance",
         "interface"
@@ -634,7 +634,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 68,
+      "downloads": 69,
       "categories": [
         "tools",
         "workflow"
@@ -759,7 +759,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 0,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "interface",
         "workflow"
@@ -808,7 +808,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
       "stars": 1,
-      "downloads": 227,
+      "downloads": 228,
       "categories": [
         "tools"
       ],
@@ -869,7 +869,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-focus-todo",
       "stars": 0,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "workflow",
         "tools"
@@ -1042,7 +1042,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 1,
-      "downloads": 16,
+      "downloads": 18,
       "categories": [
         "tools",
         "workflow"
@@ -1100,7 +1100,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 126,
+      "downloads": 127,
       "categories": [
         "appearance",
         "interface"
@@ -1255,7 +1255,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 0,
-      "downloads": 6,
+      "downloads": 7,
       "categories": [
         "interface"
       ],
@@ -1319,7 +1319,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 229,
+      "downloads": 231,
       "categories": [
         "integrations",
         "tools"
@@ -1396,7 +1396,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 214,
+      "downloads": 218,
       "categories": [
         "integrations",
         "tools",
@@ -1472,7 +1472,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 284,
+      "downloads": 286,
       "categories": [
         "interface"
       ],
@@ -1535,41 +1535,41 @@
     },
     {
       "id": "pet-companion",
-      "version": "1.0.13",
+      "version": "1.0.15",
       "name": {
         "en": "Pet Companion",
         "zh-CN": "宠物伙伴"
       },
       "description": {
-        "en": "Meet the expressive Otter Maid and original CodexHost otter. The Desktop pet shows a passive Chinese status bubble and compact completion cards.",
-        "zh-CN": "以灵动可爱的水獭女仆作为主展示角色，并保留原版 CodexHost 水獭；在桌面置顶浮窗陪伴任务，在 Web 通知时显示宠物头像。"
+        "en": "Meet the expressive Otter Maid and 3D cyan-screen CodexHost Otter in a tiered obsidian floating companion with inline sub-agent trees, folded completion cards, and Desktop thread-tree sync.",
+        "zh-CN": "以灵动可爱的水獭女仆与 3D 科技屏 CodexHost 水獭陪伴桌面工作：三阶黑曜石浮窗、父卡内联子会话树、折耳完成喜报与 Desktop 线程树/未读同步。"
       },
       "details": {
-        "en": "## Meet the Otter Maid\nThe animated **Otter Maid** is this extension's featured companion. Her dedicated offline scene sheet brings her to life: she blinks at rest, waves when the pet itself is hovered, repairs the server with visible sparks while work runs, celebrates completed tasks and cries when a task fails. The original built-in **CodexHost Otter** remains available offline as an alternate preset.\n\nHover the Desktop pet to open a task center with running, waiting and unread counts. Its passive Chinese status bubble sits above the pet and, while tasks run, shows 正在努力, the live running count and a softly pulsing light. Completion cards open in a compact stack below the pet with a clear gap. Session rows show each Agent's actual icon, name and task state. Parent cards grow to show dispatched Agents in a compact overlapping stack; parents without children remain compact. Hover or focus an Agent to bring its icon to the front and see its task summary, and click it to open that session. Pin the panel, open the parent session or switch to window preferences. The task cards, status bubble, Agent details and preferences use translucent night-glass surfaces, soft directional light and restrained champagne highlights.\n\nBrowse **Codex Pets**, **Petdex** and **CodexPets.net** for more animated companions, switch pets at any time, or restore a built-in pet.\n\nOn Web, notifications replace this CodexHost tab's icon with the selected pet's avatar while the document is visible. Acknowledge notifications to restore the original icon.\n\nRequires a host with extension activity, native window and tab-icon services. Market author and supplied license information are retained with downloads.",
-        "zh-CN": "## 与水獭女仆一起工作\n灵动可爱的 **水獭女仆** 是本插件的主展示角色。她使用离线内置的专属动画素材：空闲时眨眼，鼠标悬停宠物本体时挥手；工作时认真维修服务器并显示工具火花，任务完成后开心庆祝，任务失败时伤心大哭。原版内置 **CodexHost 水獭** 也会离线保留，可作为另一款预设随时切换。\n\n悬停桌面宠物即可打开任务中心，分别查看运行中、待处理和未读通知。每条会话展示实际 Agent 的图标、名称和任务状态；父卡片有派发任务时，会在下方将子会话图标逐个水平叠放，没有子会话时保持紧凑。悬停或用键盘聚焦 Agent 图标时，它会浮到最前面并显示对应任务摘要；点击即可打开对应子会话。也可以固定面板、打开父会话或切换到浮窗偏好。任务卡片、状态气泡、Agent 摘要与偏好设置采用通透的夜色玻璃材质、柔和方向光和克制的香槟金强调。宠物上方的被动状态气泡在任务运行时显示“正在努力”、实时运行数量和柔和呼吸灯。完成通知在宠物下方留出间距后紧凑叠放。\n\n也可以浏览 **Codex Pets**、**Petdex** 和 **CodexPets.net** 在线市场，下载更多动画宠物，随时切换角色或恢复内置预设。\n\nWeb 收到通知时，当前可见的 CodexHost 标签页图标会换成所选宠物头像；确认通知或切走页面后恢复原图标。\n\n需要支持扩展任务摘要、原生浮窗与标签页图标接口的新版宿主。下载时保留市场作者和素材包提供的许可信息。"
+        "en": "## Meet the Otter Maid & 3D CodexHost Otter\nThe animated **Otter Maid** is this extension's featured companion. Her dedicated offline scene sheet brings her to life: she blinks at rest, waves when hovered, repairs the server with visible sparks while work runs, celebrates completed tasks and cries when a task fails. The built-in **CodexHost Otter** with its translucent cyan tech display and 9-frame working loop remains available offline as an alternate preset.\n\n### Tiered Obsidian Floating Companion\nHover or click the Desktop pet to open a calm, three-tier obsidian task stage anchored beside the companion with strict non-overlapping zones across every pet size (`120–260px`) and compact windows:\n- **Hero & Secondary Hierarchy**: The highest-priority active parent session stands out as a spacious Hero card, while secondary running tasks recede into slimmer rows.\n- **Inline Sub-Agent Tree**: Dispatched child sessions never clutter the list as full-size standalone cards. Each parent card shows a sleek collaborator micro-rail at its foot; click to expand a compact hairline-guided tree drawer right inside the parent card.\n- **Quiet Completed Dock**: Finished unread parent sessions fold neatly into a bottom summary capsule so everyday views stay airy and scroll-free. Long lists scroll smoothly with zero native scrollbars and soft dynamic edge fades.\n- **Status Capsule & Folded Completion Cards**: A single-line passive Chinese status capsule floats gently above the pet and dims while tasks expand. Below the pet, a constant-height completion dock shows real Agent icons, a live countdown bar that pauses on hover, clean folded edges for up to three cards, and click/wheel switching.\n- **CodexHost 0.34+ Desktop Sync**: Bridges Desktop's live thread tree (`watchTree`) and native unread state (`watchUnread`) so delegated parent/child hierarchies, in-tree running sessions after reload, and main-window read states stay in sync automatically.\n\nBrowse **Codex Pets**, **Petdex** and **CodexPets.net** for more animated companions, switch pets at any time, or restore a built-in pet. On Web, notifications replace the visible CodexHost tab icon with the selected pet's avatar until acknowledged.\n\nRequires a Host with extension activity, native window and tab-icon services (and CodexHost 0.34+ for Desktop thread-tree and native unread sync). Market author and supplied license information are retained with downloads.",
+        "zh-CN": "## 与水獭女仆和 3D 科技屏水獭一起工作\n灵动可爱的 **水獭女仆** 是本插件的主展示角色，使用离线内置的专属动画素材：空闲眨眼、悬停挥手、工作时维修服务器并闪现工具火花、任务完成开心庆祝、失败时伤心大哭。原版内置的 **CodexHost 水獭** 同步升级为手持半透明青色科技屏的 3D 形象与 9 帧点按工作循环，可随时离线切换。\n\n### 三阶黑曜石桌面浮窗\n悬停或点击桌面宠物，以轻弹涟漪动效展开主次分明的暗夜黑曜石任务舞台；全浮窗采用严格四分区防冲突布局，在 `120–260px` 任意宠物尺寸与紧凑模式下均零重叠、零原生滚动条：\n- **三阶体量主次**：按“等你处理 / 异常 > 运行中”自动提炼 1 张舒展的焦点主卡，其余活跃任务收窄为纤薄次级轻卡，长路径标题自动清洗为可读短名。\n- **父卡内联子会话树**：委派出的子会话不再独立占满大卡；父卡底部以极简微缩协作者轨汇总子会话图标与状态，点击即可在父卡内部平滑推开 `26px` 树形细目抽屉，直达任意子会话。\n- **底部已完成收纳胶囊**：已结束的未读父会话默认折叠为底部静谧微胶囊，日常无需滚动、留白通透；点击原地展开细目，列表超长时自动启用无滚动条与动态边缘羽化。\n- **头顶轻状态胶囊 & 脚下折耳完成喜报**：宠物上方悬浮被动中文单行微胶囊（展开列表时自动柔和压暗）；宠物下方为恒定高度的完成喜报槽，展示真实 Agent 图标、翠绿微标与悬停自动暂停的顶部倒计时光条，最多 3 张干净折耳叠放并支持页码点击与滚轮切换。\n- **CodexHost 0.34+ 桌面原生同步**：接入官方 Desktop 扩展桥（`watchTree` + `watchUnread`），自动打通真实父子会话归组、重装后即时补种树内运行中/等待中会话，以及主窗口已读状态同步。\n\n也可浏览 **Codex Pets**、**Petdex** 和 **CodexPets.net** 在线市场下载更多动画宠物，随时切换或恢复内置预设。Web 收到通知时，当前可见的 CodexHost 标签页图标会换成所选宠物头像，确认通知或切走页面后恢复。\n\n需要支持扩展任务摘要、原生浮窗与标签页图标接口的宿主（Desktop 线程树与原生未读同步需 CodexHost 0.34+）。下载时保留市场作者和素材包提供的许可信息。"
       },
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 38,
+      "downloads": 40,
       "categories": [
         "appearance",
         "workflow",
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.13/icon.png",
+      "icon": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.15/icon.png",
       "screenshots": [
-        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.13/session-overview.png",
-        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.13/session-overview-dark.png",
-        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.13/window-preferences.png",
-        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.13/market.jpg"
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.15/session-overview.png",
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.15/session-overview-dark.png",
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.15/window-preferences.png",
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.15/market.jpg"
       ],
-      "downloadUrl": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.13/pet-companion.zip",
-      "sha256": "278b761cebe548c69c911f02d09b68e6f3c56f5059c37593c70630349431cef8",
+      "downloadUrl": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.15/pet-companion.zip",
+      "sha256": "183fdc032231c046a4fe3ded434b90c6abe5566e679787319c8afbccea57c78d",
       "slots": [],
       "publishedAt": "2026-11-30T09:47:39Z",
-      "updatedAt": "2026-12-03T02:55:45Z",
+      "updatedAt": "2026-12-04T09:30:52Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1577,10 +1577,17 @@
       ],
       "apis": {
         "page": 1,
+        "desktop": 1,
         "web": 1,
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.15",
+          "publishedAt": "2026-12-04T09:30:52Z",
+          "notes": "## Pet Companion 1.0.15\n\n### 更新亮点（中文）\n- **三阶黑曜石浮窗重构**：采用全局四分区防冲突布局（120–260px 与 360×420 紧凑窗零重叠），自动提炼焦点主卡、次级活跃轻卡与底部「已完成」收纳微胶囊，日常免滚动；长列表彻底隐藏原生滚动条并启用动态边缘羽化。\n- **父卡内联子会话树**：子会话不再独立占满大卡，改为父卡底部微缩协作者轨 + 卡内 26px 树形细目抽屉，点击直达对应子会话。\n- **折耳完成喜报 & 轻弹动效**：宠物正下方恒定高度喜报槽，展示真实 Agent 图标、悬停暂停的顶部倒计时光条、干净底部折耳（杜绝残字重影）与页码/滚轮切换；补齐列表涟漪展开/回吸收起与左右完成联动微光。\n- **CodexHost 0.34+ Desktop 扩展同步**：新增官方 `desktop/index.js` 桥接 `watchTree` 与 `watchUnread`，打通真实父子会话归组、重装后即时补种树内活跃会话以及主窗口原生已读状态同步。\n- **全新展示截图与中英文介绍**：同步更新清单文案、README 及全部 4 张预览图（水獭女仆 + 3D 科技屏水獭）。\n\n### Highlights (English)\n- **Three-tier obsidian floating window**: Non-overlapping four-zone layout (Hero card, slimmer secondary active rows, quiet bottom completed dock), zero native scrollbars with dynamic edge fades, and cleaned path titles.\n- **Inline sub-agent tree drawer**: Dispatched child sessions tuck cleanly into each parent card's collaborator micro-rail and inline tree drawer.\n- **Folded completion dock & unified spring motion**: Real Agent icons, hover-pausing countdown bar, clean folded bottom edges for up to 3 notifications, click/wheel cycling, and staggered ripple expand/collapse.\n- **CodexHost 0.34+ Desktop sync**: Bridges `api.threads.watchTree` and `api.threads.watchUnread` for real parent/child grouping, in-tree active session seeding on reload, and main-window read synchronization.\n\n### Install\n- Desktop: **Settings → Plugins → Import**, then choose `pet-companion.zip`.\n- Web: **Plugins → Plugin Center → Import**, then choose `pet-companion.zip`.\n\nAssets include the install ZIP, SHA-256 checksum, extension icon, and the four updated screenshots listed in `manifest.json`.",
+          "url": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/tag/v1.0.15"
+        },
         {
           "version": "1.0.13",
           "publishedAt": "2026-12-03T02:55:45Z",
@@ -1703,7 +1710,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 202,
+      "downloads": 205,
       "categories": [
         "workflow",
         "tools"
@@ -1839,7 +1846,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 275,
+      "downloads": 276,
       "categories": [
         "tools",
         "workflow"
@@ -1915,7 +1922,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 360,
+      "downloads": 362,
       "categories": [
         "workflow",
         "interface"
@@ -2034,7 +2041,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 8934,
+      "downloads": 8943,
       "categories": [
         "interface",
         "workflow"
@@ -2117,7 +2124,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 633,
+      "downloads": 677,
       "categories": [
         "interface",
         "workflow"
@@ -2192,7 +2199,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 698,
+      "downloads": 700,
       "categories": [
         "workflow",
         "tools"
@@ -2347,7 +2354,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 1,
-      "downloads": 156,
+      "downloads": 158,
       "categories": [
         "appearance",
         "interface"
