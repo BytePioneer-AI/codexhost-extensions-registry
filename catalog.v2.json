@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T09:36:30.329Z",
+  "generatedAt": "2026-12-04T11:31:34.280Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 217,
+      "downloads": 218,
       "categories": [
         "workflow",
         "tools"
@@ -179,7 +179,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 668,
+      "downloads": 670,
       "categories": [
         "analytics",
         "interface"
@@ -253,7 +253,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 204,
+      "downloads": 207,
       "categories": [
         "interface",
         "workflow"
@@ -378,7 +378,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 266,
+      "downloads": 268,
       "categories": [
         "appearance",
         "interface"
@@ -570,7 +570,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 133,
+      "downloads": 135,
       "categories": [
         "appearance",
         "interface"
@@ -694,7 +694,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 43,
+      "downloads": 44,
       "categories": [
         "workflow",
         "tools"
@@ -1042,7 +1042,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 1,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "tools",
         "workflow"
@@ -1255,7 +1255,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 0,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "interface"
       ],
@@ -1319,7 +1319,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 231,
+      "downloads": 232,
       "categories": [
         "integrations",
         "tools"
@@ -1396,7 +1396,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 218,
+      "downloads": 220,
       "categories": [
         "integrations",
         "tools",
@@ -1472,7 +1472,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 286,
+      "downloads": 287,
       "categories": [
         "interface"
       ],
@@ -1551,7 +1551,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 0,
-      "downloads": 40,
+      "downloads": 48,
       "categories": [
         "appearance",
         "workflow",
@@ -1626,7 +1626,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 179,
+      "downloads": 180,
       "categories": [
         "appearance",
         "interface",
@@ -1710,7 +1710,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 205,
+      "downloads": 208,
       "categories": [
         "workflow",
         "tools"
@@ -1922,7 +1922,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 362,
+      "downloads": 365,
       "categories": [
         "workflow",
         "interface"
@@ -2041,7 +2041,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 8943,
+      "downloads": 8945,
       "categories": [
         "interface",
         "workflow"
@@ -2124,7 +2124,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 677,
+      "downloads": 906,
       "categories": [
         "interface",
         "workflow"
@@ -2199,7 +2199,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 700,
+      "downloads": 702,
       "categories": [
         "workflow",
         "tools"
@@ -2338,41 +2338,40 @@
     },
     {
       "id": "theme-background",
-      "version": "1.1.7",
+      "version": "2.0.1",
       "name": {
         "en": "Theme Background",
         "zh-CN": "主题背景"
       },
       "description": {
-        "en": "Highly customizable appearance engine for Codex Desktop & CH Web: stays clean on enable and lets you pick from 4 smooth static HD suites or build your own in the independent Custom Theme Studio (local images/videos/shaders, full palettes, custom fonts, 5-zone translucency, schedules, JSON sharing).",
-        "zh-CN": "高度可定制的外观引擎：启用后默认保持宿主原生界面不强制改动，支持按需一键选用 4 套零掉帧高清静态方案，或通过独立自定义工坊自由组合本地图片/视频/着色器、配色、字体、五区通透度、昼夜切换与 JSON 导入导出。"
+        "en": "Highly customizable appearance engine for Codex Desktop & CH Web: custom wallpapers/videos/shaders, full palette studio, 5-zone translucency, bundled CJK/Latin fonts, group chat support, and a pixel otter pet.",
+        "zh-CN": "高度可定制的 CodexHost 外观引擎：自由组合本地图片/视频/动态壁纸、全色轮配色、五区通透磨砂、内置中英字体、群聊适配与像素水獭挂件。"
       },
       "details": {
-        "en": "### Highlights\n\n- **Non-Intrusive Enable + 4 Optional Static HD Suites**: Enabling the extension keeps the native Host appearance completely untouched — choose at your own pace from 4 ready-to-use offline static HD suites (**Default · Moonlit Sakurabridge**, **Rainy Forest**, **Nordic Minimal**, and **Glacial Glass**) with zero frame drops, or restore the native Host look anytime with one click.\n- **Highly Extensible Custom Theme Studio (Up to 20 Themes)**: Go far beyond built-in presets — build, edit, duplicate, or snapshot your current setup into independent custom themes, schedule automatic day/night switching by local time or OS appearance, and share or back up complete configurations via JSON file or text import/export.\n- **Flexible Multi-Source Backdrops**: Import local JPEG/PNG/WebP/GIF/AVIF images (up to 20 MiB), silent looping MP4/WebM videos (up to 200 MiB with automatic card poster previews), public HTTPS image URLs, 30-image auto-rotation pools (on reload/hourly/daily/weekly), or parameterizable Mesh gradients, 4 WebGL shaders (Aurora, Nebula, Flow, Starfield), and 6 Canvas patterns — with 5 framing modes, wheel zoom, and drag panning.\n- **Full Palette Studio & 5-Zone Surface Control**: Dial in colors with a 2D HSV color wheel, HEX/RGB/HSL inputs, one-click wallpaper color extraction, pixel eyedropper, and automatic WCAG AA contrast calibration. Independently tune opacity (0–100%), frost blur (0–40 px), and text outline across Main Canvas, Sidebar, Cards & Menus (including the right-side Changes panel), Composer, and Settings Panel, with synced Windows titlebar controls and a luminous top-left CodexHost logo.\n- **Curated Typography + Custom Local Fonts**: Choose from 6 built-in CJK/Latin typography presets (Modern Sans, Airy Clean, Editorial Serif, Literary Kai, Fine FangSong, Geometric Tech) or load any WOFF2/WOFF/TTF/OTF font up to 50 MiB while keeping monospace code blocks, terminals, and icons intact.\n- **Interactive Pixel Otter Composer Pet**: A 2.5D pixel-voxel CodexHost otter with a mini coding laptop hangs playfully on the composer edge on a lightweight 60 fps pixel Canvas (with an optional Interface toggle and 30 fps input-first budget while typing/IME), cycles through tapping, chin-resting, and glancing poses during active tasks alongside a single-row execution card (5 dynamic activity bars, tethered kite-sway paper plane & trail, Working/Finished status, host-synced 1 s tabular timer, and emerald checkmark on completion), automatically lifts its bubble above the otter's head when narrow layouts or preview panels approach without shifting Host controls, smoothly rides above queue/todo docks, and pauses automatically when hidden or under reduced motion.\n\n### Storage, Migration & Privacy\n\n- Pure frontend Manifest v2 extension with **zero background processes**, zero telemetry, lazy settings-tab loading, and O(1) streaming DOM observation.\n- Appearance settings, custom theme profiles, schedules, and media UUID references are saved in the active Host's extension storage (browsers connected to the same CH Web server sync automatically; Codex Desktop and CH Web keep separate Host storage and can be mirrored anytime via built-in JSON import/export). Local uploaded files stay strictly in per-browser IndexedDB and can be relinked cleanly on another client via **Link file on this device**.",
-        "zh-CN": "### 核心特性\n\n- **启用无打扰 + 4 套可选高清静态内置方案（丝滑零掉帧）**：启用扩展后默认保持宿主原生界面，绝不强制套用主题；你可以按需在设置页一键挑选 **「默认 · 月夜樱桥」**、**「雨林森屿」**、**「云岚雅白」**、**「冰湖琉璃」** 4 套离线高清静态套装，也可随时一键「恢复原生宿主」。\n- **高自由度独立自定义工坊与强扩展性（最多 20 套个人方案）**：不局限于内置样式，支持从零自由搭建、独立编辑、复制或一键保存当前界面配方；支持按本地时间或系统明暗在方案间自动昼夜切换，并提供 JSON 文件与文本导入导出，方便跨端备份或与朋友分享整套主题。\n- **多源动/静态背景自由扩展**：除离线内置高清静态壁纸外，可直接拖放导入任意本地图片（JPEG / PNG / WebP / GIF / AVIF，上限 20 MiB）、静音循环视频（MP4 / WebM，上限 200 MiB，保存后卡片自动截帧封面）、公开 HTTPS 网络图片、30 图定时轮换池（支持启动/每小时/每日/每周切换），以及可自定义种子与参数的网格渐变、4 种 WebGL 着色器（极光/星云/流体/星海）与 6 种几何图案，支持 5 种构图布局、滚轮缩放与拖拽平移。\n- **全功能配色与五大界面区域精细定制**：内置 2D HSV 色轮、HEX/RGB/HSL 精准输入、一键从壁纸提色与像素吸管，自动守住 WCAG AA 可读对比度；独立调节**主界面、侧栏、卡片与菜单（含右侧变更面板）、输入区、设置面板**的不透明度（0–100%）、磨砂模糊（0–40 px）与文字描边，并同步适配 Windows 原生顶栏按钮与左上角 CodexHost 品牌标志。\n- **内置排版风格 + 任意本端字体扩展**：内置 6 套中英协调排版预设（现代黑体、轻盈等线、人文宋体、书卷楷体、清雅仿宋、科技几何），亦支持上传任意 WOFF2 / WOFF / TTF / OTF 本端字体（上限 50 MiB）替换界面文字，代码块、终端与图标保持原样。\n- **输入框右上角像素水獭挂件**：采用轻量 60fps 像素画布绘制（支持在「界面」中按需开关，打字/IME 期间自动切换 30fps 输入优先帧预算），2.5D 像素体素 CodexHost 小水獭与迷你编程电脑搭在聊天输入框上沿，任务执行期间在敲爪、托腮与看向用户间自然循环，左侧展开单行执行卡片（五根柔和动态活动竖线、虚线与纸飞机整体风筝式轻摆、`正在执行 / 已结束` 状态与贴齐宿主的 1 秒节拍等宽计时，完成时变为像素绿勾并庆祝），在拖动预览分栏或窄屏将要重合时自动将气泡移至水獭头顶且绝不挪动宿主控件，遇到队列或待办面板自动上移避让，隐藏标签页与降低动效时自动暂停零负担。\n\n### 数据存储与轻量架构\n\n- 纯前端 Manifest v2 架构，**零后台常驻进程**、零外部遥测，设置页按需懒加载且对话流式输出零额外查询开销。\n- 外观参数、自定义方案、昼夜定时与媒体 UUID 引用保存在当前宿主的扩展存储中（同一 CH Web 服务下的多浏览器自动同步；Codex Desktop 与 CH Web 由宿主各自独立存储，可通过内置 JSON 导入导出快速迁移）；本地上传的大文件仅留存在当前浏览器 IndexedDB 中，迁移后可通过「在此端关联文件」复用 UUID 无损绑定。"
+        "en": "### Highlights\n\n- **Clean on Enable & Fully Customizable**: Keeps the native Host look until you choose **Soft Shadow Glass** or build your own in the Custom Theme Studio (up to 20 themes, day/night schedule, JSON import/export).\n- **Multi-Source Backdrops & 5-Zone Surfaces**: Local images/videos, HTTPS URLs, 30-image rotation pools, Mesh/WebGL shaders/patterns, HSV color wheel with wallpaper extraction & eyedropper, plus independent opacity, blur, and outline across all 5 zones — covering main chat, settings, and group chats.\n- **Bundled Offline Fonts & Local Uploads**: Ships with **LXGW WenKai Mono** and **Maple Mono CN** (Regular / Medium / Italic / Bold) offline alongside system typography, or upload any local font up to 50 MiB while keeping code blocks and terminals monospace.\n- **Pixel Otter Pet & Pure Frontend Architecture**: Optional 60 fps pixel Canvas otter with a host-synced thinking timer and relative collision avoidance. Zero background processes, zero telemetry, O(1) streaming observation.",
+        "zh-CN": "### 核心特性\n\n- **启用无打扰，高度自由定制**：默认保持宿主原生界面，内置「轻阴影毛玻璃」一套参考主题，可在自定义工坊自由创建最多 20 套个人方案，支持昼夜切换与 JSON 导入导出。\n- **多源壁纸与全界面五区精调**：支持本地图片/静音视频/HTTPS 链接/30 图轮换与网格、着色器、几何动态背景；内置 HSV 色轮、壁纸提色与像素吸管，独立控制主界面、侧栏、卡片、输入区与设置面板的通透、磨砂与描边，完整适配主会话与群聊。\n- **内置离线精选字体 + 本端扩展**：开箱内置 **霞鹜文楷等宽** 与 **Maple Mono CN（常规 / 中等 / 斜体 / 粗体）** 及系统风格，亦可导入任意本端字体（上限 50 MiB），代码块与终端保持等宽。\n- **像素水獭挂件与纯前端架构**：可选 60fps 像素画布水獭与贴齐宿主的自适应执行计时气泡；Manifest v2 零后台进程、零遥测，流式输出零额外负担。"
       },
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 1,
-      "downloads": 158,
+      "downloads": 159,
       "categories": [
         "appearance",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.7/icon.png",
+      "icon": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v2.0.1/icon.png",
       "screenshots": [
-        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.7/preview-dark.webp",
-        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.7/preview-settings.webp",
-        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.7/preview-light.webp"
+        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v2.0.1/preview-main.webp",
+        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v2.0.1/preview-settings.webp"
       ],
-      "downloadUrl": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v1.1.7/theme-background-1.1.7.zip",
-      "sha256": "b2affbd5badf436c6aabdf9b512a3a446e1e6e704c46b0fff563bca1be3a0c58",
+      "downloadUrl": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v2.0.1/theme-background-2.0.1.zip",
+      "sha256": "10b12983cd987375965fee94ae0c4bd254c9b83f02a468b236a570ef1dd0927d",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-25T13:42:26Z",
-      "updatedAt": "2026-12-04T03:08:16Z",
+      "updatedAt": "2026-12-04T11:28:48Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2384,6 +2383,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.0.1",
+          "publishedAt": "2026-12-04T11:28:48Z",
+          "notes": "## Theme Background v2.0.1\n\n### Highlights / 核心更新\n\n- **单一内置参考主题「轻阴影毛玻璃」**：移除原有四套冗余内置方案，仅内置「轻阴影毛玻璃」（轻影建筑磨砂壁纸、青苔绿强调色 `#217f14`、五区通透磨砂与默认 `Maple Mono CN 中等` 字体），旧版内置 ID 与字体预设自动平滑迁移。\n- **五款离线内置字体（SIL OFL 1.1）**：移除旧系统占位预设，离线内置 `霞鹜文楷等宽`（LXGW WenKai Mono）与 `Maple Mono CN`（常规 / 中等 / 斜体 / 粗体）五份中英子集 WOFF2 字体，双端 CSP 安全免安装即用。\n- **群聊（Group Chat）全量主题适配**：完整覆盖群聊页单次合成底板、透明顶栏与底栏、毛玻璃气泡与输入卡、高对比度发送按钮、侧栏群聊项以及群聊水獭挂件与相对避让。\n- **新会话布局修正**：修复新会话顶部选区与下方输入框半透明接缝重叠问题，并将新会话输入卡片基线对齐至常规会话位置。\n- **精简文案与新版预览图**：精炼插件中英文简介与说明，重拍「轻阴影毛玻璃」主界面与设置页两张 `1280×800` 预览图。\n\n### Release Assets & Checksum\n\n- Archive: `theme-background-2.0.1.zip` (`12,392,387 B`, 17 files)\n- SHA-256: `10b12983cd987375965fee94ae0c4bd254c9b83f02a468b236a570ef1dd0927d`\n- Verification: `typecheck` PASS · `97/97` tests PASS · real Host Zod `manifest` PASS · `verify` (17 files + WOFF2/WebP/PNG headers + 5 negative fixtures) PASS · residual scans 0 hits.",
+          "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v2.0.1"
+        },
         {
           "version": "1.1.7",
           "publishedAt": "2026-12-04T03:08:16Z",
@@ -2407,12 +2412,6 @@
           "publishedAt": "2026-11-27T08:25:58Z",
           "notes": "## Theme Background v1.1.4\n\n### Fixes\n- **Codex Desktop Otter Pet Overflow & Stacking**: Override Codex Desktop's multiline composer `overflow-y: auto` specifically on `[data-composer-surface-variant]:has(> .tb-otter-pet)` and raise `.tb-otter-pet` to `z-index: 12` (above `ComposerLayoutBody`'s `z-index: 10`), so the full 2.5D pixel-voxel otter and mini coding laptop sit cleanly on top of both Thread and Home composers without clipping.\n- **Codex Desktop Above-Composer Rail Riding**: Automatically perch the otter pet on top of Codex Desktop's active attached above-composer rail (`[data-composer-rail][data-composer-rail-placement=\"above\"]`, such as queued follow-up / Steer rows) with intact `16px` top corners and zero obstruction of `Steer` / delete / `...` controls, then hop cleanly back onto the composer as soon as the rail clears.\n- **Active Page Composer Targeting**: Prefer the active page's `[data-codex-composer-root]` composer, skip inline `document` composers, observe `data-app-shell-active-page` and `data-composer-rail-item` transitions with zero streaming overhead, and bind typing listeners to the matching composer root via `closest()`.\n\n### Checksums\n- `theme-background-1.1.4.zip` (`1,357,545 B`)\n- SHA-256: `b97eff3f5cceeb214425b5dd13bf502c72352222fc02a9cb1ac3d06b18b3246d`",
           "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v1.1.4"
-        },
-        {
-          "version": "1.1.3",
-          "publishedAt": "2026-11-27T01:50:58Z",
-          "notes": "## Theme Background v1.1.3 / 主题背景 v1.1.3\n\n### What's Updated / 更新内容\n\n- **Accurate Storage & Migration Docs / 修正跨端存储与迁移说明**\n  - Clarified in manifest.json, README.md, and README.zh.md that Codex Desktop (desktop-extension-data) and CH Web (web-native-extension-data) use separate Host storage directories, while browsers connected to the same CH Web server sync automatically.\n  - Documented the built-in one-click JSON file/text import & export flow for mirroring configurations between Desktop and CH Web, alongside per-browser IndexedDB relinking for local uploaded media.\n\n### Package Checksum / 安装包校验\n\n- `theme-background-1.1.3.zip` (`1357221 bytes`)\n- SHA-256: `ea4ad457ad83d1bc0cc70ed21d5f9e4d80bdafd1accdb585fc93e9febe7ecba6`",
-          "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v1.1.3"
         }
       ]
     },
@@ -2434,7 +2433,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 45,
+      "downloads": 46,
       "categories": [
         "tools",
         "workflow"
