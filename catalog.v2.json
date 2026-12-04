@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T01:57:44.256Z",
+  "generatedAt": "2026-12-04T02:15:00.751Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -179,7 +179,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 642,
+      "downloads": 645,
       "categories": [
         "analytics",
         "interface"
@@ -253,7 +253,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 145,
+      "downloads": 154,
       "categories": [
         "interface",
         "workflow"
@@ -378,7 +378,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 246,
+      "downloads": 249,
       "categories": [
         "appearance",
         "interface"
@@ -508,7 +508,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "appearance",
         "interface"
@@ -694,7 +694,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 42,
+      "downloads": 43,
       "categories": [
         "workflow",
         "tools"
@@ -759,7 +759,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 0,
-      "downloads": 11,
+      "downloads": 13,
       "categories": [
         "interface",
         "workflow"
@@ -920,7 +920,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 49,
+      "downloads": 50,
       "categories": [
         "interface",
         "tools"
@@ -971,7 +971,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 103,
+      "downloads": 104,
       "categories": [
         "tools",
         "workflow"
@@ -1100,7 +1100,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 124,
+      "downloads": 125,
       "categories": [
         "appearance",
         "interface"
@@ -1396,7 +1396,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 205,
+      "downloads": 206,
       "categories": [
         "integrations",
         "tools",
@@ -1472,7 +1472,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 263,
+      "downloads": 267,
       "categories": [
         "interface"
       ],
@@ -1915,7 +1915,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 350,
+      "downloads": 351,
       "categories": [
         "workflow",
         "interface"
@@ -1995,7 +1995,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 330,
+      "downloads": 331,
       "categories": [
         "interface",
         "workflow"
@@ -2034,7 +2034,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 8828,
+      "downloads": 8835,
       "categories": [
         "interface",
         "workflow"
@@ -2101,43 +2101,43 @@
     },
     {
       "id": "sidebar-thread-tree-lite",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "name": {
         "en": "Sidebar Thread Tree (Lite)",
         "zh-CN": "侧栏委派树（轻量版）"
       },
       "description": {
-        "en": "Lightweight Codex Desktop-only sidebar thread tree (based on @sduhantao-maker's v0.1.5). For the full edition, please use the original author's extension.",
-        "zh-CN": "轻量版 Codex Desktop 侧栏委派树（基于 @sduhantao-maker 的 v0.1.5 维护），仅在 Codex Desktop 侧栏折叠展示子会话；如需完整版，请使用原作者版本。"
+        "en": "Lightweight Codex Desktop-only sidebar thread tree (based on @sduhantao-maker's v0.1.5). For the full edition and more features, please use the original author's extension.",
+        "zh-CN": "轻量版 Codex Desktop 侧栏委派树（基于 @sduhantao-maker 的 v0.1.5 维护），仅在 Codex Desktop 侧栏折叠展示子会话；如需完整版和更多功能，请使用原作者版本。"
       },
       "details": {
-        "en": "A **lightweight** Codex Desktop-only edition of Sidebar Thread Tree, based on [@sduhantao-maker](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) `v0.1.5` (LGPL-3.0). It focuses on folding delegated Threads under their parent in Codex Desktop's sidebar.\n\nIf you need the full edition with more features, please install and use the original author's [Sidebar Thread Tree (`sidebar-thread-tree`)](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) from the Marketplace.\n\n### Highlights\n\n- **Progress at a glance**: A collapsed parent keeps one summary line (for example, \"5 child sessions · 2 running · 1 needs approval\").\n- **Expand in place**: Hover a parent's icon or click the summary line to unfold nested delegations along rounded guides.\n- **Connected across projects**: Cross-project children stay grouped under their parent and show their parent in their own project.\n- **Native feel**: Follows Desktop's hover actions, right-click menus, keyboard cycling, light/dark themes, and Reduce Motion.\n\nShares the sidebar slots with `sidebar-thread-tree` and `sidebar-delegation-badges`, so only one can be enabled at a time.",
-        "zh-CN": "基于原作者 [@sduhantao-maker](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) 的 `v0.1.5` 维护的**轻量版**侧栏委派树（遵循 LGPL-3.0 协议），仅作用于 Codex Desktop 侧栏，将委派子会话折叠在父会话下方展示进度与状态。\n\n如需完整版和更多功能，请在扩展市场安装并使用原作者的 [侧栏委派树（sidebar-thread-tree）](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree)。\n\n### 核心能力\n\n- **进度一目了然**：父会话收起时保留一行状态小结（如「5 个子会话 · 2 运行中 · 1 待批准」）。\n- **原地展开**：悬停父会话图标或点击小结行，沿圆角连线逐级展开多层委派。\n- **跨项目保持归属**：跨项目子会话依然挂在父会话下方，并在原项目内显示所属父会话。\n- **原生体验**：支持悬停操作、右键菜单、快捷键切换、浅色/深色主题与“减少动态效果”。\n\n本插件与原作者的「侧栏委派树」及「侧栏委派角标」共用侧栏槽位，同一时间仅启用一个。"
+        "en": "A **lightweight** Codex Desktop-only edition of Sidebar Thread Tree, based on [@sduhantao-maker](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) `v0.1.5` (GNU LGPL-3.0). It focuses on folding delegated Threads under their parent in Codex Desktop's sidebar with live status at a glance.\n\nIdeal if you prefer a minimal, native Codex Desktop thread tree; if you want additional themes, customization options, or Web enhancements, please install and use the original author's full [Sidebar Thread Tree (`sidebar-thread-tree`)](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) from the Marketplace.\n\nThe extension never modifies Thread content, titles, ownership, or order—disable or uninstall it anytime to restore the native sidebar immediately.\n\n### Highlights\n\n- **Progress at a glance**: A collapsed parent keeps one summary line (for example, \"5 child sessions · 2 running · 1 needs approval\").\n- **Expand in place**: Hover a parent's icon or click the summary line to unfold nested delegations along rounded guides.\n- **Connected across projects**: Cross-project children stay grouped under their parent and show their parent in their own project.\n- **Native feel**: Follows Desktop's hover actions, right-click menus, keyboard cycling, light/dark themes, and Reduce Motion.\n\nShares the sidebar slots with `sidebar-thread-tree` and `sidebar-delegation-badges`, so only one can be enabled at a time.",
+        "zh-CN": "基于原作者 [@sduhantao-maker](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) 的 `v0.1.5` 维护的**轻量版**侧栏委派树（遵循 GNU LGPL-3.0 协议），仅作用于 Codex Desktop 侧栏，将委派子会话折叠在父会话下方展示进度与状态。\n\n适合只需要 Codex Desktop 原生极简折叠树的用户；如果你需要更多主题样式、自定义选项或 Web 端增强功能，推荐直接在扩展市场安装并使用原作者的完整版 [侧栏委派树（sidebar-thread-tree）](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree)。\n\n本插件不会修改任何会话内容、标题、归属或排序，关闭或卸载后侧栏立即恢复原样。\n\n### 核心能力\n\n- **进度一目了然**：父会话收起时保留一行状态小结（如「5 个子会话 · 2 运行中 · 1 待批准」）。\n- **原地展开**：悬停父会话图标或点击小结行，沿圆角连线逐级展开多层委派。\n- **跨项目保持归属**：跨项目子会话依然挂在父会话下方，并在原项目内显示所属父会话。\n- **原生体验**：支持悬停操作、右键菜单、快捷键切换、浅色/深色主题与“减少动态效果”。\n\n本插件与原作者的「侧栏委派树」及「侧栏委派角标」共用侧栏槽位，同一时间仅启用一个。"
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 90,
+      "downloads": 144,
       "categories": [
         "interface",
         "workflow"
       ],
       "trustTier": "official",
-      "icon": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.1/icon.png",
+      "icon": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.2/icon.png",
       "screenshots": [
-        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.1/expanded.png",
-        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.1/collapsed.png",
-        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.1/hover.png",
-        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.1/dark.png"
+        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.2/expanded.png",
+        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.2/collapsed.png",
+        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.2/hover.png",
+        "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.2/dark.png"
       ],
-      "downloadUrl": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.1/sidebar-thread-tree-lite.zip",
-      "sha256": "6008a001c1ba681e03cc0ddb60650f17ee6e1b367d6758b25e2a9d00e9120211",
+      "downloadUrl": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/download/v0.1.2/sidebar-thread-tree-lite.zip",
+      "sha256": "e14525b565e3083027fff93789f2ecfb73eb51ce3c4b82a41185cf089a51f913",
       "slots": [
         "sidebar.thread-badge",
         "sidebar.thread-layout"
       ],
       "publishedAt": "2026-12-03T16:50:13Z",
-      "updatedAt": "2026-12-04T01:54:38Z",
+      "updatedAt": "2026-12-04T02:13:56Z",
       "format": "codexhost",
       "targets": [
         "desktop"
@@ -2146,6 +2146,12 @@
         "desktop": 1
       },
       "changelog": [
+        {
+          "version": "0.1.2",
+          "publishedAt": "2026-12-04T02:13:56Z",
+          "notes": "Refined extension details copy for clearer positioning and clean-restore reassurance.\n\nLightweight Codex Desktop-only edition of Sidebar Thread Tree (based on [sduhantao-maker/codexhost-sidebar-thread-tree](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) `v0.1.5`, GNU LGPL-3.0). For the full edition and more features, please use the original author's `sidebar-thread-tree`.",
+          "url": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/tag/v0.1.2"
+        },
         {
           "version": "0.1.1",
           "publishedAt": "2026-12-04T01:54:38Z",
@@ -2180,7 +2186,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 686,
+      "downloads": 687,
       "categories": [
         "workflow",
         "tools"
