@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T01:56:06.938Z",
+  "generatedAt": "2026-12-04T01:57:44.256Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -20,7 +20,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 212,
+      "downloads": 213,
       "categories": [
         "workflow",
         "tools"
@@ -253,7 +253,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 144,
+      "downloads": 145,
       "categories": [
         "interface",
         "workflow"
@@ -1995,7 +1995,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 329,
+      "downloads": 330,
       "categories": [
         "interface",
         "workflow"
@@ -2034,7 +2034,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 8826,
+      "downloads": 8828,
       "categories": [
         "interface",
         "workflow"
@@ -2117,7 +2117,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 82,
+      "downloads": 90,
       "categories": [
         "interface",
         "workflow"
