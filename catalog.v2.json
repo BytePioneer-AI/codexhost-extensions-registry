@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T16:01:11.176Z",
+  "generatedAt": "2026-12-04T16:06:16.923Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -1380,7 +1380,7 @@
     },
     {
       "id": "mcp-sync-hub",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "name": {
         "en": "MCP Sync Hub",
         "zh-CN": "MCP 统一中心"
@@ -1396,22 +1396,22 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 221,
+      "downloads": 222,
       "categories": [
         "integrations",
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.6.0/icon.png",
+      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.0/icon.png",
       "screenshots": [
-        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.6.0/preview.png"
+        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.0/preview.png"
       ],
-      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.6.0/mcp-sync-hub-2.6.0.zip",
-      "sha256": "d20adbfef2cbd32f8dc3f9f44ccf63944daba97b816d903d9bfaa267747346a2",
+      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.0/mcp-sync-hub-2.7.0.zip",
+      "sha256": "3624207f35129ee5841c9feecc662c3c43b5141d3053c589d2a7f3fa9a894ba1",
       "slots": [],
       "publishedAt": "2026-11-26T07:44:25Z",
-      "updatedAt": "2026-12-03T04:53:23Z",
+      "updatedAt": "2026-12-04T16:01:30Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1422,6 +1422,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "2.7.0",
+          "publishedAt": "2026-12-04T16:01:30Z",
+          "notes": "### ✨ 全新冷灰蓝工作台改版（零外部依赖原生 ESM + CSS）\n- **视觉体系升级**：全面升级为 Slate 冷灰蓝 + 科技蓝（`#2563EB` / 深色 `#3B82F6`）双模设计语言；页面品牌图标与插件矢量图标 1:1 统一；全站内部滚动容器统一升级为 `6px` 细圆角半透明滚动条；右下角 Toast 升级为卡片式浮层 + 状态光晕点（不再与主按钮撞色）。\n- **两层紧凑工作台顶栏**：将「快速配置」与「+ 添加 MCP」收拢至顶部品牌行右侧，移除重复页面大标题；窄屏 `<= 768px` 单行展示 4 个主标签无裁切。\n- **MCP 服务紧凑数据表与高效交互**：\n  - 顶部统一 `36px` 等高状态分段筛选（`全部` / `需要处理`，0 项时去除虚报警示黄）、淡蓝导入胶囊、搜索框与类型筛选下拉；\n  - 表格支持多配置同名聚合展开（居中 SVG 旋转箭头）、勾选批量操作栏（`批量添加` / `批量移除` / `批量测试` / 轻文字 `取消选择`）、176px 紧凑锚点 `···` 菜单；\n  - **启用开关与已同步 AI 双向实时联动**：无启用 AI 自动关闭；关闭开关立即写入原生配置并自动备份，无需再点「应用」；点击开启直接弹出 AI 选择框，未选择或取消则自动退回关闭。\n- **AI 配置双栏视图与单 AI MCP 实时开关**：\n  - 左侧客户端列表移除歧义开关并补充选中态左侧强调条；右侧详情卡内置「当前 MCP」2 列开关卡片（名称 + `stdio`/`HTTP`/`SSE` 协议标签 + 实时 Toggle），支持直接针对单个 AI 启停指定 MCP 并即时生效；\n  - 原生配置编辑器带严格对齐的行号列并优化工具栏按钮顺序（`复制` / 格式标签），保存后部分同步失败展示真实结果摘要与独立状态徽章。\n- **自动同步与快捷向导重构**：\n  - 「快速配置」将「添加到 AI / 从 AI 移除」分段切换移至 Step 2，移除 Step 1 冗余操作按钮；\n  - 自动同步「仅指定 MCP」升级为与上方「参与同步的 AI」统一的 2 列实体复选框网格，补齐计数、`全选 / 清空` 与限高细滚动；精简「联动移除」为两行卡片并补齐熔断说明与右对齐「清空日志」。\n\n### 🛠️ 优化与修复\n- **手动认证凭据支持直接测试**：自动识别手动填写的 `Authorization` / `x-api-key` 等认证头及 `bearerTokenEnvVar` 环境变量（并在后端 `probeMcpServer` 自动附带环境变量 Bearer 令牌），不再被历史 URL 级 401 缓存误锁为「需登录」；主按钮为「登录」或「应用」时在 `···` 菜单兜底保留「测试连接」。\n- **连通测试实时反馈**：点击「测试」立即展示按钮内旋转加载圈与连接状态列「• 测试中」呼吸态，测试完成后右下角 Toast 清晰汇报工具数、本地路径校验或失败/超时原因。\n- **质量与回归验证**：保持零外部依赖打包，新增前端、开关联动、单 AI MCP 开关、手动认证探测与多语言回归测试，共 **86 项自动化测试**全部通过。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.6.0...v2.7.0",
+          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.0"
+        },
         {
           "version": "2.6.0",
           "publishedAt": "2026-12-03T04:53:23Z",
@@ -1445,12 +1451,6 @@
           "publishedAt": "2026-11-27T08:09:08Z",
           "notes": "### 🛠️ 稳定性与代码质量全面优化\n- **实时自动同步按目标合并写盘**：单次保存多条 MCP 变更时，按目标 AI 合并为**最多 1 次备份 + 1 次原子写盘**，大幅降低磁盘 IO 与重复备份数量。\n- **修复自动同步漏传禁用状态**：切换 DeepSeek / Hermes / Codex / OpenCode 中 MCP 的 `enabled: false` 状态时，现可正确同步至其他已选 AI。\n- **精确备份恢复回环抑制**：`HubStore` 新增备份元信息读取校验，恢复备份前按精确 `targetId` 抑制监听，彻底消除名称后缀误匹配（如 `my_pi` 与 `pi`）。\n- **JSON / JSONC UTF-8 BOM 兼容**：统一剥离 Windows 编辑器常见的 UTF-8 BOM（`\\uFEFF`），避免带 BOM 的 JSON / VS Code JSONC 解析报错。\n- **Codex / Grok TOML 语法错误熔断**：`parseCodexMcpServers` 新增未闭合节头、引号、多行数组与内联表校验，畸形 TOML 触发自动同步熔断保护。\n- **OAuth 并发写锁与防复活保护**：`OAuthManager` 对 `oauth-tokens.json` 全部变更串行加锁，防止多账户并发登录/续期互相覆盖，并防止登出后在途续期写回已注销令牌；同时消除 `buildOverview` 重复查询 OAuth 状态。\n- **多账户禁用卡片重启用修复**：在同名多账户中对已禁用卡片点击 AI 格子时，仅保留该卡片自身目标并追加所选 AI，不再误抢同胞账户正在使用的 AI。\n- **其他细节加固**：`probe.mjs` 改为从 `manifest.json` 动态读取版本号；前端焦点恢复兼容特殊字符 key 并在 `abort` 时清理全部 OAuth 轮询定时器；新增多项回归测试（共 **36 项测试**全部通过）。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.5.6...v2.5.7",
           "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.5.7"
-        },
-        {
-          "version": "2.5.6",
-          "publishedAt": "2026-11-27T07:44:50Z",
-          "notes": "### ✨ 新增功能\n- **100% 覆盖 CodexHost 全部 20 个 Harness + VS Code（内置 AI 目标增至 24 个）**：\n  - **VS Code (`vscode`)**：新增 `vscode-json` 格式（完整支持 JSONC `//`、`/* */` 注释与尾逗号），自动扫描全局 `User/mcp.json`（Windows `%APPDATA%\\Code\\User\\mcp.json` / macOS `~/Library/Application Support/Code/User/mcp.json` / Linux `~/.config/Code/User/mcp.json`）与项目级 `.vscode/mcp.json`；使用官方顶层 `servers` 结构，写入时完整保留 `inputs`、`sandbox` 与单服务的 `gallery`、`version`、`envFile`、`oauth`、`dev` 元数据，并兼容商店含 `/` 名称（如 `io.github.upstash/context7`）。\n  - **Oh My Pi (`omp`)**：支持 `~/.omp/agent/mcp.json`（标准 `mcpServers` JSON）。\n  - **ZCode (`zcode`)**：新增 `zcode-json` 格式，支持 `~/.zcode/cli/config.json` 嵌套结构 `mcp.servers`（兼容读取回退 `mcpServers`，写入时保留同级 `mcp` 与全局配置）。\n  - **Hermes (`hermes`)**：新增零依赖局部更新器 `backend/hermes-yaml.mjs`，支持 `~/.hermes/config.yaml` 的 `mcp_servers` 区块，逐字节保留其他顶层设置、注释以及单服务的 `timeout` / `tools` / `auth` 等扩展字段。\n  - **Devin CLI (`devin`)**：支持 Windows `%APPDATA%\\devin\\mcp_config.json` 与 macOS / Linux `~/.config/devin/mcp_config.json`。\n  - **Qoder / Qoder CN 独立拆分**：按 Qoder CLI 官方规范拆分为国际版 **Qoder**（`~/.qoder/settings.json`）与国内版 **Qoder CN**（`~/.qoder-cn/settings.json`），互不串写。\n\n### 🛠️ 优化与修复\n- `shared/models.mjs` 的 `normalizeTransport` 新增对 `transport` 字段（如 Devin 的 `\"transport\": \"sse\"`）的兼容识别；`normalizeServerName` 放行 `/` 以兼容 VS Code Gallery 命名空间 ID。\n- 前端 AI 配置页与原文查看弹窗自动为所有 `*-yaml` 目标（DeepSeek、Hermes）展示 `YAML` 格式标签；项目级同步新增 `.vscode/mcp.json` 选项。\n- 新增 VS Code JSONC、Hermes YAML 及 ZCode / OMP / Devin / Qoder / Qoder CN 单元测试与端到端回归测试（共 28 项测试全部通过）。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.5.5...v2.5.6",
-          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.5.6"
         }
       ]
     },
@@ -2041,7 +2041,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 8987,
+      "downloads": 8991,
       "categories": [
         "interface",
         "workflow"
@@ -2124,7 +2124,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1230,
+      "downloads": 1232,
       "categories": [
         "interface",
         "workflow"
