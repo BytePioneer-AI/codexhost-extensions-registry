@@ -349,11 +349,23 @@ export async function recordExtensionInstallD1(db, id, nowMs = Date.now()) {
 }
 
 export async function readExtensionStatsD1(db, nowMs = Date.now()) {
-  const result = await db
-    .prepare(`SELECT id, downloads FROM extension_downloads ORDER BY id ASC`)
-    .all();
+  const today = utcDayString(nowMs);
+  const startDay = addUtcDays(today, -6);
+  const [totalResult, recentResult] = await Promise.all([
+    db.prepare(`SELECT id, downloads FROM extension_downloads ORDER BY id ASC`).all(),
+    db
+      .prepare(
+        `SELECT id, SUM(downloads) AS downloads
+         FROM extension_downloads_daily
+         WHERE day >= ? AND day <= ?
+         GROUP BY id
+         ORDER BY id ASC`,
+      )
+      .bind(startDay, today)
+      .all(),
+  ]);
   const downloads = Object.create(null);
-  for (const row of result?.results ?? []) {
+  for (const row of totalResult?.results ?? []) {
     if (
       typeof row?.id === "string" &&
       EXTENSION_ID_PATTERN.test(row.id) &&
@@ -364,9 +376,22 @@ export async function readExtensionStatsD1(db, nowMs = Date.now()) {
       downloads[row.id] = row.downloads;
     }
   }
+  const downloads7d = Object.create(null);
+  for (const row of recentResult?.results ?? []) {
+    const count = Number(row?.downloads);
+    if (
+      typeof row?.id === "string" &&
+      EXTENSION_ID_PATTERN.test(row.id) &&
+      Number.isSafeInteger(count) &&
+      count > 0
+    ) {
+      downloads7d[row.id] = count;
+    }
+  }
   return {
     generatedAt: new Date(nowMs).toISOString(),
     downloads,
+    downloads7d,
   };
 }
 

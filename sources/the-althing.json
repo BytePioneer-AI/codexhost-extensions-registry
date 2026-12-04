@@ -1,5 +1,7 @@
 {
   "id": "the-althing",
   "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-  "trustTier": "community"
+  "trustTier": "community",
+  "featured": true,
+  "featuredOrder": 4
 }

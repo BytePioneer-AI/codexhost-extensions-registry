@@ -883,7 +883,9 @@ test("/stats.json reads single-key KV snapshot with zero kv.list() calls and sch
         STATS_KV: kv,
       });
       assert.equal(res1.status, 200);
-      assert.deepEqual((await res1.json()).downloads, { "hdd-fairy": 50 });
+      const body1 = await res1.json();
+      assert.deepEqual(body1.downloads, { "hdd-fairy": 50 });
+      assert.deepEqual(body1.downloads7d, {});
       assert.equal(kv.stats.listCalls, 0);
 
       // Refresh within 15 minutes skips kv.list().
@@ -910,7 +912,27 @@ test("/stats.json reads single-key KV snapshot with zero kv.list() calls and sch
         STATS_KV: kv,
       });
       assert.equal(res2.status, 200);
-      assert.deepEqual((await res2.json()).downloads, { "hdd-fairy": 51 });
+      const body2 = await res2.json();
+      assert.deepEqual(body2.downloads, { "hdd-fairy": 51 });
+      assert.deepEqual(body2.downloads7d, {});
+      assert.equal(kv.stats.listCalls, 2);
+
+      // Pre-populated downloads7d in meta:stats-snapshot is sanitized and served with zero kv.list().
+      await kv.put(
+        "meta:stats-snapshot",
+        JSON.stringify({
+          generatedAt: new Date(currentNow).toISOString(),
+          downloads: { "hdd-fairy": 51 },
+          downloads7d: { "hdd-fairy": 9, "zero-ext": 0, Invalid_ID: 4 },
+        }),
+      );
+      const res3 = await worker.fetch(new Request("https://stats.example.com/stats.json"), {
+        STATS_KV: kv,
+      });
+      assert.equal(res3.status, 200);
+      const body3 = await res3.json();
+      assert.deepEqual(body3.downloads, { "hdd-fairy": 51 });
+      assert.deepEqual(body3.downloads7d, { "hdd-fairy": 9 });
       assert.equal(kv.stats.listCalls, 2);
     },
   );

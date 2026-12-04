@@ -122,6 +122,7 @@ test("D1 POST /install/:id atomically increments totals and daily counts, served
     assert.equal(statsRes.headers.get("cache-control"), "public, max-age=300, s-maxage=300");
     const stats = await statsRes.json();
     assert.deepEqual(stats.downloads, { "sidebar-thread-tree": 2 });
+    assert.deepEqual(stats.downloads7d, { "sidebar-thread-tree": 2 });
 
     const healthRes = await worker.fetch(
       new Request("https://ext-stats.chost.dev/health", { method: "GET" }),
@@ -131,6 +132,65 @@ test("D1 POST /install/:id atomically increments totals and daily counts, served
     const health = await healthRes.json();
     assert.equal(health.ok, true);
     assert.equal(health.storage, "d1");
+  });
+});
+
+test("D1 GET /stats.json computes rolling 7-day UTC downloads7d and preserves legacy fields", async () => {
+  const db = createSqliteD1();
+  const env = { STATS_DB: db };
+  const ctx = makeCtx();
+
+  const installAt = async (iso, id, times = 1) => {
+    await withFakeNow(Date.parse(iso), async () => {
+      for (let i = 0; i < times; i += 1) {
+        const res = await worker.fetch(
+          new Request(`https://ext-stats.chost.dev/install/${id}`, { method: "POST" }),
+          env,
+          ctx,
+        );
+        assert.equal(res.status, 200);
+      }
+    });
+  };
+
+  // Query day is 2026-11-28 -> 7-day UTC window is [2026-11-22, 2026-11-28].
+  await installAt("2026-11-20T12:00:00Z", "old-only-ext", 4); // 9th day ago -> excluded
+  await installAt("2026-11-21T23:59:59Z", "sidebar-thread-tree", 2); // 8th day ago (today-7) -> excluded
+  await installAt("2026-11-22T00:00:00Z", "sidebar-thread-tree", 3); // boundary start (today-6) -> included
+  await installAt("2026-11-25T15:30:00Z", "sidebar-thread-tree", 1); // mid-window -> included
+  await installAt("2026-11-28T08:00:00Z", "sidebar-thread-tree", 2); // today -> included
+  await installAt("2026-11-28T09:00:00Z", "the-althing", 1); // today -> included
+
+  // Guard edge rows: future day and zero-count row must not leak into downloads7d.
+  await db
+    .prepare(`INSERT INTO extension_downloads_daily (day, id, downloads) VALUES (?, ?, ?)`)
+    .bind("2026-11-29", "the-althing", 5)
+    .run();
+  await db
+    .prepare(`INSERT INTO extension_downloads_daily (day, id, downloads) VALUES (?, ?, ?)`)
+    .bind("2026-11-28", "zero-ext", 0)
+    .run();
+
+  await withFakeNow(Date.parse("2026-11-28T12:00:00Z"), async () => {
+    const res = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/stats.json", { method: "GET" }),
+      env,
+      ctx,
+    );
+    assert.equal(res.status, 200);
+    const stats = await res.json();
+    assert.equal(stats.generatedAt, "2026-11-28T12:00:00.000Z");
+    assert.deepEqual(stats.downloads, {
+      "old-only-ext": 4,
+      "sidebar-thread-tree": 8,
+      "the-althing": 1,
+    });
+    assert.deepEqual(stats.downloads7d, {
+      "sidebar-thread-tree": 6,
+      "the-althing": 1,
+    });
+    assert.equal("old-only-ext" in stats.downloads7d, false);
+    assert.equal("zero-ext" in stats.downloads7d, false);
   });
 });
 
