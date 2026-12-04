@@ -1,0 +1,6 @@
+{
+  "id": "big-feature-panel",
+  "repository": "https://github.com/merfmerfeg/codexhost-crew",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
