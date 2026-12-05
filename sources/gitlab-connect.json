@@ -1,0 +1,6 @@
+{
+  "id": "gitlab-connect",
+  "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
