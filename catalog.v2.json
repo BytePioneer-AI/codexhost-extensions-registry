@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T17:15:55.243Z",
+  "generatedAt": "2026-12-05T17:30:05.870Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -277,7 +277,7 @@
     },
     {
       "id": "big-feature-panel",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "name": {
         "en": "Crew",
         "zh-CN": "Crew"
@@ -298,18 +298,18 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.3/crew-icon.png",
+      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.4/crew-icon.png",
       "screenshots": [
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.3/crew-launch.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.3/crew-roles.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.3/crew-stages.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.3/crew-progress.png"
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.4/crew-launch.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.4/crew-roles.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.4/crew-stages.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.4/crew-progress.png"
       ],
-      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.3/crew.zip",
-      "sha256": "16bf8b2e473a22aeab92df5fb558c9e5db84a5f36e998acf9304ac5c2f566e57",
+      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.4/crew.zip",
+      "sha256": "eeeefd87346c84cc36611e4c6491f361e4382a855c5dbb4a8a640e76c5792d0f",
       "slots": [],
       "publishedAt": "2026-12-04T08:09:37Z",
-      "updatedAt": "2026-12-05T12:59:53Z",
+      "updatedAt": "2026-12-05T17:28:41Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -321,6 +321,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.1.4",
+          "publishedAt": "2026-12-05T17:28:41Z",
+          "notes": "# Crew 1.1.4\n\nCrew now provides revised English instructions for all five built-in roles and seven stages. Each role describes the executor's responsibilities, and each stage defines the work to deliver.\n\n- Architects weigh complexity against maintenance cost, document acceptable limitations, and ask about future plans when they affect a design decision.\n- Development and Code review cover project style, documentation, and practical use of SOLID. Upgrade checks begin with data or work in progress from the previous version.\n- Reviewers look for inputs that expose plausible errors. Testers record results by acceptance criterion and check calculated or generated content against its source.\n- When a finding introduces another deliverable, the coordinator identifies which acceptance criterion it affects and brings the broader work to the user for a decision.\n\nUpdate from **Plugins → Marketplace**. New runs use the revised defaults. Crew preserves edited prompts, custom roles and stages, presets, and the instructions already captured by existing runs.",
+          "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.1.4"
+        },
         {
           "version": "1.1.3",
           "publishedAt": "2026-12-05T12:59:53Z",
@@ -551,7 +557,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 299,
+      "downloads": 300,
       "categories": [
         "appearance",
         "interface"
@@ -1767,7 +1773,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 317,
+      "downloads": 318,
       "categories": [
         "interface"
       ],
@@ -2389,7 +2395,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9168,
+      "downloads": 9169,
       "categories": [
         "interface",
         "workflow"
@@ -2470,7 +2476,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 2246,
+      "downloads": 2267,
       "categories": [
         "interface",
         "workflow"
@@ -2545,7 +2551,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 45,
+      "downloads": 46,
       "categories": [
         "tools",
         "workflow"
@@ -2635,7 +2641,7 @@
         {
           "version": "1.8.0",
           "publishedAt": "2026-12-05T17:15:38Z",
-          "notes": "## What's New in v1.8.0\n\n### Facilitator-led Brainstorming Workshop (头脑风暴会议进程)\n- **Full Facilitator Takeover**: Set a topic via Hub **Brainstorm (头脑风暴)** button,  (or  / ), or natural-language cues (e.g., `SCAMPER`, `Six Thinking Hats`, `头脑风暴`, `六顶思考帽`). The **Brainstorming Facilitator** automatically orchestrates the entire workshop in `full_council` mode while reusing 1 facilitator thread + 1 persistent default-read thread per seat.\n- **4-Stage Standard Flow + Per-Stage Reports + Master Blueprint**:\n  1. **Stage 1 · Framing & HMW Discovery** -> publishes *Problem Framing & HMW Report*\n  2. **Stage 2 · Divergent Ideation & Mashup** (enforcing `\"Yes, and…\"` cross-pollination & Anti-Bias perspective shifts) -> publishes *Idea Pool & Concept Clusters Report*\n  3. **Stage 3 · Clustering & Priority Matrix** (Impact × Effort matrix + 2–3 contrasting candidate directions) -> publishes *Priority Matrix & Candidate Directions Report*\n  4. **Stage 4 · Stress-Testing & Action Blueprint** (Pre-Mortem guardrails + MVP validation plan) -> publishes *Stress-Test & Action Plan Report*\n  5. **Master Final Output**: Consolidates all 4 stage reports into a single executive **Master Brainstorming Blueprint** (including curated Idea Bank & Parking Lot moonshots).\n- **6 Optional Creative Branches** (Facilitator auto-selects the best 1–2 by default, or manually toggle chips / slash flags):\n  - **SCAMPER Transformation** (`--scamper`)\n  - **Six Thinking Hats** (`--six-hats` / `--hats`)\n  - **Cross-Domain Analogy & First Principles** (`--analogy`)\n  - **10x Moonshots & Extreme Constraints** (`--moonshot`)\n  - **Reverse Brainstorming & Pre-Mortem** (`--premortem` / `--reverse`)\n  - **Prototype & 48h Validation Sprint** (`--validation`)\n- **Creative Personas & Dedicated UI**: Specialized creative roles (*Wild Ideator*, *User & Scenario Explorer*, *Systems & Mechanism Designer*, *Contrarian & Pre-Mortem Challenger*, *Business Strategist*, *Cross-Domain Connector*), interactive 4-stage & branch selector in Althing Mode, and a live Brainstorming Workshop Overview banner with direct clickable links to every published stage report.\n- **Mobile API & Capabilities**: Advertises `brainstorming` protocol metadata (`stages`, `optional_branches`, `facilitator_led`) and `features.brainstorming_workflow` in `althing/capabilities`, and accepts `brainstormBranches` / `brainstormBranchMode` on `council/convene` and `council/mobile-convene`.\n\n### Verification\n- `npm run typecheck`: PASS\n- `npm test`: 99/99 PASS\n- `npm run validate:registry`: PASS (22 members)\n- `npm run test:mobile`: 18/18 PASS (Chromium + WebKit)",
+          "notes": "## What's New in v1.8.0\n\n### Facilitator-led Brainstorming Workshop (头脑风暴会议进程)\n- **Full Facilitator Takeover**: Set a topic via Hub **Brainstorm (头脑风暴)** button, `/althing --brainstorm` (or `--storm` / `--ideate`), or natural-language cues (e.g., `SCAMPER`, `Six Thinking Hats`, `头脑风暴`, `六顶思考帽`). The **Brainstorming Facilitator** automatically orchestrates the entire workshop in `full_council` mode while reusing 1 facilitator thread + 1 persistent default-read thread per seat.\n- **4-Stage Standard Flow + Per-Stage Reports + Master Blueprint**:\n  1. **Stage 1 · Framing & HMW Discovery** → publishes *Problem Framing & HMW Report*\n  2. **Stage 2 · Divergent Ideation & Mashup** (enforcing `\"Yes, and…\"` cross-pollination & Anti-Bias perspective shifts) → publishes *Idea Pool & Concept Clusters Report*\n  3. **Stage 3 · Clustering & Priority Matrix** (Impact × Effort matrix + 2–3 contrasting candidate directions) → publishes *Priority Matrix & Candidate Directions Report*\n  4. **Stage 4 · Stress-Testing & Action Blueprint** (Pre-Mortem guardrails + MVP validation plan) → publishes *Stress-Test & Action Plan Report*\n  5. **Master Final Output**: Consolidates all 4 stage reports into a single executive **Master Brainstorming Blueprint** (including curated Idea Bank & Parking Lot moonshots).\n- **6 Optional Creative Branches** (Facilitator auto-selects the best 1–2 by default, or manually toggle chips / slash flags):\n  - **SCAMPER Transformation** (`--scamper`)\n  - **Six Thinking Hats** (`--six-hats` / `--hats`)\n  - **Cross-Domain Analogy & First Principles** (`--analogy`)\n  - **10x Moonshots & Extreme Constraints** (`--moonshot`)\n  - **Reverse Brainstorming & Pre-Mortem** (`--premortem` / `--reverse`)\n  - **Prototype & 48h Validation Sprint** (`--validation`)\n- **Creative Personas & Dedicated UI**: Specialized creative roles (*Wild Ideator*, *User & Scenario Explorer*, *Systems & Mechanism Designer*, *Contrarian & Pre-Mortem Challenger*, *Business Strategist*, *Cross-Domain Connector*), interactive 4-stage & branch selector in Althing Mode, and a live Brainstorming Workshop Overview banner with direct clickable links to every published stage report.\n- **Mobile API & Capabilities**: Advertises `brainstorming` protocol metadata (`stages`, `optional_branches`, `facilitator_led`) and `features.brainstorming_workflow` in `althing/capabilities`, and accepts `brainstormBranches` / `brainstormBranchMode` on `council/convene` and `council/mobile-convene`.\n\n### Verification\n- `npm run typecheck`: PASS\n- `npm test`: 99/99 PASS\n- `npm run validate:registry`: PASS (22 members)\n- `npm run test:mobile`: 18/18 PASS (Chromium + WebKit)",
           "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.8.0"
         },
         {
