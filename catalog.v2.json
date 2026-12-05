@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T08:41:38.244Z",
+  "generatedAt": "2026-12-05T09:46:08.128Z",
   "extensions": [
     {
       "id": "archived-sessions",
@@ -20,7 +20,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 0,
-      "downloads": 8,
+      "downloads": 9,
       "categories": [
         "workflow",
         "tools",
@@ -243,7 +243,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 0,
-      "downloads": 6,
+      "downloads": 7,
       "categories": [
         "workflow"
       ],
@@ -295,7 +295,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 697,
+      "downloads": 699,
       "categories": [
         "analytics",
         "interface"
@@ -369,7 +369,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 293,
+      "downloads": 296,
       "categories": [
         "interface",
         "workflow"
@@ -477,7 +477,7 @@
     },
     {
       "id": "claude-style",
-      "version": "1.9.7",
+      "version": "1.9.8",
       "name": {
         "en": "Claude Style",
         "zh-CN": "Claude 风格主题"
@@ -487,28 +487,28 @@
         "zh-CN": "专为 CodexHost Web 打造：编辑风配色、Claude 品牌图标、磨砂/液态玻璃侧栏、像素宠物、流式淡入与快捷搜索。"
       },
       "details": {
-        "en": "### Claude Style (`v1.9.7` — CodexHost Web Only)\n\nA `manifestVersion: 2` appearance & companion extension built exclusively for **CodexHost Web** (not enabled on Codex Desktop).\n\n- **Editorial Palettes, Custom Schemes & Claude Brand**: 6 presets + Host Native + custom multi-scheme manager with WCAG contrast check, 8 typography presets & font weight, ambient backgrounds, frosted/liquid glass sidebar, and top-left Claude logo replacement.\n- **Original Pixel-Art Animated Mascots**: Ships Clawd Crab, Deepy Whale, and Whale Girl sprite sheets with poke, tickle, drag, waking & idle extras.\n- **Chat UX & Composer Enhancements**: Streaming reveal, send flight/grow, reasoning stepped/collapsed modes, smooth caret, live Markdown/Math preview, waiting timer & mobile polish.\n- **Peakrate, Context Meter, Studio Dashboard & Quick Search**: Off-peak countdown, ring/pie context meter, live TTFT/tok/s/cost bar, home heatmap dashboard, active sessions bell & `Cmd/Ctrl+K` quick search.\n\nOpen the **Claude Style** Studio page for all 40+ settings.",
-        "zh-CN": "### Claude 风格主题（`v1.9.7` · 仅限 CodexHost Web）\n\n专为 **CodexHost Web** 打造的 `manifestVersion: 2` 编辑风主题与伴侣插件（不注入 Codex Desktop）。\n\n- **编辑风配色、玻璃侧栏与 Claude 标志**：内置 6 套官方预设 + 自定义多方案与 WCAG 对比度检测、8 套字体预设与字重调节、内置氛围背景/自定义壁纸、磨砂与液态玻璃侧栏，以及左上角原版 Claude 标志。\n- **原版像素帧动画小宠物**：Clawd 像素蟹、Deepy 小鲸鱼、鲸娘，支持左右戳一戳、连点挠痒痒、拖拽与双击归位。\n- **对话流与移动端体验增强**：流式逐字淡入、发送飞入/展开、思考步进/保持折叠、丝滑光标、输入框 Markdown/公式实时预览、等待秒表与手机端排版优化。\n- **峰谷计费、上下文统计、首页仪表盘与快捷搜索**：峰谷倒计时、圆环/饼图上下文占比、TTFT/速度/费用统计条、首页热力图仪表盘、活跃会话铃铛与 `Cmd/Ctrl+K` 快捷搜索。\n\n可在 **Claude 风格** 工作台页面中配置全部 40+ 项高级选项。"
+        "en": "### Claude Style (`v1.9.8` — CodexHost Web Only)\n\nA `manifestVersion: 2` appearance & companion extension built exclusively for **CodexHost Web** (not enabled on Codex Desktop).\n\n- **Editorial Palettes, Custom Schemes & Claude Brand**: 6 presets + Host Native + custom multi-scheme manager with WCAG contrast check, 8 typography presets & font weight, ambient backgrounds, frosted/liquid glass sidebar, and top-left Claude logo replacement.\n- **Original Pixel-Art Animated Mascots**: Ships Clawd Crab, Deepy Whale, and Whale Girl sprite sheets with poke, tickle, drag, waking & idle extras.\n- **Chat UX & Composer Enhancements**: Streaming reveal, send flight/grow, reasoning stepped/collapsed modes, smooth caret, live Markdown/Math preview, waiting timer & mobile polish.\n- **Peakrate, Context Meter, Studio Dashboard & Quick Search**: Off-peak countdown, ring/pie context meter, live TTFT/tok/s/cost bar, home heatmap dashboard, active sessions bell & `Cmd/Ctrl+K` quick search.\n\nOpen the **Claude Style** Studio page for all 40+ settings.",
+        "zh-CN": "### Claude 风格主题（`v1.9.8` · 仅限 CodexHost Web）\n\n专为 **CodexHost Web** 打造的 `manifestVersion: 2` 编辑风主题与伴侣插件（不注入 Codex Desktop）。\n\n- **编辑风配色、玻璃侧栏与 Claude 标志**：内置 6 套官方预设 + 自定义多方案与 WCAG 对比度检测、8 套字体预设与字重调节、内置氛围背景/自定义壁纸、磨砂与液态玻璃侧栏，以及左上角原版 Claude 标志。\n- **原版像素帧动画小宠物**：Clawd 像素蟹、Deepy 小鲸鱼、鲸娘，支持左右戳一戳、连点挠痒痒、拖拽与双击归位。\n- **对话流与移动端体验增强**：流式逐字淡入、发送飞入/展开、思考步进/保持折叠、丝滑光标、输入框 Markdown/公式实时预览、等待秒表与手机端排版优化。\n- **峰谷计费、上下文统计、首页仪表盘与快捷搜索**：峰谷倒计时、圆环/饼图上下文占比、TTFT/速度/费用统计条、首页热力图仪表盘、活跃会话铃铛与 `Cmd/Ctrl+K` 快捷搜索。\n\n可在 **Claude 风格** 工作台页面中配置全部 40+ 项高级选项。"
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 280,
+      "downloads": 281,
       "categories": [
         "appearance",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/b89c7272c6ec3c4dce074bdfdcd01265ae38a216/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/b1681c9d7c7d05571024174d947f715db8261aa0/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/b89c7272c6ec3c4dce074bdfdcd01265ae38a216/assets/preview-light.png",
-        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/b89c7272c6ec3c4dce074bdfdcd01265ae38a216/assets/preview-dark.png"
+        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/b1681c9d7c7d05571024174d947f715db8261aa0/assets/preview-light.png",
+        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/b1681c9d7c7d05571024174d947f715db8261aa0/assets/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.9.7/claude-style-1.9.7.zip",
-      "sha256": "5e94a18b5d7e8b3f67d076fce46f026917b835db8d3bf4810b5cba87de246da1",
+      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.9.8/claude-style-1.9.8.zip",
+      "sha256": "4c4bfd65aef6d14eca51936bf5d8cdf571465c69fb8da4e0bd31bed59de381f7",
       "slots": [],
       "publishedAt": "2026-11-27T14:52:11Z",
-      "updatedAt": "2026-12-03T12:43:43Z",
+      "updatedAt": "2026-12-05T09:42:22Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -519,6 +519,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.9.8",
+          "publishedAt": "2026-12-05T09:42:22Z",
+          "notes": "## v1.9.8（基于 v1.9.7 修复）\n- **修复中文标点后 `**加粗**` 漏渲染问题**：针对 CommonMark 解析器在 `**样本：**46` 等中文标点紧接数字/汉字时无法闭合加粗的边界情况，新增非流式纯 DOM `<strong>` 兜底渲染（严格跳过 `code/pre/textarea` 与用户输入）。",
+          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.8"
+        },
         {
           "version": "1.9.7",
           "publishedAt": "2026-12-03T12:43:43Z",
@@ -542,12 +548,6 @@
           "publishedAt": "2026-12-03T06:55:54Z",
           "notes": "## What's New in v1.9.4\n\n- **Proper Brand Layering Under Settings**: Mounted the top-left Claude brand overlay directly on `document.body` at `z-index: 15` so it stays **Claude** (never flashing back to `CodexHost`) while sitting cleanly underneath Settings dialogs and modals.\n- **Zero-Drift Sidebar Collapse**: Hides the Claude brand overlay immediately when the sidebar begins collapsing (`width < 140px`), preventing any sideways drift or top-bar button overlap.\n- **Mobile Layout Polish**: Improved narrow-viewport (`<= 768px`) typography sizing, table horizontal scrolling, image bounds, and drawer width (`max-width: 86vw`) while disabling desktop glass `::before` interference on mobile.",
           "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.4"
-        },
-        {
-          "version": "1.9.1",
-          "publishedAt": "2026-12-03T06:42:29Z",
-          "notes": "## What's New in v1.9.1\n\n- **Sidebar Frosted & Liquid Glass**: Dedicated non-scrolling `::before` GPU backdrop plate with custom enable toggle, blur slider (`8–36px`), airy **Frosted Matte Glass**, and optical **Liquid Glass** (SVG `feTurbulence` + `feDisplacementMap` refraction + specular rim), plus Frosted Menus & Popovers (`frostedMenus`), High-Contrast mode (`highContrast`), Corner Style presets (`sharp` / `default` / `soft`), and compact collapsed-sidebar Claude sunburst mark.\n- **Built-in Ambient Theme Backgrounds**: 4 adaptive light/dark ambient gradients (`warm-aurora`, `prism-mist`, `forest-glass`, `midnight-silk`) + local wallpaper upload + blur slider, defaulting to `none` for full compatibility with `theme-background`.\n- **8 Typography Presets & Font Weight Control**: Added Humanist Sans, Classic Songti, Calligraphic WenKai, and Soft Rounded presets, expanded 3-role recommended font chips, and added custom **Font Weight** (`300` / `400` / `500` / `600`).\n- **Studio JSON Export/Import & Freeform Storage**: Removed restrictive `settingsSchema` whitelist (matching `theme-background`) so all 40+ Studio settings persist reliably on Web & Desktop, with one-click JSON export/import.\n- **Critical Bug Fixes**:\n  - Fixed infinite upward scroll-jumping when opening existing long conversations (defaulted `rowSkip` to `false` and guarded offscreen skipping to measured rows only).\n  - Eliminated screen flicker by splitting static overlay/font/dynamic `<style>` nodes with diff caching and removing blanket `opacity: 0` turn entrance animations.\n  - Added modal hit-testing so the top-left Claude brand overlay hides cleanly beneath Settings/dialogs.",
-          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.1"
         }
       ]
     },
@@ -809,7 +809,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 47,
+      "downloads": 48,
       "categories": [
         "workflow",
         "tools"
@@ -1157,7 +1157,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 1,
-      "downloads": 25,
+      "downloads": 27,
       "categories": [
         "tools",
         "workflow"
@@ -1290,6 +1290,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "integrations",
         "workflow",
@@ -1495,7 +1496,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 239,
+      "downloads": 240,
       "categories": [
         "integrations",
         "tools"
@@ -1572,7 +1573,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 240,
+      "downloads": 242,
       "categories": [
         "integrations",
         "tools",
@@ -1648,7 +1649,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 309,
+      "downloads": 310,
       "categories": [
         "interface"
       ],
@@ -1727,7 +1728,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 59,
+      "downloads": 60,
       "categories": [
         "appearance",
         "workflow",
@@ -1802,7 +1803,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 182,
+      "downloads": 183,
       "categories": [
         "appearance",
         "interface",
@@ -1886,7 +1887,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 227,
+      "downloads": 228,
       "categories": [
         "workflow",
         "tools"
@@ -2098,7 +2099,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 384,
+      "downloads": 388,
       "categories": [
         "workflow",
         "interface"
@@ -2270,7 +2271,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9098,
+      "downloads": 9109,
       "categories": [
         "interface",
         "workflow"
@@ -2351,7 +2352,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1859,
+      "downloads": 1875,
       "categories": [
         "interface",
         "workflow"
@@ -2426,7 +2427,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 16,
+      "downloads": 20,
       "categories": [
         "tools",
         "workflow"
@@ -2483,7 +2484,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 733,
+      "downloads": 734,
       "categories": [
         "workflow",
         "tools"
