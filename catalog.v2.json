@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T07:54:15.538Z",
+  "generatedAt": "2026-12-05T08:41:38.244Z",
   "extensions": [
     {
       "id": "archived-sessions",
@@ -369,7 +369,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 292,
+      "downloads": 293,
       "categories": [
         "interface",
         "workflow"
@@ -1274,7 +1274,7 @@
     },
     {
       "id": "gitlab-connect",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "en": "GitLab Connect",
         "zh-CN": "GitLab 连接"
@@ -1296,17 +1296,17 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/7c77e99b2b37c8d5e099cc086d41f84ae1c3a569/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/a1c2f3c1a3a060fb7699cbd30bbbae89161a11b3/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/7c77e99b2b37c8d5e099cc086d41f84ae1c3a569/assets/screenshots/gitlab-light.webp",
-        "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/7c77e99b2b37c8d5e099cc086d41f84ae1c3a569/assets/screenshots/gitlab-dark.webp",
-        "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/7c77e99b2b37c8d5e099cc086d41f84ae1c3a569/assets/screenshots/gitlab-sidebar.webp"
+        "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/a1c2f3c1a3a060fb7699cbd30bbbae89161a11b3/assets/screenshots/gitlab-light.webp",
+        "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/a1c2f3c1a3a060fb7699cbd30bbbae89161a11b3/assets/screenshots/gitlab-dark.webp",
+        "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/a1c2f3c1a3a060fb7699cbd30bbbae89161a11b3/assets/screenshots/gitlab-sidebar.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.0/gitlab-connect.zip",
-      "sha256": "5ab706af77fc5ba3e0dfa4c6020e4e1e26c7e2290540643277697258008c1449",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.1/gitlab-connect.zip",
+      "sha256": "3a84c809909f55a7e5bb7e0ec77cd54e83a317374c36920dfe26d607f541daf9",
       "slots": [],
       "publishedAt": "2026-12-05T05:33:09Z",
-      "updatedAt": "2026-12-05T05:33:09Z",
+      "updatedAt": "2026-12-05T08:39:44Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1319,6 +1319,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.1",
+          "publishedAt": "2026-12-05T08:39:44Z",
+          "notes": "### Fixes\n- Strip `undefined` keys and non-finite numbers from all frontend `api.backend.invoke` parameters via shared `sanitizeRpcParams`, preventing CodexHost client-side Zod `jsonValueSchema` rejections across Repositories, MR/Issues/CI, Local Git, Connections, and Web Sidebar views.\n- Gracefully degrade when a token cannot list GitLab groups so repositories still load.\n- Add 10-second TTL cache for local workspace index scanning to keep `gitlab/projects/list` fast on hosts with many workspaces.\n- Add strict CodexHost-equivalent JSON validation assertions to `tests/frontend.test.mjs`.",
+          "url": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/tag/v1.0.1"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-05T05:33:09Z",
@@ -1642,7 +1648,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 306,
+      "downloads": 309,
       "categories": [
         "interface"
       ],
@@ -2092,7 +2098,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 382,
+      "downloads": 384,
       "categories": [
         "workflow",
         "interface"
@@ -2211,6 +2217,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "interface"
       ],
@@ -2263,7 +2270,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9094,
+      "downloads": 9098,
       "categories": [
         "interface",
         "workflow"
@@ -2344,7 +2351,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1793,
+      "downloads": 1859,
       "categories": [
         "interface",
         "workflow"
@@ -2419,7 +2426,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 12,
+      "downloads": 16,
       "categories": [
         "tools",
         "workflow"
@@ -2476,7 +2483,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 732,
+      "downloads": 733,
       "categories": [
         "workflow",
         "tools"
