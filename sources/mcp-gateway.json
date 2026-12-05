@@ -1,0 +1,6 @@
+{
+  "id": "mcp-gateway",
+  "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
