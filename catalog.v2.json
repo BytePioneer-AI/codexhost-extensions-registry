@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T14:42:44.970Z",
+  "generatedAt": "2026-12-05T17:15:55.243Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -427,7 +427,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 302,
+      "downloads": 306,
       "categories": [
         "interface",
         "workflow"
@@ -505,7 +505,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 64,
+      "downloads": 65,
       "categories": [
         "appearance",
         "interface"
@@ -551,7 +551,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 294,
+      "downloads": 299,
       "categories": [
         "appearance",
         "interface"
@@ -807,7 +807,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 77,
+      "downloads": 78,
       "categories": [
         "tools",
         "workflow"
@@ -1093,7 +1093,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 53,
+      "downloads": 55,
       "categories": [
         "interface",
         "tools"
@@ -1144,7 +1144,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 118,
+      "downloads": 119,
       "categories": [
         "tools",
         "workflow"
@@ -1554,6 +1554,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "integrations",
         "tools",
@@ -1613,7 +1614,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 240,
+      "downloads": 241,
       "categories": [
         "integrations",
         "tools"
@@ -1690,7 +1691,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 246,
+      "downloads": 247,
       "categories": [
         "integrations",
         "tools",
@@ -1766,7 +1767,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 315,
+      "downloads": 317,
       "categories": [
         "interface"
       ],
@@ -2004,7 +2005,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 233,
+      "downloads": 234,
       "categories": [
         "workflow",
         "tools"
@@ -2216,7 +2217,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 400,
+      "downloads": 406,
       "categories": [
         "workflow",
         "interface"
@@ -2335,7 +2336,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "interface"
       ],
@@ -2388,7 +2389,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9137,
+      "downloads": 9168,
       "categories": [
         "interface",
         "workflow"
@@ -2469,7 +2470,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1979,
+      "downloads": 2246,
       "categories": [
         "interface",
         "workflow"
@@ -2544,7 +2545,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 33,
+      "downloads": 45,
       "categories": [
         "tools",
         "workflow"
@@ -2585,40 +2586,40 @@
     },
     {
       "id": "the-althing",
-      "version": "1.7.2",
+      "version": "1.8.0",
       "name": {
         "en": "The Althing",
         "zh-CN": "议事厅"
       },
       "description": {
-        "en": "Convene expert councils in CodexHost projects and publish their findings.",
-        "zh-CN": "在 CodexHost 项目中召集专家议会并发布研究结论。"
+        "en": "Convene multi-agent research councils and facilitator-led brainstorming workshops in CodexHost.",
+        "zh-CN": "在 CodexHost 中召集多智能体研究议会与主持人全权主导的头脑风暴工作坊。"
       },
       "details": {
-        "en": "### Inside the council\n\n- Type your full topic first and append `/althing` (or start with `/althing <topic>`) in Desktop or Web chat to enter **Althing Mode** directly with your brief carried in.\n- Launch immediately with **One-Click Convene** using smart-allocated CodexHost experts, models, thinking levels, and topic-tailored roles — or click **Configure members** right on the same screen to customize every seat, moderator, protocol, and agenda.\n- **Full-council auto-advance & persistent thread reuse** (`full_council` mode by default, pause/resume anytime): automatically drives `plan -> opening -> critique / rebuttal -> synthesis -> agenda conclusions -> final report` while reusing 1 main council thread + 1 persistent child thread per expert seat across all rounds and sub-agendas (default-read, with automatic fallback naming for untitled sub-threads).\n- **Resilient orchestration & clean reporting**: respects `thinkingOptionsScope: \"activeModel\"` with automatic HTTP 400 Auto fallback, reloads updated seat configs on Retry, supports waiving failed seats, transparently retries transient empty cold-starts (`totalTurns: 0`), collapses resolved/historical errors into an audit drawer once the council continues, and renders Final reports inline with CSP-safe Markdown, CJK bold, tables, and Mermaid SVG diagrams.",
-        "zh-CN": "### 在议事厅中\n\n- 在桌面或网页聊天框先输入完整议题再加 `/althing`（或直接输入 `/althing <议题>`），即可携带全文进入 **议事厅模式**。\n- 在议事厅模式中自动展示智能分配的 CodexHost 专家阵容、模型、推理强度与研究角色：可直接 **一键开启会议**，也可点击 **独立配置成员** 在同一界面精细调整每个席位、主持人、议事协议与议程。\n- **全流程自动推进与持久化单线程复用**（默认 `full_council` 托管模式，支持随时暂停/恢复）：自动完成 `议程规划 -> 并行首轮 -> 交叉质询/反驳 -> 子议题综述 -> 议程结论 -> 终稿报告` 全链路流转，并跨子议题与多轮次复用「1 条主持主对话 + 每位专家 1 条子对话」，默认保持已读并自动补全无名子对话标题。\n- **高可靠容错调度与清爽报告视图**：严格遵循 `thinkingOptionsScope: \"activeModel\"` 并内置 HTTP 400 自动降级重试；更换专家后「重试」即时生效；支持豁免/跳过失败席位；自动重试瞬态空回包（`totalTurns: 0`）；已恢复或已继续的历史报错自动折叠至底部供追溯；总报告支持页内完整渲染（中文加粗、表格、CSP 安全 Mermaid SVG 图表与 `#锚点` 跳转）。"
+        "en": "### Inside the council\n\n- **NEW · Facilitator-led Brainstorming Workshop** (`/althing --brainstorm` or Hub **Brainstorm** button): Set your topic once and let the **Brainstorming Facilitator** drive the entire 4-stage flow — **1. Framing & HMW Discovery -> 2. Divergent Ideation & Yes-and Mashup -> 3. Clustering & Impact × Effort Matrix -> 4. Stress-Testing & Action Blueprint** — with 6 optional creative branches (**SCAMPER**, **Six Thinking Hats**, **Reverse & Pre-Mortem**, **Cross-Domain Analogy & First Principles**, **10x Moonshots**, **48h Validation Sprint**, auto-selected by the Facilitator or toggled via chips/flags). Each stage publishes its own structured Stage Summary & Report, culminating in a Master Brainstorming Blueprint.\n- **Full-topic `/althing` & Althing Mode**: Type your full topic first and append `/althing` (or start with `/althing <topic>`) in Desktop or Web chat to enter **Althing Mode** with your brief carried in. Launch immediately with **One-Click Convene** using smart-allocated CodexHost experts, or click **Configure members** right on the same screen.\n- **Full-council auto-advance & persistent 1+N thread reuse** (`full_council` mode by default, pause/resume anytime): automatically drives planning, multi-round discussion, synthesis, stage/agenda reports, and final output while reusing 1 main council thread + 1 persistent child thread per expert seat across all stages and rounds (default-read, automatic fallback naming).\n- **Resilient orchestration & clean reporting**: collision-free ID minting across topics, `thinkingOptionsScope: \"activeModel\"` with automatic HTTP 400 Auto fallback, live seat-swap Retry, waive-seat continuation, collapsible resolved-error audit drawer, and inline Final reports with CSP-safe Markdown, CJK bold, tables, and Mermaid SVG diagrams.",
+        "zh-CN": "### 在议事厅中\n\n- **全新 · 头脑风暴会议进程（主持人全权接管）**（`/althing --brainstorm` 或议题广场 **头脑风暴** 按钮）：设定主题后，由**头脑风暴主持人**自动接管完整四阶段流程——**阶段 1 问题界定与 HMW 拆解 → 阶段 2 发散共创与“Yes, and…”灵感碰撞 → 阶段 3 亲和聚类与影响力×投入度矩阵 → 阶段 4 事前验尸压测与行动蓝图**——内置 6 大可选创意分支（**SCAMPER 创意变形**、**六顶思考帽**、**逆向破局与事前验尸**、**跨界类比与第一性原理**、**十倍跃迁与极端约束**、**原型验证与 48h 实验**，默认由主持人按主题智能挑选 1–2 个，也可手动点选或用命令参数指定）。每个阶段自动沉淀独立的阶段结论与阶段报告，最终汇总为一份完整的总输出蓝图。\n- **全文 `/althing` 与议事厅模式**：在桌面或网页聊天框先输入完整议题再加 `/althing`（或直接输入 `/althing <议题>`），即可携带全文进入 **议事厅模式**；可直接 **一键开启会议**，也可在同一界面点击 **独立配置成员** 精细调整席位、主持人、协议与创意分支。\n- **全流程自动推进与持久化单线程复用**（默认 `full_council` 托管模式，支持随时暂停/恢复）：跨全部阶段与多轮次复用「1 条主持主对话 + 每位专家 1 条子对话」，默认保持已读并自动补全无名子对话标题。\n- **高可靠容错调度与清爽报告视图**：跨议题防冲突 ID 生成、严格遵循 `thinkingOptionsScope: \"activeModel\"` 与 HTTP 400 自动降级重试、更换专家后重试即时生效、支持豁免失败席位、历史报错自动折叠追溯，以及支持中文加粗、表格与 CSP 安全 Mermaid SVG 图表的页内总报告渲染。"
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 738,
+      "downloads": 739,
       "categories": [
         "workflow",
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.2/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.0/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.2/hub.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.2/overview.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.2/discussion.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.2/report-reader.webp"
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.0/hub.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.0/overview.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.0/discussion.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.0/report-reader.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.7.2/the-althing.zip",
-      "sha256": "c7b03c0d69a4aa85264487f243046fb77ed37954df03b582517c472c3d57ae2f",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.0/the-althing.zip",
+      "sha256": "00d2162425c9c34001ad0ccd69581ec37b66896c143735dffd60ff88a5fdd168",
       "slots": [],
       "publishedAt": "2026-11-23T04:21:59Z",
-      "updatedAt": "2026-12-02T14:23:56Z",
+      "updatedAt": "2026-12-05T17:15:38Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2631,6 +2632,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.8.0",
+          "publishedAt": "2026-12-05T17:15:38Z",
+          "notes": "## What's New in v1.8.0\n\n### Facilitator-led Brainstorming Workshop (头脑风暴会议进程)\n- **Full Facilitator Takeover**: Set a topic via Hub **Brainstorm (头脑风暴)** button,  (or  / ), or natural-language cues (e.g., `SCAMPER`, `Six Thinking Hats`, `头脑风暴`, `六顶思考帽`). The **Brainstorming Facilitator** automatically orchestrates the entire workshop in `full_council` mode while reusing 1 facilitator thread + 1 persistent default-read thread per seat.\n- **4-Stage Standard Flow + Per-Stage Reports + Master Blueprint**:\n  1. **Stage 1 · Framing & HMW Discovery** -> publishes *Problem Framing & HMW Report*\n  2. **Stage 2 · Divergent Ideation & Mashup** (enforcing `\"Yes, and…\"` cross-pollination & Anti-Bias perspective shifts) -> publishes *Idea Pool & Concept Clusters Report*\n  3. **Stage 3 · Clustering & Priority Matrix** (Impact × Effort matrix + 2–3 contrasting candidate directions) -> publishes *Priority Matrix & Candidate Directions Report*\n  4. **Stage 4 · Stress-Testing & Action Blueprint** (Pre-Mortem guardrails + MVP validation plan) -> publishes *Stress-Test & Action Plan Report*\n  5. **Master Final Output**: Consolidates all 4 stage reports into a single executive **Master Brainstorming Blueprint** (including curated Idea Bank & Parking Lot moonshots).\n- **6 Optional Creative Branches** (Facilitator auto-selects the best 1–2 by default, or manually toggle chips / slash flags):\n  - **SCAMPER Transformation** (`--scamper`)\n  - **Six Thinking Hats** (`--six-hats` / `--hats`)\n  - **Cross-Domain Analogy & First Principles** (`--analogy`)\n  - **10x Moonshots & Extreme Constraints** (`--moonshot`)\n  - **Reverse Brainstorming & Pre-Mortem** (`--premortem` / `--reverse`)\n  - **Prototype & 48h Validation Sprint** (`--validation`)\n- **Creative Personas & Dedicated UI**: Specialized creative roles (*Wild Ideator*, *User & Scenario Explorer*, *Systems & Mechanism Designer*, *Contrarian & Pre-Mortem Challenger*, *Business Strategist*, *Cross-Domain Connector*), interactive 4-stage & branch selector in Althing Mode, and a live Brainstorming Workshop Overview banner with direct clickable links to every published stage report.\n- **Mobile API & Capabilities**: Advertises `brainstorming` protocol metadata (`stages`, `optional_branches`, `facilitator_led`) and `features.brainstorming_workflow` in `althing/capabilities`, and accepts `brainstormBranches` / `brainstormBranchMode` on `council/convene` and `council/mobile-convene`.\n\n### Verification\n- `npm run typecheck`: PASS\n- `npm test`: 99/99 PASS\n- `npm run validate:registry`: PASS (22 members)\n- `npm run test:mobile`: 18/18 PASS (Chromium + WebKit)",
+          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.8.0"
+        },
         {
           "version": "1.7.2",
           "publishedAt": "2026-12-02T14:23:56Z",
@@ -2654,12 +2661,6 @@
           "publishedAt": "2026-12-01T09:43:04Z",
           "notes": "## What's Fixed in v1.6.0\n\n### Rendering Layer (Verified against real council outputs)\n- **CJK CommonMark Bold Fix**: Added token-aware CJK flanking preprocessing (`src/shared/markdown.ts`) shared across workspace prose and HTML reports so patterns like `**“用户价值 × 实现成本（...）”**`, `**「可读历史（`x`）≠ 可安全续写」**`, and `**开发者本人相同的 OS 用户身份（UID）**` render properly as bold while keeping fenced code blocks and inline backticks untouched.\n- **Built-in CSP-Safe Mermaid SVG Diagrams**: Added a zero-dependency Mermaid-to-SVG renderer (`src/shared/mermaid-svg.ts`) supporting `flowchart`/`graph` (with `subgraph` containers, multi-line labels, solid/dotted/bidirectional arrows), `stateDiagram` / `stateDiagram-v2`, and `sequenceDiagram`, adapting automatically to light/dark themes and print/PDF with a collapsible Mermaid source drawer.\n- **Working `#anchor` Links & Heading Slugs**: Preserved `#section-N` TOC links while adding GitHub-compatible heading slug anchors (`#a1-agenda-product-optimization`, `#a2-agenda-monetization`, etc.) and explicit `<a id=\"...\">` anchors, plus smooth anchor scrolling inside both Shadow DOM prose and sandboxed `srcdoc` report iframes.\n- **Monospace Code Blocks & ASCII Architecture Diagrams**: Fixed `<pre><code>` inheriting inline pill padding/background and `overflow-wrap: anywhere` so box-drawing trees and ASCII diagrams align cleanly; added styling for `h4`–`h6`, `hr`, `kbd`, `<br>` in tables, and preserved unknown technical placeholders like `<name>` instead of stripping them.\n- **Automatic Legacy Report Upgrade**: Existing Markdown reports saved on disk automatically render with the v2 renderer on `reports/get` without regenerating councils (while authored HTML reports remain untouched).\n\n### Mouse & Scrolling Operations\n- **Fixed Dead Mouse-Wheel Scrolling in CodexHost Page Views**: Eliminated Chromium wheel-trapping caused by `overflow: auto; overscroll-behavior-y: contain` inside auto-height page hosts (`HostExtensionPageView` and Codex Desktop `settings-extensions-page-view`). Scroll ownership now cleanly adapts (`data-scroll=\"host\"` vs `data-scroll=\"self\"`).\n- **Single Scrollport in Desktop Overlay & Report Reader**: Removed nested overlay scrollports (`overflow: hidden` on `[data-althing-owned=\"overlay\"]`) and applied flex-column layout to desktop `ReportReader` dialogs so there are zero double scrollbars and mouse-wheel scrolling flows smoothly inside report iframes and modals.\n- **Interactive Ergonomics**: Auto-close `Council actions` dropdown on outside click / Escape / action click, made council card titles clickable in the Hub, enforced `-webkit-app-region: no-drag` across Shadow DOM and dialogs, and bridged external `http(s)/mailto` report links cleanly via `postMessage` under strict `sandbox=\"allow-scripts allow-modals\"`.\n\n### Verification\n- `tsc --noEmit`: 0 errors\n- Unit & contract suite: 80/80 passed\n- Registry package validation: PASS (`the-althing.zip` SHA-256 `eed846a0544635a1a4d990b00cab2407a2481a64c03eb8312c67024bb3243ebc`)\n- Playwright browser suite (Chromium + WebKit): 18/18 passed",
           "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.6.0"
-        },
-        {
-          "version": "1.5.0",
-          "publishedAt": "2026-12-01T06:14:55Z",
-          "notes": "## What's New in v1.5.0 — Compact Desktop Rail, Native Child Sub-Agents & Council Icon\n\n### Compact Icon-Only Navigation Rail\n- Automatically detects Codex Desktop's narrow icon rail (`nav[data-app-navigation-rail]` / `≤ 56px` icon-only rail buttons) and renders a clean **`36×36px` icon + tiny top-right corner badge** matching native rail items (Home, Automations, MCP, Plugins, CodexHost) — zero text overflow or wasted horizontal space, with localized hover tooltip (`aria-label` / `title`).\n\n### Child Expert Threads Nested Under Their Council (Default Collapsed)\n- **Native CodexHost delegation tree**: The first moderator run (`plan` / chair) establishes `council_thread_id` with a clean human-readable `taskName` (the council title); all panelist sub-agents and follow-up moderator steps (`synthesis`, `agenda_conclusion`, `report`) now delegate with `parentThreadId: council_thread_id` (and `watch: false` to prevent unintended watch loops), so CodexHost's thread tree natively nests them under the council's main thread (collapsed by default).\n- **Desktop sidebar cleanliness**: Cards expose `council_thread_id` and `sub_threads` (auto-upgraded for existing councils too). Redundant top-level sub-agent rows are folded out of the project's top-level thread list (without interfering with `sidebar-thread-tree` or active threads), and each council row includes a compact default-collapsed `› N` drawer to inspect and jump directly to any child expert conversation.\n\n### Althing Emblem on Council Main Threads\n- Automatically replaces the host Agent icon on each council's main thread row (`council_thread_id`) with **The Althing emblem** via non-invasive CSS/DOM decoration (leaving CodexHost's native icon node intact to prevent MutationObserver loops, and restoring cleanly on dispose).\n\n### Project-Level Folded Council Group\n- Multiple councils within the same project collapse into **one compact project-level Althing entry** (`icon + label + count badge`, default collapsed), expanding to list each council and its nested collapsible expert sub-threads.",
-          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.5.0"
         }
       ]
     },
@@ -2806,7 +2807,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 1,
-      "downloads": 165,
+      "downloads": 166,
       "categories": [
         "appearance",
         "interface"
@@ -2885,7 +2886,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 50,
+      "downloads": 51,
       "categories": [
         "tools",
         "workflow"
@@ -2934,7 +2935,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "appearance",
         "interface"
