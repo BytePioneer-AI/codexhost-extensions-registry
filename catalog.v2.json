@@ -1,7 +1,57 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T13:02:52.991Z",
+  "generatedAt": "2026-12-05T13:36:02.775Z",
   "extensions": [
+    {
+      "id": "api-relay-audit",
+      "version": "2.0.0",
+      "name": {
+        "en": "API Relay Audit",
+        "zh-CN": "API 中转站安全审计"
+      },
+      "description": {
+        "en": "14-step local security audit for AI API relays and LLM proxies: auto-discover local configs, one-click quick audit, token injection, hidden-prompt extraction, identity consistency, tool-call substitution, error leakage, SSE stream integrity, Web3 injection, long-output truncation, presets, and history comparison.",
+        "zh-CN": "面向 AI API 中转站与 LLM 代理的本地安全审计工具：支持本机配置自动发现与一键体检、14 步深度检测（Token 注入、隐藏提示词提取、身份一致性、工具调用篡改、报错密钥泄露、SSE 流式完整性、Web3 注入、长输出截断）、多中转站档案与历史报告对比。"
+      },
+      "details": {
+        "en": "### API Relay Audit for CodexHost\n\nA cross-platform **CodexHost Host Extension** (`manifestVersion: 2`) for **Codex Desktop** and **CodexHost Web** that audits third-party AI API relays and LLM proxies locally.\n\n#### Key Features\n\n- **Auto-discover & one-click audit** — scans local `~/.codex/config.toml`, `~/.claude/settings.json`, and environment variables so you can load or audit a relay in one click (API keys never leave the backend).\n- **14-step security audit + D1–D6 risk rating (`HIGH` / `MEDIUM` / `LOW`)**:\n  1. Infrastructure recon (DNS, WHOIS, TLS, HTTP headers)\n  2. Model list\n  3. Token injection detection\n  4. Prompt extraction tests\n  5. Instruction override & identity consistency\n  6. Jailbreak & role impersonation\n  7. Context length (canary markers, coarse scan + binary search)\n  8. Tool-call package substitution\n  9. Error response credential & info leakage\n  10. Stream integrity (Anthropic SSE + optional OpenAI SSE fallback)\n  11. Web3 prompt injection (`web3` / `full` profiles)\n  12. Infrastructure fingerprint\n  13. Latency variance\n  14. Upstream channel classifier\n  - Plus optional **long-output truncation** detection (`max_tokens` cap check).\n- **Multi-relay presets & history diff** — save multiple named relay targets, fetch `/v1/models` with one click, compare any two historical reports side by side, and export Markdown / JSON / SHA-256 JSONL logs.\n- **Run modes** — Connection test, Quick audit (skips steps 1, 7, 13), and Full audit with custom HTTP headers, warm-up, timeout, and per-step skip controls.\n\n#### Privacy & Security\n\n- Runs 100% locally through the Host-managed backend with zero external dependencies, no child processes, and no telemetry.\n- TLS certificate verification is always enforced on API requests.\n- API keys are stored exclusively in a local `0600` credentials file, never in `settings.json`, reports, logs, or page storage.\n\nA LOW rating is not an absolute safety certificate. Inconclusive steps are reported transparently and raise the rating to MEDIUM.",
+        "zh-CN": "### CodexHost 中转站安全审计\n\n面向 **Codex Desktop** 与 **CodexHost Web** 的跨端本地安全审计扩展（`manifestVersion: 2`），帮你在接入第三方 AI API 中转站前快速体检，排查掺水、偷塞提示词、篡改命令与泄露密钥等风险。\n\n#### 核心功能\n\n- **本机配置自动发现 & 一键体检**——只读扫描本机 `~/.codex/config.toml`、`~/.claude/settings.json` 与环境变量，点一下即可填入表单或直接开始快速审计（明文 API Key 永不传给前端页面）。\n- **14 步深度安全审计 + 高/中/低风险大白话结论**：\n  1. 基础设施侦察（DNS、WHOIS、TLS 证书、HTTP 响应头）\n  2. 模型列表\n  3. Token 注入检测\n  4. 隐藏提示词提取测试\n  5. 指令覆盖与身份一致性\n  6. 越狱与角色冒充测试\n  7. 上下文长度（金丝雀标记，粗扫 + 二分查找）\n  8. 工具调用包替换检测\n  9. 错误响应密钥与内部信息泄露\n  10. 流式完整性（Anthropic SSE + 可选 OpenAI SSE 回退）\n  11. Web3 钱包安全提示词注入（`web3` / `full` 配置）\n  12. 基础设施框架指纹\n  13. 延迟方差分析\n  14. 上游渠道识别\n  - 支持可选的 **长输出截断检测**（检查是否暗中压低 `max_tokens`）。\n- **多中转站档案 & 历史报告对比**——支持保存多个中转站档案、一键拉取 `/v1/models` 模型列表、任意两条历史报告并排 Diff 对比，以及 Markdown / JSON / 透明日志（JSONL）复制与文件下载。\n- **三种运行模式**——连通测试、快速审计（跳过第 1、7、13 步）与完整审计，支持自定义 HTTP 请求头、超时、预热、快速上下文扫描与逐步跳过。\n\n#### 隐私与安全\n\n- 全程通过 Host 托管的后端在本机运行，零外部依赖、不启动子进程、无遥测。\n- 所有 API 请求始终强制校验证书。\n- API Key 仅保存在本机 `0600` 权限凭据文件中，绝不写入 `settings.json`、报告、日志或页面存储。\n\n低风险评级不等于绝对安全认证；无法判定的步骤会如实标注，并将评级提升为中风险。"
+      },
+      "author": "Solren-zhen",
+      "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "analytics"
+      ],
+      "trustTier": "community",
+      "icon": "https://raw.githubusercontent.com/Solren-zhen/codexhost-api-relay-audit/58d1e789bbd52644da8fbbf9ab8f843f4e8bb8d8/assets/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Solren-zhen/codexhost-api-relay-audit/58d1e789bbd52644da8fbbf9ab8f843f4e8bb8d8/assets/preview.png"
+      ],
+      "downloadUrl": "https://github.com/Solren-zhen/codexhost-api-relay-audit/releases/download/v2.0.0/codexhost-api-relay-audit-v2.0.0.zip",
+      "sha256": "8c4ae3b89265bee7a85f2be9b45f029962b0560b35ffb6f6f2c133857d0916d9",
+      "slots": [],
+      "publishedAt": "2026-12-05T07:42:46Z",
+      "updatedAt": "2026-12-05T07:42:46Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "2.0.0",
+          "publishedAt": "2026-12-05T07:42:46Z",
+          "notes": "CodexHost Host Extension (manifestVersion 2) for local AI API relay security auditing.\n\n### Highlights\n- Auto-discover local relay configs (~/.codex/config.toml, ~/.claude/settings.json, env vars) with one-click quick audit\n- 14-step local security audit + optional OpenAI SSE fallback & long-output truncation check\n- Plain-language Chinese & English overall conclusion, multi-relay presets, model list fetch, history diff, Markdown/JSON/JSONL export, and custom HTTP headers\n- Zero external dependencies, no child processes, 0600 local credential isolation",
+          "url": "https://github.com/Solren-zhen/codexhost-api-relay-audit/releases/tag/v2.0.0"
+        }
+      ]
+    },
     {
       "id": "archived-sessions",
       "version": "1.2.0",
@@ -243,7 +293,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 0,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "workflow"
       ],
@@ -377,7 +427,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 299,
+      "downloads": 300,
       "categories": [
         "interface",
         "workflow"
@@ -501,7 +551,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 290,
+      "downloads": 292,
       "categories": [
         "appearance",
         "interface"
@@ -757,7 +807,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 76,
+      "downloads": 77,
       "categories": [
         "tools",
         "workflow"
@@ -931,7 +981,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
       "stars": 1,
-      "downloads": 228,
+      "downloads": 229,
       "categories": [
         "tools"
       ],
@@ -1487,6 +1537,65 @@
       ]
     },
     {
+      "id": "mcp-gateway",
+      "version": "0.2.0",
+      "name": {
+        "en": "MCP Unified Gateway",
+        "zh-CN": "MCP 聚合网关"
+      },
+      "description": {
+        "en": "Aggregate any MCP servers and HTTP APIs with custom categories into one local MCP endpoint, with Smart Doc Import (local + your own AI gateway), live browser OAuth 2.1 sign-in, one-click config copy, AI client sync, and customizable storage path.",
+        "zh-CN": "将任意 MCP 与 HTTP API 自由分类聚合为本地唯一 MCP 网关，支持文档智能导入（本地提取 + 自定义 AI 网关解析）、OAuth 2.1 浏览器实时授权续期、一键复制配置、本机 AI 同步与自定义存放路径。"
+      },
+      "details": {
+        "en": "## Overview\n\n**MCP Unified Gateway** aggregates any upstream MCP servers (`stdio`, `Streamable HTTP`, `SSE`) and arbitrary HTTP APIs (form, cURL paste, or OpenAPI 3 import) under your own custom categories, exposing **one unified local Streamable HTTP MCP endpoint**.\n\n### Highlights\n\n- **One Local MCP, Zero Context Bloat**: Default progressive discovery mode exposes 4 meta-tools (`hub_list_categories`, `hub_search_tools`, `hub_describe_tool`, `hub_call_tool`) plus direct per-category endpoints (`/mcp/c/<slug>`).\n- **Full CRUD for Everything**: Create, edit, search, toggle, and delete categories, upstream MCPs, custom HTTP APIs, per-tool overrides, and AI client targets.\n- **One-Click Copy & AI Sync**: Copy ready-to-use snippets for Claude Code, Codex TOML, Cursor, Antigravity, generic HTTP JSON, or Group Chat instructions — or write the single gateway directly into local AI client configs with automatic backup.\n- **Custom Storage Path**: Choose and migrate where your gateway config, secrets, logs, and backups are stored on disk.",
+        "zh-CN": "## 功能简介\n\n**MCP 聚合网关（MCP Unified Gateway）** 可以把市面上任意上游 MCP（`stdio`、`Streamable HTTP`、`SSE`）以及任意普通 HTTP API（表单、粘贴 cURL 一键解析、OpenAPI 3 导入）统一收拢并自由分类，聚合为**本机唯一一个 Streamable HTTP MCP 网关**。\n\n### 核心特性\n\n- **唯一本地 MCP，不撑爆上下文**：总入口默认提供渐进式发现模式（仅暴露 4 个元工具：`hub_list_categories`、`hub_search_tools`、`hub_describe_tool`、`hub_call_tool`），同时为每个分类生成直连端点（`/mcp/c/<slug>`），增删工具热生效无需重启客户端。\n- **全套增删查改（CRUD）**：支持分类、上游 MCP、自定义 HTTP API、工具级归类/开关与 AI 同步目标的完整增删查改。\n- **一键复制与本机 AI 同步**：支持按总入口或单分类一键复制 Claude Code / Codex TOML / Cursor / Antigravity / 通用 JSON / 群聊调用指引，也可一键把唯一网关写入本机主流 AI 客户端配置（写入前自动备份）。\n- **自定义数据存放目录**：支持在插件设置中自由指定本地存放目录，支持一键迁移已有数据或恢复默认。"
+      },
+      "author": "lonehsigle",
+      "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
+      "stars": 0,
+      "categories": [
+        "integrations",
+        "tools",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.2.0/icon.png",
+      "screenshots": [
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.2.0/preview-catalog.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.2.0/preview-targets.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.2.0/preview-settings.png"
+      ],
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.2.0/mcp-gateway-0.2.0.zip",
+      "sha256": "8e90fb278b53aa1251384e3c93c84398a8f1b5f7602adadfec09a08afa2816c3",
+      "slots": [],
+      "publishedAt": "2026-12-05T06:12:53Z",
+      "updatedAt": "2026-12-05T06:12:53Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.2.0",
+          "publishedAt": "2026-12-05T06:12:53Z",
+          "notes": "## What's New in v0.2.0\n\n- **Smart Quick Import (Local + User AI Gateway)**: Paste any doc URL (including GitHub repos), raw Markdown/prose docs, CLI commands (`claude mcp add`, `codex mcp add`, `npx`, `uvx`), cURL snippets, or JSON to auto-extract MCP servers & HTTP APIs with a beginner-friendly placeholder secret fill wizard.\n- **User-Configured AI Assisted Doc Parser**: Fill in your own OpenAI-compatible AI gateway (Base URL, API Key, Model) in Settings or inline inside Smart Import to parse complex unstructured docs into ready-to-import MCP/API configs, with built-in connection testing.\n- **Pure-Node MCP OAuth 2.1 Real-Time Browser Sign-In**: Automatic HTTP 401 detection, RFC 9728 / RFC 8414 / RFC 7591 (DCR) + PKCE S256 browser authorization with local loopback callback, manual Client ID + fixed callback port fallback for non-DCR providers, per-upstream token isolation (`oauth-tokens.json`), automatic background & on-401 token refresh, and automatic tool probing upon sign-in.",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.2.0"
+        },
+        {
+          "version": "0.1.0",
+          "publishedAt": "2026-12-05T05:52:19Z",
+          "notes": "# Changelog\n\n## 0.1.0 - 2026-12-05\n\n- Initial release of **MCP Unified Gateway** (`manifestVersion: 2`, Desktop + Web cross-platform, zero external dependencies).\n- Local single Streamable HTTP MCP gateway (`/mcp` progressive 4-meta-tool mode + direct flatten mode, plus per-category direct endpoints `/mcp/c/<slug>`).\n- Full CRUD for custom categories, upstream MCP servers (`stdio` / `Streamable HTTP` / `SSE` + `mcpServers` JSON batch import), custom HTTP API tools (form, cURL auto-parser, OpenAPI 3 JSON import), per-tool overrides, and local AI client sync targets.\n- One-click copy config snippets for Claude Code CLI, Codex `config.toml`, Cursor / Antigravity / generic HTTP JSON, Claude Desktop (`mcp-remote`), and Group Chat / Group Memory instructions.\n- One-click local AI client sync with comment-preserving Codex TOML patching and automatic pre-write backups & restore.\n- Built-in Tool Playground, call audit logs, JSON export/import, and user-customizable data storage directory with automatic migration.",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.1.0"
+        }
+      ]
+    },
+    {
       "id": "mcp-hub",
       "version": "1.3.1",
       "name": {
@@ -1895,7 +2004,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 230,
+      "downloads": 231,
       "categories": [
         "workflow",
         "tools"
@@ -1954,7 +2063,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 171,
+      "downloads": 172,
       "categories": [
         "workflow",
         "tools"
@@ -2031,7 +2140,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 282,
+      "downloads": 283,
       "categories": [
         "tools",
         "workflow"
@@ -2107,7 +2216,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 397,
+      "downloads": 398,
       "categories": [
         "workflow",
         "interface"
@@ -2279,7 +2388,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9127,
+      "downloads": 9130,
       "categories": [
         "interface",
         "workflow"
@@ -2360,7 +2469,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1926,
+      "downloads": 1933,
       "categories": [
         "interface",
         "workflow"
@@ -2435,7 +2544,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 28,
+      "downloads": 30,
       "categories": [
         "tools",
         "workflow"
