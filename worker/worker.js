@@ -30,6 +30,7 @@ const syncCooldownCacheControl = "public, max-age=60";
 const graphqlEndpoint = "https://api.github.com/graphql";
 const graphqlRepoBatchSize = 40;
 const statsCacheControl = "public, max-age=300, s-maxage=300";
+const roleLikesCacheControl = "public, max-age=60, s-maxage=60";
 
 const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/u;
 const roleSlugPattern = /^[a-z0-9][a-z0-9-]{0,63}$/u;
@@ -832,7 +833,7 @@ export default {
           return json({ error: "Stats unavailable" }, 503);
         }
         const response = json(payload, 200, {
-          "Cache-Control": statsCacheControl,
+          "Cache-Control": roleLikesCacheControl,
         });
         if (cache) {
           const putPromise = Promise.resolve(cache.put(cacheKey, response.clone())).catch(() => {});
@@ -859,8 +860,20 @@ export default {
         if (typeof delta !== "number" || !Number.isSafeInteger(delta) || delta < 1 || delta > 5) {
           return json({ error: "Invalid like delta" }, 400);
         }
+        const invalidateRoleLikesCache = () => {
+          const cache = getDefaultCache();
+          if (!cache || typeof cache.delete !== "function") return undefined;
+          const cacheKey = new Request(`${url.origin}/roles/likes.json`, { method: "GET" });
+          const deletePromise = Promise.resolve(cache.delete(cacheKey)).catch(() => {});
+          if (ctx?.waitUntil) {
+            ctx.waitUntil(deletePromise);
+            return undefined;
+          }
+          return deletePromise;
+        };
         if (db) {
           const result = await recordRoleLikeD1(db, slug, delta);
+          await invalidateRoleLikesCache();
           return json(result, 200, { "Cache-Control": "no-store" });
         }
         if (kv) {
@@ -869,6 +882,7 @@ export default {
           const likes = (readCount(await kv.get(key)) ?? 0) + delta;
           if (!Number.isSafeInteger(likes)) throw new Error("Counter overflow");
           await kv.put(key, String(likes));
+          await invalidateRoleLikesCache();
           return json({ ok: true, slug, likes }, 200, { "Cache-Control": "no-store" });
         }
         return json({ error: "Stats unavailable" }, 503);
