@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T17:31:30.710Z",
+  "generatedAt": "2026-12-05T18:11:16.564Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -433,7 +433,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 306,
+      "downloads": 307,
       "categories": [
         "interface",
         "workflow"
@@ -1697,7 +1697,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 247,
+      "downloads": 248,
       "categories": [
         "integrations",
         "tools",
@@ -1911,7 +1911,7 @@
     },
     {
       "id": "prism-facets",
-      "version": "1.2.8",
+      "version": "1.2.9",
       "name": {
         "en": "Prism Facets",
         "zh-CN": "棱镜切面 · 光学主题"
@@ -1934,20 +1934,20 @@
         "analytics"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/SgAlice/codexhost-prism-facets/releases/download/v1.2.8/icon.png",
+      "icon": "https://github.com/SgAlice/codexhost-prism-facets/releases/download/v1.2.9/icon.png",
       "screenshots": [
-        "https://github.com/SgAlice/codexhost-prism-facets/releases/download/v1.2.8/preview-usage.png",
-        "https://github.com/SgAlice/codexhost-prism-facets/releases/download/v1.2.8/preview-page.png",
-        "https://github.com/SgAlice/codexhost-prism-facets/releases/download/v1.2.8/preview-palettes.png",
-        "https://github.com/SgAlice/codexhost-prism-facets/releases/download/v1.2.8/preview-widget.png"
+        "https://github.com/SgAlice/codexhost-prism-facets/releases/download/v1.2.9/preview-usage.png",
+        "https://github.com/SgAlice/codexhost-prism-facets/releases/download/v1.2.9/preview-page.png",
+        "https://github.com/SgAlice/codexhost-prism-facets/releases/download/v1.2.9/preview-palettes.png",
+        "https://github.com/SgAlice/codexhost-prism-facets/releases/download/v1.2.9/preview-widget.png"
       ],
-      "downloadUrl": "https://github.com/SgAlice/codexhost-prism-facets/releases/download/v1.2.8/prism-facets-1.2.8.zip",
-      "sha256": "58b5c64303354560851c9fbcee60b495d2c6e667241e2a60f20ad7257738a1cc",
+      "downloadUrl": "https://github.com/SgAlice/codexhost-prism-facets/releases/download/v1.2.9/prism-facets-1.2.9.zip",
+      "sha256": "4918c81e75f924987c2db4ce5b7bfdd90e64340856f378d1d2c870d213a066ca",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-26T07:24:24Z",
-      "updatedAt": "2026-11-27T07:23:43Z",
+      "updatedAt": "2026-12-05T18:07:57Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1961,6 +1961,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.2.9",
+          "publishedAt": "2026-12-05T18:07:57Z",
+          "notes": "**Full Changelog**: https://github.com/SgAlice/codexhost-prism-facets/compare/v1.2.8...v1.2.9",
+          "url": "https://github.com/SgAlice/codexhost-prism-facets/releases/tag/v1.2.9"
+        },
         {
           "version": "1.2.8",
           "publishedAt": "2026-11-27T07:23:43Z",
@@ -1984,12 +1990,6 @@
           "publishedAt": "2026-11-26T07:46:25Z",
           "notes": "**Full Changelog**: https://github.com/SgAlice/codexhost-prism-facets/compare/v1.2.4...v1.2.5",
           "url": "https://github.com/SgAlice/codexhost-prism-facets/releases/tag/v1.2.5"
-        },
-        {
-          "version": "1.2.4",
-          "publishedAt": "2026-11-26T07:43:39Z",
-          "notes": "**Full Changelog**: https://github.com/SgAlice/codexhost-prism-facets/compare/v1.2.3...v1.2.4",
-          "url": "https://github.com/SgAlice/codexhost-prism-facets/releases/tag/v1.2.4"
         }
       ]
     },
@@ -2395,7 +2395,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9169,
+      "downloads": 9171,
       "categories": [
         "interface",
         "workflow"
@@ -2476,7 +2476,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 2268,
+      "downloads": 2307,
       "categories": [
         "interface",
         "workflow"
@@ -2608,7 +2608,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 739,
+      "downloads": 740,
       "categories": [
         "workflow",
         "tools"
