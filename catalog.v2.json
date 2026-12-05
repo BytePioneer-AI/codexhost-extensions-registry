@@ -1,42 +1,43 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T02:29:11.431Z",
+  "generatedAt": "2026-12-05T02:42:28.162Z",
   "extensions": [
     {
       "id": "archived-sessions",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "name": {
         "en": "Archived Sessions",
         "zh-CN": "归档会话管理"
       },
       "description": {
-        "en": "Search, preview, filter, group, batch unarchive, and permanently delete archived sessions in CodexHost Web.",
-        "zh-CN": "在 CodexHost Web 中多维筛选搜索、免还原预览、分组浏览、批量还原与安全删除归档会话。"
+        "en": "Organize archived and active sessions by workspace in CodexHost Web — with workspace sidebar, right-sidebar tab, preview, batch archive/restore, and delete.",
+        "zh-CN": "在 CodexHost Web 按工作区统一管理归档与待归档会话：支持工作区侧栏、右侧栏快捷标签、免还原预览、批量归档/还原与安全删除。"
       },
       "details": {
-        "en": "Adds a native-styled Archived Sessions panel to CodexHost Web with zero background processes. Browse archived threads across Codex and external Harnesses with KPI overview stats, instant keyword highlighting (/ shortcut), quick time-range pills, project/Harness filters, time/project grouping, a slide-over read-only conversation preview drawer, Shift-click batch unarchive (full thread tree or single session), and confirmed permanent deletion via official Web RPCs.",
-        "zh-CN": "为 CodexHost Web 提供零后台进程的原生质感归档会话管理面板。统一浏览官方 Codex 与外部 Harness 的归档会话，支持顶部概览统计、/ 快捷搜索与命中高亮、时间快捷胶囊、项目/Harness 筛选、按时间或项目分组、免还原只读侧滑预览抽屉、Shift 连选批量还原（整棵会话树或仅单条）以及带二次确认的批量永久删除，全部走宿主公开鉴权 RPC。"
+        "en": "Adds a workspace-centric Archived Sessions organizer to CodexHost Web with zero background processes. Browse by workspace rail (auto-highlighting your active workspace), switch between Archived and Active · Organize modes to batch archive idle threads or restore/delete archived ones, inspect conversations in a read-only preview drawer, and access a native right-sidebar Workspace Archives tab that follows your current session's workspace automatically.",
+        "zh-CN": "为 CodexHost Web 提供零后台进程的工作区归档整理中心。支持左侧工作区导航（自动置顶高亮当前工作区）、在「已归档」与「活跃 · 待归档」双视图间切换以批量归档闲置会话（自动保护运行中任务）或批量还原/删除归档、免还原侧滑预览，并在右侧栏提供自动跟随当前会话工作区的「工作区归档」一等标签页。"
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "workflow",
         "tools",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/ABC-xiaoxuan/codexhost-archived-sessions/e8dea8d908cadb20868fcf6ec4d48250e5177961/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/ABC-xiaoxuan/codexhost-archived-sessions/9e420cff963bc9a6b86187ba4bda46767ccd3031/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/ABC-xiaoxuan/codexhost-archived-sessions/e8dea8d908cadb20868fcf6ec4d48250e5177961/assets/preview.png",
-        "https://raw.githubusercontent.com/ABC-xiaoxuan/codexhost-archived-sessions/e8dea8d908cadb20868fcf6ec4d48250e5177961/assets/preview-dark.png"
+        "https://raw.githubusercontent.com/ABC-xiaoxuan/codexhost-archived-sessions/9e420cff963bc9a6b86187ba4bda46767ccd3031/assets/preview.png",
+        "https://raw.githubusercontent.com/ABC-xiaoxuan/codexhost-archived-sessions/9e420cff963bc9a6b86187ba4bda46767ccd3031/assets/preview-dark.png",
+        "https://raw.githubusercontent.com/ABC-xiaoxuan/codexhost-archived-sessions/9e420cff963bc9a6b86187ba4bda46767ccd3031/assets/preview-sidebar.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions/releases/download/v1.1.0/codexhost-archived-sessions-v1.1.0.zip",
-      "sha256": "a6faa7f8ed6ad69b38ee5f0e26c20b54682233c3bdc1c0cb1fc32f3996cafb25",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions/releases/download/v1.2.0/codexhost-archived-sessions-v1.2.0.zip",
+      "sha256": "2e1b9b7e11cbb9d0c6b5703bc884fd34b12b2f84a411883cee8845a82551f916",
       "slots": [],
       "publishedAt": "2026-12-05T01:42:47Z",
-      "updatedAt": "2026-12-05T02:28:04Z",
+      "updatedAt": "2026-12-05T02:41:13Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -45,6 +46,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-12-05T02:41:13Z",
+          "notes": "## Archived Sessions v1.2.0\n\n### Workspace-Centric Archive Organization\n- **Workspace Navigation Rail**: Browse archived and active sessions by workspace in the main panel, with your currently active workspace automatically pinned and badged at the top (collapses into a sleek horizontal pill strip on narrow containers).\n- **Dual Mode — Archived & Active · Organize**: Switch directly between `Archived` and `Active · Organize` within any workspace to batch-archive idle sessions via `session/archive` (automatically protects currently `running` sessions and skips blank drafts).\n- **Group-Level Quick Select**: Added `Select group` buttons on time and project group headers for one-click batch selection.\n- **Native Right-Sidebar Tab (`Workspace Archives`)**: Registers a pinned first-class right-sidebar tab via `api.rightSidebar.registerTab` that automatically follows the active session's workspace, supporting live search, inline read-only message preview, open, restore, and archive without leaving your conversation.",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions/releases/tag/v1.2.0"
+        },
         {
           "version": "1.1.0",
           "publishedAt": "2026-12-05T02:28:04Z",
@@ -362,7 +369,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 263,
+      "downloads": 264,
       "categories": [
         "interface",
         "workflow"
@@ -1818,7 +1825,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 220,
+      "downloads": 221,
       "categories": [
         "workflow",
         "tools"
@@ -2149,7 +2156,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9039,
+      "downloads": 9041,
       "categories": [
         "interface",
         "workflow"
@@ -2232,7 +2239,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1528,
+      "downloads": 1530,
       "categories": [
         "interface",
         "workflow"
@@ -2305,7 +2312,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 717,
+      "downloads": 718,
       "categories": [
         "workflow",
         "tools"
