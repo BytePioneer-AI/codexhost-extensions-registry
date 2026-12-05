@@ -35,7 +35,7 @@ function createMockKv(initial = {}) {
 
 function createMockEdgeCache() {
   const entries = new Map();
-  const stats = { matchCalls: 0, putCalls: 0, keys: [] };
+  const stats = { matchCalls: 0, putCalls: 0, deleteCalls: 0, keys: [] };
   return {
     stats,
     async match(request) {
@@ -49,6 +49,11 @@ function createMockEdgeCache() {
       const key = typeof request === "string" ? request : request.url;
       stats.keys.push(key);
       entries.set(key, response.clone());
+    },
+    async delete(request) {
+      stats.deleteCalls += 1;
+      const key = typeof request === "string" ? request : request.url;
+      return entries.delete(key);
     },
   };
 }
@@ -1187,7 +1192,7 @@ test("/roles/likes.json uses Edge Cache to avoid repeated KV scans and POST /rol
       );
       await ctx1.flush();
       assert.equal(res1.status, 200);
-      assert.equal(res1.headers.get("Cache-Control"), "public, max-age=300, s-maxage=300");
+      assert.equal(res1.headers.get("Cache-Control"), "public, max-age=60, s-maxage=60");
       assert.equal(res1.headers.get("Access-Control-Allow-Origin"), "*");
       const body1 = await res1.json();
       assert.deepEqual(body1.likes, { "security-auditor": 12 });
@@ -1227,6 +1232,17 @@ test("/roles/likes.json uses Edge Cache to avoid repeated KV scans and POST /rol
       );
       assert.equal(post2.status, 200);
       assert.deepEqual(await post2.json(), { ok: true, slug: "code-reviewer", likes: 3 });
+      assert.equal(edgeCache.stats.deleteCalls, 2);
+
+      // Edge cache was invalidated by POST /roles/like, so GET immediately reflects updated counts.
+      const res3 = await worker.fetch(
+        new Request("https://stats.example.com/roles/likes.json"),
+        env,
+      );
+      assert.equal(res3.status, 200);
+      const body3 = await res3.json();
+      assert.deepEqual(body3.likes, { "security-auditor": 13, "code-reviewer": 3 });
+      assert.equal(kv.stats.listCalls, 2);
 
       // Invalid slug and out-of-range delta return 400.
       for (const badPayload of [

@@ -524,7 +524,7 @@ test("D1 role likes lazily create role_likes table, enforce validation, and cach
     );
     await ctx.flush();
     assert.equal(emptyRes.status, 200);
-    assert.equal(emptyRes.headers.get("cache-control"), "public, max-age=300, s-maxage=300");
+    assert.equal(emptyRes.headers.get("cache-control"), "public, max-age=60, s-maxage=60");
     assert.deepEqual((await emptyRes.json()).likes, {});
     assert.equal(d1SelectCount, 1);
 
