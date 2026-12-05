@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T18:11:16.564Z",
+  "generatedAt": "2026-12-05T19:15:42.813Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -277,7 +277,7 @@
     },
     {
       "id": "big-feature-panel",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "name": {
         "en": "Crew",
         "zh-CN": "Crew"
@@ -293,23 +293,23 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 0,
-      "downloads": 8,
+      "downloads": 10,
       "categories": [
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.4/crew-icon.png",
+      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.5/crew-icon.png",
       "screenshots": [
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.4/crew-launch.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.4/crew-roles.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.4/crew-stages.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.4/crew-progress.png"
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.5/crew-launch.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.5/crew-roles.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.5/crew-stages.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.5/crew-progress.png"
       ],
-      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.4/crew.zip",
-      "sha256": "eeeefd87346c84cc36611e4c6491f361e4382a855c5dbb4a8a640e76c5792d0f",
+      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.5/crew.zip",
+      "sha256": "fc21b78acac4d94bafe7e73db660f054a037141cf971e3335f249935befd6329",
       "slots": [],
       "publishedAt": "2026-12-04T08:09:37Z",
-      "updatedAt": "2026-12-05T17:28:41Z",
+      "updatedAt": "2026-12-05T19:14:03Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -321,6 +321,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.1.5",
+          "publishedAt": "2026-12-05T19:14:03Z",
+          "notes": "# Crew 1.1.5\n\nThe coordinator now asks CodexHost for a one-time notification whenever it assigns work or sends a role a follow-up. Once its own work is done, the coordinator can end its turn while the role continues. The stage stays active in the Crew panel.\n\nWhen the role finishes or asks a question, the coordinator resumes and reads the thread before deciding what to do next. It reads a result immediately if the role has already stopped. If the notification times out while work is still running, the coordinator renews the watch.\n\nUpdate Crew from **Plugins → Marketplace**. New runs use the revised coordinator instructions.",
+          "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.1.5"
+        },
         {
           "version": "1.1.4",
           "publishedAt": "2026-12-05T17:28:41Z",
@@ -2223,7 +2229,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 406,
+      "downloads": 407,
       "categories": [
         "workflow",
         "interface"
@@ -2395,7 +2401,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9171,
+      "downloads": 9175,
       "categories": [
         "interface",
         "workflow"
@@ -2476,7 +2482,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 2307,
+      "downloads": 2357,
       "categories": [
         "interface",
         "workflow"
@@ -2551,7 +2557,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 46,
+      "downloads": 47,
       "categories": [
         "tools",
         "workflow"
@@ -2608,7 +2614,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 740,
+      "downloads": 741,
       "categories": [
         "workflow",
         "tools"
