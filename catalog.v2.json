@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T02:42:28.162Z",
+  "generatedAt": "2026-12-05T05:50:06.118Z",
   "extensions": [
     {
       "id": "archived-sessions",
@@ -20,7 +20,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 6,
       "categories": [
         "workflow",
         "tools",
@@ -84,7 +84,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 224,
+      "downloads": 225,
       "categories": [
         "workflow",
         "tools"
@@ -162,7 +162,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
       "stars": 0,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "workflow",
         "tools",
@@ -243,7 +243,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "workflow"
       ],
@@ -295,7 +295,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 690,
+      "downloads": 693,
       "categories": [
         "analytics",
         "interface"
@@ -369,7 +369,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 264,
+      "downloads": 280,
       "categories": [
         "interface",
         "workflow"
@@ -495,7 +495,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 278,
+      "downloads": 279,
       "categories": [
         "appearance",
         "interface"
@@ -625,7 +625,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 16,
+      "downloads": 17,
       "categories": [
         "appearance",
         "interface"
@@ -687,7 +687,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 137,
+      "downloads": 138,
       "categories": [
         "appearance",
         "interface"
@@ -986,7 +986,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-focus-todo",
       "stars": 0,
-      "downloads": 16,
+      "downloads": 17,
       "categories": [
         "workflow",
         "tools"
@@ -1037,7 +1037,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 52,
+      "downloads": 53,
       "categories": [
         "interface",
         "tools"
@@ -1088,7 +1088,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 117,
+      "downloads": 118,
       "categories": [
         "tools",
         "workflow"
@@ -1159,7 +1159,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 1,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "tools",
         "workflow"
@@ -1271,6 +1271,61 @@
           "publishedAt": "2026-11-24T10:59:53Z",
           "notes": "## GitHub Primer Themes v1.2.3\n\nOfficial GitHub appearance themes for **codexhost** (Codex Desktop & CH Web), sourced 100% verbatim from GitHub's official [`@primer/primitives@11.10.0`](https://github.com/primer/primitives).\n\n### Highlights\n- **14 Official GitHub Primer Themes**:\n  - **Light (3 + 3 High Contrast)**: Light default, Light protanopia & deuteranopia (`Beta`), Light tritanopia (`Beta`)\n  - **Dark (4 + 4 High Contrast)**: Dark default, Dark protanopia & deuteranopia (`Beta`), Dark tritanopia (`Beta`), **Soft dark** (`dark_dimmed`)\n- **Authentic GitHub Dashboard Hierarchy**: Matches GitHub's inset main canvas + elevated sidebar/composer/cards, `6px` Primer radius, PrettyLights code syntax highlighting, GitHub diff colors, Markdown tables, and styled annotation comment popovers.\n- **Cross-Platform Page & Edge-Docking Widget**: GitHub-style **Theme preferences** page (`Single theme` / `Sync with system` + `Increase contrast` + Primer CSS Token Inspector) and a draggable edge-docking floating switcher tab kept safely away from the bottom send button.\n- **Zero Backend**: Pure frontend `manifestVersion: 2` extension with cross-device Host storage sync.",
           "url": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/tag/v1.2.3"
+        }
+      ]
+    },
+    {
+      "id": "gitlab-connect",
+      "version": "1.0.0",
+      "name": {
+        "en": "GitLab Connect",
+        "zh-CN": "GitLab 连接"
+      },
+      "description": {
+        "en": "Connect self-hosted GitLab and GitLab.com instances: browse groups and repos, clone directly into CodexHost projects, publish local folders to new repos, and manage Git, Merge Requests, Issues, and CI Pipelines across Desktop, Web, and mobile.",
+        "zh-CN": "连接自托管 GitLab 与 GitLab.com：浏览群组与仓库、从仓库一键克隆并开启 CodexHost 项目、创建并发布项目到新仓库，一站式管理本地 Git、Merge Request、Issue 与 CI/CD Pipeline，支持桌面、Web 与移动端联动。"
+      },
+      "details": {
+        "en": "### Highlights\n\n- **Self-Hosted GitLab First**: Configure multiple GitLab instances with custom URLs, subpaths (e.g. `https://host/gitlab`), Personal/Group/Project Access Tokens (stored in a `0o600` backend-only vault, never exposed to browser settings), custom Root CA certificates, optional proxy, and HTTPS/SSH clone protocols.\n- **Clone & Open Project**: Browse Groups, Subgroups, and repositories with live search and local CodexHost workspace matching; clone asynchronously with progress tracking, register the folder directly as a CodexHost project, and optionally start an Agent thread.\n- **Create & Publish to New Repo**: Publish an existing local folder (auto `git init`, `.gitignore`, initial commit, clean remote binding, async push) or scaffold a brand-new GitLab repository and clone it straight into CodexHost.\n- **Full Local Git Workbench**: Inspect staged/unstaged/untracked/conflicted changes, inline unified diffs, stage/unstage/discard, commit, switch/create/delete branches, async fetch/pull/push, stash, remotes, and multi-repo discovery.\n- **GitLab Collaboration & AI Workflows**: Manage Merge Requests (create from current branch, diff/approvals, squash/delete-branch/auto-merge), Issues (one-click create branch & launch Agent fix), and CI/CD Pipelines (stage/job matrix, live log tail, retry/cancel, one-click send failing job log to Agent).\n- **Host & Mobile Integration**: Web Composer status capsule, native Web right-sidebar GitLab tab, Desktop sidebar entry, and versioned `gitlab/*` backend RPC for remote clients such as reMU / iCodexHost.",
+        "zh-CN": "### 核心特性\n\n- **自托管 GitLab 一等公民**：支持配置多个 GitLab 实例，完整兼容自定义域名、子路径部署（如 `https://host/gitlab`）、PAT/Group/Project Token（仅存后端 `0o600` 私密凭据库，绝不暴露到前端设置或 `.git/config`）、自定义 Root CA 证书、代理与 HTTPS/SSH 协议切换。\n- **从仓库直接开启项目**：支持多级 Group / Subgroup 树状浏览、实时搜索与本机 CodexHost 项目自动关联；异步克隆并展示进度，完成后自动注册为 CodexHost 项目工作区，并可选直接发起 Agent 对话。\n- **创建项目到新仓库**：支持将本机已有目录一键初始化、提交、绑定远端并推送到新 GitLab 仓库，也支持新建带模板的远端仓库并自动克隆开项目（完整支持 `Private` / `Internal` / `Public` 三级可见性）。\n- **完整本地 Git 工作台**：工作区变更分组、行内 Unified Diff 预览、Stage/Unstage/撤销、Commit、分支新建/切换/删除、异步 Fetch/Pull/Push、Stash、Remote 管理与多仓库发现。\n- **GitLab 深度协作与 AI 联动**：Merge Requests（从当前分支一键建 MR、审批检查、Squash/删源分支/MWPS 合并）、Issues（一键建分支并派发 Agent 修复）与 CI/CD Pipelines（Stage/Job 视图、实时日志、重试/取消、失败日志一键送交 Agent 诊断）。\n- **多端深度融合**：Web 对话输入框 GitLab 状态胶囊、Web 原生右侧栏 GitLab 面板、Desktop 侧栏入口，以及面向 reMU / iCodexHost 移动端的标准 `gitlab/*` 后端协议。"
+      },
+      "author": "mythezone",
+      "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
+      "stars": 0,
+      "categories": [
+        "integrations",
+        "workflow",
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/7c77e99b2b37c8d5e099cc086d41f84ae1c3a569/assets/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/7c77e99b2b37c8d5e099cc086d41f84ae1c3a569/assets/screenshots/gitlab-light.webp",
+        "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/7c77e99b2b37c8d5e099cc086d41f84ae1c3a569/assets/screenshots/gitlab-dark.webp",
+        "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/7c77e99b2b37c8d5e099cc086d41f84ae1c3a569/assets/screenshots/gitlab-sidebar.webp"
+      ],
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.0/gitlab-connect.zip",
+      "sha256": "5ab706af77fc5ba3e0dfa4c6020e4e1e26c7e2290540643277697258008c1449",
+      "slots": [],
+      "publishedAt": "2026-12-05T05:33:09Z",
+      "updatedAt": "2026-12-05T05:33:09Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "desktop": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-05T05:33:09Z",
+          "notes": "## GitLab Connect v1.0.0\n\nSelf-hosted GitLab & GitLab.com unified Host extension (`manifestVersion: 2`) for CodexHost Desktop, Web, and reMU / iCodexHost.\n\n### Highlights\n- **Multi-instance Self-Hosted GitLab**: Custom URLs, subpath deployments, Personal/Group/Project Access Tokens stored in a `0o600` backend-only vault, custom Root CA PEM, optional proxy, and HTTPS/SSH protocols.\n- **Browse Groups & Clone to Project**: Navigate nested Groups/Subgroups, auto-match local CodexHost workspaces, clone asynchronously with progress & cancel, auto-register via `project/create`, and optionally launch an Agent thread.\n- **Create & Publish to New Repo**: Publish existing local directories (`git init`, `.gitignore`, initial commit, clean remote, async push) or scaffold new GitLab repos and open directly in CodexHost.\n- **Local Git Workbench**: Changes, inline unified diffs, stage/unstage/discard, commit, branches, stash, commit log, remotes, and async fetch/pull/push (zero token leakage in `.git/config`).\n- **GitLab Collaboration & AI Workflows**: Merge Requests (diff, approvals, create, squash/delete-branch/MWPS merge), Issues (one-click branch & Agent fix), and CI/CD Pipelines (stage/job view, job log tail, retry/cancel, one-click debug with Agent).\n- **Cross-Platform Integration**: Web composer status capsule + native right-sidebar tab, Desktop sidebar launcher, and versioned `gitlab/*` backend RPC for mobile clients.\n\n### Checksum\n```text\n5ab706af77fc5ba3e0dfa4c6020e4e1e26c7e2290540643277697258008c1449  gitlab-connect.zip\n```",
+          "url": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/tag/v1.0.0"
         }
       ]
     },
@@ -1436,7 +1491,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 237,
+      "downloads": 238,
       "categories": [
         "integrations",
         "tools"
@@ -1513,7 +1568,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 232,
+      "downloads": 237,
       "categories": [
         "integrations",
         "tools",
@@ -1589,7 +1644,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 301,
+      "downloads": 303,
       "categories": [
         "interface"
       ],
@@ -1666,7 +1721,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 57,
+      "downloads": 58,
       "categories": [
         "appearance",
         "workflow",
@@ -1825,7 +1880,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 221,
+      "downloads": 225,
       "categories": [
         "workflow",
         "tools"
@@ -1884,7 +1939,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 170,
+      "downloads": 171,
       "categories": [
         "workflow",
         "tools"
@@ -1961,7 +2016,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 280,
+      "downloads": 282,
       "categories": [
         "tools",
         "workflow"
@@ -2117,7 +2172,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 337,
+      "downloads": 338,
       "categories": [
         "interface",
         "workflow"
@@ -2139,6 +2194,52 @@
       }
     },
     {
+      "id": "sidebar-organizer",
+      "version": "0.5.3",
+      "name": {
+        "en": "Sidebar Organizer",
+        "zh-CN": "侧栏整理"
+      },
+      "description": {
+        "en": "For CH Web and CH Desktop: hide duplicate project conversations and project group chats from Recents.",
+        "zh-CN": "适用于 CH Web 与 CH Desktop，自动隐藏「最近」中重复的项目会话与项目群聊。"
+      },
+      "details": {
+        "en": "For **CH Web and CH Desktop (the CodexHost desktop shell)**.\n\nHide project conversations and their displayed descendants from Recents, whether projects are expanded or collapsed. Also hide a duplicate recent group entry when every non-removed member belongs to a project.\n\nKeep the Host's native interactions and update the sidebar as data changes. One multiplexed connection, no extra background process or idle polling.",
+        "zh-CN": "适用于 **CH Web 和 CH Desktop（CodexHost 桌面壳）**。\n\n自动隐藏「最近」中已归属项目的会话及其显示的子会话，项目展开或折叠均生效。群聊所有未移除成员均已归属项目时，同样隐藏其在「最近」的重复入口。\n\n保持宿主原生操作，按变化更新侧栏。单个复用连接，无额外后台进程和空闲轮询。"
+      },
+      "author": "TimYuhong",
+      "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
+      "stars": 0,
+      "categories": [
+        "interface"
+      ],
+      "trustTier": "community",
+      "screenshots": [
+        "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.3/preview.png"
+      ],
+      "downloadUrl": "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.3/sidebar-organizer-0.5.3.zip",
+      "sha256": "fde8a584bed0e20029f9a275d4f43c113a6ff217cab2bcfcba6138bed039d45a",
+      "slots": [],
+      "publishedAt": "2026-12-04T16:52:11Z",
+      "updatedAt": "2026-12-04T16:52:11Z",
+      "format": "codexhost",
+      "targets": [
+        "web"
+      ],
+      "apis": {
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "0.5.3",
+          "publishedAt": "2026-12-04T16:52:11Z",
+          "notes": "## 侧栏整理 0.5.3 · Sidebar Organizer 0.5.3\n\n首个公开发布。适用于 **CH Web 和 CH Desktop（CodexHost 桌面壳）**。\n\n### 功能\n\n- 「最近」隐藏已归属项目的会话及其显示的子会话，项目展开或折叠均生效。\n- 当群聊所有未移除成员都已归属项目时，隐藏其在「最近」的重复入口；混合成员、含未归属项目成员和空群聊保持原有显示。\n- 「群聊」区域、置顶群聊、原生分区、新建、搜索和导航均保持宿主行为；自定义分区成员不参与项目去重。\n\n### 安装\n\n下载 `sidebar-organizer-0.5.3.zip`，在 CodexHost 的「插件 → 导入插件 → 本地 .zip」导入并启用「侧栏整理」。\n\n### 资源\n\n仅在本机读取工作区归属和群聊成员摘要，不读取消息正文，不保存或修改会话数据。单个同源复用连接，无额外后台进程、空闲轮询或持续扫描。\n\n### Notes\n\nFirst public release. For CH Web and CH Desktop (the CodexHost desktop shell): hides project conversations and their displayed descendants from Recents, and hides a recent group entry when every non-removed member belongs to a project. Membership metadata only; one multiplexed connection; no background process or idle polling.",
+          "url": "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/tag/v0.5.3"
+        }
+      ]
+    },
+    {
       "id": "sidebar-thread-tree",
       "version": "0.5.2",
       "name": {
@@ -2156,7 +2257,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9041,
+      "downloads": 9069,
       "categories": [
         "interface",
         "workflow"
@@ -2239,7 +2340,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1530,
+      "downloads": 1670,
       "categories": [
         "interface",
         "workflow"
@@ -2295,6 +2396,60 @@
       ]
     },
     {
+      "id": "skill-duck",
+      "version": "0.1.0",
+      "name": {
+        "en": "Skill Duck",
+        "zh-CN": "技能鸭"
+      },
+      "description": {
+        "en": "One table showing which skills every coding agent on this computer can use. Click to add a skill to a harness or take it away, with undo.",
+        "zh-CN": "一张表看清这台电脑上每个 Harness 能用哪些 Skill。点一下就能加上或拿掉，都能撤销。"
+      },
+      "details": {
+        "en": "Every harness reads skills from its own folder, and many also read shared ones: Codex and Pi read ~/.agents/skills, Grok reads Claude's and Cursor's folders too. Skill Duck scans all of them and draws one table, a row per skill and a column per harness. A lit cell means that harness can load the skill, whichever folder it comes from. A small dot means it also has its own copy.\n\nClick a grey cell to add the skill. By default it goes into the folder the most harnesses read, so adding to Codex puts it in ~/.agents/skills and Grok, OpenCode and Pi get it too. The notice offers \"Codex only\", and ⌥-click goes straight to Codex's own folder. Settings switch the default and choose between a copy and a symlink.\n\nClick a lit cell to take the skill away. If the harness reads it through a shared folder, the confirm box first lists every harness that will lose it and every one that keeps it. Removed skills go to the plugin's trash for 30 days, and Undo sits right on the notice.\n\nClick a harness tab to see \"Grok · Available 87 / 89\" and install the missing ones in one go. When copies of a skill differ, an orange dot marks them, and the detail panel shows who uses which version and can make them one.\n\nSupports Codex, Claude Code, Grok, OpenCode, Pi, Antigravity, WorkBuddy, CodeBuddy, Cursor, Copilot, Qwen Code, Kiro, Qoder, Kimi Code, ZCode, Hermes, OMP and DeepSeek Harness, with icons from CodexHost. Built-in folders such as Grok's bundled skills are shown read-only.",
+        "zh-CN": "每个 Harness 都从自己的目录读 Skill，很多还会读共享目录：Codex 和 Pi 读 ~/.agents/skills，Grok 连 Claude 和 Cursor 的目录也读。技能鸭把这些目录都扫一遍，画成一张表，每行一个 Skill，每列一个 Harness。格子亮着就是这个 Harness 能用，不管从哪个目录读到；右下角的小点表示它自己的目录里也有一份。\n\n点灰格子添加。默认放进读的 Harness 最多的目录，比如给 Codex 加，会放进 ~/.agents/skills，Grok、OpenCode、Pi 也跟着能用。通知条上可以改成「仅安装到 Codex」，按住 ⌥ 点击则直接放进 Codex 自己的目录。设置里能改默认位置，也能选复制还是符号链接。\n\n点亮着的格子移除。如果这个 Harness 是从共享目录读到的，确认框会先列出哪些 Harness 跟着用不了、哪些还能从别处读到。移除的 Skill 进插件自己的回收站，保留 30 天，通知条上就能撤销。\n\n点 Harness 标签，能看到「Grok · 可用 87 / 89」，缺的一键补齐。同名 Skill 各处内容不同时会标出橙点，详情里能看到谁用哪个版本，并统一成一个。\n\n支持 Codex、Claude Code、Grok、OpenCode、Pi、Antigravity、WorkBuddy、CodeBuddy、Cursor、Copilot、Qwen Code、Kiro、Qoder、Kimi Code、ZCode、Hermes、OMP 和 DeepSeek Harness，图标取自 CodexHost。Grok 内置等目录只显示，不改动。"
+      },
+      "author": "yuanruoyu515",
+      "repository": "https://github.com/yuanruoyu515/skill-duck",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.1.0/icon.png",
+      "screenshots": [
+        "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.1.0/screenshot-1.jpg",
+        "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.1.0/screenshot-2.jpg",
+        "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.1.0/screenshot-3.jpg",
+        "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.1.0/screenshot-4.jpg"
+      ],
+      "downloadUrl": "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.1.0/skill-duck.zip",
+      "sha256": "0ecdc64137b1aa0670e3d8f5b6a5ccbb4b6b85ad48d73d92695caddcbc4237eb",
+      "slots": [],
+      "publishedAt": "2026-12-05T05:31:45Z",
+      "updatedAt": "2026-12-05T05:31:45Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "publishedAt": "2026-12-05T05:31:45Z",
+          "notes": "First release.\n\n- One table of every skill against every harness on this computer. A lit cell means the harness can load the skill, including from shared folders such as `~/.agents/skills`.\n- Click a grey cell to add a skill; it goes to the folder the most harnesses read. **Codex only** on the notice, or ⌥-click, keeps it to one harness.\n- Click a lit cell to remove it. The confirm box lists who else loses it. Removed skills sit in a 30-day trash, with Undo on the notice.\n- Per-harness view with \"Install N missing\", version-mismatch detection with unify and undo, and a Locations row.\n- 18 harnesses: Codex, Claude Code, Grok, OpenCode, Pi, Antigravity, WorkBuddy, CodeBuddy, Cursor, Copilot, Qwen Code, Kiro, Qoder, Kimi Code, ZCode, Hermes, OMP, DeepSeek Harness.\n\nInstall: search **Skill Duck** (技能鸭) in CodexHost's plugin center once it is listed, or download `skill-duck.zip` below and choose **Import plugin**. Tested on CodexHost 0.34 and macOS 27.\n\n---\n\n首个版本。一张表看清每个 Harness 能用哪些 Skill，点灰格子添加（默认放进读的 Harness 最多的目录），点亮格子移除（先列出会一起失效的 Harness，移除的进回收站，30 天内可撤销）。还有单个 Harness 一键补齐、版本不一致检测和统一。支持 18 个 Harness。下载 `skill-duck.zip` 后在 CodexHost 插件中心选「导入插件」即可安装。",
+          "url": "https://github.com/yuanruoyu515/skill-duck/releases/tag/v0.1.0"
+        }
+      ]
+    },
+    {
       "id": "the-althing",
       "version": "1.7.2",
       "name": {
@@ -2312,7 +2467,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 718,
+      "downloads": 726,
       "categories": [
         "workflow",
         "tools"
@@ -2375,6 +2530,55 @@
       ],
       "featured": true,
       "featuredOrder": 4
+    },
+    {
+      "id": "the-folio",
+      "version": "0.2.0",
+      "name": {
+        "en": "The Kibisis",
+        "zh-CN": "神囊"
+      },
+      "description": {
+        "en": "Keep tasks and manual server commands, bookmarked notes, long reads, and files from conversations in one library across devices. Revisit source threads, view statistics, and export items in batches.",
+        "zh-CN": "跨端整理对话中的待办与手动服务器命令、收藏笔记、长篇待阅和文件。支持回到原对话、查看统计，以及批量导出 Markdown 或 JSON。"
+      },
+      "author": "mythezone",
+      "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/download/v0.2.0/icon.png",
+      "screenshots": [
+        "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/download/v0.2.0/kibisis-light.webp",
+        "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/download/v0.2.0/kibisis-dark.webp"
+      ],
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/download/v0.2.0/the-folio.zip",
+      "sha256": "7ebd1dc18166fcaf4eec3dbf2a714bfc0b8a424016092ffe363f41b27236d350",
+      "slots": [],
+      "publishedAt": "2026-12-04T18:37:50Z",
+      "updatedAt": "2026-12-04T18:37:50Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "desktop": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.2.0",
+          "publishedAt": "2026-12-04T18:37:50Z",
+          "notes": "The Kibisis（神囊）收录 CodexHost 对话中的待办、手动服务器命令、收藏笔记、长篇待阅与文件快照。新版沿用 `the-folio` 扩展 ID、九个 `folio/*` 方法及原有数据目录。原「典册」用户可直接更新。\n\nDownload **the-folio.zip** under Assets and import it through the CodexHost plugin center. The ZIP includes the Desktop and Web entries, management page, and a shared Node backend.\n\n- Select a passage, code block or reply in Web chat, then review the preview and save it to a collection.\n- Open an item's source thread, track its status, and export selections in Markdown or JSON.\n- Capture a file from a Host workspace or upload bytes. The backend stores snapshots in its data directory and returns their SHA-256 on download.\n\n**Host permissions.** The backend reads files readable by the Host account on explicit file requests, including absolute paths from trusted clients. Commands are stored as text for manual use. Local capture supports up to 50 MiB. The reference Host's 2 MiB JSON IPC limit allows slightly under 1.5 MiB of raw file content per upload or download.",
+          "url": "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/tag/v0.2.0"
+        }
+      ]
     },
     {
       "id": "the-museion",
