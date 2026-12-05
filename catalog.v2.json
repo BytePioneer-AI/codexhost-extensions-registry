@@ -1,37 +1,42 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T01:47:36.385Z",
+  "generatedAt": "2026-12-05T02:29:11.431Z",
   "extensions": [
     {
       "id": "archived-sessions",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "Archived Sessions",
         "zh-CN": "归档会话管理"
       },
       "description": {
-        "en": "Search, filter, batch unarchive, and permanently delete archived sessions in CodexHost Web.",
-        "zh-CN": "在 CodexHost Web 中按多维度筛选搜索、批量还原与安全删除归档会话。"
+        "en": "Search, preview, filter, group, batch unarchive, and permanently delete archived sessions in CodexHost Web.",
+        "zh-CN": "在 CodexHost Web 中多维筛选搜索、免还原预览、分组浏览、批量还原与安全删除归档会话。"
       },
       "details": {
-        "en": "Adds a dedicated Archived Sessions panel to CodexHost Web with zero background processes. Browse all archived threads across Codex and external Harnesses, filter by project workspace, Harness, time range, or keyword, sort by recency or title, jump directly into any thread, and perform single or batch unarchive (single thread or full thread tree) and confirmed permanent deletion via official Web RPCs.",
-        "zh-CN": "为 CodexHost Web 提供零后台进程的归档会话管理面板。统一浏览官方 Codex 与外部 Harness 的归档会话，支持按项目目录、Harness、时间范围与关键词筛选搜索，按时间/标题/项目排序，支持一键打开会话、单条或批量还原（仅单条或含子会话树）以及带二次确认的批量永久删除，全部操作均走宿主公开鉴权 RPC。"
+        "en": "Adds a native-styled Archived Sessions panel to CodexHost Web with zero background processes. Browse archived threads across Codex and external Harnesses with KPI overview stats, instant keyword highlighting (/ shortcut), quick time-range pills, project/Harness filters, time/project grouping, a slide-over read-only conversation preview drawer, Shift-click batch unarchive (full thread tree or single session), and confirmed permanent deletion via official Web RPCs.",
+        "zh-CN": "为 CodexHost Web 提供零后台进程的原生质感归档会话管理面板。统一浏览官方 Codex 与外部 Harness 的归档会话，支持顶部概览统计、/ 快捷搜索与命中高亮、时间快捷胶囊、项目/Harness 筛选、按时间或项目分组、免还原只读侧滑预览抽屉、Shift 连选批量还原（整棵会话树或仅单条）以及带二次确认的批量永久删除，全部走宿主公开鉴权 RPC。"
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 0,
+      "downloads": 3,
       "categories": [
         "workflow",
         "tools",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/ABC-xiaoxuan/codexhost-archived-sessions/817e7dd6a9bb57655070081fac872164f2a830ee/assets/icon.png",
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions/releases/download/v1.0.0/codexhost-archived-sessions-v1.0.0.zip",
-      "sha256": "0db1ed74adf9cbf31a38e18dba3b114e628ef76b22f2df5128fd68484b60b817",
+      "icon": "https://raw.githubusercontent.com/ABC-xiaoxuan/codexhost-archived-sessions/e8dea8d908cadb20868fcf6ec4d48250e5177961/assets/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ABC-xiaoxuan/codexhost-archived-sessions/e8dea8d908cadb20868fcf6ec4d48250e5177961/assets/preview.png",
+        "https://raw.githubusercontent.com/ABC-xiaoxuan/codexhost-archived-sessions/e8dea8d908cadb20868fcf6ec4d48250e5177961/assets/preview-dark.png"
+      ],
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions/releases/download/v1.1.0/codexhost-archived-sessions-v1.1.0.zip",
+      "sha256": "a6faa7f8ed6ad69b38ee5f0e26c20b54682233c3bdc1c0cb1fc32f3996cafb25",
       "slots": [],
       "publishedAt": "2026-12-05T01:42:47Z",
-      "updatedAt": "2026-12-05T01:42:47Z",
+      "updatedAt": "2026-12-05T02:28:04Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -40,6 +45,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-05T02:28:04Z",
+          "notes": "## Archived Sessions v1.1.0\n\n### UI & Visual Polish\n- **Native CH Web Design System**: Switched to real CH Web `--dsw-alias-bg-layer-0/1/2`, `--dsw-alias-border-l1/l2`, and `--dsw-alias-label-*` tokens with WCAG AA high-contrast primary/danger buttons in both light and dark modes.\n- **Container-Query Responsive Layout**: Centered readable shell (`max-width: 1120px`) with `@container` breakpoints that adapt gracefully when CH Web's right sidebar narrows the center pane.\n- **KPI Overview Strip & Skeleton Shimmer**: Added compact archived/project/Harness/subagent stat cards and animated skeleton rows during initial scan.\n- **Marketplace Previews**: Added crisp light & dark mode screenshots (`assets/preview.png`, `assets/preview-dark.png`).\n\n### New Capabilities & UX Safeguards\n- **Read-Only Slide-Over Preview Drawer**: Inspect archived conversation history and metadata via `session/projections` + `session/page` without unarchiving first, with quick Open / Restore / Delete actions.\n- **Grouping & Quick Filters**: Added flat / time-bucket / project grouping, quick time-range segmented pills (`24h` / `7d` / `30d` / `90d` / `90d+`), `/` keyboard search shortcut, and safe `<mark>` match highlighting.\n- **Hidden Selection Awareness & Auto-Refresh**: Explicitly warns when selected items fall outside active filters, and refreshes cleanly on tab visibility return (with cooldown).",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions/releases/tag/v1.1.0"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-05T01:42:47Z",
@@ -66,7 +77,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 223,
+      "downloads": 224,
       "categories": [
         "workflow",
         "tools"
@@ -144,7 +155,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
       "stars": 0,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "workflow",
         "tools",
@@ -225,7 +236,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 4,
       "categories": [
         "workflow"
       ],
@@ -277,7 +288,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 688,
+      "downloads": 690,
       "categories": [
         "analytics",
         "interface"
@@ -351,7 +362,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 257,
+      "downloads": 263,
       "categories": [
         "interface",
         "workflow"
@@ -431,7 +442,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 62,
+      "downloads": 64,
       "categories": [
         "appearance",
         "interface"
@@ -477,7 +488,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 276,
+      "downloads": 278,
       "categories": [
         "appearance",
         "interface"
@@ -733,7 +744,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 74,
+      "downloads": 75,
       "categories": [
         "tools",
         "workflow"
@@ -793,7 +804,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 46,
+      "downloads": 47,
       "categories": [
         "workflow",
         "tools"
@@ -858,7 +869,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 0,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "interface",
         "workflow"
@@ -968,7 +979,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-focus-todo",
       "stars": 0,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "workflow",
         "tools"
@@ -1070,7 +1081,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 116,
+      "downloads": 117,
       "categories": [
         "tools",
         "workflow"
@@ -1141,7 +1152,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 1,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "tools",
         "workflow"
@@ -1274,7 +1285,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 123,
+      "downloads": 124,
       "categories": [
         "appearance",
         "interface",
@@ -1418,7 +1429,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 236,
+      "downloads": 237,
       "categories": [
         "integrations",
         "tools"
@@ -1495,7 +1506,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 229,
+      "downloads": 232,
       "categories": [
         "integrations",
         "tools",
@@ -1723,7 +1734,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 180,
+      "downloads": 181,
       "categories": [
         "appearance",
         "interface",
@@ -1807,7 +1818,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 218,
+      "downloads": 220,
       "categories": [
         "workflow",
         "tools"
@@ -1866,7 +1877,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 169,
+      "downloads": 170,
       "categories": [
         "workflow",
         "tools"
@@ -1943,7 +1954,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 279,
+      "downloads": 280,
       "categories": [
         "tools",
         "workflow"
@@ -2019,7 +2030,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 377,
+      "downloads": 378,
       "categories": [
         "workflow",
         "interface"
@@ -2099,7 +2110,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 336,
+      "downloads": 337,
       "categories": [
         "interface",
         "workflow"
@@ -2138,7 +2149,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9029,
+      "downloads": 9039,
       "categories": [
         "interface",
         "workflow"
@@ -2221,7 +2232,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1504,
+      "downloads": 1528,
       "categories": [
         "interface",
         "workflow"
@@ -2294,7 +2305,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 714,
+      "downloads": 717,
       "categories": [
         "workflow",
         "tools"
@@ -2376,7 +2387,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 0,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "workflow",
         "tools"
@@ -2530,7 +2541,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 47,
+      "downloads": 48,
       "categories": [
         "tools",
         "workflow"
@@ -2579,6 +2590,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "appearance",
         "interface"
