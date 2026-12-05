@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T05:50:06.118Z",
+  "generatedAt": "2026-12-05T06:24:44.595Z",
   "extensions": [
     {
       "id": "archived-sessions",
@@ -369,7 +369,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 280,
+      "downloads": 281,
       "categories": [
         "interface",
         "workflow"
@@ -2195,7 +2195,7 @@
     },
     {
       "id": "sidebar-organizer",
-      "version": "0.5.3",
+      "version": "0.5.4",
       "name": {
         "en": "Sidebar Organizer",
         "zh-CN": "侧栏整理"
@@ -2216,13 +2216,13 @@
       ],
       "trustTier": "community",
       "screenshots": [
-        "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.3/preview.png"
+        "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.4/preview.png"
       ],
-      "downloadUrl": "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.3/sidebar-organizer-0.5.3.zip",
-      "sha256": "fde8a584bed0e20029f9a275d4f43c113a6ff217cab2bcfcba6138bed039d45a",
+      "downloadUrl": "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.4/sidebar-organizer-0.5.4.zip",
+      "sha256": "07fb5dbfd82a90b1a67584e53e314641f1085c9a60caeec28edfd4e4f36b7c17",
       "slots": [],
       "publishedAt": "2026-12-04T16:52:11Z",
-      "updatedAt": "2026-12-04T16:52:11Z",
+      "updatedAt": "2026-12-05T06:22:36Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2231,6 +2231,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.5.4",
+          "publishedAt": "2026-12-05T06:22:36Z",
+          "notes": "## 修复\n\n- 修复 CodexHost 0.35.0 与「侧栏委派树」共用时，交接对话误显示“群聊／角色”标签的问题，正常的非项目对话继续显示。\n- 项目会话的原生行、交接副本按真实会话 ID 去重；暂未显示原生行的项目会话也适用。\n- 过滤仅作用于「最近」，保留项目区域、群聊专属区域和仍应显示的交接对话。停用插件可恢复原有显示。\n- 保持单个复用连接，无新增依赖、后台进程或轮询。\n\n已在 CodexHost 0.35.0 实际页面复现并验证修复，5 项状态逻辑定向检查通过。\n\n## Install\n\n下载 `sidebar-organizer-0.5.4.zip`，在 CodexHost 的插件页面导入更新；也可等待社区市场同步后在插件中心刷新并更新。\n\nSupports CH Web and CH Desktop (the CodexHost desktop shell). Fixes inherited group/role labels on synthetic handoff rows and keeps project conversations deduplicated by their real IDs, while preserving normal conversations and project-area entries.",
+          "url": "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/tag/v0.5.4"
+        },
         {
           "version": "0.5.3",
           "publishedAt": "2026-12-04T16:52:11Z",
@@ -2257,7 +2263,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9069,
+      "downloads": 9073,
       "categories": [
         "interface",
         "workflow"
@@ -2340,7 +2346,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1670,
+      "downloads": 1698,
       "categories": [
         "interface",
         "workflow"
@@ -2413,6 +2419,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "tools",
         "workflow"
@@ -2467,7 +2474,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 726,
+      "downloads": 727,
       "categories": [
         "workflow",
         "tools"
