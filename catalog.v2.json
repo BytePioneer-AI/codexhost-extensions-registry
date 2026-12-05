@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T09:46:08.128Z",
+  "generatedAt": "2026-12-05T09:51:37.676Z",
   "extensions": [
     {
       "id": "archived-sessions",
@@ -477,7 +477,7 @@
     },
     {
       "id": "claude-style",
-      "version": "1.9.8",
+      "version": "1.9.9",
       "name": {
         "en": "Claude Style",
         "zh-CN": "Claude 风格主题"
@@ -487,8 +487,8 @@
         "zh-CN": "专为 CodexHost Web 打造：编辑风配色、Claude 品牌图标、磨砂/液态玻璃侧栏、像素宠物、流式淡入与快捷搜索。"
       },
       "details": {
-        "en": "### Claude Style (`v1.9.8` — CodexHost Web Only)\n\nA `manifestVersion: 2` appearance & companion extension built exclusively for **CodexHost Web** (not enabled on Codex Desktop).\n\n- **Editorial Palettes, Custom Schemes & Claude Brand**: 6 presets + Host Native + custom multi-scheme manager with WCAG contrast check, 8 typography presets & font weight, ambient backgrounds, frosted/liquid glass sidebar, and top-left Claude logo replacement.\n- **Original Pixel-Art Animated Mascots**: Ships Clawd Crab, Deepy Whale, and Whale Girl sprite sheets with poke, tickle, drag, waking & idle extras.\n- **Chat UX & Composer Enhancements**: Streaming reveal, send flight/grow, reasoning stepped/collapsed modes, smooth caret, live Markdown/Math preview, waiting timer & mobile polish.\n- **Peakrate, Context Meter, Studio Dashboard & Quick Search**: Off-peak countdown, ring/pie context meter, live TTFT/tok/s/cost bar, home heatmap dashboard, active sessions bell & `Cmd/Ctrl+K` quick search.\n\nOpen the **Claude Style** Studio page for all 40+ settings.",
-        "zh-CN": "### Claude 风格主题（`v1.9.8` · 仅限 CodexHost Web）\n\n专为 **CodexHost Web** 打造的 `manifestVersion: 2` 编辑风主题与伴侣插件（不注入 Codex Desktop）。\n\n- **编辑风配色、玻璃侧栏与 Claude 标志**：内置 6 套官方预设 + 自定义多方案与 WCAG 对比度检测、8 套字体预设与字重调节、内置氛围背景/自定义壁纸、磨砂与液态玻璃侧栏，以及左上角原版 Claude 标志。\n- **原版像素帧动画小宠物**：Clawd 像素蟹、Deepy 小鲸鱼、鲸娘，支持左右戳一戳、连点挠痒痒、拖拽与双击归位。\n- **对话流与移动端体验增强**：流式逐字淡入、发送飞入/展开、思考步进/保持折叠、丝滑光标、输入框 Markdown/公式实时预览、等待秒表与手机端排版优化。\n- **峰谷计费、上下文统计、首页仪表盘与快捷搜索**：峰谷倒计时、圆环/饼图上下文占比、TTFT/速度/费用统计条、首页热力图仪表盘、活跃会话铃铛与 `Cmd/Ctrl+K` 快捷搜索。\n\n可在 **Claude 风格** 工作台页面中配置全部 40+ 项高级选项。"
+        "en": "### Claude Style (`v1.9.9` — CodexHost Web Only)\n\nA `manifestVersion: 2` appearance & companion extension built exclusively for **CodexHost Web** (not enabled on Codex Desktop).\n\n- **Editorial Palettes, Custom Schemes & Claude Brand**: 6 presets + Host Native + custom multi-scheme manager with WCAG contrast check, 8 typography presets & font weight, ambient backgrounds, frosted/liquid glass sidebar, and top-left Claude logo replacement.\n- **Original Pixel-Art Animated Mascots**: Ships Clawd Crab, Deepy Whale, and Whale Girl sprite sheets with poke, tickle, drag, waking & idle extras.\n- **Chat UX & Composer Enhancements**: Streaming reveal, send flight/grow, reasoning stepped/collapsed modes, smooth caret, live Markdown/Math preview, waiting timer & mobile polish.\n- **Peakrate, Context Meter, Studio Dashboard & Quick Search**: Off-peak countdown, ring/pie context meter, live TTFT/tok/s/cost bar, home heatmap dashboard, active sessions bell & `Cmd/Ctrl+K` quick search.\n\nOpen the **Claude Style** Studio page for all 40+ settings.",
+        "zh-CN": "### Claude 风格主题（`v1.9.9` · 仅限 CodexHost Web）\n\n专为 **CodexHost Web** 打造的 `manifestVersion: 2` 编辑风主题与伴侣插件（不注入 Codex Desktop）。\n\n- **编辑风配色、玻璃侧栏与 Claude 标志**：内置 6 套官方预设 + 自定义多方案与 WCAG 对比度检测、8 套字体预设与字重调节、内置氛围背景/自定义壁纸、磨砂与液态玻璃侧栏，以及左上角原版 Claude 标志。\n- **原版像素帧动画小宠物**：Clawd 像素蟹、Deepy 小鲸鱼、鲸娘，支持左右戳一戳、连点挠痒痒、拖拽与双击归位。\n- **对话流与移动端体验增强**：流式逐字淡入、发送飞入/展开、思考步进/保持折叠、丝滑光标、输入框 Markdown/公式实时预览、等待秒表与手机端排版优化。\n- **峰谷计费、上下文统计、首页仪表盘与快捷搜索**：峰谷倒计时、圆环/饼图上下文占比、TTFT/速度/费用统计条、首页热力图仪表盘、活跃会话铃铛与 `Cmd/Ctrl+K` 快捷搜索。\n\n可在 **Claude 风格** 工作台页面中配置全部 40+ 项高级选项。"
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
@@ -499,16 +499,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/b1681c9d7c7d05571024174d947f715db8261aa0/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/d078d135c7d66b6f84520ce25f4fa29df09079d8/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/b1681c9d7c7d05571024174d947f715db8261aa0/assets/preview-light.png",
-        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/b1681c9d7c7d05571024174d947f715db8261aa0/assets/preview-dark.png"
+        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/d078d135c7d66b6f84520ce25f4fa29df09079d8/assets/preview-light.png",
+        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/d078d135c7d66b6f84520ce25f4fa29df09079d8/assets/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.9.8/claude-style-1.9.8.zip",
-      "sha256": "4c4bfd65aef6d14eca51936bf5d8cdf571465c69fb8da4e0bd31bed59de381f7",
+      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.9.9/claude-style-1.9.9.zip",
+      "sha256": "ac59d8c61760cd09a5c87f80725190adc24241ceb9dbc70cfc0e2c97156887ac",
       "slots": [],
       "publishedAt": "2026-11-27T14:52:11Z",
-      "updatedAt": "2026-12-05T09:42:22Z",
+      "updatedAt": "2026-12-05T09:47:38Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -519,6 +519,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.9.9",
+          "publishedAt": "2026-12-05T09:47:38Z",
+          "notes": "## v1.9.9\n- **彻底修复左上角 Claude 图标穿透遮挡问题**：在渲染 `brandOverlay` 前通过 `document.elementFromPoint()` 做实时命中遮挡检测——只要文件页（Files）、插件页、设置弹窗或任意全屏层盖住侧栏左上角，Claude 标志立即隐藏，不再与路径文字重叠。",
+          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.9"
+        },
         {
           "version": "1.9.8",
           "publishedAt": "2026-12-05T09:42:22Z",
@@ -542,12 +548,6 @@
           "publishedAt": "2026-12-03T07:49:03Z",
           "notes": "## v1.9.5\n- **CodexHost Web 专属**：移除 `manifest.json` 中的 `desktop` 入口与 `slots` 声明，不再向 Codex Desktop 注入脚本或样式，仅保留 `web` 与 `page` 入口。\n- **打包精简**：Release ZIP 仅包含 `manifest.json`、`assets/`、`page/`、`shared/`、`web/`（排除 `desktop/` 与 `scripts/`）。",
           "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.5"
-        },
-        {
-          "version": "1.9.4",
-          "publishedAt": "2026-12-03T06:55:54Z",
-          "notes": "## What's New in v1.9.4\n\n- **Proper Brand Layering Under Settings**: Mounted the top-left Claude brand overlay directly on `document.body` at `z-index: 15` so it stays **Claude** (never flashing back to `CodexHost`) while sitting cleanly underneath Settings dialogs and modals.\n- **Zero-Drift Sidebar Collapse**: Hides the Claude brand overlay immediately when the sidebar begins collapsing (`width < 140px`), preventing any sideways drift or top-bar button overlap.\n- **Mobile Layout Polish**: Improved narrow-viewport (`<= 768px`) typography sizing, table horizontal scrolling, image bounds, and drawer width (`max-width: 86vw`) while disabling desktop glass `::before` interference on mobile.",
-          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.4"
         }
       ]
     },
@@ -1887,7 +1887,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 228,
+      "downloads": 229,
       "categories": [
         "workflow",
         "tools"
@@ -2427,7 +2427,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 20,
+      "downloads": 21,
       "categories": [
         "tools",
         "workflow"
