@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T00:14:37.494Z",
+  "generatedAt": "2026-12-05T01:11:26.963Z",
   "extensions": [
     {
       "id": "auto-archive-guard",
@@ -179,7 +179,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "workflow"
       ],
@@ -305,7 +305,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 250,
+      "downloads": 254,
       "categories": [
         "interface",
         "workflow"
@@ -431,7 +431,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 275,
+      "downloads": 276,
       "categories": [
         "appearance",
         "interface"
@@ -1602,7 +1602,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 55,
+      "downloads": 56,
       "categories": [
         "appearance",
         "workflow",
@@ -1897,7 +1897,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 278,
+      "downloads": 279,
       "categories": [
         "tools",
         "workflow"
@@ -2092,7 +2092,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9018,
+      "downloads": 9024,
       "categories": [
         "interface",
         "workflow"
@@ -2175,7 +2175,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 1463,
+      "downloads": 1470,
       "categories": [
         "interface",
         "workflow"
@@ -2405,7 +2405,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 1,
-      "downloads": 164,
+      "downloads": 165,
       "categories": [
         "appearance",
         "interface"
@@ -2512,6 +2512,62 @@
           "publishedAt": "2026-11-30T14:04:52Z",
           "notes": "# Changelog\n\n## V1.0 (1.0.0) - 2026-11-30\n\n### Highlights\n- **GCP Billing Credits Tracker ($100 / $300 Multi-Grant Guard)**:\n  - One-click open GCP Billing Credits in the OS default browser (reusing existing Google login session).\n  - Smart clipboard parser supporting both Tab-separated and multi-line English/Chinese GCP Billing Credits tables, accurately separating multiple grants (e.g. monthly $100 API credit + $300 Welcome credit) with strict calendar date validation.\n  - Multi-grant manual calibration editor & optional isolated-profile headless CDP sync (supports Microsoft Edge and Google Chrome).\n- **Antigravity Dual-Pool Telemetry & 5h Rolling Wakeup**:\n  - Reads live local Antigravity Language Server RPC when available, and seamlessly aggregates CodexHost's native `usage-statistics/v8/antigravity.json` (5h & 7d rolling turns, tokens, cache hit ratio, and top models) for pure `agy` CLI setups.\n  - One-click and optional daily scheduled 5h rolling-window wakeup via `agy --model <model> --effort low --disable-slash-commands --print`.\n- **Multi-Pool Quick Launch & Burn Advisor**:\n  - Direct launch buttons and clear usage guides for GCP Credits, AI Studio (with exact Pacific midnight reset countdown), Google Colab L4, and Google Flow / Labs FX.\n  - Burn Advisor calculating daily spend targets before expiry and model routing suggestions.\n- **Draggable & Edge-Tucking Floating Widget**:\n  - Free-drag capsule with edge snapping, 34px translucent ear-tuck mode (peeks on hover), and inward-opening quick panel.",
           "url": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "washi-clay",
+      "version": "1.0.0",
+      "name": {
+        "en": "Washi & Clay",
+        "zh-CN": "素笺陶墨"
+      },
+      "description": {
+        "en": "Tactile paper-and-mineral theme suite for Codex Desktop and CH Web, with three curated paper palettes, customizable emphasis & typography, subtle paper grain, and zero-DOM-mutation metric coloring.",
+        "zh-CN": "面向 Codex Desktop 与 CH Web 的手作纸质感与矿物语义排版主题套装：内置三套东方纸韵色板、可选重点批注与字体预设、细腻纸纹，以及零 DOM 侵入的数据自动着色。"
+      },
+      "details": {
+        "en": "### Highlights\n\n- **Three Curated Paper Palettes (Light & Dark)**:\n  - **Washi & Clay (Flagship Default)**: Warm ivory cotton paper by day and kiln-fired charcoal by night, accented with terracotta and mineral pigments.\n  - **Atelier Folio**: Editorial cream folio paper with luminous amber highlighter emphasis and crisp metric callouts.\n  - **Ink & Celadon**: Xuan paper paired with Song-dynasty celadon glaze and vermilion seal accents for calm, long-session readability.\n- **Editorial Semantic Coloring**: Turns walls of monochrome output into structured reading pages—styled headings, terracotta/celadon list markers, folio blockquotes, paper-tag inline code, mineral syntax highlighting, and publication-grade tables.\n- **Zero-DOM-Mutation Metric Coloring (On by Default)**: Uses the native CSS Custom Highlight API (`CSS.highlights`) to color growth deltas (`+24.8%`), drops (`-41.5%`), numeric metrics (`62ms`, `99.4%`, `¥1,280`), and versions (`v2.4.0`) without inserting DOM nodes or disturbing streaming output and copy-paste.\n- **Flexible Reading Controls**: Switch between Ink / Highlighter / Classic bold emphasis, three Windows-safe CJK/Latin typography presets (Mixed Editorial, Warm Sans, Editorial Serif), and toggleable SVG paper grain.\n- **Cross-Platform & Pure Frontend**: Works seamlessly across both **Codex Desktop** and **CH Web / PWA** with shared Host settings, zero background processes, and instant Native fallback.\n\nRequires CodexHost **0.24.0 or later** with Host extension v2 support.",
+        "zh-CN": "### 核心特性\n\n- **内置三套东方纸韵色板（均支持浅色纸面与深色墨纸）**：\n  - **素笺陶墨（主打默认）**：象牙棉纸与窑变黑陶底面，配暖陶印墨与矿物颜料语义色，书房出版物般从容耐看。\n  - **拾光手账**：乳白道林纸与暮色皮面，配暖珀荧光批注与鲜明数据标注，扫读效率拉满。\n  - **砚纸青釉**：玉版宣纸与歙砚墨灰，宋瓷青釉搭配朱砂小印，冷暖平衡、长时间编码格外护眼。\n- **输出内容语义色彩分层**：让 AI 回复不再是一整片黑白字——多级标题装帧线、陶红/青釉列表序号、手账边注引用卡、纸签式行内代码、矿物颜料语法高亮与出版物风格数据表格。\n- **零 DOM 侵入数据自动着色（默认开启）**：基于浏览器原生 `CSS.highlights` API，在不向 React 节点插入任何标签、不影响流式输出与文本复制的前提下，自动为正增长（`+24.8%`）、负变化（`-41.5%`）、指标数值（`62ms` / `99.4%` / `¥1,280`）与版本号（`v2.4.0`）赋予温润矿物色，并精准避开普通序号（如“第 1 点”）。\n- **高度顺手的排版自定义**：支持「印墨色 / 荧光批注 / 经典纯墨」三种重点加粗风格、三套规避 Windows 点阵宋体的中英字体预设（英衬中黑 / 温润无衬线 / 书卷衬线），以及可调节细腻度的轻量化纸面纤维纹理。\n- **双端统一 · 零后台进程**：原生支持 **Codex Desktop 主窗口**、**CH Web / PWA** 与跨端独立设置页，偏好自动同步，随时可切回「原生」一键无痕撤销。\n\n需要支持 Host 扩展 v2 的 CodexHost **0.24.0 或更高版本**。"
+      },
+      "author": "dooublemai-boop",
+      "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
+      "stars": 0,
+      "categories": [
+        "appearance",
+        "interface"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v1.0.0/icon.png",
+      "screenshots": [
+        "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v1.0.0/preview-washi-light.png",
+        "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v1.0.0/preview-washi-dark.png",
+        "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v1.0.0/preview-celadon-dark.png",
+        "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v1.0.0/preview-settings.png"
+      ],
+      "downloadUrl": "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v1.0.0/washi-clay-1.0.0.zip",
+      "sha256": "2f00e2a4bd71c1f4de10c445feb4b7eaf8b8d98dafa8f475c3987b54d6f26976",
+      "slots": [
+        "appearance.theme"
+      ],
+      "publishedAt": "2026-12-05T01:08:09Z",
+      "updatedAt": "2026-12-05T01:08:09Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "desktop": 1,
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-05T01:08:09Z",
+          "notes": "素笺陶墨 / Washi & Clay 的首个稳定版本，为 Codex Desktop 与 CH Web / PWA 提供统一的纸质感主题与矿物配色。\n\n- 三套主题：素笺陶墨、拾光手账、砚纸青釉，均支持浅色与深色。\n- 标题、列表、引用、代码与表格的语义配色，以及基于 CSS Custom Highlight API 的指标着色。\n- 可调整重点批注、字体预设和纸面纹理，偏好设置跨端共享。\n- Manifest v2，支持 desktop、web 和独立设置页面，纯前端且无本地后台进程。\n\n安装：下载 `washi-clay-1.0.0.zip`，在 CodexHost 插件中心导入并启用。需要 CodexHost 0.24.0 或更高版本。\n\nMIT License.",
+          "url": "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/tag/v1.0.0"
         }
       ]
     }
