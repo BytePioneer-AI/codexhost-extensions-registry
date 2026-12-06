@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T00:36:41.374Z",
+  "generatedAt": "2026-12-06T00:48:54.913Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1550,7 +1550,7 @@
     },
     {
       "id": "mcp-gateway",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "name": {
         "en": "MCP Unified Gateway",
         "zh-CN": "MCP 聚合网关"
@@ -1566,24 +1566,25 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "integrations",
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.1/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.2/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.1/preview-catalog.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.1/preview-targets.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.1/preview-settings.png"
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.2/preview-catalog.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.2/preview-smart-import.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.2/preview-targets.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.2/preview-settings.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.1/mcp-gateway-0.3.1.zip",
-      "sha256": "1b50f21c140ee16a0202a81eb170f8239e4e66cdc53d5ecb04727ea944957ba0",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.2/mcp-gateway-0.3.2.zip",
+      "sha256": "d8c9b1eac4829ef9c145d44cb91cd747c93c43c718d83bf54aa3544c5918bfbd",
       "slots": [],
       "publishedAt": "2026-12-05T06:12:53Z",
-      "updatedAt": "2026-12-06T00:30:25Z",
+      "updatedAt": "2026-12-06T00:47:45Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1594,6 +1595,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.3.2",
+          "publishedAt": "2026-12-06T00:47:45Z",
+          "notes": "## What's New in v0.3.2\n\n- **Plugin-Native Visual Polish**: Derived surfaces, tinted semantic badges, focus rings, and soft elevation directly from CodexHost `--cx-page-*` host tokens via `color-mix()` for seamless light & dark integration in Desktop (Shadow DOM) and Web.\n- **Compact Embedded Ergonomics**: Segmented navigation with resource/log badges, hover-revealed category micro-actions (keeping full category names readable in narrow plugin panes), ghost/icon card action hierarchy, unified Smart Import session split-pill control, custom `<select>` chevrons, and backdrop-blurred modal transitions.",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.2"
+        },
         {
           "version": "0.3.1",
           "publishedAt": "2026-12-06T00:30:25Z",
