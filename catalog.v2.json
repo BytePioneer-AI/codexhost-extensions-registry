@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T23:17:42.624Z",
+  "generatedAt": "2026-12-06T00:26:29.829Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -365,7 +365,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 705,
+      "downloads": 706,
       "categories": [
         "analytics",
         "interface"
@@ -1550,14 +1550,14 @@
     },
     {
       "id": "mcp-gateway",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "name": {
         "en": "MCP Unified Gateway",
         "zh-CN": "MCP 聚合网关"
       },
       "description": {
-        "en": "Aggregate any MCP servers and HTTP APIs with custom categories into one local MCP endpoint, with Smart Doc Import (local + your own AI gateway), live browser OAuth 2.1 sign-in, one-click config copy, AI client sync, and customizable storage path.",
-        "zh-CN": "将任意 MCP 与 HTTP API 自由分类聚合为本地唯一 MCP 网关，支持文档智能导入（本地提取 + 自定义 AI 网关解析）、OAuth 2.1 浏览器实时授权续期、一键复制配置、本机 AI 同步与自定义存放路径。"
+        "en": "Aggregate any MCP servers and HTTP APIs with custom categories into one local MCP endpoint, with zero-config CodexHost session Smart Doc Import, live browser OAuth 2.1 sign-in, one-click config copy, AI client sync, and customizable storage path.",
+        "zh-CN": "将任意 MCP 与 HTTP API 自由分类聚合为本地唯一 MCP 网关，支持文档智能导入（本地提取 + 一键调用 CodexHost 会话免配置解析）、OAuth 2.1 浏览器实时授权续期、一键复制配置、本机 AI 同步与自定义存放路径。"
       },
       "details": {
         "en": "## Overview\n\n**MCP Unified Gateway** aggregates any upstream MCP servers (`stdio`, `Streamable HTTP`, `SSE`) and arbitrary HTTP APIs (form, cURL paste, or OpenAPI 3 import) under your own custom categories, exposing **one unified local Streamable HTTP MCP endpoint**.\n\n### Highlights\n\n- **One Local MCP, Zero Context Bloat**: Default progressive discovery mode exposes 4 meta-tools (`hub_list_categories`, `hub_search_tools`, `hub_describe_tool`, `hub_call_tool`) plus direct per-category endpoints (`/mcp/c/<slug>`).\n- **Full CRUD for Everything**: Create, edit, search, toggle, and delete categories, upstream MCPs, custom HTTP APIs, per-tool overrides, and AI client targets.\n- **One-Click Copy & AI Sync**: Copy ready-to-use snippets for Claude Code, Codex TOML, Cursor, Antigravity, generic HTTP JSON, or Group Chat instructions — or write the single gateway directly into local AI client configs with automatic backup.\n- **Custom Storage Path**: Choose and migrate where your gateway config, secrets, logs, and backups are stored on disk.",
@@ -1573,17 +1573,17 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.2.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.2.0/preview-catalog.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.2.0/preview-targets.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.2.0/preview-settings.png"
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.0/preview-catalog.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.0/preview-targets.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.0/preview-settings.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.2.0/mcp-gateway-0.2.0.zip",
-      "sha256": "8e90fb278b53aa1251384e3c93c84398a8f1b5f7602adadfec09a08afa2816c3",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.0/mcp-gateway-0.3.0.zip",
+      "sha256": "9265183ce77220dfa4172d7a9f7295c9d5c4264f32d00ec68a00109dd5c9685f",
       "slots": [],
       "publishedAt": "2026-12-05T06:12:53Z",
-      "updatedAt": "2026-12-05T06:12:53Z",
+      "updatedAt": "2026-12-06T00:22:34Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1594,6 +1594,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.3.0",
+          "publishedAt": "2026-12-06T00:22:34Z",
+          "notes": "## What's New in v0.3.0\n\n- **Zero-Config CodexHost Session Parsing**: Removed the redundant custom OpenAI-compatible AI gateway configuration (Base URL / API Key / Model) from Settings and Smart Import. Smart Import now automatically discovers the running CodexHost local session bridge (`cli-credentials.json`), lists available Harnesses, and lets you click **Parse with CodexHost Session** directly to parse documentation with live progress, thread link copy, cancellation, and automatic candidate + secret placeholder fill-back.\n- **Hardened Credentials & Isolation**: Strictly validates same-user `0600` non-symlink loopback `cli-credentials.json` with live PID checks, and runs parsing sessions in an isolated scratch directory so upstream gateway secrets are never exposed.",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.0"
+        },
         {
           "version": "0.2.0",
           "publishedAt": "2026-12-05T06:12:53Z",
@@ -1933,7 +1939,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 185,
+      "downloads": 187,
       "categories": [
         "appearance",
         "interface",
@@ -2401,7 +2407,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9178,
+      "downloads": 9183,
       "categories": [
         "interface",
         "workflow"
@@ -2482,7 +2488,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 2427,
+      "downloads": 2430,
       "categories": [
         "interface",
         "workflow"
@@ -2557,7 +2563,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 49,
+      "downloads": 51,
       "categories": [
         "tools",
         "workflow"
@@ -2614,7 +2620,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 743,
+      "downloads": 744,
       "categories": [
         "workflow",
         "tools"
