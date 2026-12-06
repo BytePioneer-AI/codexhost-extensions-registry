@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T05:27:37.151Z",
+  "generatedAt": "2026-12-06T06:43:02.926Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 227,
+      "downloads": 228,
       "categories": [
         "workflow",
         "tools"
@@ -440,7 +440,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 312,
+      "downloads": 315,
       "categories": [
         "interface",
         "workflow"
@@ -564,7 +564,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 306,
+      "downloads": 307,
       "categories": [
         "appearance",
         "interface"
@@ -1856,7 +1856,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 323,
+      "downloads": 324,
       "categories": [
         "interface"
       ],
@@ -2306,7 +2306,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 413,
+      "downloads": 414,
       "categories": [
         "workflow",
         "interface"
@@ -2409,18 +2409,18 @@
     },
     {
       "id": "sidebar-organizer",
-      "version": "0.5.4",
+      "version": "0.5.5",
       "name": {
         "en": "Sidebar Organizer",
         "zh-CN": "侧栏整理"
       },
       "description": {
-        "en": "For CH Web and CH Desktop: hide duplicate project conversations and project group chats from Recents.",
-        "zh-CN": "适用于 CH Web 与 CH Desktop，自动隐藏「最近」中重复的项目会话与项目群聊。"
+        "en": "For CH Web and CH Desktop: hide duplicate project conversations and group chat entries from Recents.",
+        "zh-CN": "适用于 CH Web 与 CH Desktop，自动隐藏「最近」中重复的项目会话与群聊入口。"
       },
       "details": {
-        "en": "For **CH Web and CH Desktop (the CodexHost desktop shell)**.\n\nHide project conversations and their displayed descendants from Recents, whether projects are expanded or collapsed. Also hide a duplicate recent group entry when every non-removed member belongs to a project.\n\nKeep the Host's native interactions and update the sidebar as data changes. One multiplexed connection, no extra background process or idle polling.",
-        "zh-CN": "适用于 **CH Web 和 CH Desktop（CodexHost 桌面壳）**。\n\n自动隐藏「最近」中已归属项目的会话及其显示的子会话，项目展开或折叠均生效。群聊所有未移除成员均已归属项目时，同样隐藏其在「最近」的重复入口。\n\n保持宿主原生操作，按变化更新侧栏。单个复用连接，无额外后台进程和空闲轮询。"
+        "en": "For **CH Web and CH Desktop (the CodexHost desktop shell)**.\n\nHide project conversations and their displayed descendants from Recents, whether projects are expanded or collapsed. When the Group chats section is present, group entries do not repeat in Recents, even when the section is collapsed. If that section is hidden, keep recent groups without another sidebar entry.\n\nKeep the Host's native interactions and update the sidebar as data changes. One workspace subscription, no extra group requests, background process or idle polling.",
+        "zh-CN": "适用于 **CH Web 和 CH Desktop（CodexHost 桌面壳）**。\n\n自动隐藏「最近」中已归属项目的会话及其显示的子会话，项目展开或折叠均生效。群聊区存在时，群聊入口不再重复出现在「最近」；收起群聊区仍生效。隐藏群聊区后，保留没有其他入口的最近群聊。\n\n保持宿主原生操作，按变化更新侧栏。单个工作区订阅，无额外群聊请求、后台进程和空闲轮询。"
       },
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
@@ -2431,13 +2431,13 @@
       ],
       "trustTier": "community",
       "screenshots": [
-        "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.4/preview.png"
+        "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.5/preview.png"
       ],
-      "downloadUrl": "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.4/sidebar-organizer-0.5.4.zip",
-      "sha256": "07fb5dbfd82a90b1a67584e53e314641f1085c9a60caeec28edfd4e4f36b7c17",
+      "downloadUrl": "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.5/sidebar-organizer-0.5.5.zip",
+      "sha256": "31e43024b0d45a8fa9a607d8a0ea1ffa97409bd593666c441bc07b4c3d920c44",
       "slots": [],
       "publishedAt": "2026-12-04T16:52:11Z",
-      "updatedAt": "2026-12-05T06:22:36Z",
+      "updatedAt": "2026-12-06T06:41:07Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2446,6 +2446,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.5.5",
+          "publishedAt": "2026-12-06T06:41:07Z",
+          "notes": "## 修复群聊入口重复\n\n群聊区已经提供入口时，同一群聊不再重复出现在「最近」，群聊区折叠后仍然生效。主动隐藏群聊区后，保留没有其他入口的最近群聊；已有相同群聊的独立或置顶入口时继续去重。\n\n群聊去重直接读取侧栏状态，移除了额外群聊摘要请求和群聊事件订阅，不再依赖成员的项目归属或工作区数据加载。仍使用单个工作区订阅，无后台进程或空闲轮询。\n\n普通项目会话去重和 0.5.4 的交接会话修复保持不变。支持 CH Web 与 CH Desktop（CodexHost 桌面壳）。\n\n在 CodexHost 0.36.0 实际页面完成定向验证：群聊区展开、折叠、隐藏与恢复；置顶入口同 ID 与不同 ID；工作区数据未到达时的群聊去重。\n\nGroup entries now deduplicate against the sidebar itself, including collapsed Group chats sections. Hiding the section restores recent groups without another standalone or pinned entry. Removes the extra group-list request and event subscription while retaining project and handoff filtering.",
+          "url": "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/tag/v0.5.5"
+        },
         {
           "version": "0.5.4",
           "publishedAt": "2026-12-05T06:22:36Z",
@@ -2478,7 +2484,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9217,
+      "downloads": 9227,
       "categories": [
         "interface",
         "workflow"
@@ -2559,7 +2565,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 2844,
+      "downloads": 2871,
       "categories": [
         "interface",
         "workflow"
@@ -2634,7 +2640,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 66,
+      "downloads": 69,
       "categories": [
         "tools",
         "workflow"
@@ -2691,7 +2697,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 765,
+      "downloads": 766,
       "categories": [
         "workflow",
         "tools"
