@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T01:06:44.502Z",
+  "generatedAt": "2026-12-06T01:24:08.054Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -20,6 +20,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "tools",
         "analytics"
@@ -365,7 +366,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 706,
+      "downloads": 707,
       "categories": [
         "analytics",
         "interface"
@@ -1550,18 +1551,18 @@
     },
     {
       "id": "mcp-gateway",
-      "version": "0.3.3",
+      "version": "0.4.0",
       "name": {
         "en": "MCP Unified Gateway",
         "zh-CN": "MCP 聚合网关"
       },
       "description": {
-        "en": "Aggregate any MCP servers and HTTP APIs with custom categories into one local MCP endpoint, with zero-config CodexHost session Smart Doc Import, live browser OAuth 2.1 sign-in, one-click config copy, AI client sync, and customizable storage path.",
-        "zh-CN": "将任意 MCP 与 HTTP API 自由分类聚合为本地唯一 MCP 网关，支持文档智能导入（本地提取 + 一键调用 CodexHost 会话免配置解析）、OAuth 2.1 浏览器实时授权续期、一键复制配置、本机 AI 同步与自定义存放路径。"
+        "en": "Aggregate any MCP servers and HTTP APIs with custom categories into one local MCP endpoint, with one-click local AI client MCP scan, 22+ AI targets master-detail sync, zero-config CodexHost session Smart Doc Import, live browser OAuth 2.1, and slide-out drawers.",
+        "zh-CN": "将任意 MCP 与 HTTP API 自由分类聚合为本地唯一 MCP 网关，支持一键扫描收拢本机已有 MCP、22+ AI 客户端主从分栏同步、零配置 CodexHost 会话智能导入、OAuth 2.1 浏览器实时授权、右侧抽屉工具清单与自定义存放路径。"
       },
       "details": {
-        "en": "## Overview\n\n**MCP Unified Gateway** aggregates any upstream MCP servers (`stdio`, `Streamable HTTP`, `SSE`) and arbitrary HTTP APIs (form, cURL paste, or OpenAPI 3 import) under your own custom categories, exposing **one unified local Streamable HTTP MCP endpoint**.\n\n### Highlights\n\n- **One Local MCP, Zero Context Bloat**: Default progressive discovery mode exposes 4 meta-tools (`hub_list_categories`, `hub_search_tools`, `hub_describe_tool`, `hub_call_tool`) plus direct per-category endpoints (`/mcp/c/<slug>`).\n- **Full CRUD for Everything**: Create, edit, search, toggle, and delete categories, upstream MCPs, custom HTTP APIs, per-tool overrides, and AI client targets.\n- **One-Click Copy & AI Sync**: Copy ready-to-use snippets for Claude Code, Codex TOML, Cursor, Antigravity, generic HTTP JSON, or Group Chat instructions — or write the single gateway directly into local AI client configs with automatic backup.\n- **Custom Storage Path**: Choose and migrate where your gateway config, secrets, logs, and backups are stored on disk.",
-        "zh-CN": "## 功能简介\n\n**MCP 聚合网关（MCP Unified Gateway）** 可以把市面上任意上游 MCP（`stdio`、`Streamable HTTP`、`SSE`）以及任意普通 HTTP API（表单、粘贴 cURL 一键解析、OpenAPI 3 导入）统一收拢并自由分类，聚合为**本机唯一一个 Streamable HTTP MCP 网关**。\n\n### 核心特性\n\n- **唯一本地 MCP，不撑爆上下文**：总入口默认提供渐进式发现模式（仅暴露 4 个元工具：`hub_list_categories`、`hub_search_tools`、`hub_describe_tool`、`hub_call_tool`），同时为每个分类生成直连端点（`/mcp/c/<slug>`），增删工具热生效无需重启客户端。\n- **全套增删查改（CRUD）**：支持分类、上游 MCP、自定义 HTTP API、工具级归类/开关与 AI 同步目标的完整增删查改。\n- **一键复制与本机 AI 同步**：支持按总入口或单分类一键复制 Claude Code / Codex TOML / Cursor / Antigravity / 通用 JSON / 群聊调用指引，也可一键把唯一网关写入本机主流 AI 客户端配置（写入前自动备份）。\n- **自定义数据存放目录**：支持在插件设置中自由指定本地存放目录，支持一键迁移已有数据或恢复默认。"
+        "en": "## Overview\n\n**MCP Unified Gateway** aggregates any upstream MCP servers (`stdio`, `Streamable HTTP`, `SSE`) and arbitrary HTTP APIs (form, cURL paste, or OpenAPI 3 import) under your own custom categories, exposing **one unified local Streamable HTTP MCP endpoint**.\n\n### Highlights\n\n- **One Local MCP, Zero Context Bloat**: Default progressive discovery mode exposes 4 meta-tools (`hub_list_categories`, `hub_search_tools`, `hub_describe_tool`, `hub_call_tool`) plus direct per-category endpoints (`/mcp/c/<slug>`).\n- **One-Click Local MCP Consolidation**: Automatically scans installed AI client configs to pull existing MCPs into the gateway (expanding VS Code `${userHome}` while protecting vendor built-ins and preventing self-gateway / CodexHost loopback cycles).\n- **22+ AI Clients Master-Detail Sync**: Built-in support for Codex, Claude Code, Antigravity, Cursor, VS Code (JSONC metadata-preserving), Copilot CLI, OpenCode, ZCode, Hermes YAML, Grok, Pi, OMP, Qwen Code, Kiro, Kimi, Devin CLI, and more — with inline path editing, read-only native config preview, and automatic backups.\n- **Zero-Config Smart Import & Slide-Out Drawers**: Parse docs/URLs via active CodexHost sessions, browse MCP Official Registry / MCP.so with a line-numbered live JSON editor, filter by Needs Attention, batch probe, and inspect tools in right slide-out drawers.",
+        "zh-CN": "## 功能简介\n\n**MCP 聚合网关（MCP Unified Gateway）** 可以把市面上任意上游 MCP（`stdio`、`Streamable HTTP`、`SSE`）以及任意普通 HTTP API（表单、粘贴 cURL 一键解析、OpenAPI 3 导入）统一收拢并自由分类，聚合为**本机唯一一个 Streamable HTTP MCP 网关**。\n\n### 核心特性\n\n- **唯一本地 MCP，不撑爆上下文**：总入口默认提供渐进式发现模式（仅暴露 4 个元工具：`hub_list_categories`、`hub_search_tools`、`hub_describe_tool`、`hub_call_tool`），同时为每个分类生成直连端点（`/mcp/c/<slug>`），增删工具热生效无需重启客户端。\n- **本机已有 MCP 一键扫描收拢**：自动扫描本机已安装的各 AI 客户端配置，一键将分散的 MCP 合并导入网关并归类，自动展开 VS Code `${userHome}` 变量，并自动跳过厂商内置 MCP 与网关/CodexHost 本地回环防套娃。\n- **22+ AI 客户端主从分栏同步**：覆盖 Codex、Claude Code、Antigravity、Cursor、VS Code（JSONC 元数据保留）、Copilot CLI、OpenCode、ZCode、Hermes YAML、Grok、Pi、OMP、Qwen Code、Kiro、Kimi、Devin CLI 等 22 个内置目标及自定义目标，支持行内修改路径/恢复默认、带行号原生配置预览与写入前自动备份。\n- **右侧抽屉工作流与零配置会话解析**：提供「需要处理」计数筛选、批量探测、右侧滑出工具清单/编辑抽屉、带行号实时识别 JSON 编辑器与 MCP 官方/社区目录入口，以及免填 API Key 的 CodexHost 会话智能导入与 OAuth 2.1 浏览器实时授权。"
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
@@ -1573,18 +1574,18 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.3/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.4.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.3/preview-catalog.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.3/preview-smart-import.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.3/preview-targets.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.3/preview-settings.png"
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.4.0/preview-catalog.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.4.0/preview-targets.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.4.0/preview-smart-import.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.4.0/preview-dark-drawer.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.3/mcp-gateway-0.3.3.zip",
-      "sha256": "9befc876275749122e750df5b4f8a9d4d7e31b4c1c9d3c861cad72044eb4dfa7",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.4.0/mcp-gateway-0.4.0.zip",
+      "sha256": "f93dd985b2d22572952df2888d8aa555d093270a1bbccf33325465876c7fbeec",
       "slots": [],
       "publishedAt": "2026-12-05T06:12:53Z",
-      "updatedAt": "2026-12-06T01:03:19Z",
+      "updatedAt": "2026-12-06T01:22:45Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1595,6 +1596,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.4.0",
+          "publishedAt": "2026-12-06T01:22:45Z",
+          "notes": "## 更新内容\n\n- **本机已有 MCP 一键扫描收拢**\n  - 自动扫描本机已安装的 AI 客户端配置文件（JSON / JSONC / Codex TOML / OpenCode / Antigravity / Copilot / ZCode / Hermes YAML），按签名合并跨客户端重复项并标注发现来源，一键收拢进聚合网关统一归类管理。\n  - 自动展开 VS Code `${userHome}` 路径变量，自动保护并跳过厂商内置 MCP（如 Codex `node_repl`、Claude plugin cache、Antigravity builtin）及指向本聚合网关与 CodexHost `:4398/mcp` 的本地回环条目（防套娃）。\n  - 在「分类与工具」工具栏新增柔和发现胶囊「发现 N 个本机 MCP · 一键收拢」，并在「添加上游 MCP」抽屉新增「本机扫描导入」标签页。\n- **22 个内置 AI 同步目标 + 主从分栏工作台**\n  - 内置同步目标从 8 个扩充至 **22 个**（新增 GitHub Copilot CLI、Grok、Pi、Oh My Pi `omp`、CodeBuddy、Qwen Code、Kiro CLI、Kimi Code、WorkBuddy、Qoder、Qoder CN、ZCode、Devin CLI、Hermes 等），并支持更精准的安装文件探测与多格式原生写入（Antigravity `serverUrl`、Copilot 保留 `tools` 白名单、VS Code JSONC 保留 `inputs`/`gallery`/`version` 元数据、ZCode `mcp.servers`、Hermes YAML 注释保留型局部更新）。\n  - 「一键分发与同步」重构为**左侧客户端列表 + 右侧详情主从分栏视图**，默认聚焦已检测/已接入/自定义客户端并可按需展开未检测客户端；右侧支持行内修改路径与一键恢复默认路径、展示该客户端原生已配置 MCP 芯片，以及通过带行号只读抽屉查看原生配置文件原文。\n- **右侧滑出抽屉、带行号代码编辑器与工作台效率升级**\n  - 编辑/添加 MCP 与 HTTP API、工具级覆写、探测结果与工具清单查看、原生配置查看全部升级为**右侧滑出抽屉**，保留左侧主工作台上下文。\n  - 粘贴 JSON 与 OpenAPI 导入区引入**带行号同步滚动代码编辑器**，粘贴 JSON 支持边输入边实时识别 MCP 名称/数量或提示语法错误，并内置官方 MCP Registry 与 MCP.so 社区目录快捷入口（按语言自动切换中英文站）。\n  - 工具栏新增「全部 / 需要处理」分段计数筛选与「批量探测」并发探测按钮；`stdio` 上游启动前增加 `${userHome}` 自动展开及可执行文件/脚本/工作目录预检诊断，HTTP 探测遇到 404/405 自动补充 SSE 鉴权探针。",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.4.0"
+        },
         {
           "version": "0.3.3",
           "publishedAt": "2026-12-06T01:03:19Z",
@@ -1618,12 +1625,6 @@
           "publishedAt": "2026-12-06T00:22:34Z",
           "notes": "## v0.3.0 更新内容\n\n- **零配置 CodexHost 会话解析**：彻底移除设置页与智能导入弹窗中冗余的自定义 AI 网关配置（Base URL / API Key / Model）。插件自动发现运行中的 CodexHost 本地会话通道（`cli-credentials.json`），一键调用当前可用的会话 Agent（Harness）完成文档解析，支持实时进度、复制会话链接、随时取消及自动回填候选列表与密钥占位符。\n- **凭据校验与目录隔离**：严格校验同用户 `0600` 非符号链接本机回环凭据与存活 PID，并在独立隔离工作目录中运行解析会话。",
           "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.0"
-        },
-        {
-          "version": "0.2.0",
-          "publishedAt": "2026-12-05T06:12:53Z",
-          "notes": "## v0.2.0 更新内容\n\n- **智能快捷导入**：支持粘贴文档链接（含 GitHub 仓库）、Markdown、命令行（`claude mcp add` / `codex mcp add` / `npx` / `uvx`）、cURL 或 JSON，本地快速提取候选 MCP / HTTP API 并生成密钥占位符填空表。\n- **远程 MCP OAuth 2.1 浏览器实时授权**：支持 HTTP 401 自动识别、RFC 9728 / RFC 8414 / RFC 7591（DCR）+ PKCE S256 浏览器登录与本地回环回调、非 DCR 手动 Client ID 兜底、多上游令牌隔离存储与静默自动续期。",
-          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.2.0"
         }
       ]
     },
@@ -2420,7 +2421,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9185,
+      "downloads": 9187,
       "categories": [
         "interface",
         "workflow"
@@ -2501,7 +2502,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 2431,
+      "downloads": 2432,
       "categories": [
         "interface",
         "workflow"
