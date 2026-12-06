@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T01:36:28.700Z",
+  "generatedAt": "2026-12-06T02:22:56.809Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -440,7 +440,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 308,
+      "downloads": 309,
       "categories": [
         "interface",
         "workflow"
@@ -1157,7 +1157,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 120,
+      "downloads": 121,
       "categories": [
         "tools",
         "workflow"
@@ -1551,7 +1551,7 @@
     },
     {
       "id": "mcp-gateway",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "name": {
         "en": "MCP Unified Gateway",
         "zh-CN": "MCP 聚合网关"
@@ -1567,25 +1567,25 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "integrations",
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.1/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.0/preview-catalog.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.0/preview-targets.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.0/preview-smart-import.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.0/preview-dark-drawer.png"
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.1/preview-catalog.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.1/preview-targets.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.1/preview-smart-import.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.1/preview-dark-drawer.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.0/mcp-gateway-0.5.0.zip",
-      "sha256": "cb0a88cd37e8c55ac718fbaae383f1332a144f50b9b6107b08cc4ea002fc1c94",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.1/mcp-gateway-0.5.1.zip",
+      "sha256": "e32a9996f36fe458d2e86237e3e5a328a8b38fa3b2b2d2d4277be7715a5faa72",
       "slots": [],
       "publishedAt": "2026-12-05T06:12:53Z",
-      "updatedAt": "2026-12-06T01:35:15Z",
+      "updatedAt": "2026-12-06T02:21:21Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1597,6 +1597,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.5.1",
+          "publishedAt": "2026-12-06T02:21:21Z",
+          "notes": "## 更新内容\n\n### 运行期 `${ENV_VAR}` 真实展开与 OAuth 占位符兼容\n- 上游 `stdio` MCP（`command`、`args`、`cwd`、`env`）、远程 `HTTP/SSE` MCP（`url`、`headers`）以及自定义 HTTP API（`url`、`headers`、`auth`）在运行期真正展开系统环境变量中的 `${ENV_VAR}`（不干扰 `${userHome}` 与 REST 路径模板 `{param}`），避免内置预设中的 `TAVILY_API_KEY: \"${TAVILY_API_KEY}\"` 或 `Bearer ${GITHUB_TOKEN}` 将真实环境变量覆盖为字面量。\n- 远程 MCP 鉴权识别自动忽略未展开的 `${VAR}` / `<REDACTED>` 占位符，未配置环境变量时可顺畅交由 OAuth 2.1 浏览器授权接管。\n\n### 全链路安全加固与协议边界修复\n- 新增纯 Node 有界 HTTP 响应流读取（`backend/http-utils.mjs`），为上游 HTTP MCP（4 MiB）、官方 MCP Registry（2 MiB）、OAuth 2.1 接口（512 KiB）与 CodexHost 本地会话接口（4 MiB）统一加上响应体体积上限并释放未消费响应流；为 `stdio` 子进程标准输出缓冲增加 16 MiB 防护上限与断管保护。\n- 修复 IPv6 监听地址（如 `::1`）在本地网关与前端拼接 URL 时缺少方括号导致的请求解析失败；按 JSON-RPC 2.0 规范对空批量请求 `[]` 返回 `-32600 Invalid Request`，并对非对象数组 `arguments` 增加类型校验。\n- 原子文件写入失败时自动清理 `.tmp` 临时文件；全面清洗 `bundle/import` 外部配置导入并过滤 `__proto__` / `constructor` / `prototype` 原型污染键，支持合并重映射 `toolOverrides` 与 `customTargets`，并提示含 `<REDACTED>` 的脱敏字段数量。\n- 修复 Codex TOML 单引号表头局部更新、Hermes YAML 同级注释保留与单行 `{ k: v }` 请求头解析，并移除后端重复函数声明。\n\n### 前端交互、CodexHost Web 侧边栏与移动端窄屏优化\n- 修复「网关与存储」手动粘贴 JSON 到导入框后「导入配置」按钮未即时解锁的问题；修复「调试与日志」在选中工具被删除后未自动回退到可用首项的问题。\n- 修复 CodexHost Web 左侧一级侧边栏深色模式在缺少 `--cx-page-*` 宿主变量时未回退深色底的问题，补全 `html[data-ds-dark-theme]` 监听与信号中止自动清理；加固全局快捷键（`/`、`N`、`R`、`Esc`）可见性与宿主焦点隔离，防止面板隐藏或焦点在宿主控件时误触发。\n- 为备份快照恢复补充二次确认弹窗，修复 OAuth 回调端口输入框敲键失焦与内置目标格式下拉框状态，消除右侧抽屉滑入半透明透影，补齐双语词条并加固 390px 移动窄屏防横向溢出。",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.5.1"
+        },
         {
           "version": "0.5.0",
           "publishedAt": "2026-12-06T01:35:15Z",
@@ -1620,12 +1626,6 @@
           "publishedAt": "2026-12-06T00:47:45Z",
           "notes": "## v0.3.2 更新内容\n\n- **深度融合宿主主题**：严格基于 CodexHost `--cx-page-*` 变量通过 `color-mix()` 派生表层底色、语义徽章、焦点环与柔和阴影，亮暗双主题在 Desktop（Shadow DOM）与 Web 下自然融合。\n- **插件式紧凑排版**：升级为带资源/日志数量角标的分段控制导航条、悬停显现的分类微操作（820px 插件窄窗内完整展示分类名不截断）、卡片主次分层按钮、智能导入一体化 Split Pill 组合控件、定制下拉箭头与毛玻璃弹窗动效，并更新插件市场预览图。",
           "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.2"
-        },
-        {
-          "version": "0.3.1",
-          "publishedAt": "2026-12-06T00:30:25Z",
-          "notes": "## v0.3.1 更新内容\n\n- **性能与并发稳定**：为 `overview` 常规读取的 CodexHost 会话探活增加 15 秒 TTL 缓存与并发合并；后端 `poll()` 防 `cancel()` 竞态并增加 10 分钟超时取消；前端轮询升级为非重入链式 `setTimeout` 与失败熔断。\n- **解析鲁棒性**：引入字符串/转义感知的平衡大括号 JSON 扫描器（前文含 `/v1/orders/{orderId}` 路径占位符不崩溃），严格校验远程 MCP `http(s)://` 地址，自动拆分内嵌 `stdio` 命令行并识别/回填启动参数占位符。\n- **安全与体验**：解析隔离目录改用实例级 `0700` `mkdtemp` 并在停用时自动清理，文档抓取限制 512 KiB 并拒绝二进制类型，保护弹窗焦点与滚动位置（输入法组词态 `Escape` 不误关），统一从 `manifest.json` 读取版本号。",
-          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.1"
         }
       ]
     },
@@ -1954,7 +1954,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 188,
+      "downloads": 189,
       "categories": [
         "appearance",
         "interface",
@@ -2422,7 +2422,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9187,
+      "downloads": 9191,
       "categories": [
         "interface",
         "workflow"
@@ -2503,7 +2503,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 2448,
+      "downloads": 2473,
       "categories": [
         "interface",
         "workflow"
@@ -2578,7 +2578,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 51,
+      "downloads": 52,
       "categories": [
         "tools",
         "workflow"
@@ -2635,7 +2635,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 746,
+      "downloads": 748,
       "categories": [
         "workflow",
         "tools"
