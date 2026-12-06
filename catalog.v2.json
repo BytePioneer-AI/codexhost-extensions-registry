@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T00:48:54.913Z",
+  "generatedAt": "2026-12-06T01:05:13.984Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1550,7 +1550,7 @@
     },
     {
       "id": "mcp-gateway",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "name": {
         "en": "MCP Unified Gateway",
         "zh-CN": "MCP 聚合网关"
@@ -1566,25 +1566,25 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "integrations",
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.2/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.3/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.2/preview-catalog.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.2/preview-smart-import.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.2/preview-targets.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.2/preview-settings.png"
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.3/preview-catalog.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.3/preview-smart-import.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.3/preview-targets.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.3/preview-settings.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.2/mcp-gateway-0.3.2.zip",
-      "sha256": "d8c9b1eac4829ef9c145d44cb91cd747c93c43c718d83bf54aa3544c5918bfbd",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.3/mcp-gateway-0.3.3.zip",
+      "sha256": "9befc876275749122e750df5b4f8a9d4d7e31b4c1c9d3c861cad72044eb4dfa7",
       "slots": [],
       "publishedAt": "2026-12-05T06:12:53Z",
-      "updatedAt": "2026-12-06T00:47:45Z",
+      "updatedAt": "2026-12-06T01:03:19Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1596,34 +1596,34 @@
       },
       "changelog": [
         {
+          "version": "0.3.3",
+          "publishedAt": "2026-12-06T01:03:19Z",
+          "notes": "## v0.3.3 更新内容\n\n- **本地网关安全与日志脱敏**：CORS 收敛为仅允许回环地址（`127.0.0.1` / `localhost` / `[::1]`）与 `app://-`，补充顶层 HTTP 异常兜底与 `/mcp/c/<slug>` 畸形百分号编码校验；调用审计日志自动脱敏 `password`、`token`、`apiKey`、`secret`、`authorization`、`cookie` 等敏感字段。\n- **HTTP API 模板转义与流限保护**：JSON 请求体模板插值支持字符串内引号与换行自动转义，避免破坏上游 JSON；响应流读取上限收敛至 512 KiB 防止大包内存溢出。\n- **OAuth 2.1 连接管理与轮询容错**：修复动态客户端注册（DCR）网络异常时的回环端口泄漏，回调完成后主动关闭 keep-alive 连接并清理过期会话；前端 OAuth 轮询改用非重入链式 `setTimeout`，连续失败 3 次自动熔断。\n- **配置同步与状态准确性**：修复 `stripJsonc` 尾逗号清理误伤字符串内 `, }` / `, ]`，新建含令牌配置默认设为 `0600` 权限；编辑上游 MCP 变更连接参数时自动清除旧的 `authRequired` 与 `lastProbeError`。\n- **Shadow DOM 与窄屏适配**：通过 `root.getRootNode().activeElement` 精确保持 Codex Desktop Shadow DOM 内的输入焦点与光标位置，修复 `<select>` 初值同步时机并防止超窄屏端点芯片溢出。",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.3"
+        },
+        {
           "version": "0.3.2",
           "publishedAt": "2026-12-06T00:47:45Z",
-          "notes": "## What's New in v0.3.2\n\n- **Plugin-Native Visual Polish**: Derived surfaces, tinted semantic badges, focus rings, and soft elevation directly from CodexHost `--cx-page-*` host tokens via `color-mix()` for seamless light & dark integration in Desktop (Shadow DOM) and Web.\n- **Compact Embedded Ergonomics**: Segmented navigation with resource/log badges, hover-revealed category micro-actions (keeping full category names readable in narrow plugin panes), ghost/icon card action hierarchy, unified Smart Import session split-pill control, custom `<select>` chevrons, and backdrop-blurred modal transitions.",
+          "notes": "## v0.3.2 更新内容\n\n- **深度融合宿主主题**：严格基于 CodexHost `--cx-page-*` 变量通过 `color-mix()` 派生表层底色、语义徽章、焦点环与柔和阴影，亮暗双主题在 Desktop（Shadow DOM）与 Web 下自然融合。\n- **插件式紧凑排版**：升级为带资源/日志数量角标的分段控制导航条、悬停显现的分类微操作（820px 插件窄窗内完整展示分类名不截断）、卡片主次分层按钮、智能导入一体化 Split Pill 组合控件、定制下拉箭头与毛玻璃弹窗动效，并更新插件市场预览图。",
           "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.2"
         },
         {
           "version": "0.3.1",
           "publishedAt": "2026-12-06T00:30:25Z",
-          "notes": "## Hardening & Fixes in v0.3.1\n\n- **Performance & Concurrency**: Added 15s TTL caching & in-flight coalescing for CodexHost session discovery on routine `overview` reads, guarded backend `poll()` against `cancel()` races, enforced a 10-minute session timeout, and replaced `setInterval` with non-reentrant chained `setTimeout` + bounded error cutoff.\n- **Parsing Robustness**: Replaced naive brace slicing with a string/escape-aware balanced JSON object scanner (immune to prose path placeholders like `/v1/orders/{orderId}`), added strict `http(s)://` validation for remote MCPs, inline `stdio` command/args splitting, and CLI arg placeholder detection & fill-back (preserving `--flag=` / `Bearer ` prefixes).\n- **Security & UX Polish**: Switched parser isolation workspace to per-instance `0700` `mkdtemp` deleted on `dispose()`, bounded HTTP doc fetches to 512 KiB while rejecting binary MIME types, preserved modal input focus & scroll position across re-renders (with IME-safe `Escape`), and unified backend `PLUGIN_VERSION` from `manifest.json`.",
+          "notes": "## v0.3.1 更新内容\n\n- **性能与并发稳定**：为 `overview` 常规读取的 CodexHost 会话探活增加 15 秒 TTL 缓存与并发合并；后端 `poll()` 防 `cancel()` 竞态并增加 10 分钟超时取消；前端轮询升级为非重入链式 `setTimeout` 与失败熔断。\n- **解析鲁棒性**：引入字符串/转义感知的平衡大括号 JSON 扫描器（前文含 `/v1/orders/{orderId}` 路径占位符不崩溃），严格校验远程 MCP `http(s)://` 地址，自动拆分内嵌 `stdio` 命令行并识别/回填启动参数占位符。\n- **安全与体验**：解析隔离目录改用实例级 `0700` `mkdtemp` 并在停用时自动清理，文档抓取限制 512 KiB 并拒绝二进制类型，保护弹窗焦点与滚动位置（输入法组词态 `Escape` 不误关），统一从 `manifest.json` 读取版本号。",
           "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.1"
         },
         {
           "version": "0.3.0",
           "publishedAt": "2026-12-06T00:22:34Z",
-          "notes": "## What's New in v0.3.0\n\n- **Zero-Config CodexHost Session Parsing**: Removed the redundant custom OpenAI-compatible AI gateway configuration (Base URL / API Key / Model) from Settings and Smart Import. Smart Import now automatically discovers the running CodexHost local session bridge (`cli-credentials.json`), lists available Harnesses, and lets you click **Parse with CodexHost Session** directly to parse documentation with live progress, thread link copy, cancellation, and automatic candidate + secret placeholder fill-back.\n- **Hardened Credentials & Isolation**: Strictly validates same-user `0600` non-symlink loopback `cli-credentials.json` with live PID checks, and runs parsing sessions in an isolated scratch directory so upstream gateway secrets are never exposed.",
+          "notes": "## v0.3.0 更新内容\n\n- **零配置 CodexHost 会话解析**：彻底移除设置页与智能导入弹窗中冗余的自定义 AI 网关配置（Base URL / API Key / Model）。插件自动发现运行中的 CodexHost 本地会话通道（`cli-credentials.json`），一键调用当前可用的会话 Agent（Harness）完成文档解析，支持实时进度、复制会话链接、随时取消及自动回填候选列表与密钥占位符。\n- **凭据校验与目录隔离**：严格校验同用户 `0600` 非符号链接本机回环凭据与存活 PID，并在独立隔离工作目录中运行解析会话。",
           "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.0"
         },
         {
           "version": "0.2.0",
           "publishedAt": "2026-12-05T06:12:53Z",
-          "notes": "## What's New in v0.2.0\n\n- **Smart Quick Import (Local + User AI Gateway)**: Paste any doc URL (including GitHub repos), raw Markdown/prose docs, CLI commands (`claude mcp add`, `codex mcp add`, `npx`, `uvx`), cURL snippets, or JSON to auto-extract MCP servers & HTTP APIs with a beginner-friendly placeholder secret fill wizard.\n- **User-Configured AI Assisted Doc Parser**: Fill in your own OpenAI-compatible AI gateway (Base URL, API Key, Model) in Settings or inline inside Smart Import to parse complex unstructured docs into ready-to-import MCP/API configs, with built-in connection testing.\n- **Pure-Node MCP OAuth 2.1 Real-Time Browser Sign-In**: Automatic HTTP 401 detection, RFC 9728 / RFC 8414 / RFC 7591 (DCR) + PKCE S256 browser authorization with local loopback callback, manual Client ID + fixed callback port fallback for non-DCR providers, per-upstream token isolation (`oauth-tokens.json`), automatic background & on-401 token refresh, and automatic tool probing upon sign-in.",
+          "notes": "## v0.2.0 更新内容\n\n- **智能快捷导入**：支持粘贴文档链接（含 GitHub 仓库）、Markdown、命令行（`claude mcp add` / `codex mcp add` / `npx` / `uvx`）、cURL 或 JSON，本地快速提取候选 MCP / HTTP API 并生成密钥占位符填空表。\n- **远程 MCP OAuth 2.1 浏览器实时授权**：支持 HTTP 401 自动识别、RFC 9728 / RFC 8414 / RFC 7591（DCR）+ PKCE S256 浏览器登录与本地回环回调、非 DCR 手动 Client ID 兜底、多上游令牌隔离存储与静默自动续期。",
           "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.2.0"
-        },
-        {
-          "version": "0.1.0",
-          "publishedAt": "2026-12-05T05:52:19Z",
-          "notes": "# Changelog\n\n## 0.1.0 - 2026-12-05\n\n- Initial release of **MCP Unified Gateway** (`manifestVersion: 2`, Desktop + Web cross-platform, zero external dependencies).\n- Local single Streamable HTTP MCP gateway (`/mcp` progressive 4-meta-tool mode + direct flatten mode, plus per-category direct endpoints `/mcp/c/<slug>`).\n- Full CRUD for custom categories, upstream MCP servers (`stdio` / `Streamable HTTP` / `SSE` + `mcpServers` JSON batch import), custom HTTP API tools (form, cURL auto-parser, OpenAPI 3 JSON import), per-tool overrides, and local AI client sync targets.\n- One-click copy config snippets for Claude Code CLI, Codex `config.toml`, Cursor / Antigravity / generic HTTP JSON, Claude Desktop (`mcp-remote`), and Group Chat / Group Memory instructions.\n- One-click local AI client sync with comment-preserving Codex TOML patching and automatic pre-write backups & restore.\n- Built-in Tool Playground, call audit logs, JSON export/import, and user-customizable data storage directory with automatic migration.",
-          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.1.0"
         }
       ]
     },
@@ -2420,7 +2420,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9183,
+      "downloads": 9185,
       "categories": [
         "interface",
         "workflow"
@@ -2501,7 +2501,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 2430,
+      "downloads": 2431,
       "categories": [
         "interface",
         "workflow"
@@ -2633,7 +2633,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 744,
+      "downloads": 745,
       "categories": [
         "workflow",
         "tools"
