@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T00:26:29.829Z",
+  "generatedAt": "2026-12-06T00:36:41.374Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1550,7 +1550,7 @@
     },
     {
       "id": "mcp-gateway",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "name": {
         "en": "MCP Unified Gateway",
         "zh-CN": "MCP 聚合网关"
@@ -1573,17 +1573,17 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.1/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.0/preview-catalog.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.0/preview-targets.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.0/preview-settings.png"
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.1/preview-catalog.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.1/preview-targets.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.1/preview-settings.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.0/mcp-gateway-0.3.0.zip",
-      "sha256": "9265183ce77220dfa4172d7a9f7295c9d5c4264f32d00ec68a00109dd5c9685f",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.3.1/mcp-gateway-0.3.1.zip",
+      "sha256": "1b50f21c140ee16a0202a81eb170f8239e4e66cdc53d5ecb04727ea944957ba0",
       "slots": [],
       "publishedAt": "2026-12-05T06:12:53Z",
-      "updatedAt": "2026-12-06T00:22:34Z",
+      "updatedAt": "2026-12-06T00:30:25Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1594,6 +1594,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.3.1",
+          "publishedAt": "2026-12-06T00:30:25Z",
+          "notes": "## Hardening & Fixes in v0.3.1\n\n- **Performance & Concurrency**: Added 15s TTL caching & in-flight coalescing for CodexHost session discovery on routine `overview` reads, guarded backend `poll()` against `cancel()` races, enforced a 10-minute session timeout, and replaced `setInterval` with non-reentrant chained `setTimeout` + bounded error cutoff.\n- **Parsing Robustness**: Replaced naive brace slicing with a string/escape-aware balanced JSON object scanner (immune to prose path placeholders like `/v1/orders/{orderId}`), added strict `http(s)://` validation for remote MCPs, inline `stdio` command/args splitting, and CLI arg placeholder detection & fill-back (preserving `--flag=` / `Bearer ` prefixes).\n- **Security & UX Polish**: Switched parser isolation workspace to per-instance `0700` `mkdtemp` deleted on `dispose()`, bounded HTTP doc fetches to 512 KiB while rejecting binary MIME types, preserved modal input focus & scroll position across re-renders (with IME-safe `Escape`), and unified backend `PLUGIN_VERSION` from `manifest.json`.",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.1"
+        },
         {
           "version": "0.3.0",
           "publishedAt": "2026-12-06T00:22:34Z",
