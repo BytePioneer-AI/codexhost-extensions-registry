@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T01:05:13.984Z",
+  "generatedAt": "2026-12-06T01:06:44.502Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -439,7 +439,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 307,
+      "downloads": 308,
       "categories": [
         "interface",
         "workflow"
