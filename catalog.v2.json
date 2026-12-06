@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T04:02:56.628Z",
+  "generatedAt": "2026-12-06T05:21:39.570Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -213,7 +213,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
       "stars": 0,
-      "downloads": 26,
+      "downloads": 27,
       "categories": [
         "workflow",
         "tools",
@@ -366,7 +366,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 710,
+      "downloads": 712,
       "categories": [
         "analytics",
         "interface"
@@ -440,7 +440,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 310,
+      "downloads": 312,
       "categories": [
         "interface",
         "workflow"
@@ -564,7 +564,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 302,
+      "downloads": 306,
       "categories": [
         "appearance",
         "interface"
@@ -694,7 +694,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "appearance",
         "interface"
@@ -804,7 +804,7 @@
     },
     {
       "id": "codexhost-prompt-enhancer",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "name": {
         "en": "Prompt++",
         "zh-CN": "Prompt++"
@@ -826,16 +826,16 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ai-dachui/codexhost-prompt-enhancer/releases/download/v1.4.0/prompt-plus.png",
+      "icon": "https://github.com/ai-dachui/codexhost-prompt-enhancer/releases/download/v1.4.1/prompt-plus.png",
       "screenshots": [
-        "https://github.com/ai-dachui/codexhost-prompt-enhancer/releases/download/v1.4.0/prompt-plus-trials.png",
-        "https://github.com/ai-dachui/codexhost-prompt-enhancer/releases/download/v1.4.0/prompt-plus-tools.png"
+        "https://github.com/ai-dachui/codexhost-prompt-enhancer/releases/download/v1.4.1/prompt-plus-trials.png",
+        "https://github.com/ai-dachui/codexhost-prompt-enhancer/releases/download/v1.4.1/prompt-plus-tools.png"
       ],
-      "downloadUrl": "https://github.com/ai-dachui/codexhost-prompt-enhancer/releases/download/v1.4.0/codexhost-prompt-enhancer-1.4.0.zip",
-      "sha256": "0de7c6d63d9f7d302556b446b9fc754536ac185cca042fe4f0cfbb7297df7a27",
+      "downloadUrl": "https://github.com/ai-dachui/codexhost-prompt-enhancer/releases/download/v1.4.1/codexhost-prompt-enhancer-1.4.1.zip",
+      "sha256": "9b032055d66a1030102526719da80a8d4b7873bdf26b78e2bc10b03de830ec8b",
       "slots": [],
       "publishedAt": "2026-11-27T19:21:00Z",
-      "updatedAt": "2026-12-02T02:53:34Z",
+      "updatedAt": "2026-12-06T05:19:36Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -848,6 +848,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.4.1",
+          "publishedAt": "2026-12-06T05:19:36Z",
+          "notes": "## 三端常用功能\n\n- CodexHost 网页和独立壳可以打开聊天工具，使用模板、参考历史、提示词库和插入。上次选择的模板和参考历史会记住。\n- 小地图和消息书签仍只在官方 Codex 桌面显示。\n\n个人版的知识增强、划词开关和第二大脑开关没有进入这个包。",
+          "url": "https://github.com/ai-dachui/codexhost-prompt-enhancer/releases/tag/v1.4.1"
+        },
         {
           "version": "1.4.0",
           "publishedAt": "2026-12-02T02:53:34Z",
@@ -945,7 +951,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 0,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "interface",
         "workflow"
@@ -1106,7 +1112,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 55,
+      "downloads": 57,
       "categories": [
         "interface",
         "tools"
@@ -1157,7 +1163,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 121,
+      "downloads": 122,
       "categories": [
         "tools",
         "workflow"
@@ -1286,7 +1292,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 128,
+      "downloads": 129,
       "categories": [
         "appearance",
         "interface"
@@ -1503,7 +1509,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 0,
-      "downloads": 11,
+      "downloads": 13,
       "categories": [
         "interface"
       ],
@@ -1647,7 +1653,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 241,
+      "downloads": 242,
       "categories": [
         "integrations",
         "tools"
@@ -1724,7 +1730,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 250,
+      "downloads": 252,
       "categories": [
         "integrations",
         "tools",
@@ -1800,7 +1806,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 320,
+      "downloads": 321,
       "categories": [
         "interface"
       ],
@@ -1879,7 +1885,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 60,
+      "downloads": 61,
       "categories": [
         "appearance",
         "workflow",
@@ -1954,7 +1960,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 192,
+      "downloads": 193,
       "categories": [
         "appearance",
         "interface",
@@ -2038,7 +2044,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 236,
+      "downloads": 238,
       "categories": [
         "workflow",
         "tools"
@@ -2097,7 +2103,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 172,
+      "downloads": 175,
       "categories": [
         "workflow",
         "tools"
@@ -2250,7 +2256,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 410,
+      "downloads": 412,
       "categories": [
         "workflow",
         "interface"
@@ -2422,7 +2428,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9203,
+      "downloads": 9214,
       "categories": [
         "interface",
         "workflow"
@@ -2503,7 +2509,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 2735,
+      "downloads": 2842,
       "categories": [
         "interface",
         "workflow"
@@ -2578,7 +2584,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 58,
+      "downloads": 65,
       "categories": [
         "tools",
         "workflow"
@@ -2635,7 +2641,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 756,
+      "downloads": 764,
       "categories": [
         "workflow",
         "tools"
@@ -2840,7 +2846,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 1,
-      "downloads": 166,
+      "downloads": 167,
       "categories": [
         "appearance",
         "interface"
