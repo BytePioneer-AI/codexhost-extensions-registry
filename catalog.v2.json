@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T05:26:07.062Z",
+  "generatedAt": "2026-12-06T05:27:37.151Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -366,7 +366,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 712,
+      "downloads": 713,
       "categories": [
         "analytics",
         "interface"
@@ -694,7 +694,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 19,
+      "downloads": 20,
       "categories": [
         "appearance",
         "interface"
@@ -1856,7 +1856,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 322,
+      "downloads": 323,
       "categories": [
         "interface"
       ],
@@ -2478,7 +2478,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9216,
+      "downloads": 9217,
       "categories": [
         "interface",
         "workflow"
@@ -2559,7 +2559,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 2843,
+      "downloads": 2844,
       "categories": [
         "interface",
         "workflow"
