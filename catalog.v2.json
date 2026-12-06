@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T05:21:39.570Z",
+  "generatedAt": "2026-12-06T05:26:07.062Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -886,7 +886,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 48,
+      "downloads": 49,
       "categories": [
         "workflow",
         "tools"
@@ -1789,6 +1789,56 @@
       ]
     },
     {
+      "id": "mobile-ux",
+      "version": "1.0.0",
+      "name": {
+        "en": "Mobile UX",
+        "zh-CN": "移动端体验优化"
+      },
+      "description": {
+        "en": "Keep the composer in place while scrolling, switch conversations from the phone toolbar, and open session actions from the bottom of the screen.",
+        "zh-CN": "优化手机上的菜单、滚动和输入体验。快速翻看消息时输入框留在原位，会话、文件夹和分区操作从屏幕底部打开。"
+      },
+      "details": {
+        "en": "On iPhone, the composer sits above the keyboard. Scroll through a long action sheet with the title and back button in view, then tap above the sheet to return to the sidebar. Settings open one group at a time.",
+        "zh-CN": "在 iPhone 上打字时，输入框贴着键盘。滑动操作列表时，标题和返回键保持可见，最后一项可以滑到手势区上方。轻点面板上方回到侧栏。设置按分组逐级打开。"
+      },
+      "author": "yuanruoyu515",
+      "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
+      "stars": 0,
+      "categories": [
+        "interface"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.0.0/icon.png",
+      "screenshots": [
+        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.0.0/navigation.png",
+        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.0.0/session-actions.png",
+        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.0.0/scroll.png",
+        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.0.0/keyboard.png"
+      ],
+      "downloadUrl": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.0.0/mobile-ux-1.0.0.zip",
+      "sha256": "f574f7fd535bd293562a10fe888b97087eb0b13fe9ad664c7b6ca23711981064",
+      "slots": [],
+      "publishedAt": "2026-12-06T05:24:28Z",
+      "updatedAt": "2026-12-06T05:24:28Z",
+      "format": "codexhost",
+      "targets": [
+        "web"
+      ],
+      "apis": {
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-06T05:24:28Z",
+          "notes": "在 CodexHost 插件市场搜索「移动端体验优化」或「Mobile UX」即可安装。手动安装请下载下方的 `mobile-ux-1.0.0.zip`。\n\n- 从手机顶部的标签切换会话。快速翻看较早的消息时，输入框停在底部。\n- 从侧栏打开会话、文件夹或分区操作。菜单贴着屏幕底边，滑动时标题和返回键保持可见。\n- 在 iPhone 主屏幕 PWA 中打字时，输入框跟随键盘。手机设置按分组逐级打开。\n\nFor CodexHost Web on phones. The composer stays within reach while you scroll, and session actions open from the bottom of the screen.",
+          "url": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
       "id": "model-tier-picker",
       "version": "0.2.6",
       "name": {
@@ -1806,7 +1856,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 321,
+      "downloads": 322,
       "categories": [
         "interface"
       ],
@@ -2256,7 +2306,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 412,
+      "downloads": 413,
       "categories": [
         "workflow",
         "interface"
@@ -2428,7 +2478,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9214,
+      "downloads": 9216,
       "categories": [
         "interface",
         "workflow"
@@ -2509,7 +2559,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 2842,
+      "downloads": 2843,
       "categories": [
         "interface",
         "workflow"
@@ -2584,7 +2634,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 65,
+      "downloads": 66,
       "categories": [
         "tools",
         "workflow"
@@ -2641,7 +2691,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 764,
+      "downloads": 765,
       "categories": [
         "workflow",
         "tools"
