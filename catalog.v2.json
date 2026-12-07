@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T04:55:18.998Z",
+  "generatedAt": "2026-12-07T04:58:41.601Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -739,6 +739,86 @@
       ]
     },
     {
+      "id": "claude-vps-sessions",
+      "version": "0.5.0",
+      "name": {
+        "en": "Claude VPS Sessions",
+        "zh-CN": "Claude VPS 会话管理"
+      },
+      "description": {
+        "en": "Manage Claude Code sessions and storage on the VPS used by Claude VPS Bridge on Desktop and Web, with a slot-free floating connection status widget.",
+        "zh-CN": "在 Desktop 与 Web 两端管理 Claude VPS Bridge 所用 VPS 上的 Claude Code 会话与存储，并提供不冲突的悬浮连接状态挂件。"
+      },
+      "details": {
+        "en": "Adds a **VPS Sessions** management page on both Desktop and Web, a native right-sidebar workspace tab on Web/Desktop Shell, and a collapsible floating connection status widget (no exclusive sidebar slots claimed, so it coexists cleanly with Sidebar Thread Tree).\n\n- **Sessions / Archive**: list Claude Code sessions on the VPS with their Windows project, last activity and size. Archive moves a session out of reach of Claude without losing data; restore puts it back. Permanent deletion is only available in the archive.\n- **Storage**: preview and clean up bridge data whose session no longer exists, archive leftovers and old local task logs. Relays on the VPS are listed for reference.\n- **Claude Code**: shows the version installed on the VPS and updates it with the official `claude update`.\n- **Floating status widget**: green when connected, amber while reconnecting or update pending, red when unavailable; drag to move, click for route and last switch details, or hide in extension settings.\n\nRunning sessions, or sessions whose state cannot be confirmed, are never touched. Requires Claude VPS Bridge 0.16.0 or later; features the installed bridge does not offer are hidden. The extension only talks to the bridge through its management entry `admin.mjs`; the bridge works without it.",
+        "zh-CN": "在 Desktop 设置和 Web 插件工作区提供 **VPS 会话** 管理页，在 Web/独立桌面壳开放原生右侧栏标签页入口，并在主窗口提供可拖动、可隐藏的悬浮连接状态挂件（不占用侧栏独占槽位，可与「侧栏委派树」等扩展同时启用）。\n\n- **会话 / 归档**：列出 VPS 上的 Claude Code 会话，显示所属 Windows 项目、最后活动时间和大小。归档会把会话移出 Claude 的可见范围，数据不丢失，可以恢复；只能在归档里永久删除。\n- **存储清理**：预览并清理已没有对应会话的桥接数据、归档残留和过期的本机任务日志；同时列出 VPS 上的 relay 供参考。\n- **Claude Code**：显示 VPS 上安装的版本，可用官方 `claude update` 更新。\n- **悬浮状态挂件**：已连接为绿色，重连中或待重启生效为琥珀色，不可用为红色；可拖动位置，点击展开查看线路与最近一次切换，或在扩展设置中关闭。\n\n正在运行或无法确认已停止的会话不会被处理。需要 Claude VPS Bridge 0.16.0 或更新版本；桥接未提供的功能会自动隐藏。扩展只通过桥接的管理入口 `admin.mjs` 工作；不装扩展时桥接照常运行。"
+      },
+      "author": "vv-get-ti",
+      "repository": "https://github.com/vv-get-ti/claude-vps-bridge",
+      "stars": 5,
+      "categories": [
+        "workflow",
+        "tools",
+        "interface"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/vv-get-ti/claude-vps-bridge/releases/download/ext-v0.5.0/icon.png",
+      "screenshots": [
+        "https://github.com/vv-get-ti/claude-vps-bridge/releases/download/ext-v0.5.0/sessions.png",
+        "https://github.com/vv-get-ti/claude-vps-bridge/releases/download/ext-v0.5.0/confirm.png",
+        "https://github.com/vv-get-ti/claude-vps-bridge/releases/download/ext-v0.5.0/storage.png"
+      ],
+      "downloadUrl": "https://github.com/vv-get-ti/claude-vps-bridge/releases/download/ext-v0.5.0/claude-vps-sessions-0.5.0.zip",
+      "sha256": "c97c86526754f0b52d1cf94a3bb52e8d3627155490a3fc166ad7e06275e663a6",
+      "slots": [],
+      "publishedAt": "2026-12-05T17:30:25Z",
+      "updatedAt": "2026-12-05T17:30:25Z",
+      "minCodexHostVersion": "0.24.0",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "widget": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.17.0",
+          "publishedAt": "2026-12-05T16:29:40Z",
+          "notes": "跟进官方 **CodexHost 0.35.1**，同步升级可选扩展至 **0.3.0**（`manifestVersion: 2`），并完成一轮响应速度优化。\n\n### 主要变化\n\n- **CodexHost 0.35.1 适配**：支持无状态历史冷读（`readSnapshot`）、草稿预热惰性创建（`prewarm`）、自主轮次本机状态同步、`stopBackgroundWork()`、`staticCatalog`、`normalizeStoredModelRef`、`inspectAccounts` / `balance` / `refreshBalance`、17 项标准错误码、原生计划工具（`TodoWrite` / `Task*`）、群聊与角色委派（`group` / `host` / `project` / `--role`）以及 VPS 端 Claude Code 更新策略与 `confirmedVersion` 确认门禁。\n- **响应速度优化**：打开会话与结束轮次控制往返合并（4→2、2→1）；允许执行的只读工具在 `PreToolUse` 预检同一次往返内预取结果（受写操作代际隔离保护，存在 `PostToolUse` / `PostToolUseFailure` 钩子时自动跳过）；`workspace-guard.py` 直连 Unix 域套接字；`projectEnvironment` 并发扫描与校验缓存；通过宿主原生 `warmup` 钩子静默预热 SSH 长连接并缓存 30 秒只读健康检查与 `Export-CodexHostBridgeContext.ps1`。\n- **浏览器 MCP 加固**：`remote/mcp-local.py` 连接过期时在锁内单次重连并恢复工具目录，未重新导航前不盲目复用旧页面。\n- **可选扩展 0.3.0（`claude-vps-sessions-0.3.0.zip`）**：升级至 `manifestVersion: 2`，同时适配 Desktop 设置页、Web 工作区与原生右侧栏 **VPS 会话** 标签页，修复 CodexHost 0.35.1 三层 `host-extensions/<id>/<uuid>` 目录下找不到 `admin.mjs` 的问题。\n\n### 升级说明\n\n- **插件升级**：运行 `.\\install.ps1` 后执行 `codexhost stop` 再重新打开 CodexHost，并用 `node .\\plugin\\diagnose.mjs` 确认 `plugin-activation: current`。\n- **可选扩展更新**：在 CodexHost Console 的 **扩展** 页上传本 Release 附带的 `claude-vps-sessions-0.3.0.zip` 或填入 `https://github.com/vv-get-ti/claude-vps-bridge/tree/main/extension`（无需重启 Desktop）。\n- 完整更新记录见 [CHANGELOG.md](https://github.com/vv-get-ti/claude-vps-bridge/blob/main/CHANGELOG.md)，校验值见 `SHA256SUMS.txt`。",
+          "url": "https://github.com/vv-get-ti/claude-vps-bridge/releases/tag/v0.17.0"
+        },
+        {
+          "version": "0.5.0",
+          "publishedAt": "2026-12-05T17:30:25Z",
+          "notes": "**Claude VPS 会话管理 (`claude-vps-sessions`) 0.5.0**\n\n- **全线路并发测速与一键切换首选线路**：并发探测所有已配置 SSH 线路（如直连 / SOCKS5 代理 / cloudflared 隧道），同时显示**冷握手耗时**与**连接后真实对话往返延迟（ms）**并标注最快线路；在页面顶部点击任意线路即可一键设为首选（断线仍自动容灾切备用）。\n- **单次 SSH 拉取与真实会话标题**：合并活动/归档会话为单次 SSH 拉取（`scope: \"all\"`），并自动剥离桥接系统上下文前缀，直接显示你发的第一句真实内容。\n- **UI 精修**：移除与宿主顶栏重复的标题栏和异常图标，修复悬浮胶囊切换文字后靠右边缘裁切问题。\n\n校验值见 `SHA256SUMS.txt`。",
+          "url": "https://github.com/vv-get-ti/claude-vps-bridge/releases/tag/ext-v0.5.0"
+        },
+        {
+          "version": "ext-v0.4.0",
+          "publishedAt": "2026-12-05T17:17:19Z",
+          "notes": "**Claude VPS 会话管理 (`claude-vps-sessions`) 0.4.0**\n\n### 全新视觉与图标\n- **全新 Clawd 云桥图标**：暖象牙纸感底色 + 陶土橘 Clawd 机器人 + 青灰弧线云桥与在线绿光点（256×256 高清 PNG）。\n- **青瓷云桥（Porcelain Teal × Terracotta）界面重设计**：清透青白渐变 Hero 连接面板、等宽数字 KPI 指标卡（实测延迟 / 活动会话 / Claude Code 版本）、分段胶囊页签与大圆角会话卡片，完整适配浅色 / 深色主题。\n\n### 极致性能与真实连通测速\n- **零子进程实时状态（`~0.28 ms`，空闲 CPU 趋近 `0%`）**：`backend.mjs` 进程内直读并按 `mtime` 缓存状态文件，彻底取消此前每 15 秒启动 `node.exe` 子进程与 500 ms 轮询的开销。\n- **一键真实连通测速（`bridge.probe`）**：管理页顶部与悬浮挂件均可一键触发轻量 SSH 探测，直接展示实际连通状态、所走线路与真实往返延迟（ms），明确区分 **已连接 / 已就绪（待机）/ 重连中 / 不可用**。\n- **管理页秒开（SWR 内存缓存）**：重新打开「VPS 会话」直接秒出缓存列表并后台静默刷新，轮询步进加速至 80 ms 起步。\n- **零槽位冲突悬浮挂件**：不占用 `sidebar.thread-badge`，与「侧栏委派树」完美共存；高 22px 紧凑胶囊或一键缩为 22×22px 极简圆点，全屏任意拖动并自动翻转弹窗。\n\n校验值见 `SHA256SUMS.txt`。",
+          "url": "https://github.com/vv-get-ti/claude-vps-bridge/releases/tag/ext-v0.4.0"
+        },
+        {
+          "version": "ext-v0.3.3",
+          "publishedAt": "2026-12-05T16:55:27Z",
+          "notes": "**Claude VPS 会话管理 (`claude-vps-sessions`) 0.3.3**\n\n- **更小更不打扰的悬浮状态挂件**：默认改为高 `22px` 超紧凑胶囊（平时半透明淡化、悬停高亮），点击卡片内「缩成圆点」可进一步缩为 `22×22px` 极简状态圆点（记住偏好）。\n- **全窗口顺滑拖动与自动翻转**：按实际控件尺寸贴边限位，可拖到主窗口任意边缘与角落并记住位置；弹窗根据所处象限自动朝屏幕内侧展开，不再被裁切。\n\n校验值见 `SHA256SUMS.txt`。",
+          "url": "https://github.com/vv-get-ti/claude-vps-bridge/releases/tag/ext-v0.3.3"
+        },
+        {
+          "version": "ext-v0.3.2",
+          "publishedAt": "2026-12-05T16:52:46Z",
+          "notes": "**Claude VPS 会话管理 (`claude-vps-sessions`) 0.3.2**\n\n- **修复 Windows 隔离后端连接失败**：CodexHost 0.35.1 启动扩展后端进程时使用精简环境变量白名单，会省略 `ProgramData` / `COMSPEC`，导致 Windows OpenSSH（`ssh.exe`）启动即静默退出 255（界面提示“无法连接 VPS 会话管理入口”）。本版在 `backend.mjs` 补齐 Windows 核心系统环境变量后立即恢复正常。\n- 延续 `0.3.1` 的零侧栏槽位冲突与跨端悬浮连接状态挂件（`widget`）。\n\n校验值见 `SHA256SUMS.txt`。",
+          "url": "https://github.com/vv-get-ti/claude-vps-bridge/releases/tag/ext-v0.3.2"
+        }
+      ]
+    },
+    {
       "id": "codexhost-chat-width",
       "version": "0.1.2",
       "name": {
@@ -1435,6 +1515,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "workflow",
         "tools",
@@ -1689,7 +1770,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 0,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "integrations",
         "tools",
@@ -2761,7 +2842,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 121,
+      "downloads": 122,
       "categories": [
         "tools",
         "workflow"
