@@ -634,3 +634,238 @@ test("D1 role likes lazily create role_likes table, enforce validation, and cach
     }
   }
 });
+
+test("D1 extension likes lazily create extension_likes table, expose likes on /stats.json and /extensions/likes.json, and validate POST /extensions/like", async () => {
+  const db = createSqliteD1();
+  // Simulate a pre-migration D1 database where extension_likes does not exist yet.
+  db.sqlite.exec("DROP TABLE extension_likes");
+
+  let d1SelectCount = 0;
+  const originalPrepare = db.prepare.bind(db);
+  const countingDb = {
+    ...db,
+    prepare(sql) {
+      if (/^\s*SELECT\s+id,\s*likes\s+FROM\s+extension_likes\b/iu.test(sql)) {
+        d1SelectCount += 1;
+      }
+      return originalPrepare(sql);
+    },
+  };
+
+  const cacheEntries = new Map();
+  const mockCache = {
+    async match(req) {
+      const key = typeof req === "string" ? req : req.url;
+      const hit = cacheEntries.get(key);
+      return hit ? hit.clone() : undefined;
+    },
+    async put(req, res) {
+      const key = typeof req === "string" ? req : req.url;
+      cacheEntries.set(key, res.clone());
+    },
+    async delete(req) {
+      const key = typeof req === "string" ? req : req.url;
+      return cacheEntries.delete(key);
+    },
+  };
+
+  const hasCaches = Object.hasOwn(globalThis, "caches");
+  const originalCaches = globalThis.caches;
+  Object.defineProperty(globalThis, "caches", {
+    value: { default: mockCache },
+    configurable: true,
+    writable: true,
+  });
+
+  try {
+    const env = { STATS_DB: countingDb };
+    const ctx = makeCtx();
+
+    // 1. Empty table returns empty likes map on /extensions/likes.json and populates Edge Cache.
+    const emptyRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/extensions/likes.json?v=1", { method: "GET" }),
+      env,
+      ctx,
+    );
+    await ctx.flush();
+    assert.equal(emptyRes.status, 200);
+    assert.equal(emptyRes.headers.get("cache-control"), "public, max-age=60, s-maxage=60");
+    assert.deepEqual((await emptyRes.json()).likes, {});
+    assert.equal(d1SelectCount, 1);
+
+    // 2. Second GET with different query string hits Edge Cache (zero new D1 queries).
+    const cachedRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/extensions/likes.json?v=2", { method: "GET" }),
+      env,
+      ctx,
+    );
+    assert.equal(cachedRes.status, 200);
+    assert.deepEqual((await cachedRes.json()).likes, {});
+    assert.equal(d1SelectCount, 1);
+
+    // 3. Seed an install and warm /stats.json cache before liking.
+    const installRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/install/sidebar-thread-tree", { method: "POST" }),
+      env,
+      ctx,
+    );
+    assert.equal(installRes.status, 200);
+    const statsBefore = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/stats.json", { method: "GET" }),
+      env,
+      ctx,
+    );
+    await ctx.flush();
+    assert.equal(statsBefore.status, 200);
+    const statsBeforeBody = await statsBefore.json();
+    assert.deepEqual(statsBeforeBody.downloads, { "sidebar-thread-tree": 1 });
+    assert.deepEqual(statsBeforeBody.likes, {});
+
+    // 4. POST /extensions/like with default delta = 1 and explicit delta = 3.
+    const like1 = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/extensions/like", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: "sidebar-thread-tree" }),
+      }),
+      env,
+      ctx,
+    );
+    await ctx.flush();
+    assert.equal(like1.status, 200);
+    assert.equal(like1.headers.get("cache-control"), "no-store");
+    assert.deepEqual(await like1.json(), { ok: true, id: "sidebar-thread-tree", likes: 1 });
+
+    const like2 = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/extensions/like", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: "sidebar-thread-tree", delta: 3 }),
+      }),
+      env,
+      ctx,
+    );
+    await ctx.flush();
+    assert.equal(like2.status, 200);
+    assert.deepEqual(await like2.json(), { ok: true, id: "sidebar-thread-tree", likes: 4 });
+
+    // 5. Reject invalid IDs and out-of-range deltas.
+    for (const badBody of [
+      { id: "Bad_ID" },
+      { id: "-leading-dash" },
+      { id: "double--dash" },
+      { id: "" },
+      { id: "sidebar-thread-tree", delta: 0 },
+      { id: "sidebar-thread-tree", delta: 6 },
+      { id: "sidebar-thread-tree", delta: 1.5 },
+      { id: "sidebar-thread-tree", delta: "2" },
+    ]) {
+      const badRes = await worker.fetch(
+        new Request("https://ext-stats.chost.dev/extensions/like", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(badBody),
+        }),
+        env,
+        ctx,
+      );
+      assert.equal(badRes.status, 400);
+    }
+
+    // 6. POST /extensions/like invalidated Edge Cache for both /extensions/likes.json and /stats.json.
+    const updatedLikesRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/extensions/likes.json", { method: "GET" }),
+      env,
+      ctx,
+    );
+    await ctx.flush();
+    assert.equal(updatedLikesRes.status, 200);
+    assert.deepEqual((await updatedLikesRes.json()).likes, { "sidebar-thread-tree": 4 });
+
+    const statsAfter = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/stats.json", { method: "GET" }),
+      env,
+      ctx,
+    );
+    await ctx.flush();
+    assert.equal(statsAfter.status, 200);
+    const statsAfterBody = await statsAfter.json();
+    assert.deepEqual(statsAfterBody.downloads, { "sidebar-thread-tree": 1 });
+    assert.deepEqual(statsAfterBody.downloads7d, { "sidebar-thread-tree": 1 });
+    assert.deepEqual(statsAfterBody.likes, { "sidebar-thread-tree": 4 });
+
+    // 7. Missing storage bindings return 503 on cold cache.
+    cacheEntries.clear();
+    const unavailGetCold = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/extensions/likes.json", { method: "GET" }),
+      {},
+      ctx,
+    );
+    assert.equal(unavailGetCold.status, 503);
+    const unavailPost = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/extensions/like", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: "sidebar-thread-tree" }),
+      }),
+      {},
+      ctx,
+    );
+    assert.equal(unavailPost.status, 503);
+  } finally {
+    if (hasCaches) {
+      Object.defineProperty(globalThis, "caches", {
+        value: originalCaches,
+        configurable: true,
+        writable: true,
+      });
+    } else {
+      delete globalThis.caches;
+    }
+  }
+});
+
+test("D1 GET /stats.json and GET /extensions/likes.json degrade gracefully if extension_likes table is missing and cannot be created", async () => {
+  const db = createSqliteD1();
+  db.sqlite.exec("DROP TABLE extension_likes");
+  await db
+    .prepare(`INSERT INTO extension_downloads (id, downloads, updated_at) VALUES (?, ?, ?)`)
+    .bind("focus-pomodoro", 7, "2026-11-28T00:00:00Z")
+    .run();
+
+  const originalPrepare = db.prepare.bind(db);
+  const readOnlyNoLikesDb = {
+    ...db,
+    prepare(sql) {
+      if (/CREATE TABLE IF NOT EXISTS extension_likes/iu.test(sql)) {
+        return {
+          bind() {
+            return this;
+          },
+          async run() {
+            throw new Error("no such table: extension_likes");
+          },
+        };
+      }
+      return originalPrepare(sql);
+    },
+  };
+
+  const statsRes = await worker.fetch(
+    new Request("https://ext-stats.chost.dev/stats.json", { method: "GET" }),
+    { STATS_DB: readOnlyNoLikesDb },
+    makeCtx(),
+  );
+  assert.equal(statsRes.status, 200);
+  const stats = await statsRes.json();
+  assert.deepEqual(stats.downloads, { "focus-pomodoro": 7 });
+  assert.deepEqual(stats.likes, {});
+
+  const likesRes = await worker.fetch(
+    new Request("https://ext-stats.chost.dev/extensions/likes.json", { method: "GET" }),
+    { STATS_DB: readOnlyNoLikesDb },
+    makeCtx(),
+  );
+  assert.equal(likesRes.status, 200);
+  assert.deepEqual((await likesRes.json()).likes, {});
+});

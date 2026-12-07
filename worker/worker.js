@@ -5,10 +5,12 @@ import {
   parseHeartbeatPayload,
   queryDashboardOverview,
   readBoundedJson,
+  readExtensionLikesD1,
   readExtensionStatsD1,
   readRoleLikesD1,
   readWorkerMetaD1,
   recordExtensionInstallD1,
+  recordExtensionLikeD1,
   recordHeartbeat,
   recordRoleLikeD1,
   verifyDashboardToken,
@@ -17,6 +19,7 @@ import {
 import { renderDashboardHtml } from "./dashboard-html.js";
 
 const prefix = "count:";
+const extensionLikePrefix = "ext-like:";
 const roleLikePrefix = "role-like:";
 const syncMetaKey = "meta:last-sync-check";
 const statsSnapshotKey = "meta:stats-snapshot";
@@ -30,6 +33,7 @@ const syncCooldownCacheControl = "public, max-age=60";
 const graphqlEndpoint = "https://api.github.com/graphql";
 const graphqlRepoBatchSize = 40;
 const statsCacheControl = "public, max-age=300, s-maxage=300";
+const extensionLikesCacheControl = "public, max-age=60, s-maxage=60";
 const roleLikesCacheControl = "public, max-age=60, s-maxage=60";
 
 const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/u;
@@ -447,23 +451,55 @@ function readCount(value) {
   return Number.isSafeInteger(count) ? count : undefined;
 }
 
-async function snapshot(kv) {
+async function snapshotStats(kv) {
   const downloads = Object.create(null);
+  const likes = Object.create(null);
   let cursor;
   while (true) {
-    const page = await kv.list({ prefix, cursor });
+    const page = await kv.list({ cursor });
     const keys = page.keys
       .map(({ name }) => name)
-      .filter((key) => idPattern.test(key.slice(prefix.length)));
+      .filter(
+        (key) =>
+          (key.startsWith(prefix) && idPattern.test(key.slice(prefix.length))) ||
+          (key.startsWith(extensionLikePrefix) &&
+            idPattern.test(key.slice(extensionLikePrefix.length))),
+      );
     // KV bulk reads accept at most 100 keys per call.
     for (let offset = 0; offset < keys.length; offset += 100) {
       const values = await kv.get(keys.slice(offset, offset + 100));
       for (const [key, value] of values) {
         const count = readCount(value);
-        if (count !== undefined) downloads[key.slice(prefix.length)] = count;
+        if (count === undefined) continue;
+        if (key.startsWith(prefix)) {
+          downloads[key.slice(prefix.length)] = count;
+        } else if (key.startsWith(extensionLikePrefix)) {
+          likes[key.slice(extensionLikePrefix.length)] = count;
+        }
       }
     }
-    if (page.list_complete) return downloads;
+    if (page.list_complete) return { downloads, likes };
+    cursor = page.cursor;
+  }
+}
+
+async function snapshotExtensionLikes(kv) {
+  const likes = Object.create(null);
+  let cursor;
+  while (true) {
+    const page = await kv.list({ prefix: extensionLikePrefix, cursor });
+    const keys = page.keys
+      .map(({ name }) => name)
+      .filter((key) => idPattern.test(key.slice(extensionLikePrefix.length)));
+    // KV bulk reads accept at most 100 keys per call.
+    for (let offset = 0; offset < keys.length; offset += 100) {
+      const values = await kv.get(keys.slice(offset, offset + 100));
+      for (const [key, value] of values) {
+        const count = readCount(value);
+        if (count !== undefined) likes[key.slice(extensionLikePrefix.length)] = count;
+      }
+    }
+    if (page.list_complete) return likes;
     cursor = page.cursor;
   }
 }
@@ -526,7 +562,8 @@ async function readStoredStatsSnapshot(kv) {
     if (!downloads || typeof parsed?.generatedAt !== "string") return null;
     const downloads7d =
       normalizeDownloadsMap(parsed?.downloads7d, { positiveOnly: true }) ?? Object.create(null);
-    return { generatedAt: parsed.generatedAt, downloads, downloads7d };
+    const likes = normalizeDownloadsMap(parsed?.likes) ?? Object.create(null);
+    return { generatedAt: parsed.generatedAt, downloads, downloads7d, likes };
   } catch {
     return null;
   }
@@ -553,13 +590,14 @@ export async function refreshStatsSnapshot(kv, { nowMs = Date.now(), force = fal
     }
   }
 
-  const downloads = await snapshot(kv);
+  const { downloads, likes } = await snapshotStats(kv);
   const downloads7d = Object.create(null);
-  const payload = { generatedAt: new Date(nowMs).toISOString(), downloads, downloads7d };
+  const payload = { generatedAt: new Date(nowMs).toISOString(), downloads, downloads7d, likes };
   const changed =
     !existing ||
     !downloadsEqual(existing.downloads, downloads) ||
-    !downloadsEqual(existing.downloads7d, downloads7d);
+    !downloadsEqual(existing.downloads7d, downloads7d) ||
+    !downloadsEqual(existing.likes, likes);
   const heartbeatDue = !Number.isFinite(existingTime) || nowMs - existingTime >= statsSnapshotHeartbeatMs;
 
   lastStatsSnapshotAtMs = nowMs;
@@ -809,6 +847,87 @@ export default {
           }
         }
         return response;
+      }
+      if (method === "GET" && pathname === "/extensions/likes.json") {
+        const cache = getDefaultCache();
+        const cacheKey = new Request(`${url.origin}/extensions/likes.json`, { method: "GET" });
+        if (cache) {
+          try {
+            const cached = await cache.match(cacheKey);
+            if (cached) return cached;
+          } catch {
+            // Fall through to storage if Edge Cache is unavailable.
+          }
+        }
+        let payload;
+        if (db) {
+          payload = await readExtensionLikesD1(db);
+        } else if (kv) {
+          payload = {
+            generatedAt: new Date().toISOString(),
+            likes: await snapshotExtensionLikes(kv),
+          };
+        } else {
+          return json({ error: "Stats unavailable" }, 503);
+        }
+        const response = json(payload, 200, {
+          "Cache-Control": extensionLikesCacheControl,
+        });
+        if (cache) {
+          const putPromise = Promise.resolve(cache.put(cacheKey, response.clone())).catch(() => {});
+          if (ctx?.waitUntil) {
+            ctx.waitUntil(putPromise);
+          } else {
+            await putPromise;
+          }
+        }
+        return response;
+      }
+      if (method === "POST" && pathname === "/extensions/like") {
+        const parsedBody = await readBoundedJson(request, 1024);
+        if (!parsedBody.ok) return json({ error: parsedBody.error }, parsedBody.status);
+        const body = parsedBody.body;
+        if (!body || typeof body !== "object" || Array.isArray(body)) {
+          return json({ error: "Invalid JSON object" }, 400);
+        }
+        const id = body.id;
+        if (typeof id !== "string" || !idPattern.test(id)) {
+          return json({ error: "Invalid extension ID" }, 400);
+        }
+        const delta = body.delta === undefined ? 1 : body.delta;
+        if (typeof delta !== "number" || !Number.isSafeInteger(delta) || delta < 1 || delta > 5) {
+          return json({ error: "Invalid like delta" }, 400);
+        }
+        const invalidateExtensionLikesCache = () => {
+          const cache = getDefaultCache();
+          if (!cache || typeof cache.delete !== "function") return undefined;
+          const likesKey = new Request(`${url.origin}/extensions/likes.json`, { method: "GET" });
+          const statsKey = new Request(`${url.origin}/stats.json`, { method: "GET" });
+          const deletePromise = Promise.all([
+            Promise.resolve(cache.delete(likesKey)).catch(() => {}),
+            Promise.resolve(cache.delete(statsKey)).catch(() => {}),
+          ]);
+          if (ctx?.waitUntil) {
+            ctx.waitUntil(deletePromise);
+            return undefined;
+          }
+          return deletePromise;
+        };
+        if (db) {
+          const result = await recordExtensionLikeD1(db, id, delta);
+          await invalidateExtensionLikesCache();
+          return json(result, 200, { "Cache-Control": "no-store" });
+        }
+        if (kv) {
+          const key = `${extensionLikePrefix}${id}`;
+          // KV read-modify-write is approximate: concurrent likes can race.
+          const likes = (readCount(await kv.get(key)) ?? 0) + delta;
+          if (!Number.isSafeInteger(likes)) throw new Error("Counter overflow");
+          await kv.put(key, String(likes));
+          await invalidateExtensionLikesCache();
+          return json({ ok: true, id, likes }, 200, { "Cache-Control": "no-store" });
+        }
+        return json({ error: "Stats unavailable" }, 503);
       }
       if (method === "GET" && pathname === "/roles/likes.json") {
         const cache = getDefaultCache();

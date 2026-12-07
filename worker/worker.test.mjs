@@ -1263,3 +1263,109 @@ test("/roles/likes.json uses Edge Cache to avoid repeated KV scans and POST /rol
     },
   );
 });
+
+test("/extensions/likes.json uses Edge Cache, POST /extensions/like updates KV counts, and /stats.json includes likes", async () => {
+  const kv = createMockKv({
+    "count:hdd-fairy": "42",
+    "ext-like:hdd-fairy": "9",
+    "ext-like:Invalid_ID": "99",
+    "role-like:security-auditor": "12",
+  });
+  const edgeCache = createMockEdgeCache();
+
+  await withMockedGlobals(
+    {
+      cachesValue: { default: edgeCache },
+    },
+    async () => {
+      const env = { STATS_KV: kv };
+
+      // 1. GET /stats.json includes both downloads and likes from a single KV scan.
+      const ctxStats = makeCtx();
+      const statsRes = await worker.fetch(
+        new Request("https://stats.example.com/stats.json"),
+        env,
+        ctxStats,
+      );
+      await ctxStats.flush();
+      assert.equal(statsRes.status, 200);
+      const statsBody = await statsRes.json();
+      assert.deepEqual(statsBody.downloads, { "hdd-fairy": 42 });
+      assert.deepEqual(statsBody.likes, { "hdd-fairy": 9 });
+      assert.equal(kv.stats.listCalls, 1);
+
+      // 2. First GET /extensions/likes.json -> cache miss, scans ext-like: prefix once.
+      const ctx1 = makeCtx();
+      const res1 = await worker.fetch(
+        new Request("https://stats.example.com/extensions/likes.json?v=1"),
+        env,
+        ctx1,
+      );
+      await ctx1.flush();
+      assert.equal(res1.status, 200);
+      assert.equal(res1.headers.get("Cache-Control"), "public, max-age=60, s-maxage=60");
+      assert.equal(res1.headers.get("Access-Control-Allow-Origin"), "*");
+      const body1 = await res1.json();
+      assert.deepEqual(body1.likes, { "hdd-fairy": 9 });
+      assert.equal(kv.stats.listCalls, 2);
+
+      // 3. Second GET /extensions/likes.json with different query -> Edge Cache hit.
+      const res2 = await worker.fetch(
+        new Request("https://stats.example.com/extensions/likes.json?v=2"),
+        env,
+      );
+      assert.equal(res2.status, 200);
+      assert.deepEqual(await res2.json(), body1);
+      assert.equal(kv.stats.listCalls, 2);
+
+      // 4. POST /extensions/like increments with default delta=1 and explicit delta=3.
+      const post1 = await worker.fetch(
+        new Request("https://stats.example.com/extensions/like", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id: "hdd-fairy" }),
+        }),
+        env,
+      );
+      assert.equal(post1.status, 200);
+      assert.equal(post1.headers.get("Cache-Control"), "no-store");
+      assert.deepEqual(await post1.json(), { ok: true, id: "hdd-fairy", likes: 10 });
+
+      const post2 = await worker.fetch(
+        new Request("https://stats.example.com/extensions/like", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id: "focus-pomodoro", delta: 3 }),
+        }),
+        env,
+      );
+      assert.equal(post2.status, 200);
+      assert.deepEqual(await post2.json(), { ok: true, id: "focus-pomodoro", likes: 3 });
+
+      // 5. Invalidated cache serves fresh likes from KV.
+      const res3 = await worker.fetch(
+        new Request("https://stats.example.com/extensions/likes.json"),
+        env,
+      );
+      assert.equal(res3.status, 200);
+      assert.deepEqual((await res3.json()).likes, { "hdd-fairy": 10, "focus-pomodoro": 3 });
+
+      // 6. Invalid IDs and out-of-range deltas return 400.
+      for (const badPayload of [
+        { id: "Invalid_ID" },
+        { id: "focus-pomodoro", delta: 0 },
+        { id: "focus-pomodoro", delta: 6 },
+      ]) {
+        const badRes = await worker.fetch(
+          new Request("https://stats.example.com/extensions/like", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(badPayload),
+          }),
+          env,
+        );
+        assert.equal(badRes.status, 400);
+      }
+    },
+  );
+});
