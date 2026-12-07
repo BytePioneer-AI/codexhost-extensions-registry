@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T03:46:16.751Z",
+  "generatedAt": "2026-12-07T04:26:47.771Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -20,7 +20,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 0,
-      "downloads": 6,
+      "downloads": 7,
       "categories": [
         "tools",
         "analytics"
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 247,
+      "downloads": 250,
       "categories": [
         "workflow",
         "tools"
@@ -294,7 +294,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 1,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "workflow"
       ],
@@ -366,7 +366,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 735,
+      "downloads": 737,
       "categories": [
         "analytics",
         "interface"
@@ -440,7 +440,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 354,
+      "downloads": 355,
       "categories": [
         "interface",
         "workflow"
@@ -518,7 +518,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 66,
+      "downloads": 67,
       "categories": [
         "appearance",
         "interface"
@@ -564,7 +564,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 323,
+      "downloads": 324,
       "categories": [
         "appearance",
         "interface"
@@ -694,7 +694,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "appearance",
         "interface"
@@ -886,7 +886,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 51,
+      "downloads": 52,
       "categories": [
         "workflow",
         "tools"
@@ -1169,7 +1169,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 126,
+      "downloads": 127,
       "categories": [
         "tools",
         "workflow"
@@ -1373,7 +1373,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "integrations",
         "workflow",
@@ -1563,18 +1563,18 @@
     },
     {
       "id": "mcp-gateway",
-      "version": "0.5.1",
+      "version": "0.6.0",
       "name": {
         "en": "MCP Unified Gateway",
         "zh-CN": "MCP 聚合网关"
       },
       "description": {
-        "en": "Aggregate any MCP servers and HTTP APIs with custom categories into one local MCP endpoint, with live Official MCP Registry search & 22 presets, per-tool token budget toggles, missing env diagnostics, redacted export, one-click local scan, 22+ AI targets sync, zero-config CodexHost session import, and CH Web sidebar + Desktop support.",
-        "zh-CN": "将任意 MCP 与 HTTP API 自由分类聚合为本地唯一 MCP 网关，支持内置 22 款预设与官方 MCP Registry 在线检索、单工具即时开关与 Token 省流估算、缺失环境变量诊断、默认脱敏导出、本机扫描收拢、22+ AI 主从分栏同步、零配置 CodexHost 会话导入与 Web 侧边栏直达。"
+        "en": "Aggregate any MCP servers, HTTP APIs, and RSS/Atom/JSON/Reddit feeds with custom categories into one local MCP endpoint, with fixed 3-tool Mode A RSS aggregation & strict category isolation, live Official MCP Registry search & 22 presets, per-tool token toggles, redacted export, local scan, 22+ AI targets sync, zero-config session import, and CH Web sidebar + Desktop support.",
+        "zh-CN": "将任意 MCP、HTTP API 与 RSS/Atom/Reddit 订阅源自由分类聚合为本地唯一 MCP 网关，支持模式 A 固定 3 工具 RSS 聚合与分类作用域硬隔离、OPML 导入导出、官方 MCP Registry 在线检索与预设、单工具开关与 Token 省流估算、默认脱敏导出、本机扫描收拢、22+ AI 主从分栏同步、零配置会话导入与 Web 侧边栏直达。"
       },
       "details": {
-        "en": "## Overview\n\n**MCP Unified Gateway** aggregates any upstream MCP servers (`stdio`, `Streamable HTTP`, `SSE`) and arbitrary HTTP APIs (form, cURL paste, or OpenAPI 3 import) under your own custom categories, exposing **one unified local Streamable HTTP MCP endpoint** — available in both CodexHost Web primary sidebar and Codex Desktop plugin pages.\n\n### Highlights\n\n- **Search & Add MCP in Seconds**: Built-in 22 curated presets + live Official MCP Registry search (`version=latest`, official-first ranking) + smart resolver for pasted remote URLs, `@scope/pkg`, npm/PyPI links, and GitHub `owner/repo`.\n- **Per-Tool Instant Switch & Token Savings**: Toggle any tool inline or inside the slide-out drawer with live context token estimates and per-turn token savings across progressive discovery mode.\n- **One-Click Local MCP Consolidation & 22+ AI Clients Sync**: Pull existing MCPs from installed AI clients (expanding `${userHome}`, skipping built-ins & loopbacks), and write the single unified gateway to 22+ clients with master-detail management, inline path editing, native config preview, and backup snapshot preview.\n- **Security & Diagnostics**: Instant missing `${ENV_VAR}` badges on cards, secret-redacted config export by default, zero-config CodexHost session doc parsing, live OAuth 2.1 browser sign-in, and keyboard shortcuts (`/`, `N`, `R`, `Esc`).",
-        "zh-CN": "## 功能简介\n\n**MCP 聚合网关（MCP Unified Gateway）** 可以把市面上任意上游 MCP（`stdio`、`Streamable HTTP`、`SSE`）以及任意普通 HTTP API（表单、粘贴 cURL 一键解析、OpenAPI 3 导入）统一收拢并自由分类，聚合为**本机唯一一个 Streamable HTTP MCP 网关**，同时支持 **CodexHost Web 左侧一级侧边栏直达**与 **Codex Desktop 插件页面**。\n\n### 核心特性\n\n- **按名称搜索与官方 MCP Registry 即时接入**：内置 22 款高频精选预设 + 实时检索官方 MCP Registry（自动 `version=latest`、官方原版优先排序与离线降级），也支持直接粘贴远程 URL、`@scope/pkg`、npm/PyPI 链接或 GitHub `owner/repo` 智能预填，以及单行 Stdio 命令自动拆解。\n- **单工具即时开关与上下文 Token 省流估算**：在卡片或右侧抽屉内一键开关任意单个工具，实时估算每工具 Token 消耗及渐进式发现模式每轮节省的上下文 Token。\n- **本机扫描收拢 & 22+ AI 客户端主从分栏同步**：一键扫描并收拢本机已有 AI 客户端中的 MCP（自动展开 `${userHome}`、跳过厂商内置与本地回环防套娃）；支持 22 个内置目标主从分栏同步、行内路径编辑、原生配置预览与备份快照源码预览。\n- **安全诊断与快捷效率**：卡片即时告警未定义的 `${ENV_VAR}` 环境变量、配置导出默认 `<REDACTED>` 脱敏、免填 API Key 的 CodexHost 会话智能导入、OAuth 2.1 浏览器实时授权，以及 `/`、`N`、`R`、`Esc` 高效快捷键。"
+        "en": "## Overview\n\n**MCP Unified Gateway** aggregates any upstream MCP servers (`stdio`, `Streamable HTTP`, `SSE`), arbitrary HTTP APIs (form, cURL paste, or OpenAPI 3 import), and RSS/Atom/JSON/Reddit feeds (curated presets, manual form, or OPML import) under your own custom categories, exposing **one unified local Streamable HTTP MCP endpoint** — available in both CodexHost Web primary sidebar and Codex Desktop plugin pages.\n\n### Highlights\n\n- **Mode A RSS Aggregation with Strict Category Isolation**: Manage dozens of RSS 2.0 / Atom / JSON Feed / Reddit feeds without inflating context — the gateway exposes only 3 fixed aggregation tools (`rss_list_feeds`, `rss_fetch_feeds`, `rss_fetch_item`) with in-memory TTL caching, Reddit `.json` enrichment (fallback to `.rss`), SSRF protection, OPML import/export, and strict `/mcp/c/<slug>` category isolation.\n- **Search & Add MCP in Seconds**: Built-in 22 curated presets + live Official MCP Registry search (`version=latest`, official-first ranking) + smart resolver for pasted remote URLs, `@scope/pkg`, npm/PyPI links, and GitHub `owner/repo`.\n- **Per-Tool Instant Switch & Token Savings**: Toggle any tool inline or inside the slide-out drawer with live context token estimates and per-turn token savings across progressive discovery mode.\n- **One-Click Local MCP Consolidation & 22+ AI Clients Sync**: Pull existing MCPs from installed AI clients (expanding `${userHome}`, skipping built-ins & loopbacks), and write the single unified gateway to 22+ clients with master-detail management, inline path editing, native config preview, and backup snapshot preview.\n- **Security & Diagnostics**: Instant missing `${ENV_VAR}` badges on cards, secret-redacted config export by default, zero-config CodexHost session doc parsing, live OAuth 2.1 browser sign-in, and keyboard shortcuts (`/`, `N`, `R`, `Esc`).",
+        "zh-CN": "## 功能简介\n\n**MCP 聚合网关（MCP Unified Gateway）** 可以把市面上任意上游 MCP（`stdio`、`Streamable HTTP`、`SSE`）、任意普通 HTTP API（表单、粘贴 cURL 一键解析、OpenAPI 3 导入）以及任意 RSS / Atom / JSON Feed / Reddit 订阅源（精选预设、手动表单、OPML 批量导入）统一收拢并自由分类，聚合为**本机唯一一个 Streamable HTTP MCP 网关**，同时支持 **CodexHost Web 左侧一级侧边栏直达**与 **Codex Desktop 插件页面**。\n\n### 核心特性\n\n- **模式 A 轻量 RSS 聚合与分类硬隔离**：无论管理多少条 RSS 2.0 / Atom / JSON Feed / Reddit 订阅源，对外恒定仅暴露 3 个精炼聚合工具（`rss_list_feeds`、`rss_fetch_feeds`、`rss_fetch_item`），内置内存 TTL 缓存、Reddit `.json` 点赞/评论增强（失败自动回退 `.rss`）、SSRF 防护、OPML 导入导出与 `/mcp/c/<slug>` 分类作用域硬隔离；前端专注纯源治理与连通性诊断。\n- **按名称搜索与官方 MCP Registry 即时接入**：内置 22 款高频精选预设 + 实时检索官方 MCP Registry（自动 `version=latest`、官方原版优先排序与离线降级），也支持直接粘贴远程 URL、`@scope/pkg`、npm/PyPI 链接或 GitHub `owner/repo` 智能预填，以及单行 Stdio 命令自动拆解。\n- **单工具即时开关与上下文 Token 省流估算**：在卡片或右侧抽屉内一键开关任意单个工具，实时估算每工具 Token 消耗及渐进式发现模式每轮节省的上下文 Token。\n- **本机扫描收拢 & 22+ AI 客户端主从分栏同步**：一键扫描并收拢本机已有 AI 客户端中的 MCP（自动展开 `${userHome}`、跳过厂商内置与本地回环防套娃）；支持 22 个内置目标主从分栏同步、行内路径编辑、原生配置预览与备份快照源码预览。\n- **安全诊断与快捷效率**：卡片即时告警未定义的 `${ENV_VAR}` 环境变量、配置导出默认 `<REDACTED>` 脱敏、免填 API Key 的 CodexHost 会话智能导入、OAuth 2.1 浏览器实时授权，以及 `/`、`N`、`R`、`Esc` 高效快捷键。"
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
@@ -1586,18 +1586,18 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.1/icon.png",
+      "icon": "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/73a5f74d723989e2fb7db494bd92a304b75a8a1f/assets/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.1/preview-catalog.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.1/preview-targets.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.1/preview-smart-import.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.1/preview-dark-drawer.png"
+        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/73a5f74d723989e2fb7db494bd92a304b75a8a1f/assets/preview-catalog.png",
+        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/73a5f74d723989e2fb7db494bd92a304b75a8a1f/assets/preview-targets.png",
+        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/73a5f74d723989e2fb7db494bd92a304b75a8a1f/assets/preview-smart-import.png",
+        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/73a5f74d723989e2fb7db494bd92a304b75a8a1f/assets/preview-dark-drawer.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.5.1/mcp-gateway-0.5.1.zip",
-      "sha256": "e32a9996f36fe458d2e86237e3e5a328a8b38fa3b2b2d2d4277be7715a5faa72",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.6.0/mcp-gateway-0.6.0.zip",
+      "sha256": "b2d71c30216727f5b46b2bebcc22e775784ede1ed52b55856709de0e6808d9ee",
       "slots": [],
       "publishedAt": "2026-12-05T06:12:53Z",
-      "updatedAt": "2026-12-06T02:21:21Z",
+      "updatedAt": "2026-12-07T04:24:55Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1609,6 +1609,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.6.0",
+          "publishedAt": "2026-12-07T04:24:55Z",
+          "notes": "## 核心更新\n\n- **模式 A 零依赖 RSS / Atom / JSON Feed / Reddit 聚合引擎**（`backend/upstream-rss.mjs`）：纯 Node 22 ESM 零外部依赖，支持 RSS 2.0、Atom 1.0、JSON Feed 1.1 与 Reddit 公开 `.json`（带点赞/评论/Flair，失败自动回退 `.rss`），支持按需拉取 + 短期内存 TTL 缓存（零本地文章数据库）、`${ENV_VAR}` 私有请求头展开与 2 MiB 有界读取。\n- **恒定 3 个对外聚合工具**：无论管理多少条 RSS 源，对外固定仅暴露 `rss_list_feeds`、`rss_fetch_feeds`、`rss_fetch_item`，完整支持单工具开关、别名覆写、Token 估算、调试台试跑与审计日志；`rss_fetch_item` 内置 SSRF 防护与重定向安全校验。\n- **严格 `/mcp/c/<slug>` 分类作用域硬隔离**：无 RSS 源的分类零工具污染；有 RSS 源的分类强制锁定在当前分类内，拒绝跨分类参数与跨分类 `feedIds` 越权。\n- **纯治理工作台 + OPML 导入导出 + 智能导入识别**：新增「添加 RSS 源」右侧抽屉（12 款含 Reddit/HN/GitHub/AI 精选预设 + 手动表单 + OPML 批量导入/导出）、右侧「连通性诊断」抽屉（仅展示格式状态与最多 5 条验活样本，无信息流阅读 UI）以及 Smart Import 对 OPML、RSS 与 Reddit 板块链接的自动识别。",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.6.0"
+        },
         {
           "version": "0.5.1",
           "publishedAt": "2026-12-06T02:21:21Z",
@@ -1632,12 +1638,6 @@
           "publishedAt": "2026-12-06T01:03:19Z",
           "notes": "## v0.3.3 更新内容\n\n- **本地网关安全与日志脱敏**：CORS 收敛为仅允许回环地址（`127.0.0.1` / `localhost` / `[::1]`）与 `app://-`，补充顶层 HTTP 异常兜底与 `/mcp/c/<slug>` 畸形百分号编码校验；调用审计日志自动脱敏 `password`、`token`、`apiKey`、`secret`、`authorization`、`cookie` 等敏感字段。\n- **HTTP API 模板转义与流限保护**：JSON 请求体模板插值支持字符串内引号与换行自动转义，避免破坏上游 JSON；响应流读取上限收敛至 512 KiB 防止大包内存溢出。\n- **OAuth 2.1 连接管理与轮询容错**：修复动态客户端注册（DCR）网络异常时的回环端口泄漏，回调完成后主动关闭 keep-alive 连接并清理过期会话；前端 OAuth 轮询改用非重入链式 `setTimeout`，连续失败 3 次自动熔断。\n- **配置同步与状态准确性**：修复 `stripJsonc` 尾逗号清理误伤字符串内 `, }` / `, ]`，新建含令牌配置默认设为 `0600` 权限；编辑上游 MCP 变更连接参数时自动清除旧的 `authRequired` 与 `lastProbeError`。\n- **Shadow DOM 与窄屏适配**：通过 `root.getRootNode().activeElement` 精确保持 Codex Desktop Shadow DOM 内的输入焦点与光标位置，修复 `<select>` 初值同步时机并防止超窄屏端点芯片溢出。",
           "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.3"
-        },
-        {
-          "version": "0.3.2",
-          "publishedAt": "2026-12-06T00:47:45Z",
-          "notes": "## v0.3.2 更新内容\n\n- **深度融合宿主主题**：严格基于 CodexHost `--cx-page-*` 变量通过 `color-mix()` 派生表层底色、语义徽章、焦点环与柔和阴影，亮暗双主题在 Desktop（Shadow DOM）与 Web 下自然融合。\n- **插件式紧凑排版**：升级为带资源/日志数量角标的分段控制导航条、悬停显现的分类微操作（820px 插件窄窗内完整展示分类名不截断）、卡片主次分层按钮、智能导入一体化 Split Pill 组合控件、定制下拉箭头与毛玻璃弹窗动效，并更新插件市场预览图。",
-          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.2"
         }
       ]
     },
@@ -1659,7 +1659,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 0,
-      "downloads": 245,
+      "downloads": 246,
       "categories": [
         "integrations",
         "tools"
@@ -1736,7 +1736,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 293,
+      "downloads": 294,
       "categories": [
         "integrations",
         "tools",
@@ -2023,7 +2023,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 204,
+      "downloads": 205,
       "categories": [
         "appearance",
         "interface",
@@ -2319,7 +2319,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 443,
+      "downloads": 445,
       "categories": [
         "workflow",
         "interface"
@@ -2497,7 +2497,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9327,
+      "downloads": 9328,
       "categories": [
         "interface",
         "workflow"
@@ -2578,7 +2578,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 3711,
+      "downloads": 3716,
       "categories": [
         "interface",
         "workflow"
@@ -2653,7 +2653,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 118,
+      "downloads": 119,
       "categories": [
         "tools",
         "workflow"
@@ -2710,7 +2710,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 808,
+      "downloads": 814,
       "categories": [
         "workflow",
         "tools"
@@ -2786,7 +2786,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 4,
       "categories": [
         "workflow",
         "tools"
@@ -2846,7 +2846,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 0,
-      "downloads": 14,
+      "downloads": 16,
       "categories": [
         "workflow",
         "tools"
@@ -3006,7 +3006,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 57,
+      "downloads": 58,
       "categories": [
         "tools",
         "workflow"
