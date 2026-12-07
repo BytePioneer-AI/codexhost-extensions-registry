@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T21:31:27.897Z",
+  "generatedAt": "2026-12-07T02:06:52.331Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -71,7 +71,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 0,
-      "downloads": 13,
+      "downloads": 14,
       "categories": [
         "workflow",
         "tools",
@@ -119,7 +119,7 @@
     },
     {
       "id": "auto-archive-guard",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "name": {
         "en": "Auto Archive & Keep Guard",
         "zh-CN": "自动归档与常驻保护"
@@ -141,15 +141,15 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/biground/codexhost-plugin-auto-archive/releases/download/v1.3.1/icon.png",
+      "icon": "https://github.com/biground/codexhost-plugin-auto-archive/releases/download/v1.3.2/icon.png",
       "screenshots": [
-        "https://github.com/biground/codexhost-plugin-auto-archive/releases/download/v1.3.1/preview-page.png"
+        "https://github.com/biground/codexhost-plugin-auto-archive/releases/download/v1.3.2/preview-page.png"
       ],
-      "downloadUrl": "https://github.com/biground/codexhost-plugin-auto-archive/releases/download/v1.3.1/auto-archive-guard-1.3.1.zip",
-      "sha256": "72d8b81f0c62f910bb93b71c28eed00d91b5b5f103d601e747338388e524983f",
+      "downloadUrl": "https://github.com/biground/codexhost-plugin-auto-archive/releases/download/v1.3.2/auto-archive-guard-1.3.2.zip",
+      "sha256": "956acc22f34aa92d846c0d870312edb6b256ba9014fccb79d05948aa3c3b0320",
       "slots": [],
       "publishedAt": "2026-11-24T07:40:53Z",
-      "updatedAt": "2026-11-26T09:18:25Z",
+      "updatedAt": "2026-12-07T02:01:49Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -163,6 +163,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.3.2",
+          "publishedAt": "2026-12-07T02:01:49Z",
+          "notes": "## What's Changed\n\n- **Fix backend startup activation timeout (Backend activate timed out)**: Made \u0007ctivate() non-blocking so all ctx.handle(...) handlers register immediately without awaiting disk JSON reads or Host settings IPC during startup load. Persisted state (protected-threads.json, pending-archives.json, \u0007rchive-history.json) now hydrates in parallel in the background and is awaited transparently by handlers before reading or mutating state.\n- **CodexHost v0.29–v0.37.1 compatibility**: Bundled all compatibility updates for \necencyAt preference, collapsed sidebar navigation, custom sections, Group Chat rows/menus, .titleGroup title extraction, Git commit / extension sort menus, and data-sidebar-entry navigation while keeping backward compatibility.\n- **Tests**: Added regression test verifying fast non-blocking \u0007ctivate() under slow settings IPC and safe persisted-state hydration (19/19 tests passing).\n\n**Package SHA-256**: `956acc22f34aa92d846c0d870312edb6b256ba9014fccb79d05948aa3c3b0320`",
+          "url": "https://github.com/biground/codexhost-plugin-auto-archive/releases/tag/v1.3.2"
+        },
         {
           "version": "1.3.1",
           "publishedAt": "2026-11-26T09:18:25Z",
@@ -186,12 +192,6 @@
           "publishedAt": "2026-11-24T06:32:36Z",
           "notes": "Fixes Extension backend could not complete the call on workspaces with hundreds of sessions:\n\n- Move full session catalog pagination to an incremental background cache so getState / listThreads return immediately (< 20ms) and never hit CodexHost 10s backend IPC timeout\n- Run bulk \thread/archive sweeps asynchronously with live progress reporting\n- Harden scheduled timer callbacks against unhandled rejections under --unhandled-rejections=strict",
           "url": "https://github.com/biground/codexhost-plugin-auto-archive/releases/tag/v1.0.1"
-        },
-        {
-          "version": "1.0.0",
-          "publishedAt": "2026-11-24T05:43:32Z",
-          "notes": "Initial release of **Auto Archive & Keep Guard** (\u0007uto-archive-guard, manifestVersion: 2).\n\n- Scheduled auto-archive for inactive sessions older than N days via shared CodexHost backend\n- Persistent **Keep from Auto-Archive** toggle injected into every session More (...) & context menu on both Desktop and Web\n- Cross-platform management page (page) and compact floating status widget (widget)\n\nInstall directly in CodexHost from GitHub: \biground/codexhost-plugin-auto-archive",
-          "url": "https://github.com/biground/codexhost-plugin-auto-archive/releases/tag/v1.0.0"
         }
       ]
     },
@@ -366,7 +366,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 729,
+      "downloads": 731,
       "categories": [
         "analytics",
         "interface"
@@ -395,30 +395,6 @@
           "publishedAt": "2026-12-03T05:22:58Z",
           "notes": "## ch-context v1.2.0 — Dock Badge, Drawer Overlay, Diff Viewer & Deeper Diagnostics / 水位徽标、抽屉模式、Diff 视图与深度诊断\n\nUpgrade in-conversation inspection, code diff readability, reasoning visibility, and multi-page session overview — while keeping zero idle background requests by default and full native Shadow DOM isolation.\n\n全面升级会话内交互、代码变更 Diff 阅读、推理过程分析与多页总览体验，默认保持零空闲请求与独立 Shadow DOM 隔离。\n\n### What's New / 更新亮点\n\n- **In-conversation Dock Occupancy Badge & Drawer Mode / 会话内占用徽标与右侧抽屉模式**\n  - Displays observed context occupancy percentage and status indicator directly on the composer-dock trigger (green / amber / red), with detailed usage and cost tooltip.\n  - Adds an opt-in **Dock occupancy badge** setting (`dockLiveBadge`) to auto-fetch active-thread usage and refresh when a running turn finishes.\n  - Adds a **Drawer / Full** toggle in the overlay header and settings (auto-hidden on narrow viewports `<920px`), plus global `Alt+Shift+I` shortcut to toggle the overlay.\n- **Code Diff Viewer & Reasoning Split / 工具调用 Diff 视图与推理过程拆分**\n  - Dedicated **Diff** tab (defaulting automatically for diff-bearing tool calls) for `apply_patch`, unified diffs, `old_string`/`new_string`, `old_str`/`new_str`, `Target`/`Replacement`, and multi-edit calls with `+N / -M` summaries.\n  - Splits `reasoning` blocks separately with collapsible preview, chevron indicator, character-share ratio, and window-level reasoning volume, plus explicit non-text block counts (e.g. `image ×2`).\n- **Enhanced Window Diagnostics & Compaction Milestones / 窗口诊断线索与压缩里程碑**\n  - Detects consecutive tool error loops, host-clipped / truncated tool outputs, and context compaction/summary events, with purple **Compaction** milestone pins on the Activity Timeline and full parity in exported Markdown/JSON reports.\n- **Cumulative History, Persisted Sparklines & Overview Filters / 追加历史、趋势持久化与总览升级**\n  - Persists up to 120 observed context samples per thread in `sessionStorage` so sparklines survive overlay close/reopen and reloads.\n  - Adds **Append older** cumulative history loading (up to 600 records), Overview date-range quick filters (**All / Today / 7d / 30d**), and **Load more** multi-page merging (up to 150 sessions).\n  - Expands explicit-path file tool recognition (`create_file`, `delete_file`, `replace_file_content`, `multi_replace_file_content`, `notebook_edit`, `list_dir`, `find_by_name`, `grep_search`, `LS`) and throttles DOM `MutationObserver` reconciliations via `requestAnimationFrame`.\n\n### Verification / 校验记录\n\n- Verified with `tsc --noEmit`, 107 unit tests, 18 native Playwright market tests, full browser E2E suite, and native v2 manifest / Shadow CSS static validation.\n- Full history in [`CHANGELOG.md`](https://github.com/ABC-xiaoxuan/ch-context/blob/v1.2.0/CHANGELOG.md).\n\n### Package Checksum\n\n```text\n3de0555a26428f5cb48d18debb1240c52682bba597e384169efd2dc9902e116b  ch-context-1.2.0.zip\n```",
           "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v1.2.0"
-        },
-        {
-          "version": "1.1.0",
-          "publishedAt": "2026-11-29T04:44:13Z",
-          "notes": "## ch-context v1.1.0 — In-Conversation Context Insights / 会话内上下文入口\n\nInspect conversation context right inside any active chat without leaving the conversation — using only public CodexHost `WebExtensionApi` primitives and owned Shadow DOM.\n\n无需切出对话页面，直接在活跃会话内查看上下文洞察与用量（100% 基于官方公开 `WebExtensionApi` 与独立 Shadow DOM，无宿主私有对象访问，未展开时零网络请求）。\n\n### What's New / 更新亮点\n\n- **CodexHost 0.29+ native `composer-dock` trigger & auto-lock**\n  - Mounts a compact **Context / 上下文** trigger right beside CodexHost's native context meter via `api.dom.mount('composer-dock')`, preserving `.hero .dock:empty` on blank conversations.\n  - Clicking opens an in-conversation Shadow DOM overlay automatically locked to the active thread via `api.session.getActive()` / `api.session.onChange()`, complete with a **← Back to chat / ← 返回对话** button, active thread title badge, and `Esc` close with focus restoration.\n  - Clicking related parent/child/subagent sessions navigates natively via `api.navigate.openThread()`, while opening the sidebar **Context Insights** panel remembers the last active conversation automatically.\n- **CodexHost 0.25–0.28 graceful fallback**\n  - On Hosts without `api.session` or `composer-dock`, mounts a compact frosted **Context / 上下文** trigger inside `api.dom.mount('conversation')` (hidden on blank/hero screens, responsive safe-area placement on narrow/mobile screens) to open the inspector overlay in place without losing chat position.\n- **Lifecycle & Verification**\n  - Zero background RPC/SSE requests while closed; idempotent cleanup of all mounts, Shadow roots, observers, rAFs, and listeners on disable or reload.\n  - Verified with `tsc --noEmit`, 98 unit tests, 18 native Playwright market tests, full browser E2E suite, and native v2 manifest / Shadow CSS static validation.\n\n### Package Checksum\n\n```text\n87d5b72ca3de76e66cef9b711e70c4735c19543f0509ed60fd4d8a22dd4d3bf5  ch-context-1.1.0.zip\n```",
-          "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v1.1.0"
-        },
-        {
-          "version": "1.0.0",
-          "publishedAt": "2026-11-28T13:37:28Z",
-          "notes": "## Highlights in v1.0.0\n\n### DSH Crisp Visual System & Layout Rhythm\n- **DSH Crisp Default Palette**: Introduced `DSH Crisp` (`DSH 原味`) as the default light/dark palette with WCAG AA contrast tokens and high-contrast segmented active pills, while keeping `Apple Graphite`, `Warm Paper`, and `Precision Slate` fully compatible in extension-owned Settings.\n- **Context Stats Ledger + Current Context Hero**: Rebuilt the top row into a two-column `dsh-context`-inspired Context Stats Ledger (5 semantic KPI tiles with clickable Window Clues: Errors / Large ≥2K / Events + 2×2 tool/command/file/volume ledger) paired with the Current Context hero card (13px hatched capacity bar with 75%/90% reference zones, observation sparkline, and integrated Top 3 Largest Records by character volume).\n- **Symmetric Dual Donuts (Honest Telemetry)**: Paired **Token Stats** (retaining `≥` lower-bound cost and independent cache rows) with **Payload Distribution** (strictly measured loaded-window text characters, explicitly labeled as `chars` rather than token estimates) with hover/click cross-dimming synchronized with the sequence strip.\n\n### Full-Width Stacked / DNA Activity Timeline\n- **Vertical Stacked & Chronological DNA Bar Chart**: Replaced the swimlane scatter plot with a full-width vertical bar chart featuring left Y-axis character ticks, alternating Turn bands, **DNA mode** (lazy `O(n log n)` chronological run sampling), **Step / Turn** granularity switching, and **Total / Delta** scale modes.\n- **Milestones, Collision-Free Step Flags & Turn Ribbon**: Automatically surfaces honest **Peak payload** and **Tool error** circular milestone pins with dashed drop poles (targeting the peak record inside Turn buckets and showing `×N` error counts), plot-pixel collision-free `#seq` step flags, a proportional interactive Turn Ribbon, and a 3-row Step Summary + interactive category breakdown bar.\n\n### Context Browser & Overview Upgrades\n- **Squarified Treemap, DNA Split Bar & Dual-Pane Split View**: Upgraded the character-volume Treemap to true Bruls–Huizing–van Wijk squarified packing (`O(1)` aspect evaluation, narrow-column `%` overflow guard), added a real chronological **DNA split** bar, and added a 3-way **Categories / Sequence / Split** dual-pane workbench with automatic active-row scroll sync.\n- **Overview Polish**: Added hover/click cross-dimming to the aggregate Token Distribution donut and refined the Avg Cache Hit KPI accent.\n\n### Verification\n- `npm run check` (`tsc --noEmit`, 95/95 unit tests including `timeline-model.test.ts`, legacy + native builds, package & Shadow CSS verification)\n- `npm run test:market` (14/14 native Web extension lifecycle, Shadow DOM isolation, and `DSH Crisp` preference sync tests)\n- `npm run test:browser` (linked timeline/browser, DNA/Turn/Delta/Milestone/Split E2E checks, lossless JSON, Focus Reader modal, overview exports, and 16 responsive/theme/locale visual audits with 0 errors across all viewports and 0 desktop/tablet warnings)\n- Independent read-only code review completed with all verified findings resolved\n- Native Web package: `ch-context-1.0.0.zip` (`sha256: bad7c3fb3c6d2c8f4e0a08822bc286c9d3c430887258d25c8a7e0487e10152ca`)",
-          "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v1.0.0"
-        },
-        {
-          "version": "0.4.1",
-          "publishedAt": "2026-11-28T11:59:21Z",
-          "notes": "## Highlights in v0.4.1\n\n### Visual Craft, Color System & Typography\n- **Apple Graphite Palette & Dark AA Contrast**: Converged saturated card accents into a calm, desaturated Apple Graphite default palette, unified segmented/chip active states, and lifted dark-mode muted text contrast to pass WCAG AA across all desktop & tablet views.\n- **Offline Bundled Inter Variable Typography**: Embedded the 47 KB OFL-1.1 Inter Variable Latin & tabular-number subset via Shadow-DOM-safe `FontFace` binary loading (zero external network requests), paired with prioritized CJK system fonts (`PingFang SC`, `HarmonyOS Sans SC`, `MiSans`, `Noto Sans SC`, `Source Han Sans SC`, `Microsoft YaHei`) and refined optical sizing/weights.\n- **Extension-Owned Preferences**: Added **Palette** (`Apple Graphite` / `Warm Paper` / `Precision Slate`), **Layout density** (`Standard` / `Compact`), and **Typography** (`Modern Sans (Inter)` / `Mono Metrics` / `System`) settings in the native Settings page, scoped strictly inside the extension's Shadow DOM and persisted via `api.storage`.\n\n### Hero-First Layout & Diagnostic Features\n- **Hero-First Inspector & Floating Occupancy Pill**: Promoted Current Context + Token Stats to Row 1, eliminated duplicated metrics across cards, added a glass sticky header with an out-of-flow floating occupancy pill when scrolled past the hero, hid the stretched single-turn bar for 1-turn windows, and added a bottom Dock bar (`All panels` / `File activity` / `Command executions` / `Session network`).\n- **Window Hotspots & Clues**: Ranked Top 3 largest loaded-window records strictly by text character length (explicitly labeled as characters, never estimated tokens), surfaced repeated file access and failed command alerts, and provided clickable tool/program jump chips.\n- **Lossless Read-Only JSON Tree & Focus Reader Modal**: Added an optional `JSON` tab in record details that preserves exact large integer literals (`9007199254740993`) and duplicate keys verbatim while keeping `Raw text` untouched, plus a full-width Shadow-DOM-safe Focus Reader modal with `Esc` isolation and focus restoration.\n- **Bidirectional Timeline ↔ Browser Filter Sync**: Active filters/searches in Context Browser dim non-matching markers on the Activity Timeline and display a synchronized match count badge.\n- **Overview Upgrades**: Upgraded the activity heatmap to 12 weeks with clean month labels, switched queried-session comparison to horizontal dual-track bars, added honest extremum highlighting (preserving ties and never ranking `≥` lower-bound costs as cheapest) + Markdown copy to the Compare Tray, and added `.csv` (formula-injection safe) and summary Markdown overview exports.\n\n### Verification\n- `npm run check` (`tsc`, 90/90 unit tests, legacy + native builds, package & Shadow CSS checks)\n- `npm run test:market` (14/14 native Web extension lifecycle, Shadow DOM isolation, and preference sync tests)\n- `npm run test:browser` (linked timeline/browser, lossless JSON, Focus Reader modal, dock tabs, hotspots, overview exports, and 16 responsive/theme/locale visual audits with 0 desktop/tablet errors & warnings)\n- Native Web package: `ch-context-0.4.1.zip` (`sha256: 7c526de63a314a3f8975148454961ec596e08b8273c7306c3d882255e67bc4cb`)",
-          "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.4.1"
-        },
-        {
-          "version": "0.3.4",
-          "publishedAt": "2026-11-26T03:31:12Z",
-          "notes": "## What's Changed in v0.3.4\n\nFocused runtime performance, caching, rendering, and CSS optimization release with zero UI or data-honesty regressions.\n\n### Networking, Caching & Live Sync\n- **Overview batch coalescing & bounded LRU cache**: Batches overview `inspectUsage` updates (`120ms / 8 items`, concurrency 4) to reduce full-tree re-renders from up to 50 down to 6–7, and caches verified snapshots by `(sessionId, updatedAt, revision)` for 60s (never caching transient RPC failures) for instant 0-RPC Overview ↔ Inspector round trips.\n- **Session page cache & dormant background hooks**: Caches visited session list pages per revision and suspends Inspector `useUsage` / `useHistory` / SSE connections while browsing Overview.\n- **Incremental history short-circuit (`historySince`)**: Skips `session/page` fetches when `session/projections` reports an unchanged `asOfSeq`, separates explicit loads from live background sync, eliminates initial double `inspectUsage` on first SSE connect, switches NDJSON framing to linear O(n) scanning, and defers background refreshes while `document.visibilityState === 'hidden'`.\n\n### Rendering, Indexing & Algorithms\n- **Single-pass record pre-indexing**: Pre-parses `tool/call` JSON arguments, labels, and lowercased search text once per history window; shares deferred filtered results between `Inspector` and `RecordBrowser`.\n- **Fine-grained `React.memo` isolation**: Memoizes all Inspector cards, `RecordRow`, `FileRow`, `CommandRow` (with cached shell token highlighting), and `OverviewSessionCard`, and reuses `summary` across Inspector and diagnostic report export.\n- **Static SVG timeline & accessible SVG activity strip**: Caches the 200-bar static SVG timeline layer while updating only the cursor/highlight overlays, and consolidates the Performance card's up-to-200 `<button>` strip into a single keyboard-accessible SVG slider (`role=\"slider\"`).\n- **Fast paths**: Direct `indexOf` fast path in `findTextMatches` (retaining full Unicode case-expansion fallback), single-sort Treemap `packRects`, and O(1) Map lookup in `relatedSessions`.\n\n### CSS & Assets\n- **Minified CSS output**: Minifies both `web/style.css` (`79.8 KB → 67.2 KB`, `-15.8%`) and embedded CSS in `lib/client.js`.\n- **Rendering containment**: Adds `flex-shrink: 0` + `content-visibility: auto; contain-intrinsic-block-size: auto 31px` on collapsed scrollable list items and `contain: layout style` on Overview cards.\n\n### Package Checksum\n- `ch-context-0.3.4.zip` SHA-256: `7bf78124d0a79dd0c92d380522c6d995551429d941bac30e5a81aff1a4566e6c`",
-          "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.3.4"
         }
       ]
     },
@@ -440,7 +416,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 339,
+      "downloads": 346,
       "categories": [
         "interface",
         "workflow"
@@ -564,7 +540,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 318,
+      "downloads": 319,
       "categories": [
         "appearance",
         "interface"
@@ -820,7 +796,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 85,
+      "downloads": 86,
       "categories": [
         "tools",
         "workflow"
@@ -1163,7 +1139,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 124,
+      "downloads": 125,
       "categories": [
         "tools",
         "workflow"
@@ -1730,7 +1706,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 272,
+      "downloads": 283,
       "categories": [
         "integrations",
         "tools",
@@ -1806,7 +1782,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 0,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "interface"
       ],
@@ -1857,7 +1833,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 340,
+      "downloads": 343,
       "categories": [
         "interface"
       ],
@@ -1920,41 +1896,41 @@
     },
     {
       "id": "pet-companion",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "name": {
         "en": "Pet Companion",
         "zh-CN": "宠物伙伴"
       },
       "description": {
-        "en": "Meet the expressive Otter Maid and 3D cyan-screen CodexHost Otter in a tiered obsidian floating companion with inline sub-agent trees, folded completion cards, and Desktop thread-tree sync.",
-        "zh-CN": "以灵动可爱的水獭女仆与 3D 科技屏 CodexHost 水獭陪伴桌面工作：三阶黑曜石浮窗、父卡内联子会话树、折耳完成喜报与 Desktop 线程树/未读同步。"
+        "en": "Meet the expressive Otter Maid and 3D cyan-screen CodexHost Otter in a tiered obsidian floating companion with inline sub-agent trees, folded completion cards, and Desktop/Web thread-tree sync.",
+        "zh-CN": "以灵动可爱的水獭女仆与 3D 科技屏 CodexHost 水獭陪伴桌面工作：三阶黑曜石浮窗、父卡内联子会话树、折耳完成喜报与 Desktop/Web 双端线程树、未读与实时跳转同步。"
       },
       "details": {
-        "en": "## Meet the Otter Maid & 3D CodexHost Otter\nThe animated **Otter Maid** is this extension's featured companion. Her dedicated offline scene sheet brings her to life: she blinks at rest, waves when hovered, repairs the server with visible sparks while work runs, celebrates completed tasks and cries when a task fails. The built-in **CodexHost Otter** with its translucent cyan tech display and 9-frame working loop remains available offline as an alternate preset.\n\n### Tiered Obsidian Floating Companion\nHover or click the Desktop pet to open a calm, three-tier obsidian task stage anchored beside the companion with strict non-overlapping zones across every pet size (`120–260px`) and compact windows:\n- **Hero & Secondary Hierarchy**: The highest-priority active parent session stands out as a spacious Hero card, while secondary running tasks recede into slimmer rows.\n- **Inline Sub-Agent Tree**: Dispatched child sessions never clutter the list as full-size standalone cards. Each parent card shows a sleek collaborator micro-rail at its foot; click to expand a compact hairline-guided tree drawer right inside the parent card.\n- **Quiet Completed Dock**: Finished unread parent sessions fold neatly into a bottom summary capsule so everyday views stay airy and scroll-free. Long lists scroll smoothly with zero native scrollbars and soft dynamic edge fades.\n- **Status Capsule & Folded Completion Cards**: A single-line passive Chinese status capsule floats gently above the pet and dims while tasks expand. Below the pet, a constant-height completion dock shows real Agent icons, a live countdown bar that pauses on hover, clean folded edges for up to three cards, and click/wheel switching.\n- **CodexHost 0.34+ Desktop Sync**: Bridges Desktop's live thread tree (`watchTree`) and native unread state (`watchUnread`) so delegated parent/child hierarchies, in-tree running sessions after reload, and main-window read states stay in sync automatically.\n\nBrowse **Codex Pets**, **Petdex** and **CodexPets.net** for more animated companions, switch pets at any time, or restore a built-in pet. On Web, notifications replace the visible CodexHost tab icon with the selected pet's avatar until acknowledged.\n\nRequires a Host with extension activity, native window and tab-icon services (and CodexHost 0.34+ for Desktop thread-tree and native unread sync). Market author and supplied license information are retained with downloads.",
-        "zh-CN": "## 与水獭女仆和 3D 科技屏水獭一起工作\n灵动可爱的 **水獭女仆** 是本插件的主展示角色，使用离线内置的专属动画素材：空闲眨眼、悬停挥手、工作时维修服务器并闪现工具火花、任务完成开心庆祝、失败时伤心大哭。原版内置的 **CodexHost 水獭** 同步升级为手持半透明青色科技屏的 3D 形象与 9 帧点按工作循环，可随时离线切换。\n\n### 三阶黑曜石桌面浮窗\n悬停或点击桌面宠物，以轻弹涟漪动效展开主次分明的暗夜黑曜石任务舞台；全浮窗采用严格四分区防冲突布局，在 `120–260px` 任意宠物尺寸与紧凑模式下均零重叠、零原生滚动条：\n- **三阶体量主次**：按“等你处理 / 异常 > 运行中”自动提炼 1 张舒展的焦点主卡，其余活跃任务收窄为纤薄次级轻卡，长路径标题自动清洗为可读短名。\n- **父卡内联子会话树**：委派出的子会话不再独立占满大卡；父卡底部以极简微缩协作者轨汇总子会话图标与状态，点击即可在父卡内部平滑推开 `26px` 树形细目抽屉，直达任意子会话。\n- **底部已完成收纳胶囊**：已结束的未读父会话默认折叠为底部静谧微胶囊，日常无需滚动、留白通透；点击原地展开细目，列表超长时自动启用无滚动条与动态边缘羽化。\n- **头顶轻状态胶囊 & 脚下折耳完成喜报**：宠物上方悬浮被动中文单行微胶囊（展开列表时自动柔和压暗）；宠物下方为恒定高度的完成喜报槽，展示真实 Agent 图标、翠绿微标与悬停自动暂停的顶部倒计时光条，最多 3 张干净折耳叠放并支持页码点击与滚轮切换。\n- **CodexHost 0.34+ 桌面原生同步**：接入官方 Desktop 扩展桥（`watchTree` + `watchUnread`），自动打通真实父子会话归组、重装后即时补种树内运行中/等待中会话，以及主窗口已读状态同步。\n\n也可浏览 **Codex Pets**、**Petdex** 和 **CodexPets.net** 在线市场下载更多动画宠物，随时切换或恢复内置预设。Web 收到通知时，当前可见的 CodexHost 标签页图标会换成所选宠物头像，确认通知或切走页面后恢复。\n\n需要支持扩展任务摘要、原生浮窗与标签页图标接口的宿主（Desktop 线程树与原生未读同步需 CodexHost 0.34+）。下载时保留市场作者和素材包提供的许可信息。"
+        "en": "## Meet the Otter Maid & 3D CodexHost Otter\nThe animated **Otter Maid** is this extension's featured companion. Her dedicated offline scene sheet brings her to life: she blinks at rest, waves when hovered, repairs the server with visible sparks while work runs, celebrates completed tasks and cries when a task fails. The built-in **CodexHost Otter** with its translucent cyan tech display and 9-frame working loop remains available offline as an alternate preset.\n\n### Tiered Obsidian Floating Companion\nHover or click the Desktop pet to open a calm, three-tier obsidian task stage anchored beside the companion with strict non-overlapping zones across every pet size (`120–260px`) and compact windows:\n- **Hero & Secondary Hierarchy**: The highest-priority active parent session stands out as a spacious Hero card, while secondary running tasks recede into slimmer rows.\n- **Inline Sub-Agent Tree**: Dispatched child sessions never clutter the list as full-size standalone cards. Each parent card shows a sleek collaborator micro-rail at its foot; click to expand a compact hairline-guided tree drawer right inside the parent card.\n- **Quiet Completed Dock**: Finished unread parent sessions fold neatly into a bottom summary capsule so everyday views stay airy and scroll-free. Long lists scroll smoothly with zero native scrollbars and soft dynamic edge fades.\n- **Status Capsule & Folded Completion Cards**: A single-line passive Chinese status capsule floats gently above the pet and dims while tasks expand. Below the pet, a constant-height completion dock shows real Agent icons, a live countdown bar that pauses on hover, clean folded edges for up to three cards, and click/wheel switching.\n- **CodexHost 0.34+ Desktop & Web Sync**: Bridges both Desktop (`watchTree`, `watchUnread`, `navigate.openThread`) and Web / standalone Desktop Shell (`watchTree`, `session.onChange`) with immediate SSE floating-window updates, stable delegation-order sub-agent trees, automatic read syncing when viewing sessions, and direct Desktop session navigation.\n\nBrowse **Codex Pets**, **Petdex** and **CodexPets.net** for more animated companions, switch pets at any time, or restore a built-in pet. On Web, notifications replace the visible CodexHost tab icon with the selected pet's avatar until acknowledged.\n\nRequires a Host with extension activity, native window and tab-icon services (and CodexHost 0.34+ for Desktop thread-tree and native unread sync). Market author and supplied license information are retained with downloads.",
+        "zh-CN": "## 与水獭女仆和 3D 科技屏水獭一起工作\n灵动可爱的 **水獭女仆** 是本插件的主展示角色，使用离线内置的专属动画素材：空闲眨眼、悬停挥手、工作时维修服务器并闪现工具火花、任务完成开心庆祝、失败时伤心大哭。原版内置的 **CodexHost 水獭** 同步升级为手持半透明青色科技屏的 3D 形象与 9 帧点按工作循环，可随时离线切换。\n\n### 三阶黑曜石桌面浮窗\n悬停或点击桌面宠物，以轻弹涟漪动效展开主次分明的暗夜黑曜石任务舞台；全浮窗采用严格四分区防冲突布局，在 `120–260px` 任意宠物尺寸与紧凑模式下均零重叠、零原生滚动条：\n- **三阶体量主次**：按“等你处理 / 异常 > 运行中”自动提炼 1 张舒展的焦点主卡，其余活跃任务收窄为纤薄次级轻卡，长路径标题自动清洗为可读短名。\n- **父卡内联子会话树**：委派出的子会话不再独立占满大卡；父卡底部以极简微缩协作者轨汇总子会话图标与状态，点击即可在父卡内部平滑推开 `26px` 树形细目抽屉，直达任意子会话。\n- **底部已完成收纳胶囊**：已结束的未读父会话默认折叠为底部静谧微胶囊，日常无需滚动、留白通透；点击原地展开细目，列表超长时自动启用无滚动条与动态边缘羽化。\n- **头顶轻状态胶囊 & 脚下折耳完成喜报**：宠物上方悬浮被动中文单行微胶囊（展开列表时自动柔和压暗）；宠物下方为恒定高度的完成喜报槽，展示真实 Agent 图标、翠绿微标与悬停自动暂停的顶部倒计时光条，最多 3 张干净折耳叠放并支持页码点击与滚轮切换。\n- **CodexHost 0.34+ 双端原生同步与实时推送**：同时打通官方 Desktop（`watchTree`、`watchUnread`、`navigate.openThread`）与 Web / 独立 Desktop Shell（`watchTree`、`session.onChange`），实现真实父子会话按委派顺序稳定归组、查看会话自动消已读、官方 Desktop 卡片直达跳转以及浮窗 SSE 毫秒级实时推送。\n\n也可浏览 **Codex Pets**、**Petdex** 和 **CodexPets.net** 在线市场下载更多动画宠物，随时切换或恢复内置预设。Web 收到通知时，当前可见的 CodexHost 标签页图标会换成所选宠物头像，确认通知或切走页面后恢复。\n\n需要支持扩展任务摘要、原生浮窗与标签页图标接口的宿主（Desktop 线程树与原生未读同步需 CodexHost 0.34+）。下载时保留市场作者和素材包提供的许可信息。"
       },
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 63,
+      "downloads": 66,
       "categories": [
         "appearance",
         "workflow",
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.15/icon.png",
+      "icon": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.16/icon.png",
       "screenshots": [
-        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.15/session-overview.png",
-        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.15/session-overview-dark.png",
-        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.15/window-preferences.png",
-        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.15/market.jpg"
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.16/session-overview.png",
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.16/session-overview-dark.png",
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.16/window-preferences.png",
+        "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.16/market.jpg"
       ],
-      "downloadUrl": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.15/pet-companion.zip",
-      "sha256": "183fdc032231c046a4fe3ded434b90c6abe5566e679787319c8afbccea57c78d",
+      "downloadUrl": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/download/v1.0.16/pet-companion.zip",
+      "sha256": "6242d03e640de87f56424c4ad1226b309711afe38a42249c4a9ff66e35801561",
       "slots": [],
       "publishedAt": "2026-11-30T09:47:39Z",
-      "updatedAt": "2026-12-04T09:30:52Z",
+      "updatedAt": "2026-12-07T02:03:13Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1967,6 +1943,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.16",
+          "publishedAt": "2026-12-07T02:03:13Z",
+          "notes": "## What's New in Pet Companion v1.0.16\n\n### 双端线程树同步、浮窗实时推送与官方 Desktop 直达跳转\n- **Web / 独立 CodexHost Desktop Shell 线程树与自动消已读**：`web/index.mjs` 接入 `api.threads.watchTree` 与 `api.session.getActive()/onChange`，按客户端 ID 独立同步（支持多标签页与 Desktop 并存互不覆盖）；主窗口查看已结束会话时自动推进已读标记，同时修复浮窗 `/state` 遗漏 `sessionRead` 的问题。\n- **浮窗 SSE 实时状态推送**：后端在同步状态、已读标记、偏好设置或活动摘要变化时立即经 `/events` 广播 `{ type: \"state\" }`，浮窗支持在途刷新排队防丢失，无需等待 1.5s 轮询。\n- **内联子会话按委派时间稳定排序**：同步宿主 `delegations[childId].createdAtMs`，父卡内联子会话抽屉按委派先后顺序升序稳定展示。\n- **官方 Codex Desktop 卡片直达跳转**：当官方 Codex Desktop 在线且支持 `api.navigate.openThread` 时，点击浮窗任务卡优先直达官方 Desktop 对应会话；失败、超时或断开时自动回退至 `ctx.windows.showHost`。\n\n### Installation / 安装方式\n1. 下载下方 `pet-companion.zip`。\n2. **Desktop**：「设置 → 插件 → 导入」；**Web**：「插件 → 插件中心 → 导入」。选择 ZIP 并启用。\n3. 保留稳定扩展 ID `pet-companion`，覆盖升级自动保留原有宠物选择、尺寸与偏好设置。\n\n### Compatibility / 兼容要求\n- 需要支持扩展任务摘要、原生浮窗与标签页图标接口的 CodexHost Host（Desktop/Web 线程树、未读与跳转同步需 **CodexHost 0.34+**）。\n- 桌面透明置顶浮窗需安装独立 CodexHost Desktop Shell（Linux Wayland 自动使用紧凑非穿透窗口）。\n\n### Checksum\n```text\n6242d03e640de87f56424c4ad1226b309711afe38a42249c4a9ff66e35801561  pet-companion.zip\n```",
+          "url": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/tag/v1.0.16"
+        },
         {
           "version": "1.0.15",
           "publishedAt": "2026-12-04T09:30:52Z",
@@ -2011,7 +1993,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 198,
+      "downloads": 202,
       "categories": [
         "appearance",
         "interface",
@@ -2095,7 +2077,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 253,
+      "downloads": 255,
       "categories": [
         "workflow",
         "tools"
@@ -2307,7 +2289,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 425,
+      "downloads": 438,
       "categories": [
         "workflow",
         "interface"
@@ -2426,7 +2408,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 0,
-      "downloads": 8,
+      "downloads": 10,
       "categories": [
         "interface"
       ],
@@ -2485,7 +2467,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9276,
+      "downloads": 9306,
       "categories": [
         "interface",
         "workflow"
@@ -2566,7 +2548,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 3480,
+      "downloads": 3560,
       "categories": [
         "interface",
         "workflow"
@@ -2641,7 +2623,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 103,
+      "downloads": 110,
       "categories": [
         "tools",
         "workflow"
@@ -2698,7 +2680,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 791,
+      "downloads": 802,
       "categories": [
         "workflow",
         "tools"
@@ -2982,7 +2964,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 56,
+      "downloads": 57,
       "categories": [
         "tools",
         "workflow"
@@ -3031,7 +3013,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "appearance",
         "interface"
