@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:01:49.245Z",
+  "generatedAt": "2026-12-07T13:05:06.451Z",
   "extensions": [
     {
       "id": "sidebar-delegation-badges",
@@ -20,7 +20,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 343,
+      "downloads": 344,
       "categories": [
         "interface",
         "workflow"

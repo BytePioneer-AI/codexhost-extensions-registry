@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T10:01:49.245Z",
+  "generatedAt": "2026-12-07T13:05:06.451Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -71,7 +71,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 0,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "workflow",
         "tools",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 1,
-      "downloads": 270,
+      "downloads": 276,
       "categories": [
         "workflow",
         "tools"
@@ -372,7 +372,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 751,
+      "downloads": 752,
       "categories": [
         "analytics",
         "interface"
@@ -446,7 +446,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 367,
+      "downloads": 371,
       "categories": [
         "interface",
         "workflow"
@@ -553,6 +553,57 @@
       ]
     },
     {
+      "id": "claude-effort-slider",
+      "version": "1.1.2",
+      "name": {
+        "en": "claude-effort-slider",
+        "zh-CN": "claude-effort-slider"
+      },
+      "description": {
+        "en": "Replaces the reasoning-effort menu with a Codex-style centered slider card in Claude visual language. Best paired with Claude Style.",
+        "zh-CN": "将推理等级菜单替换为 Codex 风格的居中滑杆卡片，视觉采用 Claude 风格。搭配Claude风格主题食用风味更佳"
+      },
+      "details": {
+        "en": "## claude-effort-slider\n\nTurns the native thinking-effort radio list into a **Codex-style centered slider card**, crafted in Claude's warm visual language (best paired with **Claude Style**):\n\n- **1:1 Centered Slider Card**: Crisp layered borders & elevation, large live tier title (`Minimal` / `Low` / `Medium` / `High` / `Max` / `Ultra`), and a `Model ›` row that opens the native model list with one click.\n- **Tactile Magnetic Detents & Spring Motion**: Strong detent snapping on every stop, silky pointer drag + click selection, and stays open after picking a tier (click outside or press `Esc` to dismiss).\n- **Maxed-Out Codex Flowing Shimmer**: Dragging to the top tier triggers the signature Codex flowing violet shimmer, aura pulse, and burst animation (switchable to Claude terracotta in Studio).\n- **Bilingual & Keyboard Complete**: Supports Follow Host / Chinese / English language switching, full keyboard navigation (`←/→/↑/↓`, `Home/End`, `Enter/Space`, `Esc`), and an `Auto` capsule when offered by the model. Models without reasoning tiers are untouched.\n\n### Works with claude-style\n\nWhen `claude-style` is enabled, the card reads its live `--dsw-*` tokens — terracotta accent, ivory or ink surfaces, frosted menus, corner presets, high-contrast, and reduced-motion flags. Standalone it falls back to a faithful Claude palette of its own.\n\n### Studio Page\n\nThe bundled page provides a live playground (4-tier Claude, 6-tier Codex, or Auto layouts; light/dark preview) and preferences synced instantly to Web: language, maxed-out animation style, color source, title typeface, composer pill badge, magnetic detents, and motion.\n\n> If you also run `model-tier-picker`, disable it before enabling this extension — both replace the same menu.",
+        "zh-CN": "## claude-effort-slider\n\n将原生的思考强度单选列表替换为 **Codex 同款居中滑杆卡片**，视觉采用 Claude 暖调编辑风格，**搭配Claude风格主题食用风味更佳**：\n\n- **1:1 居中滑杆卡片**：清晰的边框层级与多层阴影、顶部大号实时档位标题（极低 / 低 / 中 / 高 / 极高 / Ultra），以及一键呼出原生模型列表的 `模型名 ›` 行。\n- **强磁吸刻度与灵动弹簧动效**：每个档位具备清晰的阻尼吸附与回弹反馈，支持点击与顺滑拖拽；选完档位后保持浮层展开方便继续微调（点击外部或按 `Esc` 关闭）。\n- **拉满流光动效**：拖到最高档时触发 Codex 同款流光紫光带、呼吸光晕与脉冲动画（也可在设置页切换为 Claude 暖陶土风格）。\n- **双语切换与完整键盘支持**：支持跟随宿主 / 中文 / English 切换，支持 `←/→/↑/↓`、`Home/End`、`Enter/Space`、`Esc`，模型含 `自动 / Auto` 档时提供独立切换胶囊；无推理等级的模型保持原生不变。\n\n### 与 claude-style 协同\n\n启用 `claude-style` 后，卡片实时消费其 `--dsw-*` 令牌（暖陶土主色、浅深色表面、毛玻璃、圆角、高对比与减弱动效标记）；独立运行时自动使用内置 Claude 配色。\n\n### 独立配置与预览页\n\n内置页面提供实时预览台（6 档 Codex / 4 档 Claude / 含 Auto 布局、浅深色切换）与偏好设置，实时同步至 Web 主界面：语言、拉满动效风格、配色来源、标题字体、输入框徽标、磁吸与动效开关。\n\n> 若同时启用 `model-tier-picker`（思考换挡），请先关闭它——两者接管同一个菜单。"
+      },
+      "author": "HanMo-max",
+      "repository": "https://github.com/HanMo-max/claude-effort-slider",
+      "stars": 0,
+      "categories": [
+        "interface",
+        "appearance"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.1.2/icon.png",
+      "screenshots": [
+        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.1.2/preview-light.png",
+        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.1.2/preview-dark.png"
+      ],
+      "downloadUrl": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.1.2/claude-effort-slider-v1.1.2.zip",
+      "sha256": "afff4d408f5c21144709922a57c471b7a0c9d100ee9cf0be32c421cdc577b977",
+      "slots": [],
+      "publishedAt": "2026-12-07T13:02:09Z",
+      "updatedAt": "2026-12-07T13:02:09Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "1.1.2",
+          "publishedAt": "2026-12-07T13:02:09Z",
+          "notes": "### 中文\n- 1:1 复刻 Codex 风格居中推理档位滑杆卡片，融入 Claude 暖调视觉体系，搭配 Claude 风格主题食用风味更佳。\n- 强化各档位磁吸手感与灵动弹簧过渡，选完档位后保持浮层展开，点击外部或按 `Esc` 关闭。\n- 最高档位触发 Codex 同款流光紫光带、呼吸光晕与脉冲动效（支持在配置页切换风格）。\n- 支持跟随宿主 / 中文 / English 语言切换，完整键盘导航与 `Auto` 档胶囊支持；纯前端 `web` + `page`，零后端进程。\n\n### English\n- 1:1 Codex-style centered reasoning-effort slider card in Claude's warm editorial visual language (best paired with `claude-style`).\n- Tactile magnetic detents with spring motion; popover stays open after picking a tier (click outside or press `Esc` to close).\n- Flowing violet shimmer, aura, and burst animation at the top tier (configurable in Studio).\n- Follow Host / Chinese / English language switch, full keyboard navigation, and `Auto` capsule support; pure frontend (`web` + `page`, zero backend).",
+          "url": "https://github.com/HanMo-max/claude-effort-slider/releases/tag/v1.1.2"
+        }
+      ]
+    },
+    {
       "id": "claude-style",
       "version": "1.9.10",
       "name": {
@@ -570,7 +621,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 335,
+      "downloads": 337,
       "categories": [
         "appearance",
         "interface"
@@ -700,7 +751,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 27,
+      "downloads": 28,
       "categories": [
         "appearance",
         "interface"
@@ -843,7 +894,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 148,
+      "downloads": 149,
       "categories": [
         "appearance",
         "interface"
@@ -1044,7 +1095,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 0,
-      "downloads": 30,
+      "downloads": 31,
       "categories": [
         "interface",
         "workflow"
@@ -1385,7 +1436,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 131,
+      "downloads": 132,
       "categories": [
         "appearance",
         "interface"
@@ -1522,7 +1573,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 0,
-      "downloads": 41,
+      "downloads": 58,
       "categories": [
         "workflow",
         "tools",
@@ -1677,7 +1728,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "tools",
         "workflow"
@@ -1732,7 +1783,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 0,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "interface"
       ],
@@ -1796,7 +1847,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 0,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "integrations",
         "tools",
@@ -1953,7 +2004,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 312,
+      "downloads": 317,
       "categories": [
         "integrations",
         "tools",
@@ -2029,7 +2080,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 0,
-      "downloads": 12,
+      "downloads": 14,
       "categories": [
         "interface"
       ],
@@ -2080,7 +2131,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 367,
+      "downloads": 372,
       "categories": [
         "interface"
       ],
@@ -2159,7 +2210,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 76,
+      "downloads": 77,
       "categories": [
         "appearance",
         "workflow",
@@ -2240,7 +2291,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 212,
+      "downloads": 213,
       "categories": [
         "appearance",
         "interface",
@@ -2383,7 +2434,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 181,
+      "downloads": 182,
       "categories": [
         "workflow",
         "tools"
@@ -2460,7 +2511,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 290,
+      "downloads": 291,
       "categories": [
         "tools",
         "workflow"
@@ -2536,7 +2587,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 455,
+      "downloads": 458,
       "categories": [
         "workflow",
         "interface"
@@ -2616,7 +2667,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 343,
+      "downloads": 344,
       "categories": [
         "interface",
         "workflow"
@@ -2714,7 +2765,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9370,
+      "downloads": 9382,
       "categories": [
         "interface",
         "workflow"
@@ -2795,7 +2846,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 4020,
+      "downloads": 4194,
       "categories": [
         "interface",
         "workflow"
@@ -2868,7 +2919,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 145,
+      "downloads": 154,
       "categories": [
         "tools",
         "workflow"
@@ -2925,7 +2976,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 842,
+      "downloads": 849,
       "categories": [
         "workflow",
         "tools"
@@ -3061,7 +3112,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 0,
-      "downloads": 17,
+      "downloads": 19,
       "categories": [
         "workflow",
         "tools"
