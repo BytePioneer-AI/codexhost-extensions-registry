@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T06:39:14.625Z",
+  "generatedAt": "2026-12-07T07:51:50.717Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -119,7 +119,7 @@
     },
     {
       "id": "auto-archive-guard",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "name": {
         "en": "Auto Archive & Keep Guard",
         "zh-CN": "自动归档与常驻保护"
@@ -135,21 +135,21 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 254,
+      "downloads": 257,
       "categories": [
         "workflow",
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/biground/codexhost-plugin-auto-archive/releases/download/v1.3.2/icon.png",
+      "icon": "https://raw.githubusercontent.com/biground/codexhost-plugin-auto-archive/567592b13c247e28921c0d49ac2b6712154d319a/assets/icon.png",
       "screenshots": [
-        "https://github.com/biground/codexhost-plugin-auto-archive/releases/download/v1.3.2/preview-page.png"
+        "https://raw.githubusercontent.com/biground/codexhost-plugin-auto-archive/567592b13c247e28921c0d49ac2b6712154d319a/assets/preview-page.png"
       ],
-      "downloadUrl": "https://github.com/biground/codexhost-plugin-auto-archive/releases/download/v1.3.2/auto-archive-guard-1.3.2.zip",
-      "sha256": "956acc22f34aa92d846c0d870312edb6b256ba9014fccb79d05948aa3c3b0320",
+      "downloadUrl": "https://github.com/biground/codexhost-plugin-auto-archive/releases/download/v1.3.3/auto-archive-guard-1.3.3.zip",
+      "sha256": "1760728add1f2a254cc4ecc6677824d0a0322e6750743b07e2e4d8df5e976f61",
       "slots": [],
       "publishedAt": "2026-11-24T07:40:53Z",
-      "updatedAt": "2026-12-07T02:01:49Z",
+      "updatedAt": "2026-12-07T07:49:52Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -163,6 +163,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.3.3",
+          "publishedAt": "2026-12-07T07:49:52Z",
+          "notes": "## Changes\n- Automatically skip all active and muted Group Room member threads (codexhost/groups/list) during auto-archive sweeps so @ mentions in Group Chats never break after timeout.\n- Threads of members removed from a group (status === removed) remain eligible for normal auto-archive.\n- Display a **Group / 群聊成员** badge (with room title tooltip) in the management page session list.\n- Gracefully degrade on legacy CodexHost versions without Group Room RPCs and preserve cached memberships across transient RPC failures.",
+          "url": "https://github.com/biground/codexhost-plugin-auto-archive/releases/tag/v1.3.3"
+        },
         {
           "version": "1.3.2",
           "publishedAt": "2026-12-07T02:01:49Z",
@@ -186,12 +192,6 @@
           "publishedAt": "2026-11-24T06:45:27Z",
           "notes": "## What is New in v1.1.0\n\n- **Updated Default Rules**: Default retention is **3 days**, scan interval **1440 minutes (24h)**, age reference **last activity**, skip pinned **on**, and floating widget **on**.\n- **Post-Scan Archive Delay (graceMinutes, default 30 min)**: When an automated scan detects expired sessions, they enter a persistent countdown queue (pending-archives.json) and wait **30 minutes** before archiving (set to 0 for immediate archiving).\n- **Cancel Anytime During Grace Window**: Marking a session as Keep from Auto-Archive (from the More menu or management page) or reactivating it automatically removes it from the pending countdown queue.\n- **Live Countdown UI**: Both the management page and floating widget show remaining minutes until auto-archive, plus quick presets (3d retention and 0/15/30/60/120m grace delay).",
           "url": "https://github.com/biground/codexhost-plugin-auto-archive/releases/tag/v1.1.0"
-        },
-        {
-          "version": "1.0.1",
-          "publishedAt": "2026-11-24T06:32:36Z",
-          "notes": "Fixes Extension backend could not complete the call on workspaces with hundreds of sessions:\n\n- Move full session catalog pagination to an incremental background cache so getState / listThreads return immediately (< 20ms) and never hit CodexHost 10s backend IPC timeout\n- Run bulk \thread/archive sweeps asynchronously with live progress reporting\n- Harden scheduled timer callbacks against unhandled rejections under --unhandled-rejections=strict",
-          "url": "https://github.com/biground/codexhost-plugin-auto-archive/releases/tag/v1.0.1"
         }
       ]
     },
@@ -294,7 +294,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 1,
-      "downloads": 17,
+      "downloads": 18,
       "categories": [
         "workflow"
       ],
@@ -366,7 +366,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 742,
+      "downloads": 746,
       "categories": [
         "analytics",
         "interface"
@@ -440,7 +440,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 360,
+      "downloads": 362,
       "categories": [
         "interface",
         "workflow"
@@ -518,7 +518,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 67,
+      "downloads": 68,
       "categories": [
         "appearance",
         "interface"
@@ -564,7 +564,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 328,
+      "downloads": 329,
       "categories": [
         "appearance",
         "interface"
@@ -900,7 +900,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 92,
+      "downloads": 93,
       "categories": [
         "tools",
         "workflow"
@@ -1147,7 +1147,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-focus-todo",
       "stars": 0,
-      "downloads": 19,
+      "downloads": 20,
       "categories": [
         "workflow",
         "tools"
@@ -1515,7 +1515,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 0,
-      "downloads": 14,
+      "downloads": 30,
       "categories": [
         "workflow",
         "tools",
@@ -1664,7 +1664,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 3,
       "categories": [
         "tools",
         "workflow"
@@ -1940,7 +1940,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 298,
+      "downloads": 301,
       "categories": [
         "integrations",
         "tools",
@@ -2016,7 +2016,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 0,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "interface"
       ],
@@ -2067,7 +2067,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 358,
+      "downloads": 363,
       "categories": [
         "interface"
       ],
@@ -2227,7 +2227,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 207,
+      "downloads": 209,
       "categories": [
         "appearance",
         "interface",
@@ -2523,7 +2523,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 449,
+      "downloads": 452,
       "categories": [
         "workflow",
         "interface"
@@ -2642,7 +2642,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 0,
-      "downloads": 11,
+      "downloads": 13,
       "categories": [
         "interface"
       ],
@@ -2701,7 +2701,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9340,
+      "downloads": 9358,
       "categories": [
         "interface",
         "workflow"
@@ -2782,7 +2782,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 3817,
+      "downloads": 3864,
       "categories": [
         "interface",
         "workflow"
@@ -2855,7 +2855,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 130,
+      "downloads": 137,
       "categories": [
         "tools",
         "workflow"
@@ -2912,7 +2912,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 830,
+      "downloads": 834,
       "categories": [
         "workflow",
         "tools"
@@ -3208,7 +3208,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 58,
+      "downloads": 59,
       "categories": [
         "tools",
         "workflow"
