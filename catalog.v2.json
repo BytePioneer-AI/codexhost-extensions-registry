@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T09:12:53.553Z",
+  "generatedAt": "2026-12-07T10:01:49.245Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -20,7 +20,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 0,
-      "downloads": 7,
+      "downloads": 9,
       "categories": [
         "tools",
         "analytics"
@@ -71,7 +71,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 0,
-      "downloads": 17,
+      "downloads": 18,
       "categories": [
         "workflow",
         "tools",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 1,
-      "downloads": 266,
+      "downloads": 270,
       "categories": [
         "workflow",
         "tools"
@@ -213,7 +213,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
       "stars": 0,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "workflow",
         "tools",
@@ -294,7 +294,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 1,
-      "downloads": 20,
+      "downloads": 21,
       "categories": [
         "workflow"
       ],
@@ -372,7 +372,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 748,
+      "downloads": 751,
       "categories": [
         "analytics",
         "interface"
@@ -446,7 +446,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 366,
+      "downloads": 367,
       "categories": [
         "interface",
         "workflow"
@@ -524,7 +524,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 68,
+      "downloads": 69,
       "categories": [
         "appearance",
         "interface"
@@ -570,7 +570,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 332,
+      "downloads": 335,
       "categories": [
         "appearance",
         "interface"
@@ -646,7 +646,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 35,
+      "downloads": 37,
       "categories": [
         "appearance",
         "interface"
@@ -700,7 +700,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 25,
+      "downloads": 27,
       "categories": [
         "appearance",
         "interface"
@@ -762,6 +762,7 @@
       "author": "vv-get-ti",
       "repository": "https://github.com/vv-get-ti/claude-vps-bridge",
       "stars": 5,
+      "downloads": 1,
       "categories": [
         "workflow",
         "tools",
@@ -842,7 +843,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 147,
+      "downloads": 148,
       "categories": [
         "appearance",
         "interface"
@@ -972,7 +973,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 55,
+      "downloads": 56,
       "categories": [
         "workflow",
         "tools"
@@ -1043,7 +1044,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 0,
-      "downloads": 29,
+      "downloads": 30,
       "categories": [
         "interface",
         "workflow"
@@ -1153,7 +1154,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-focus-todo",
       "stars": 0,
-      "downloads": 20,
+      "downloads": 21,
       "categories": [
         "workflow",
         "tools"
@@ -1204,7 +1205,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 0,
-      "downloads": 61,
+      "downloads": 62,
       "categories": [
         "interface",
         "tools"
@@ -1255,7 +1256,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 1,
-      "downloads": 128,
+      "downloads": 130,
       "categories": [
         "tools",
         "workflow"
@@ -1326,7 +1327,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 1,
-      "downloads": 29,
+      "downloads": 30,
       "categories": [
         "tools",
         "workflow"
@@ -1459,7 +1460,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "integrations",
         "workflow",
@@ -1521,7 +1522,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 0,
-      "downloads": 34,
+      "downloads": 41,
       "categories": [
         "workflow",
         "tools",
@@ -1596,7 +1597,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 127,
+      "downloads": 128,
       "categories": [
         "appearance",
         "interface",
@@ -1676,7 +1677,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "tools",
         "workflow"
@@ -1731,7 +1732,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 0,
-      "downloads": 17,
+      "downloads": 18,
       "categories": [
         "interface"
       ],
@@ -1779,7 +1780,7 @@
     },
     {
       "id": "mcp-gateway",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "name": {
         "en": "MCP Unified Gateway",
         "zh-CN": "MCP 聚合网关"
@@ -1795,25 +1796,25 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 0,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "integrations",
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/73a5f74d723989e2fb7db494bd92a304b75a8a1f/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/80f3def4b03e084bd985e34fb3db59de80843112/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/73a5f74d723989e2fb7db494bd92a304b75a8a1f/assets/preview-catalog.png",
-        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/73a5f74d723989e2fb7db494bd92a304b75a8a1f/assets/preview-targets.png",
-        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/73a5f74d723989e2fb7db494bd92a304b75a8a1f/assets/preview-smart-import.png",
-        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/73a5f74d723989e2fb7db494bd92a304b75a8a1f/assets/preview-dark-drawer.png"
+        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/80f3def4b03e084bd985e34fb3db59de80843112/assets/preview-catalog.png",
+        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/80f3def4b03e084bd985e34fb3db59de80843112/assets/preview-targets.png",
+        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/80f3def4b03e084bd985e34fb3db59de80843112/assets/preview-smart-import.png",
+        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/80f3def4b03e084bd985e34fb3db59de80843112/assets/preview-dark-drawer.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.6.0/mcp-gateway-0.6.0.zip",
-      "sha256": "b2d71c30216727f5b46b2bebcc22e775784ede1ed52b55856709de0e6808d9ee",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.6.1/mcp-gateway-0.6.1.zip",
+      "sha256": "8eff5c52d0962ade306956e943fb08d843755748c277a4687dbade9bff96e736",
       "slots": [],
       "publishedAt": "2026-12-05T06:12:53Z",
-      "updatedAt": "2026-12-07T04:24:55Z",
+      "updatedAt": "2026-12-07T09:55:47Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1825,6 +1826,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.6.1",
+          "publishedAt": "2026-12-07T09:55:47Z",
+          "notes": "## v0.6.1 — 全仓安全与协议深度审查加固\n\n本版本基于全仓高信噪比静态代码审查，集中修复 21 项安全、协议、数据完整性与交互边界问题，并新增端到端自动化回归测试：\n\n### 1. RSS 引擎 SSRF 防护、私有认证头隔离与分类作用域加固\n- 完整 128 位 IPv6 展开校验，拦截 WHATWG URL 十六进制规范化后的 IPv4-mapped IPv6（如 `[::ffff:7f00:1]`、`[::ffff:a9fe:a9fe]`）、NAT64（`64:ff9b::/96`）、6to4、Teredo、ULA 与链路本地地址，并以 DNS 结果固定连接（`performPinnedRequest`）消除 DNS rebinding TOCTOU 窗口，原生支持 `gzip`/`deflate`/`br` 有界解压。\n- `fetchSingleFeed` 全面接入安全重定向校验（`fetchWithSafeRedirects`），阻断公网 RSS 源 30x 跳转至内网/本机服务，且跨源重定向自动剥离 `Authorization`、`Cookie`、`Proxy-Authorization` 及自定义请求头。\n- 本地白名单与私有 `feed.headers` 附带严格收敛至完整 `origin`（含协议与端口），阻断外链泄露私有订阅源凭据及本机任意端口扫描；`knownItems` 升级为 `Set<feedId>` 多归属索引并移除反向父域匹配，封堵同主机跨分类绕过 `/mcp/c/<slug>` 隔离的风险；内存缓存增加上限与过期驱逐并修正 `cacheTtlSec` 非数字 `NaN` 边界。\n\n### 2. OAuth 2.1 协议校验与回调状态机加固\n- 前后端统一校验 OAuth 端点协议（仅允许 `https:` 与回环 `http://127.0.0.1` / `localhost` / `[::1]`），拦截恶意上游注入 `javascript:` 或本地 URI Scheme。\n- 回调处理增加 `exchanging` 原子状态锁防并发重入，错误 `state` 或缺少 `code` 的探测请求仅返回 400 而不再摧毁等待中的登录会话；`getValidAccessToken` 在强制刷新失败或令牌已过期无法刷新时返回 `null`。\n\n### 3. 上游 MCP 并发稳定、Legacy SSE 完整实现与 JSON-RPC 2.0 合规\n- 区分 `UpstreamRpcError`（业务/参数错误）与传输故障，避免单个工具参数错误误杀并发 `stdio` 子进程；`HttpMcpConnection.ensureReady` 补充 `initPromise` 并发去重锁。\n- 完整实现 Legacy MCP `sse` 客户端（`GET /sse` 发现 `event: endpoint` + 持续事件流收包 + 405 自动回退），并为 Streamable HTTP `text/event-stream` 支持匹配 `id` 后立即取消流提前返回。\n- 按 JSON-RPC 2.0 规范区分无 `id` 通知（所有方法返回 HTTP 202 空体）与显式 `id: null` 请求；修复 `/mcp/c/uncategorized` 初始化提示。\n\n### 4. 数据安全、配置脱敏与前端交互修复\n- 修复 `patchCodexToml` 漏匹配 `[[...]]` 数组表头导致误删后续配置；AI 客户端配置同步（含 Bearer Token）与备份恢复保持/收紧为 `0600` 文件权限。\n- `redactExportBundle` 补全 `upstreams[].args` 及 URL 内联密码/敏感查询参数脱敏；`saveToolOverride` 拦截原型污染键与非法前缀；`importBundle({ replace: true })` 同步清理孤儿 OAuth 令牌。\n- 修复同步页修改「写入后的 MCP 名称」被陈旧闭包忽略、工具配置弹窗冻结 RSS 动态默认描述的问题；串行化日志落盘写入、补全会话解析 Prompt 的 `feeds` Schema，并统一复用有界流读取器。",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.6.1"
+        },
         {
           "version": "0.6.0",
           "publishedAt": "2026-12-07T04:24:55Z",
@@ -1848,12 +1855,6 @@
           "publishedAt": "2026-12-06T01:22:45Z",
           "notes": "## 更新内容\n\n- **本机已有 MCP 一键扫描收拢**\n  - 自动扫描本机已安装的 AI 客户端配置文件（JSON / JSONC / Codex TOML / OpenCode / Antigravity / Copilot / ZCode / Hermes YAML），按签名合并跨客户端重复项并标注发现来源，一键收拢进聚合网关统一归类管理。\n  - 自动展开 VS Code `${userHome}` 路径变量，自动保护并跳过厂商内置 MCP（如 Codex `node_repl`、Claude plugin cache、Antigravity builtin）及指向本聚合网关与 CodexHost `:4398/mcp` 的本地回环条目（防套娃）。\n  - 在「分类与工具」工具栏新增柔和发现胶囊「发现 N 个本机 MCP · 一键收拢」，并在「添加上游 MCP」抽屉新增「本机扫描导入」标签页。\n- **22 个内置 AI 同步目标 + 主从分栏工作台**\n  - 内置同步目标从 8 个扩充至 **22 个**（新增 GitHub Copilot CLI、Grok、Pi、Oh My Pi `omp`、CodeBuddy、Qwen Code、Kiro CLI、Kimi Code、WorkBuddy、Qoder、Qoder CN、ZCode、Devin CLI、Hermes 等），并支持更精准的安装文件探测与多格式原生写入（Antigravity `serverUrl`、Copilot 保留 `tools` 白名单、VS Code JSONC 保留 `inputs`/`gallery`/`version` 元数据、ZCode `mcp.servers`、Hermes YAML 注释保留型局部更新）。\n  - 「一键分发与同步」重构为**左侧客户端列表 + 右侧详情主从分栏视图**，默认聚焦已检测/已接入/自定义客户端并可按需展开未检测客户端；右侧支持行内修改路径与一键恢复默认路径、展示该客户端原生已配置 MCP 芯片，以及通过带行号只读抽屉查看原生配置文件原文。\n- **右侧滑出抽屉、带行号代码编辑器与工作台效率升级**\n  - 编辑/添加 MCP 与 HTTP API、工具级覆写、探测结果与工具清单查看、原生配置查看全部升级为**右侧滑出抽屉**，保留左侧主工作台上下文。\n  - 粘贴 JSON 与 OpenAPI 导入区引入**带行号同步滚动代码编辑器**，粘贴 JSON 支持边输入边实时识别 MCP 名称/数量或提示语法错误，并内置官方 MCP Registry 与 MCP.so 社区目录快捷入口（按语言自动切换中英文站）。\n  - 工具栏新增「全部 / 需要处理」分段计数筛选与「批量探测」并发探测按钮；`stdio` 上游启动前增加 `${userHome}` 自动展开及可执行文件/脚本/工作目录预检诊断，HTTP 探测遇到 404/405 自动补充 SSE 鉴权探针。",
           "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.4.0"
-        },
-        {
-          "version": "0.3.3",
-          "publishedAt": "2026-12-06T01:03:19Z",
-          "notes": "## v0.3.3 更新内容\n\n- **本地网关安全与日志脱敏**：CORS 收敛为仅允许回环地址（`127.0.0.1` / `localhost` / `[::1]`）与 `app://-`，补充顶层 HTTP 异常兜底与 `/mcp/c/<slug>` 畸形百分号编码校验；调用审计日志自动脱敏 `password`、`token`、`apiKey`、`secret`、`authorization`、`cookie` 等敏感字段。\n- **HTTP API 模板转义与流限保护**：JSON 请求体模板插值支持字符串内引号与换行自动转义，避免破坏上游 JSON；响应流读取上限收敛至 512 KiB 防止大包内存溢出。\n- **OAuth 2.1 连接管理与轮询容错**：修复动态客户端注册（DCR）网络异常时的回环端口泄漏，回调完成后主动关闭 keep-alive 连接并清理过期会话；前端 OAuth 轮询改用非重入链式 `setTimeout`，连续失败 3 次自动熔断。\n- **配置同步与状态准确性**：修复 `stripJsonc` 尾逗号清理误伤字符串内 `, }` / `, ]`，新建含令牌配置默认设为 `0600` 权限；编辑上游 MCP 变更连接参数时自动清除旧的 `authRequired` 与 `lastProbeError`。\n- **Shadow DOM 与窄屏适配**：通过 `root.getRootNode().activeElement` 精确保持 Codex Desktop Shadow DOM 内的输入焦点与光标位置，修复 `<select>` 初值同步时机并防止超窄屏端点芯片溢出。",
-          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.3.3"
         }
       ]
     },
@@ -1952,7 +1953,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 310,
+      "downloads": 312,
       "categories": [
         "integrations",
         "tools",
@@ -2079,7 +2080,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 364,
+      "downloads": 367,
       "categories": [
         "interface"
       ],
@@ -2158,7 +2159,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 75,
+      "downloads": 76,
       "categories": [
         "appearance",
         "workflow",
@@ -2239,7 +2240,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 209,
+      "downloads": 212,
       "categories": [
         "appearance",
         "interface",
@@ -2323,7 +2324,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 1,
-      "downloads": 258,
+      "downloads": 260,
       "categories": [
         "workflow",
         "tools"
@@ -2382,7 +2383,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 180,
+      "downloads": 181,
       "categories": [
         "workflow",
         "tools"
@@ -2535,7 +2536,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 454,
+      "downloads": 455,
       "categories": [
         "workflow",
         "interface"
@@ -2615,7 +2616,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 342,
+      "downloads": 343,
       "categories": [
         "interface",
         "workflow"
@@ -2654,7 +2655,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 0,
-      "downloads": 13,
+      "downloads": 14,
       "categories": [
         "interface"
       ],
@@ -2713,7 +2714,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9367,
+      "downloads": 9370,
       "categories": [
         "interface",
         "workflow"
@@ -2794,7 +2795,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 3949,
+      "downloads": 4020,
       "categories": [
         "interface",
         "workflow"
@@ -2867,7 +2868,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 141,
+      "downloads": 145,
       "categories": [
         "tools",
         "workflow"
@@ -2924,7 +2925,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 839,
+      "downloads": 842,
       "categories": [
         "workflow",
         "tools"
@@ -3000,7 +3001,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "workflow",
         "tools"
@@ -3141,7 +3142,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 1,
-      "downloads": 169,
+      "downloads": 170,
       "categories": [
         "appearance",
         "interface"
@@ -3220,7 +3221,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 59,
+      "downloads": 61,
       "categories": [
         "tools",
         "workflow"
@@ -3269,7 +3270,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "appearance",
         "interface"
