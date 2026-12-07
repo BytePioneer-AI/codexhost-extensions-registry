@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T02:36:16.997Z",
+  "generatedAt": "2026-12-07T02:37:56.702Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -440,7 +440,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 346,
+      "downloads": 348,
       "categories": [
         "interface",
         "workflow"
@@ -1736,7 +1736,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 285,
+      "downloads": 286,
       "categories": [
         "integrations",
         "tools",
@@ -1942,7 +1942,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 67,
+      "downloads": 68,
       "categories": [
         "appearance",
         "workflow",
@@ -2497,7 +2497,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9310,
+      "downloads": 9312,
       "categories": [
         "interface",
         "workflow"
@@ -2578,7 +2578,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 3573,
+      "downloads": 3596,
       "categories": [
         "interface",
         "workflow"
