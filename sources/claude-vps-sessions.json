@@ -1,0 +1,7 @@
+{
+  "id": "claude-vps-sessions",
+  "repository": "https://github.com/vv-get-ti/claude-vps-bridge",
+  "trustTier": "community",
+  "minCodexHostVersion": "0.24.0",
+  "allowChildProcess": true
+}
