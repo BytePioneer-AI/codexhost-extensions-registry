@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T13:06:58.648Z",
+  "generatedAt": "2026-12-07T13:31:53.354Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 1,
-      "downloads": 276,
+      "downloads": 277,
       "categories": [
         "workflow",
         "tools"
@@ -294,7 +294,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 1,
-      "downloads": 21,
+      "downloads": 22,
       "categories": [
         "workflow"
       ],
@@ -446,7 +446,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 371,
+      "downloads": 372,
       "categories": [
         "interface",
         "workflow"
@@ -621,7 +621,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 337,
+      "downloads": 338,
       "categories": [
         "appearance",
         "interface"
@@ -697,7 +697,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 0,
-      "downloads": 37,
+      "downloads": 38,
       "categories": [
         "appearance",
         "interface"
@@ -751,7 +751,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "appearance",
         "interface"
@@ -1573,7 +1573,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 0,
-      "downloads": 58,
+      "downloads": 61,
       "categories": [
         "workflow",
         "tools",
@@ -2004,7 +2004,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 317,
+      "downloads": 319,
       "categories": [
         "integrations",
         "tools",
@@ -2131,7 +2131,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 372,
+      "downloads": 374,
       "categories": [
         "interface"
       ],
@@ -2749,7 +2749,7 @@
     },
     {
       "id": "sidebar-thread-tree",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "name": {
         "en": "Sidebar Thread Tree",
         "zh-CN": "侧栏委派树"
@@ -2771,21 +2771,21 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.0/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.1/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.0/expanded.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.0/handoff.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.0/collapsed.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.0/dark.png"
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.1/expanded.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.1/handoff.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.1/collapsed.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.1/dark.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.0/sidebar-thread-tree.zip",
-      "sha256": "df50c47d0cb62ba609374e016e6f9fedfd1747e28d39cb666c309b8cffec43f8",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.1/sidebar-thread-tree.zip",
+      "sha256": "bc927b5bd174eecccf19585c8816d9a5e7b5f7434a1e8fc35023b121645c07df",
       "slots": [
         "sidebar.thread-badge",
         "sidebar.thread-layout"
       ],
       "publishedAt": "2026-11-20T16:00:04Z",
-      "updatedAt": "2026-12-05T14:40:28Z",
+      "updatedAt": "2026-12-07T13:31:29Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2796,6 +2796,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.6.1",
+          "publishedAt": "2026-12-07T13:31:29Z",
+          "notes": "- **修复：在 Desktop 上点开树里的子会话，侧栏不再跳回顶部。** 以前把侧栏往下滚以后，点开插件在树里画出来的子会话，整个侧栏会跳回最上面。现在插件把自己藏起来的原生行标成不可交互，Desktop 把打开的会话滚进视野时会跳过这些行，侧栏停在原处。感谢外部贡献者的 PR #10。\n- 其他功能和 0.6.0 相同：交接组平级、可折叠，收起时写出子会话的状态；群聊成员收进群聊（网页端）。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同。\n\n---\n\n- **Fix: opening a child Thread in the tree no longer sends the Desktop sidebar back to the top.** After you scrolled the sidebar down, opening a child Thread the extension draws in the tree jumped the whole sidebar back to the top. The native rows the extension hides are now marked inert, so Desktop skips them when it scrolls the open Thread into view, and the sidebar stays where it was. Thanks to an outside contributor for PR #10.\n- Everything else is as in 0.6.0: handoff groups at their own level that fold, with the state of their children on the folded line; group chat members folded under their group (Web).\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before.",
+          "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.1"
+        },
         {
           "version": "0.6.0",
           "publishedAt": "2026-12-05T14:40:28Z",
@@ -2819,12 +2825,6 @@
           "publishedAt": "2026-12-03T02:44:55Z",
           "notes": "- **其他插件的交接也连在一起。** 桌面端和网页端都有。其他插件新开会话来接续某个会话时，可以通过有文档的页面事件 `codexhost:thread-links` 告诉本插件，这两个会话会和 codexhost 自己的交接一样，用同一套交接线连起来：每次交接一段，箭头指向接手的会话，较早的会话标题变浅。\n- **长交接链自动折叠。** 桌面端和网页端都有。一条交接链里，最新的会话和起点之间超过 2 个会话时，中间这几个会话折成一行胶囊挂在连线上：最多 8 个状态圆点（空闲是灰色，运行中用运行中的颜色并轻微呼吸，等待处理用待处理的颜色；开启“减少动态效果”时不呼吸），后面写「+N 个会话」。胶囊像链里的一个会话一样接在连线上：起点那段指进胶囊，胶囊再指向最新的会话。鼠标停在胶囊上可以看到它们的标题和 Agent；点击胶囊，或按回车、空格，可以展开或收起，展开只在当前窗口有效；打开其中一个会话时，这条链会自动展开。codexhost 自己的交接链也一样折叠。\n- **给插件作者。** 在 `document` 上派发 `codexhost:thread-links`，`detail` 是整份 v1 快照，`provider` 写插件自己的 id。本插件按提供方各存一份快照，最多 32 个，超出时丢掉最久没有收到快照的那个；空快照只清这个提供方自己的连线。本插件启动时会派发 `codexhost:thread-links:request`，`detail` 是 `{ version: 1 }`，请所有提供方重发；请求也可以带 `provider`，只请这一个提供方重发。提供方卸载或停用时，请同步派发一份空快照。字段、上限和决胜规则见说明里的「其他插件提供的交接连线」一节。\n- **只用来画线。** 每份快照都经过严格校验：最多 256 条连线、512 个端点，会话编号最多 256 个 UTF-16 码元，Agent 编号最多 128，标题最多 160。同一个目标以 codexhost 自己的交接为准；涉及子会话、已归档会话或会成环的连线不画。没有提供连线的插件时，侧栏和 0.4.0 一样。插件仍然没有后台，不发网络请求，数据不离开本机。\n- 升级：从插件市场装的，直接在插件市场里更新。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同。其他插件的交接连线和长链折叠，和原有的交接连线一样，需要 codexhost 0.29.0 或更高版本。\n\n---\n\n- **Handoffs from other extensions stay connected too.** On Desktop and Web. An extension that starts a Thread to continue another one can report the pair through the documented `codexhost:thread-links` page event, and the two Threads are joined on the same handoff rail as codexhost's own handoffs: each handoff is a line of its own, with an arrow into the Thread that took over, and the titles of the earlier Threads take the secondary text color.\n- **Long handoff chains fold.** On Desktop and Web. Whenever a handoff chain has more than two Threads between the newest one and the one it started from, those middle Threads fold into a one-line pill on the rail: up to 8 status dots (gray while idle, the running color with a slight pulse while running, the waiting color while it waits for you; no pulse under Reduce Motion) and a count such as \"+3 Threads\". The pill takes the rail like a Thread in the middle: the segment from the origin ends in it, and a new one leaves it for the newest Thread. Hover the pill to see their titles and agents; select it, or press Enter or Space, to expand or collapse them, for the current window only. Opening one of them expands the chain. codexhost's own handoff chains fold the same way.\n- **For extension authors.** Dispatch `codexhost:thread-links` on `document` with a full version 1 snapshot in `detail`, and your extension's own id as `provider`. Sidebar Thread Tree keeps one snapshot per provider, at most 32, dropping the provider heard from least recently; an empty snapshot clears only that provider's links. On activation it dispatches `codexhost:thread-links:request` with `detail: { version: 1 }` to ask every provider for a resend; a request may also name a `provider` to ask only that one. Please dispatch an empty snapshot when your extension is unloaded or turned off. The fields, limits and tie-break rules are in the README's \"Handoff links from other extensions\" section.\n- **Used only to draw lines.** Every snapshot is checked strictly: at most 256 links and 512 endpoints, Thread ids of up to 256 UTF-16 code units, agent ids up to 128 and titles up to 160. codexhost's own handoffs win on the same target, and links that touch a child Thread or an archived one, or would close a loop, are left out. Without an extension that reports links, the sidebar is as it was in 0.4.0. The extension still runs no backend and makes no network requests, and nothing leaves this machine.\n- Updating: if you installed it from the extension marketplace, update it there. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.…",
           "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.5.0"
-        },
-        {
-          "version": "0.4.0",
-          "publishedAt": "2026-12-02T06:37:03Z",
-          "notes": "- **交接连线有了方向。** 桌面端和网页端都有。每次交接画成独立的一段，箭头从交出的会话水平指进接手的会话的图标；连续多次交接时一段接一段，连线在中间的会话处断开。交接组里较早的会话标题退到次要文字色，当前打开、正在运行、等待处理或有未读的除外。网页端原来用一根圆角连线把整组连起来，现在和桌面端画法相同。\n- **当前会话所在的树上色，颜色可选。** 桌面端和网页端都有。当前打开的会话所在的那棵树，连线全部用所选的颜色：通向这个会话的那段保持原色，树里其余的连线调暗，看得出它挂在哪一支上；打开的是父会话时，整棵树都是原色。其他的树保持原来的连线颜色。颜色在「设置 → 插件 → 侧栏委派树」的「当前树连线颜色」里选：中性灰（默认）、跟随主题强调色、紫、蓝、青、绿、琥珀、玫红，两端共用这一项设置。网页端的连线由 codexhost 自己画，插件只给这棵树的连线换颜色；如果以后的 codexhost 换了画连线的方式，插件就什么都不标，连线保持网页原样。\n- **展开后保留 Agent 图标。** 桌面端和网页端都有。展开的父会话静止时显示自己的 Agent 图标，不再一直显示箭头。鼠标停在父会话这一行的任何位置（收起时也包括它的小结行），或键盘焦点落在图标按钮上，图标就换成箭头，不必再对准图标。在触屏上，网页端照旧显示箭头。箭头展开收起时带一个短促的旋转，这一点只在桌面端，开启“减少动态效果”时没有。\n- **同级按委派先后排列。** 只在桌面端。同一个父会话下的子会话按委派的先后排，最新委派的在最上面；子会话的状态、标题或未读变了，位置都不变。需要 0.32.1 之后发布的 codexhost，它会告诉插件每次委派的时间；更早的版本保持原来的顺序。\n- **小结最急的在前。** 只在桌面端。父会话收起时的小结先列需要你处理的，总数放到最后，例如“1 待处理 · 2 运行中 · 1 未读 · 共 5 个”。“待批准”改称“待处理”，与行上的状态提示一致：等待批准和等待回答提问都算。没有运行中、待处理或未读的子会话时，小结照旧是“N 个子会话”。\n- **点小结直达子会话。** 只在桌面端。点小结里的“待处理”或“未读”，直接打开这棵树里排在最前的那个这样的子会话，它的上级随之展开；点小结的其余部分仍是展开。\n- **整棵展开或收起。** 只在桌面端。按住 Option（Windows 上是 Alt）点箭头或小结，这棵树的所有层级一次展开或收起。\n- **方向键。** 只在桌面端。在插件画的行上，按 → 展开父会话或移到它的第一个子会话，按 ← 收起父会话或回到上一级。\n- **自动展开不再被记住。** 只在桌面端。打开一个子会话时，它的上级照旧自动展开，但只在当前窗口有效，不再写进本机，侧栏不会因为看过哪棵树就一直展开下去。你自己点开的树照旧记住。0.3.0 记住的展开项升级后仍然展开，手动收起一次就不再记住。\n- 网页侧栏的委派树、小结、展开记忆和按键都由 codexhost 自己实现，所以标明只在桌面端的几项，网页端没有。插件在网页端做的是标明两端都有的三项，不移动、不包裹网页自己的行，关闭插件后网页树恢复原样。\n- 升级：从插件市场装的，直接在插件市场里更新。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同；桌面端的当前树上色和颜色设置、网页端展开父会话保留图标，在这些版本上都能用。交接连线和网页端的当前树上色需要 codexhost 0.29.0 或更高版本，未读蓝点需要 0.31.0 或更高版本，同级按委派先后排列需要 0.32.1 之后发布的 codexhost。\n\n---\n\n- **Handoffs show their direction.** On Desktop and Web. Each handoff is a line of its own, with an arrow from the Thread that handed off pointing straight into the icon of the one that took over; in a longer chain the lines follow one another and break at each Thread in between. The titles of the earlier Threads of a handoff group take the secondary text color, unless one is open, running, waiting for you or unread. Web used to join a whole group with one rounded line; it now draws handoffs the way Desktop does.\n- **The open Thread's tree stands out, in a color you pick.** On Desktop and Web. Every guide in the open Thread's tree takes the color you pick: in full color along the way to that Thread, dimmer in the rest of the tree, so you can tell which branch it hangs on; with the parent itself open, the whole tree is in full color. Other trees keep their usual guides. Pick the color under **Lines of the open Thread's tree** in **Settings → Plugins → Sidebar Thread Tree**: neutral gray (the default), your theme's accent color, purple, blue, cyan, green, amber or rose; Desktop and Web share the setting. On Web, codexhost draws the guides itself and the extension only recolors those of the open Thread's tree; should a later codexhost draw its guides differently, the extension marks nothing and leaves Web's guides as they are.\n- **Expanded parents keep their agent icon.** On Desktop and Web. At rest, an expanded parent shows its agent icon instead of a constant arrow. The icon turns into the arrow while the pointer is anywhere on the parent's row, or on the summary line under a collapsed one, or while the icon's button has keyboard focus, so there is no need to aim at the icon. On a touch screen, Web keeps showing its arrow. On Desktop only, the arrow turns briefly as a tree opens or closes, except under Reduce Motion.\n- **Children in the order they were delegated.** Desktop only. A parent's children are listed by when they were delegated, the newest on top, and a child keeps its place when its status, title or unread mark changes. This needs a codexhost released after 0.32.1, which tells the extension when each delegation was made; earlier versions keep the previous order.…",
-          "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.4.0"
         }
       ]
     },
@@ -2846,7 +2846,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 4194,
+      "downloads": 4202,
       "categories": [
         "interface",
         "workflow"
@@ -2919,7 +2919,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 154,
+      "downloads": 156,
       "categories": [
         "tools",
         "workflow"
@@ -2976,7 +2976,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 849,
+      "downloads": 850,
       "categories": [
         "workflow",
         "tools"
