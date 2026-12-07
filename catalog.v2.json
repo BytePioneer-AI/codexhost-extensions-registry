@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T04:45:33.636Z",
+  "generatedAt": "2026-12-07T04:55:18.998Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 250,
+      "downloads": 251,
       "categories": [
         "workflow",
         "tools"
@@ -1469,7 +1469,9 @@
           "notes": "Initial release of **Group Task Board (MCP)** (`group-task-board`) for CodexHost (Desktop & Web).\n\n### Highlights\n- **Single-instance Host backend + Local MCP Server**: Exposes 7 per-room task tools (`group_rooms_list`, `group_task_list`, `group_task_get`, `group_task_create`, `group_task_update`, `group_task_delete`, `group_board_brief`) and read-only Markdown/JSON resources over loopback Streamable HTTP (`/mcp`), Legacy SSE (`/sse`), plus an auto-generated zero-dependency stdio bridge (`mcp-stdio-bridge.mjs`).\n- **In-place Group Chat Right Sidebar Tab**: Pinned directly to the Group Chat right sidebar strip (`api.rightSidebar.registerTab`), auto-resolving the active group room and member roster, with live status summary, `Needs you` highlight & filter, quick task creation, XSS-safe Markdown detail preview, atomic artifact management, and one-click `@follow-up` / Group Memory rule copy.\n- **Cross-platform Overview & Setup Page**: Aggregates `Needs you` tasks across all local Group Chats and provides one-click MCP setup snippets for Codex CLI, Claude Code, generic JSON, and stdio clients with hot-reconfigurable port & optional Bearer Token.\n\n### 首发亮点\n- **共享 Host 单实例后端 + 本地标准 MCP 服务**：暴露 7 个按群聊 `roomId` 隔离的任务工具与只读资源，同时支持 Streamable HTTP、Legacy SSE 与零依赖 stdio 桥接；零 `child_process` 依赖，仅监听本机回环并支持可选 Bearer Token 鉴权。\n- **群聊右侧工作区栏原地任务看板**：常驻群聊右侧栏快捷区，自动识别当前群聊与成员列表，一屏掌控进行中 / 阻塞 / 待人类协助态势，支持快建、Markdown 详情预览、关联产物管理与一键复制 `@TA` 跟进文案。\n- **跨端多群指挥台与一键接入中心**：在 Desktop 与 Web 统一汇总跨群待我协助任务，并提供 Codex CLI / Claude Code / 通用 JSON / Stdio / 群记忆协作规则一键复制模板。",
           "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.0.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 0
     },
     {
       "id": "hdd-fairy",
@@ -2050,7 +2052,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 70,
+      "downloads": 71,
       "categories": [
         "appearance",
         "workflow",
@@ -2686,7 +2688,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 3716,
+      "downloads": 3717,
       "categories": [
         "interface",
         "workflow"
@@ -2739,9 +2741,7 @@
           "notes": "Official lightweight Codex Desktop-only edition of Sidebar Thread Tree, forked from [sduhantao-maker/codexhost-sidebar-thread-tree](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) `v0.1.5` (LGPL-3.0-only).\n\n### Highlights\n- **Codex Desktop only**: Folds delegated Threads under their parent in Codex Desktop without injecting into CH Web or Desktop Shell.\n- **Streaming performance fix**: Short-circuits root `MutationObserver` mutations outside the connected sidebar container.\n- **Isolated identity & state**: Uses `sidebar-thread-tree-lite` markers and storage key while sharing `sidebar.thread-badge` / `sidebar.thread-layout` slots so users can freely switch to the community `sidebar-thread-tree` extension anytime.",
           "url": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/tag/v0.1.0"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 0
+      ]
     },
     {
       "id": "skill-duck",
@@ -2761,7 +2761,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 120,
+      "downloads": 121,
       "categories": [
         "tools",
         "workflow"
@@ -2818,7 +2818,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 814,
+      "downloads": 815,
       "categories": [
         "workflow",
         "tools"
