@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T08:17:01.671Z",
+  "generatedAt": "2026-12-07T08:30:11.167Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 1,
-      "downloads": 260,
+      "downloads": 262,
       "categories": [
         "workflow",
         "tools"
@@ -278,7 +278,7 @@
     },
     {
       "id": "big-feature-panel",
-      "version": "1.1.5",
+      "version": "1.2.0",
       "name": {
         "en": "Crew",
         "zh-CN": "Crew"
@@ -299,18 +299,18 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.5/crew-icon.png",
+      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.2.0/crew-icon.png",
       "screenshots": [
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.5/crew-launch.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.5/crew-roles.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.5/crew-stages.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.5/crew-progress.png"
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.2.0/crew-launch.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.2.0/crew-roles.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.2.0/crew-stages.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.2.0/crew-progress.png"
       ],
-      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.1.5/crew.zip",
-      "sha256": "fc21b78acac4d94bafe7e73db660f054a037141cf971e3335f249935befd6329",
+      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.2.0/crew.zip",
+      "sha256": "28da00ba6e5c0a522e4ec4ec95ab4462be7327a8f4ce94600383bb7695af2faf",
       "slots": [],
       "publishedAt": "2026-12-04T08:09:37Z",
-      "updatedAt": "2026-12-05T19:14:03Z",
+      "updatedAt": "2026-12-07T08:28:34Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -322,6 +322,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-12-07T08:28:34Z",
+          "notes": "# Crew 1.2.0\n\nEach subfeature now has its own coordinator. It opens the role chats for its selected stages and reports questions and results to the main coordinator. The Large feature preset includes a separate Architecture review after Code review.\n\nSelect **Run subfeatures in parallel when possible** under **Split into subfeatures** to have the main architect check dependencies and shared resources. Independent subfeatures can run in separate workspaces. Dependent groups wait for earlier results. Splits run sequentially by default.\n\nThe Crew panel shows each subfeature's group, status, active stage, and pending questions. You can follow several subfeatures at once in the main thread.",
+          "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.2.0"
+        },
         {
           "version": "1.1.5",
           "publishedAt": "2026-12-05T19:14:03Z",
@@ -564,7 +570,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 330,
+      "downloads": 332,
       "categories": [
         "appearance",
         "interface"
@@ -2523,7 +2529,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 453,
+      "downloads": 454,
       "categories": [
         "workflow",
         "interface"
@@ -2701,7 +2707,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9362,
+      "downloads": 9363,
       "categories": [
         "interface",
         "workflow"
@@ -2782,7 +2788,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 3906,
+      "downloads": 3930,
       "categories": [
         "interface",
         "workflow"
@@ -2855,7 +2861,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 138,
+      "downloads": 139,
       "categories": [
         "tools",
         "workflow"
@@ -2912,7 +2918,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 835,
+      "downloads": 836,
       "categories": [
         "workflow",
         "tools"
