@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T04:26:47.771Z",
+  "generatedAt": "2026-12-07T04:45:33.636Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -957,7 +957,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 0,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "interface",
         "workflow"
@@ -1067,7 +1067,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-focus-todo",
       "stars": 0,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "workflow",
         "tools"
@@ -1418,6 +1418,60 @@
       ]
     },
     {
+      "id": "group-task-board",
+      "version": "1.0.0",
+      "name": {
+        "en": "Group Task Board (MCP)",
+        "zh-CN": "群聊任务协同看板 (MCP)"
+      },
+      "description": {
+        "en": "In-place group chat task board in the right sidebar backed by a local MCP server so humans and multi-agent teammates share live task ownership, blockers, and artifacts.",
+        "zh-CN": "内置本地 MCP 服务的群聊任务协同看板：在群聊右侧栏原地管理任务状态、分工交接、待办卡点与交付产物，并与所有群成员 Agent 实时联动。"
+      },
+      "details": {
+        "en": "Decouples group chat discussion (timeline) from live execution state (task board). Runs a single-instance Host backend exposing a standard local MCP Server (Streamable HTTP + Legacy SSE + optional stdio bridge) with 7 task tools scoped per group room, paired with a right-sidebar board tab inside Group Chat and a cross-room overview & MCP setup page.",
+        "zh-CN": "将多 Agent 群聊的过程讨论（时间线）与实时执行态势（任务看板）解耦。由共享 Host 单实例后端托管本地标准 MCP 服务（支持 Streamable HTTP、Legacy SSE 及 stdio 桥接），为每个群聊提供按 roomId 隔离的任务工具集，并在群聊右侧工作区栏挂载原生任务看板控件，同时提供跨群指挥台与一键 MCP 接入引导。"
+      },
+      "author": "lonehsigle",
+      "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "tools",
+        "integrations"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.0.0/icon.png",
+      "screenshots": [
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.0.0/screenshot-sidebar.png",
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.0.0/screenshot-detail.png",
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.0.0/screenshot-page.png"
+      ],
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.0.0/group-task-board-v1.0.0.zip",
+      "sha256": "afd24a1dc5ee01680d20a38f033c842b78bd156c717bd94f0887c40c5eb6140a",
+      "slots": [],
+      "publishedAt": "2026-12-05T17:24:29Z",
+      "updatedAt": "2026-12-05T17:24:29Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-05T17:24:29Z",
+          "notes": "Initial release of **Group Task Board (MCP)** (`group-task-board`) for CodexHost (Desktop & Web).\n\n### Highlights\n- **Single-instance Host backend + Local MCP Server**: Exposes 7 per-room task tools (`group_rooms_list`, `group_task_list`, `group_task_get`, `group_task_create`, `group_task_update`, `group_task_delete`, `group_board_brief`) and read-only Markdown/JSON resources over loopback Streamable HTTP (`/mcp`), Legacy SSE (`/sse`), plus an auto-generated zero-dependency stdio bridge (`mcp-stdio-bridge.mjs`).\n- **In-place Group Chat Right Sidebar Tab**: Pinned directly to the Group Chat right sidebar strip (`api.rightSidebar.registerTab`), auto-resolving the active group room and member roster, with live status summary, `Needs you` highlight & filter, quick task creation, XSS-safe Markdown detail preview, atomic artifact management, and one-click `@follow-up` / Group Memory rule copy.\n- **Cross-platform Overview & Setup Page**: Aggregates `Needs you` tasks across all local Group Chats and provides one-click MCP setup snippets for Codex CLI, Claude Code, generic JSON, and stdio clients with hot-reconfigurable port & optional Bearer Token.\n\n### 首发亮点\n- **共享 Host 单实例后端 + 本地标准 MCP 服务**：暴露 7 个按群聊 `roomId` 隔离的任务工具与只读资源，同时支持 Streamable HTTP、Legacy SSE 与零依赖 stdio 桥接；零 `child_process` 依赖，仅监听本机回环并支持可选 Bearer Token 鉴权。\n- **群聊右侧工作区栏原地任务看板**：常驻群聊右侧栏快捷区，自动识别当前群聊与成员列表，一屏掌控进行中 / 阻塞 / 待人类协助态势，支持快建、Markdown 详情预览、关联产物管理与一键复制 `@TA` 跟进文案。\n- **跨端多群指挥台与一键接入中心**：在 Desktop 与 Web 统一汇总跨群待我协助任务，并提供 Codex CLI / Claude Code / 通用 JSON / Stdio / 群记忆协作规则一键复制模板。",
+          "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
       "id": "hdd-fairy",
       "version": "2.2.2",
       "name": {
@@ -1494,6 +1548,60 @@
           "publishedAt": "2026-11-13T10:19:35Z",
           "notes": "新增 Telegram 风格的问答引用显示：\n- 原生异步问题的回答显示为「原问题引用 + 回答正文」。\n- 长问题可展开，多条问答分别排列。\n- 复制得到可读的问答文本；普通消息和无法解析的内容保留原生显示。\n- 保留原始历史与模型输入，只调整主题显示。\n\n安装：设置 → 界面扩展 → 添加扩展，输入 https://github.com/biground/codex-host-theme-hdd-fairy ，安装后启用。\n\n基于 AssassinVIX/fairy-zzz-plugin，Fairy 动画来源 Chengzhibense/Fairy-DSH；完整致谢与 MIT / Apache-2.0 许可见 README、CREDITS.md 和 NOTICE。\n\n已通过 Windows Chromium / CodexHost Web 0.18.0-beta.5 隔离回归及公开仓库地址安装，保持无音频。",
           "url": "https://github.com/biground/codex-host-theme-hdd-fairy/releases/tag/v1.0.3-codexhost.12"
+        }
+      ]
+    },
+    {
+      "id": "history-search",
+      "version": "1.3.0",
+      "name": {
+        "en": "History Search",
+        "zh-CN": "全平台历史搜索"
+      },
+      "description": {
+        "en": "Full-text local conversation search across Codex, Antigravity, CodeBuddy, and Claude Code with a draggable floating widget, standalone page, and one-click in-place thread jumping.",
+        "zh-CN": "跨 Codex、Antigravity、CodeBuddy 与 Claude Code 的本机全文会话搜索，提供可拖动悬浮球弹出搜索、独立页面与一键原地跳转继续对话。"
+      },
+      "details": {
+        "en": "### Highlights\n\n- **Floating draggable search widget**: Appears directly on Desktop and Web windows with a one-click edge-tuck button (`›`/`‹`). Drag to snap to any edge, click the tucked ear to expand, or press `Alt+Shift+K` (`⌥⇧K`) to pop open instant search without leaving your chat.\n- **Unified full-text search**: Indexes visible user prompts and assistant replies from **Codex** (JSONL & SQLite), **Antigravity** (`.gemini/antigravity-cli`, legacy `antigravity`, and sidecar history), **CodeBuddy**, and **Claude Code** using SQLite FTS5 trigram matching.\n- **In-place thread jump**: Mapped sessions open directly inside your active CodexHost Web or Desktop window via native `navigate.openThread`, even over remote Web access.\n- **Full-width page & Web sidebar tab**: Also available as a full-width page in Web (**Plugins** workspace top tab bar) and Desktop (**Settings → Plugin Pages**), plus a Web right-sidebar tab.\n- **Fast incremental indexing**: Single Host-managed Node backend using `worker_threads` + SHA-256 fingerprint sync and automatic WAL compaction. Zero external dependencies, read-only on all source files.",
+        "zh-CN": "### 核心特性\n\n- **可拖动一键收边悬浮挂件**：Desktop 与 Web 主页面直接显示紧凑悬浮胶囊按钮，支持任意拖动、左右吸附与点右侧 `›`/`‹` 一键贴边收起；点击或按 `Alt+Shift+K`（macOS 为 `⌥⇧K`）原地弹出无遮罩搜索小窗，不遮挡对话。\n- **多平台统一全文检索**：基于内置 SQLite FTS5 trigram 索引 **Codex**（JSONL 与新版 SQLite）、**Antigravity**（自动覆盖 `.gemini/antigravity-cli`、旧目录与历史 sidecar，并清洗 `<USER_REQUEST>` 包装标签）、**CodeBuddy** 与 **Claude Code** 的可见问答内容。\n- **站内无刷新一键跳转**：点击命中会话通过宿主原生 `navigate.openThread` 在当前 Desktop / Web 窗口原地打开，无需新开标签页，远程访问 Web 端同样可用。\n- **独立全屏页 + Web 右侧栏**：同时提供跨端独立管理页（Web 在「插件」主工作区顶部切页栏打开，Desktop 在「设置 → 插件页面」打开）与 Web 右侧栏标签页。\n- **单实例增量索引**：由共享 Host 托管唯一 Node 后端，通过 `worker_threads` 后台按会话指纹增量同步并自动收缩 WAL，零第三方依赖、对源数据严格只读。"
+      },
+      "author": "shaunsheepzzz",
+      "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/shaunsheepzzz/codexhost-ext-history-search/releases/download/v1.3.0/icon.png",
+      "screenshots": [
+        "https://github.com/shaunsheepzzz/codexhost-ext-history-search/releases/download/v1.3.0/preview-light.png",
+        "https://github.com/shaunsheepzzz/codexhost-ext-history-search/releases/download/v1.3.0/preview-dark.png"
+      ],
+      "downloadUrl": "https://github.com/shaunsheepzzz/codexhost-ext-history-search/releases/download/v1.3.0/codexhost-history-search-1.3.0.zip",
+      "sha256": "7bb197cfdf28ead5ad4ad52231fabd29962938f9beb93b24645453f6c3697b90",
+      "slots": [],
+      "publishedAt": "2026-12-06T08:50:37Z",
+      "updatedAt": "2026-12-06T08:50:37Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "widget": 1,
+        "desktop": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.3.0",
+          "publishedAt": "2026-12-06T08:50:37Z",
+          "notes": "## History Search / 全平台历史搜索 v1.3.0\n\nUnified CodexHost (manifestVersion: 2) extension for full-text local conversation search across **Codex**, **Antigravity**, **CodeBuddy**, and **Claude Code** on Desktop and Web.\n\n### Highlights / 核心特性\n- **Four local sources (read-only)**: Indexes Codex (JSONL & SQLite), Antigravity (.gemini/antigravity-cli, legacy dirs & sidecars with <USER_REQUEST> wrapper cleanup), CodeBuddy, and Claude Code.\n- **Draggable floating widget (widget)**: One-click edge tuck (›/‹), edge-snap drag, and Alt+Shift+K (⌥⇧K) popover search on Desktop & Web.\n- **Full-width page (page) & Web right-sidebar tab (web)**: Follow host --cx-page-* light/dark theme and zh-CN/\u001bn locale.\n- **In-place thread jump (web + desktop)**: Jump directly inside your current Desktop or Web window via native \u0007pi.navigate.openThread(threadId) — works over remote Web too.\n- **Zero-dependency incremental backend (\backend)**: Built-in \node:sqlite FTS5 trigram + worker_threads background SHA-256 fingerprint sync + automatic WAL compaction. No child_process.",
+          "url": "https://github.com/shaunsheepzzz/codexhost-ext-history-search/releases/tag/v1.3.0"
         }
       ]
     },
@@ -2319,7 +2427,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 445,
+      "downloads": 446,
       "categories": [
         "workflow",
         "interface"
@@ -2399,7 +2507,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 340,
+      "downloads": 341,
       "categories": [
         "interface",
         "workflow"
@@ -2653,7 +2761,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 119,
+      "downloads": 120,
       "categories": [
         "tools",
         "workflow"
