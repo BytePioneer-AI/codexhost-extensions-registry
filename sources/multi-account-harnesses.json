@@ -1,0 +1,6 @@
+{
+  "id": "multi-account-harnesses",
+  "repository": "https://github.com/JamesXiaoMo/multi-account-harnesses",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
