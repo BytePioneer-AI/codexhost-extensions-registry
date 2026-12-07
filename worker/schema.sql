@@ -52,3 +52,9 @@ CREATE TABLE IF NOT EXISTS role_likes (
   likes INTEGER NOT NULL DEFAULT 0,
   updated_at TEXT NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS extension_likes (
+  id TEXT PRIMARY KEY,
+  likes INTEGER NOT NULL DEFAULT 0,
+  updated_at TEXT NOT NULL
+);

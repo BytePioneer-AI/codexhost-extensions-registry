@@ -351,7 +351,7 @@ export async function recordExtensionInstallD1(db, id, nowMs = Date.now()) {
 export async function readExtensionStatsD1(db, nowMs = Date.now()) {
   const today = utcDayString(nowMs);
   const startDay = addUtcDays(today, -6);
-  const [totalResult, recentResult] = await Promise.all([
+  const [totalResult, recentResult, likes] = await Promise.all([
     db.prepare(`SELECT id, downloads FROM extension_downloads ORDER BY id ASC`).all(),
     db
       .prepare(
@@ -363,6 +363,7 @@ export async function readExtensionStatsD1(db, nowMs = Date.now()) {
       )
       .bind(startDay, today)
       .all(),
+    readExtensionLikesMapD1(db).catch(() => Object.create(null)),
   ]);
   const downloads = Object.create(null);
   for (const row of totalResult?.results ?? []) {
@@ -392,7 +393,87 @@ export async function readExtensionStatsD1(db, nowMs = Date.now()) {
     generatedAt: new Date(nowMs).toISOString(),
     downloads,
     downloads7d,
+    likes,
   };
+}
+
+const extensionLikesTableReady = new WeakSet();
+
+export async function ensureExtensionLikesTableD1(db) {
+  if (extensionLikesTableReady.has(db)) return;
+  await db
+    .prepare(
+      `CREATE TABLE IF NOT EXISTS extension_likes (
+        id TEXT PRIMARY KEY,
+        likes INTEGER NOT NULL DEFAULT 0,
+        updated_at TEXT NOT NULL
+      )`,
+    )
+    .run();
+  extensionLikesTableReady.add(db);
+}
+
+function isMissingTableError(error, tableName) {
+  const message = error instanceof Error ? error.message : String(error ?? "");
+  const lower = message.toLowerCase();
+  return lower.includes("no such table") && lower.includes(tableName);
+}
+
+async function readExtensionLikesMapD1(db) {
+  try {
+    await ensureExtensionLikesTableD1(db);
+    const result = await db
+      .prepare(`SELECT id, likes FROM extension_likes ORDER BY id ASC`)
+      .all();
+    const likes = Object.create(null);
+    for (const row of result?.results ?? []) {
+      if (
+        typeof row?.id === "string" &&
+        EXTENSION_ID_PATTERN.test(row.id) &&
+        typeof row.likes === "number" &&
+        Number.isSafeInteger(row.likes) &&
+        row.likes >= 0
+      ) {
+        likes[row.id] = row.likes;
+      }
+    }
+    return likes;
+  } catch (error) {
+    if (isMissingTableError(error, "extension_likes")) {
+      return Object.create(null);
+    }
+    throw error;
+  }
+}
+
+export async function readExtensionLikesD1(db, nowMs = Date.now()) {
+  const likes = await readExtensionLikesMapD1(db);
+  return {
+    generatedAt: new Date(nowMs).toISOString(),
+    likes,
+  };
+}
+
+export async function recordExtensionLikeD1(db, id, delta = 1, nowMs = Date.now()) {
+  if (typeof id !== "string" || !EXTENSION_ID_PATTERN.test(id)) {
+    throw new Error("Invalid extension ID");
+  }
+  if (typeof delta !== "number" || !Number.isSafeInteger(delta) || delta < 1 || delta > 5) {
+    throw new Error("Invalid like delta");
+  }
+  await ensureExtensionLikesTableD1(db);
+  const nowIso = new Date(nowMs).toISOString();
+  const [, row] = await db.batch([
+    db
+      .prepare(
+        `INSERT INTO extension_likes (id, likes, updated_at) VALUES (?, ?, ?)
+         ON CONFLICT(id) DO UPDATE SET likes = likes + excluded.likes, updated_at = excluded.updated_at`,
+      )
+      .bind(id, delta, nowIso),
+    db.prepare(`SELECT likes FROM extension_likes WHERE id = ?`).bind(id),
+  ]);
+  const likes = Number(row?.results?.[0]?.likes ?? delta);
+  return { ok: true, id, likes };
 }
 
 const roleLikesTableReady = new WeakSet();
