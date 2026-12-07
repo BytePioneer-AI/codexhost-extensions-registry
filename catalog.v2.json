@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T04:58:41.601Z",
+  "generatedAt": "2026-12-07T05:53:22.128Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 0,
-      "downloads": 251,
+      "downloads": 254,
       "categories": [
         "workflow",
         "tools"
@@ -366,7 +366,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 737,
+      "downloads": 738,
       "categories": [
         "analytics",
         "interface"
@@ -440,7 +440,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 355,
+      "downloads": 356,
       "categories": [
         "interface",
         "workflow"
@@ -564,7 +564,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 1,
-      "downloads": 324,
+      "downloads": 326,
       "categories": [
         "appearance",
         "interface"
@@ -836,7 +836,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 146,
+      "downloads": 147,
       "categories": [
         "appearance",
         "interface"
@@ -966,7 +966,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 52,
+      "downloads": 53,
       "categories": [
         "workflow",
         "tools"
@@ -1453,7 +1453,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "integrations",
         "workflow",
@@ -1499,40 +1499,40 @@
     },
     {
       "id": "group-task-board",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "Group Task Board (MCP)",
         "zh-CN": "群聊任务协同看板 (MCP)"
       },
       "description": {
-        "en": "In-place group chat task board in the right sidebar backed by a local MCP server so humans and multi-agent teammates share live task ownership, blockers, and artifacts.",
-        "zh-CN": "内置本地 MCP 服务的群聊任务协同看板：在群聊右侧栏原地管理任务状态、分工交接、待办卡点与交付产物，并与所有群成员 Agent 实时联动。"
+        "en": "Group Chat task board with local MCP server, Leader Mode awareness, live member activity, shared memory sync, and direct @follow-up for CodexHost.",
+        "zh-CN": "深度适配 CodexHost 群聊模式的任务协同看板 (MCP)：支持领队模式默认指派、成员实时运行态、共享群记忆同步、去 @ 安全简报、直发 @跟进与依赖编排。"
       },
       "details": {
-        "en": "Decouples group chat discussion (timeline) from live execution state (task board). Runs a single-instance Host backend exposing a standard local MCP Server (Streamable HTTP + Legacy SSE + optional stdio bridge) with 7 task tools scoped per group room, paired with a right-sidebar board tab inside Group Chat and a cross-room overview & MCP setup page.",
-        "zh-CN": "将多 Agent 群聊的过程讨论（时间线）与实时执行态势（任务看板）解耦。由共享 Host 单实例后端托管本地标准 MCP 服务（支持 Streamable HTTP、Legacy SSE 及 stdio 桥接），为每个群聊提供按 roomId 隔离的任务工具集，并在群聊右侧工作区栏挂载原生任务看板控件，同时提供跨群指挥台与一键 MCP 接入引导。"
+        "en": "Decouples CodexHost Multi-Harness Group Chat discussion (timeline) from live execution state (task board). Runs a single-instance Host backend exposing a standard local MCP Server (Streamable HTTP + Legacy SSE + stdio bridge) with 8 room-aware tools, smart room resolution for slim <codexhost_group> envelopes, live ctx.activity status, @-safe briefs, priority & blockedBy handoff hints, one-click shared room memory sync, direct @follow-up & 0-token system notices, plus an in-place right-sidebar tab and cross-room command page.",
+        "zh-CN": "将 CodexHost 多 Agent 群聊的过程讨论（时间线）与实时执行态势（任务看板）解耦。由共享 Host 单实例后端托管本地标准 MCP 服务（Streamable HTTP + Legacy SSE + stdio 桥接），提供 8 个群聊感知工具：支持 slim <codexhost_group> 房间名/工作目录智能定位、领队模式（新建任务与选项默认领队）、ctx.activity 成员实时运行态、防误唤醒的零 @ 简报、优先级与 blockedBy 前置依赖解锁提示、一键同步群共享记忆、直发 @跟进与 0-Token 系统公告，配套群聊右侧栏原生面板与跨群指挥台。"
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 4,
       "categories": [
         "workflow",
         "tools",
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.0.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.1.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.0.0/screenshot-sidebar.png",
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.0.0/screenshot-detail.png",
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.0.0/screenshot-page.png"
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.1.0/screenshot-sidebar.png",
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.1.0/screenshot-detail.png",
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.1.0/screenshot-page.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.0.0/group-task-board-v1.0.0.zip",
-      "sha256": "afd24a1dc5ee01680d20a38f033c842b78bd156c717bd94f0887c40c5eb6140a",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.1.0/group-task-board-v1.1.0.zip",
+      "sha256": "4faa14743c1e68455dfd8ca00dcc636aacfac56e11b67623b1e90f5612e68502",
       "slots": [],
       "publishedAt": "2026-12-05T17:24:29Z",
-      "updatedAt": "2026-12-05T17:24:29Z",
+      "updatedAt": "2026-12-07T05:51:35Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1544,6 +1544,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-07T05:51:35Z",
+          "notes": "面向 **CodexHost v0.37+ 多 Agent 群聊** 的重大适配版本，全面支持**领队模式**、实时成员运行态、共享群记忆双向联动、零误唤醒简报与串行依赖编排（零第三方依赖）。\n\n### 更新日志\n\n- **领队模式深度适配**\n  - 自动读取群聊 `leaderMemberId`、`relayPaused`、`unmentionedPolicy`、`memoryVersion`、`memoryMaxBytes` 及成员 `roleSnapshot`（角色名、6 色徽标）与 `note`。\n  - 开启领队模式时，成员花名册与负责人下拉框始终置顶显示领队；快速新建任务与展开「选项」默认选中当前领队（新增 `defaultAssignLeader` 插件设置，默认开启，随时可手动改为未分配或其他成员）。\n  - 选项区支持勾选「创建后立即 @派发」，任务卡片针对未分配任务明确提示「发 @领队」，详情页支持一键「指派领队」与「`@领队协调`」；后端与 MCP 支持 `leader` / `领队` 别名自动解析。\n  - 全面对齐 CodexHost 官方中文术语（领队模式 / 领队 / 自由群聊），并在领队静音或群接力暂停时给出清晰提醒。\n\n- **零误唤醒简报与 Slim 信封智能定位**\n  - 看板简报与 MCP 文本输出全面去除成员名前导 `@`（采用纯 `displayName`），避免 Agent 引用或粘贴看板状态时意外触发队友唤醒。\n  - 适配 CodexHost 新版 Slim `<codexhost_group room=\"...\" you=\"...\">` 唤醒信封，所有 MCP 工具同时支持 `roomId`、`roomTitle`、`threadId`（含 `codex://threads/` 链接）、`cwd` 与 `you` 自动定位并消歧，杜绝把群名误作 scope 建出幽灵看板。\n\n- **实时运行态感知与本机群聊双向联动**\n  - 接入共享 Host 官方 `ctx.activity.read()` 与 `ctx.harnesses.describe()`，在成员筛选条与任务卡片上实时展示 `working`（运行中）与 `waiting`（待审批/回复）状态，并支持通过 `api.navigate.openThread()` 一键跳转成员原生 Thread。\n  - 对接本机官方 `/v1/group/*` HTTP 桥接（无监听器或离线时自动降级为复制文案）：支持一键幂等写入/更新群共享记忆协作规范（乐观锁 + 字节预算校验）、直发带原生 `group-member://` 提及链接与 `replyToSeq` 的 `@跟进` 消息、以及发送 0-Token 不唤醒成员的系统态势公告（`notice: true`）。\n\n- **MCP 8 工具链与右侧栏体验升级**\n  - 新增 `group_room_context` 工具与 `group-task-board://room/<roomId>/context` 资源，单次调用即可获取领队规则、成员忙闲态、去 `@` 简报、共享记忆与最近群消息。\n  - 新增任务优先级（高优/普通/低优）、`blockedBy` 串行前置依赖与完成时自动解锁下游提示、只读关联最近群消息与附件、清理已完成任务及内联二次确认防误删。\n  - 右侧工作区栏支持动态 Tab 标题角标（`context.setTitle`）与智能跟随（同群切成员不打断编辑态，切群自动跟随并提供「回到当前群」）；跨群指挥台新增「跨群进行中 / 阻塞」队列与无闪烁实时侧栏计数。",
+          "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.1.0"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-05T17:24:29Z",
@@ -1572,7 +1578,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 126,
+      "downloads": 127,
       "categories": [
         "appearance",
         "interface",
@@ -1927,7 +1933,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 294,
+      "downloads": 296,
       "categories": [
         "integrations",
         "tools",
@@ -2003,7 +2009,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 0,
-      "downloads": 6,
+      "downloads": 8,
       "categories": [
         "interface"
       ],
@@ -2054,7 +2060,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 350,
+      "downloads": 351,
       "categories": [
         "interface"
       ],
@@ -2133,7 +2139,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 71,
+      "downloads": 75,
       "categories": [
         "appearance",
         "workflow",
@@ -2214,7 +2220,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 205,
+      "downloads": 207,
       "categories": [
         "appearance",
         "interface",
@@ -2510,7 +2516,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 446,
+      "downloads": 447,
       "categories": [
         "workflow",
         "interface"
@@ -2688,7 +2694,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9328,
+      "downloads": 9333,
       "categories": [
         "interface",
         "workflow"
@@ -2769,7 +2775,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 3717,
+      "downloads": 3743,
       "categories": [
         "interface",
         "workflow"
@@ -2842,7 +2848,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 122,
+      "downloads": 123,
       "categories": [
         "tools",
         "workflow"
@@ -2899,7 +2905,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 3,
-      "downloads": 815,
+      "downloads": 822,
       "categories": [
         "workflow",
         "tools"
@@ -3035,7 +3041,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 0,
-      "downloads": 16,
+      "downloads": 17,
       "categories": [
         "workflow",
         "tools"
