@@ -1,7 +1,11 @@
 import {
   clearDashboardSessionCookie,
+  computeDailySponsorVisitorHash,
   createDashboardSessionCookie,
+  isAutomatedSponsorRequest,
   isDashboardAuthenticated,
+  normalizeSponsorCountry,
+  normalizeSponsorSource,
   parseHeartbeatPayload,
   queryDashboardOverview,
   readBoundedJson,
@@ -13,6 +17,10 @@ import {
   recordExtensionLikeD1,
   recordHeartbeat,
   recordRoleLikeD1,
+  recordSponsorClickD1,
+  resolveSponsorTarget,
+  SPONSOR_FALLBACK_URL,
+  utcDayString,
   verifyDashboardToken,
   writeWorkerMetaD1,
 } from "./telemetry.js";
@@ -684,6 +692,59 @@ export default {
     if (method === "GET" && pathname === "/health") {
       const sync = await getLastSyncCheck(env);
       return json(db ? { ok: true, storage: "d1", sync: sync ?? null } : { ok: true, sync: sync ?? null });
+    }
+
+    if (pathname === "/go" || pathname.startsWith("/go/")) {
+      if (method !== "GET" && method !== "HEAD") {
+        return json({ error: "Method not allowed" }, 405, {
+          Allow: "GET, HEAD, OPTIONS",
+          "Cache-Control": "no-store",
+        });
+      }
+      let rawSlug = "";
+      if (pathname.startsWith("/go/")) {
+        try {
+          rawSlug = decodeURIComponent(pathname.slice("/go/".length));
+        } catch {
+          rawSlug = "";
+        }
+      }
+      const target = resolveSponsorTarget(rawSlug);
+      const location = target ? target.url : SPONSOR_FALLBACK_URL;
+
+      if (target && db && !isAutomatedSponsorRequest(request)) {
+        const nowMs = Date.now();
+        const day = utcDayString(nowMs);
+        const source = normalizeSponsorSource(url.searchParams.get("src"));
+        const country = normalizeSponsorCountry(request.cf?.country);
+        const salt = env.SPONSOR_HASH_SALT || env.DASHBOARD_TOKEN || "";
+        const trackPromise = computeDailySponsorVisitorHash(request, day, target.slug, salt)
+          .then((visitorHash) =>
+            recordSponsorClickD1(db, {
+              slug: target.slug,
+              source,
+              country,
+              visitorHash,
+              nowMs,
+            }),
+          )
+          .catch(() => {
+            // Never let analytics write failures affect the 302 redirect.
+          });
+        if (ctx?.waitUntil) {
+          ctx.waitUntil(trackPromise);
+        }
+      }
+
+      return new Response(null, {
+        status: 302,
+        headers: {
+          Location: location,
+          "Cache-Control": "no-store",
+          "Referrer-Policy": "no-referrer",
+          "X-Robots-Tag": "noindex, nofollow",
+        },
+      });
     }
 
     if (method === "POST" && pathname === "/v1/telemetry/heartbeat") {

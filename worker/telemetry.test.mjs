@@ -869,3 +869,318 @@ test("D1 GET /stats.json and GET /extensions/likes.json degrade gracefully if ex
   assert.equal(likesRes.status, 200);
   assert.deepEqual((await likesRes.json()).likes, {});
 });
+
+test("GET /go/:slug performs 302 no-store redirects, tracks daily salted UV/PV/source/country, and aggregates into /v1/dashboard/overview", async () => {
+  const db = createSqliteD1();
+  // Simulate pre-migration D1 without sponsor tables to verify lazy table creation.
+  db.sqlite.exec("DROP TABLE sponsor_clicks");
+  db.sqlite.exec("DROP TABLE sponsor_clicks_daily");
+  db.sqlite.exec("DROP TABLE sponsor_clicks_dims_daily");
+  db.sqlite.exec("DROP TABLE sponsor_click_dedup");
+
+  const env = {
+    STATS_DB: db,
+    DASHBOARD_TOKEN: "sponsor-test-secret",
+  };
+  const browserUa =
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+
+  const click = async (iso, path, { ip, ua = browserUa, country, method = "GET", extraHeaders = {} } = {}) => {
+    return withFakeNow(Date.parse(iso), async () => {
+      const ctx = makeCtx();
+      const headers = { ...extraHeaders };
+      if (ua !== null) headers["User-Agent"] = ua;
+      if (ip) headers["CF-Connecting-IP"] = ip;
+      const req = new Request(`https://ext-stats.chost.dev${path}`, { method, headers });
+      if (country) Object.defineProperty(req, "cf", { value: { country } });
+      const res = await worker.fetch(req, env, ctx);
+      await ctx.flush();
+      return res;
+    });
+  };
+
+  // Day 1 (2026-12-06): user A clicks vibeapi?src=zh twice -> PV=2, UV=1
+  const r1 = await click("2026-12-06T08:00:00Z", "/go/vibeapi?src=zh", {
+    ip: "203.0.113.10",
+    country: "CN",
+  });
+  assert.equal(r1.status, 302);
+  assert.equal(r1.headers.get("location"), "https://vibeapi.cc/sign-up?aff=AOYp");
+  assert.equal(r1.headers.get("cache-control"), "no-store");
+  assert.equal(r1.headers.get("x-robots-tag"), "noindex, nofollow");
+
+  const r2 = await click("2026-12-06T09:00:00Z", "/go/vibeapi?src=zh", {
+    ip: "203.0.113.10",
+    country: "CN",
+  });
+  assert.equal(r2.status, 302);
+  assert.equal(r2.headers.get("location"), "https://vibeapi.cc/sign-up?aff=AOYp");
+
+  // Day 1: user B clicks mtnapi?src=en -> PV=1, UV=1
+  const r3 = await click("2026-12-06T10:00:00Z", "/go/mtnapi?src=en", {
+    ip: "198.51.100.22",
+    country: "US",
+  });
+  assert.equal(r3.status, 302);
+  assert.equal(r3.headers.get("location"), "https://mtnapi.com/r/chosde");
+  assert.equal(r3.headers.get("cache-control"), "no-store");
+
+  // Day 3 (2026-12-08): user A clicks vibeapi?src=ko -> new day counts UV again and prunes day 1 dedup rows
+  const r4 = await click("2026-12-08T11:00:00Z", "/go/vibeapi?src=ko", {
+    ip: "203.0.113.10",
+    country: "KR",
+  });
+  assert.equal(r4.status, 302);
+  assert.equal(r4.headers.get("location"), "https://vibeapi.cc/sign-up?aff=AOYp");
+
+  // Day 3: user C clicks vibeapi with no src (direct) and unknown src (other)
+  const r5 = await click("2026-12-08T12:00:00Z", "/go/vibeapi", {
+    ip: "192.0.2.55",
+    country: "JP",
+  });
+  assert.equal(r5.status, 302);
+
+  // Verify privacy invariant: raw IPs are never persisted and old dedup rows (< 2026-12-07) are pruned.
+  const dedupRows = await db.prepare(`SELECT day, slug, visitor_hash FROM sponsor_click_dedup`).all();
+  assert.ok(dedupRows.results.length >= 2);
+  for (const row of dedupRows.results) {
+    assert.ok(row.day >= "2026-12-07", `stale dedup row should be pruned: ${row.day}`);
+    assert.equal(row.visitor_hash.includes("203.0.113.10"), false);
+    assert.equal(row.visitor_hash.includes("192.0.2.55"), false);
+    assert.match(row.visitor_hash, /^[0-9a-f]{32}$/u);
+  }
+
+  // Verify /v1/dashboard/overview sponsor aggregation
+  await withFakeNow(Date.parse("2026-12-08T13:00:00Z"), async () => {
+    const overviewRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/v1/dashboard/overview?days=7", {
+        headers: { Authorization: "Bearer sponsor-test-secret" },
+      }),
+      env,
+      makeCtx(),
+    );
+    assert.equal(overviewRes.status, 200);
+    const data = await overviewRes.json();
+
+    assert.deepEqual(data.sponsors.summary, {
+      totalClicks: 5,
+      totalUniqueClicks: 4,
+      rangeClicks: 5,
+      rangeUniqueClicks: 4,
+      todayClicks: 2,
+      todayUniqueClicks: 2,
+    });
+
+    const vibe = data.sponsors.items.find((i) => i.slug === "vibeapi");
+    const mtn = data.sponsors.items.find((i) => i.slug === "mtnapi");
+    assert.ok(vibe && mtn);
+    assert.equal(vibe.name, "VibeAPI");
+    assert.equal(vibe.totalClicks, 4);
+    assert.equal(vibe.totalUniqueClicks, 3);
+    assert.equal(vibe.rangeClicks, 4);
+    assert.equal(vibe.rangeUniqueClicks, 3);
+    assert.equal(vibe.todayClicks, 2);
+    assert.equal(vibe.todayUniqueClicks, 2);
+    assert.deepEqual(vibe.sources.range, [
+      { dim: "zh", count: 2 },
+      { dim: "direct", count: 1 },
+      { dim: "ko", count: 1 },
+    ]);
+    assert.deepEqual(vibe.countries.range, [
+      { dim: "CN", count: 2 },
+      { dim: "JP", count: 1 },
+      { dim: "KR", count: 1 },
+    ]);
+
+    assert.equal(mtn.name, "Mountains API");
+    assert.equal(mtn.totalClicks, 1);
+    assert.equal(mtn.totalUniqueClicks, 1);
+    assert.equal(mtn.todayClicks, 0);
+    assert.deepEqual(mtn.sources.range, [{ dim: "en", count: 1 }]);
+    assert.deepEqual(mtn.countries.range, [{ dim: "US", count: 1 }]);
+
+    assert.deepEqual(data.sponsors.breakdowns.sources.range, [
+      { dim: "zh", count: 2 },
+      { dim: "direct", count: 1 },
+      { dim: "en", count: 1 },
+      { dim: "ko", count: 1 },
+    ]);
+    assert.deepEqual(data.sponsors.breakdowns.sources.today, [
+      { dim: "direct", count: 1 },
+      { dim: "ko", count: 1 },
+    ]);
+    assert.deepEqual(data.sponsors.breakdowns.countries.range, [
+      { dim: "CN", count: 2 },
+      { dim: "JP", count: 1 },
+      { dim: "KR", count: 1 },
+      { dim: "US", count: 1 },
+    ]);
+
+    const day1 = data.sponsors.series.find((p) => p.day === "2026-12-06");
+    const day3 = data.sponsors.series.find((p) => p.day === "2026-12-08");
+    assert.deepEqual(day1, {
+      day: "2026-12-06",
+      clicks: 3,
+      uniqueClicks: 2,
+      bySlug: { vibeapi: 2, mtnapi: 1 },
+    });
+    assert.deepEqual(day3, {
+      day: "2026-12-08",
+      clicks: 2,
+      uniqueClicks: 2,
+      bySlug: { vibeapi: 2, mtnapi: 0 },
+    });
+
+    // Dashboard HTML renders Sponsor Clicks section with valid inline script
+    const htmlRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/dashboard"),
+      env,
+      makeCtx(),
+    );
+    assert.equal(htmlRes.status, 200);
+    const html = await htmlRes.text();
+    assert.ok(html.includes("Sponsor Clicks / 赞助商点击"));
+    const scriptMatch = /<script>([\s\S]*?)<\/script>/u.exec(html);
+    assert.ok(scriptMatch?.[1]);
+    assert.doesNotThrow(() => new Function(scriptMatch[1]));
+  });
+});
+
+test("/go/:slug prevents open redirects, ignores HEAD/bots/prefetch, and stays resilient when D1 fails", async () => {
+  const db = createSqliteD1();
+  const env = { STATS_DB: db, DASHBOARD_TOKEN: "secret" };
+  const ctx = makeCtx();
+
+  // 1. Unknown slugs and open-redirect attempts redirect safely to https://chost.dev without counting.
+  for (const badPath of [
+    "/go",
+    "/go/",
+    "/go/unknown",
+    "/go/https://evil.example",
+    "/go/%2f%2fevil.example",
+    "/go/vibeapi/extra",
+    "/go/%E0%A4%A",
+  ]) {
+    const res = await worker.fetch(
+      new Request(`https://ext-stats.chost.dev${badPath}`, {
+        headers: { "User-Agent": "Mozilla/5.0 Chrome/131.0" },
+      }),
+      env,
+      ctx,
+    );
+    assert.equal(res.status, 302, `expected 302 for ${badPath}`);
+    assert.equal(res.headers.get("location"), "https://chost.dev");
+    assert.equal(res.headers.get("cache-control"), "no-store");
+  }
+
+  // Non-GET/HEAD methods return 405
+  const postRes = await worker.fetch(
+    new Request("https://ext-stats.chost.dev/go/vibeapi", { method: "POST" }),
+    env,
+    ctx,
+  );
+  assert.equal(postRes.status, 405);
+
+  // 2. HEAD requests return 302 but do NOT increment counters.
+  const headRes = await worker.fetch(
+    new Request("https://ext-stats.chost.dev/go/vibeapi?src=zh", {
+      method: "HEAD",
+      headers: { "User-Agent": "Mozilla/5.0 Chrome/131.0" },
+    }),
+    env,
+    ctx,
+  );
+  assert.equal(headRes.status, 302);
+  assert.equal(headRes.headers.get("location"), "https://vibeapi.cc/sign-up?aff=AOYp");
+  assert.equal(headRes.headers.get("cache-control"), "no-store");
+
+  // 3. Common crawlers, preview bots, CLI tools, and prefetch headers do NOT increment counters.
+  for (const [ua, extra] of [
+    ["Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)", {}],
+    ["Slackbot-LinkExpanding 1.0 (+https://api.slack.com/robots)", {}],
+    ["github-camo (abc123)", {}],
+    ["curl/8.7.1", {}],
+    ["Mozilla/5.0 Chrome/131.0", { "Sec-Purpose": "prefetch" }],
+    ["Mozilla/5.0 Chrome/131.0", { Purpose: "preview" }],
+  ]) {
+    const res = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/go/mtnapi?src=en", {
+        headers: { "User-Agent": ua, ...extra },
+      }),
+      env,
+      ctx,
+    );
+    assert.equal(res.status, 302);
+    assert.equal(res.headers.get("location"), "https://mtnapi.com/r/chosde");
+  }
+
+  await ctx.flush();
+  const rows = await db.prepare(`SELECT * FROM sponsor_clicks`).all();
+  assert.equal(rows.results.length, 0);
+
+  // 4. D1 write failure never breaks 302 redirect or throws unhandled rejection.
+  const brokenDb = {
+    prepare() {
+      return {
+        bind() {
+          return this;
+        },
+        async run() {
+          throw new Error("D1 storage down");
+        },
+        async all() {
+          throw new Error("D1 storage down");
+        },
+      };
+    },
+    async batch() {
+      throw new Error("D1 batch failure");
+    },
+  };
+  const failCtx = makeCtx();
+  const resWithBrokenDb = await worker.fetch(
+    new Request("https://ext-stats.chost.dev/go/vibeapi?src=zh", {
+      headers: { "User-Agent": "Mozilla/5.0 Chrome/131.0" },
+    }),
+    { STATS_DB: brokenDb },
+    failCtx,
+  );
+  assert.equal(resWithBrokenDb.status, 302);
+  assert.equal(resWithBrokenDb.headers.get("location"), "https://vibeapi.cc/sign-up?aff=AOYp");
+  assert.equal(resWithBrokenDb.headers.get("cache-control"), "no-store");
+  await assert.doesNotReject(() => failCtx.flush());
+
+  // 5. /v1/dashboard/overview degrades gracefully if sponsor tables cannot be created or read.
+  const preMigrationDb = createSqliteD1();
+  preMigrationDb.sqlite.exec("DROP TABLE sponsor_clicks");
+  preMigrationDb.sqlite.exec("DROP TABLE sponsor_clicks_daily");
+  preMigrationDb.sqlite.exec("DROP TABLE sponsor_clicks_dims_daily");
+  preMigrationDb.sqlite.exec("DROP TABLE sponsor_click_dedup");
+
+  const origBatch = preMigrationDb.batch.bind(preMigrationDb);
+  const readOnlySponsorDb = {
+    ...preMigrationDb,
+    async batch(stmts) {
+      if (stmts.some((s) => /sponsor_clicks/iu.test(s.sql))) {
+        throw new Error("attempt to write a readonly database");
+      }
+      return origBatch(stmts);
+    },
+  };
+
+  const overviewRes = await worker.fetch(
+    new Request("https://ext-stats.chost.dev/v1/dashboard/overview?days=7", {
+      headers: { Authorization: "Bearer secret" },
+    }),
+    { STATS_DB: readOnlySponsorDb, DASHBOARD_TOKEN: "secret" },
+    makeCtx(),
+  );
+  assert.equal(overviewRes.status, 200);
+  const overview = await overviewRes.json();
+  assert.equal(overview.sponsors.summary.totalClicks, 0);
+  assert.equal(overview.sponsors.items.length, 2);
+  assert.deepEqual(
+    overview.sponsors.items.map((i) => i.slug),
+    ["vibeapi", "mtnapi"],
+  );
+});

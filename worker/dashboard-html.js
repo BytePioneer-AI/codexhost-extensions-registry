@@ -152,6 +152,28 @@ export function renderDashboardHtml({ authenticated, configured }) {
     th { color: var(--muted); font-weight: 600; font-size: 12px; white-space: nowrap; }
     td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
     .empty { color: var(--muted); font-size: 13px; padding: 14px 0; text-align: center; }
+    .section-head {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; margin: 24px 0 12px;
+    }
+    .section-head h2 {
+      margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.01em;
+      display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 4px; }
+    .tag {
+      display: inline-flex; align-items: center; padding: 1px 7px; border-radius: 999px;
+      font-size: 11px; font-weight: 500; background: var(--surface-muted); color: var(--text);
+      font-variant-numeric: tabular-nums; white-space: nowrap;
+    }
+    .sponsor-meta { display: flex; flex-direction: column; gap: 2px; }
+    .sponsor-meta code { font-size: 11px; color: var(--muted); }
+    @media (max-width: 640px) {
+      .container { padding: 14px 12px 36px; }
+      .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .grid-kpi { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .kpi-value { font-size: 22px; }
+    }
     .auth-shell {
       min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px;
     }
@@ -199,6 +221,20 @@ export function renderDashboardHtml({ authenticated, configured }) {
       "ru": "Русский (ru)",
       "other": "其他语言",
     };
+    const SPONSOR_SOURCE_LABELS = {
+      "zh": "中文 README (zh)",
+      "en": "English README (en)",
+      "ko": "한국어 README (ko)",
+      "web": "官网 / Web (web)",
+      "direct": "直接访问 / 未标来源",
+      "other": "其他来源",
+    };
+    const SPONSOR_LINE_COLORS = [
+      "var(--purple)",
+      "var(--amber)",
+      "var(--accent)",
+      "var(--green)",
+    ];
 
     let state = {
       authenticated: BOOT.authenticated,
@@ -250,8 +286,8 @@ export function renderDashboardHtml({ authenticated, configured }) {
       return \`<div class="chart-wrap"><svg viewBox="0 0 \${W} \${H}">\${gridLines}\${paths}\${xLabels}</svg></div><div class="legend">\${legend}</div>\`;
     }
 
-    function renderBars(items, labels = {}, colorClass = "", limit = 12) {
-      if (!items || items.length === 0) return '<div class="empty">暂无数据（客户端升级接入零 ID 计数后自动展示）</div>';
+    function renderBars(items, labels = {}, colorClass = "", limit = 12, emptyText = "暂无数据（客户端升级接入零 ID 计数后自动展示）") {
+      if (!items || items.length === 0) return \`<div class="empty">\${esc(emptyText)}</div>\`;
       const sliced = items.slice(0, limit);
       const max = Math.max(1, ...sliced.map((i) => i.count));
       const sum = sliced.reduce((acc, i) => acc + i.count, 0);
@@ -266,6 +302,131 @@ export function renderDashboardHtml({ authenticated, configured }) {
           <div class="bar-track"><div class="bar-fill \${colorClass}" style="width:\${w.toFixed(1)}%"></div></div>
         </div>\`;
       }).join("") + "</div>";
+    }
+
+    function renderTagPills(items, limit = 4) {
+      if (!items || items.length === 0) return '<span class="card-sub">—</span>';
+      return '<div class="tag-list">' + items.slice(0, limit).map((item) =>
+        \`<span class="tag">\${esc(item.dim)} · \${fmt(item.count)}</span>\`
+      ).join("") + '</div>';
+    }
+
+    function renderSponsorSection(d, mode) {
+      const sp = d?.sponsors;
+      if (!sp) return "";
+      const ss = sp.summary || {};
+      const items = Array.isArray(sp.items) ? sp.items : [];
+      const series = Array.isArray(sp.series) ? sp.series : [];
+      const modeLabel = mode === "today" ? "今日" : "近" + d.days + "天";
+      const pick = (b) => (b ? b[mode] : []);
+      const topSponsor = items.find((item) => item.rangeClicks > 0) || items[0] || null;
+
+      const slugSeries = series.map((p) => {
+        const row = { day: p.day };
+        for (const item of items) {
+          row["s_" + item.slug] = Number(p.bySlug?.[item.slug] || 0);
+        }
+        return row;
+      });
+      const slugLines = items.map((item, idx) => ({
+        key: "s_" + item.slug,
+        label: item.name || item.slug,
+        color: SPONSOR_LINE_COLORS[idx % SPONSOR_LINE_COLORS.length],
+      }));
+
+      return \`
+        <section id="sponsor-clicks-section">
+          <div class="section-head">
+            <h2>
+              <span>Sponsor Clicks / 赞助商点击</span>
+              <span class="pill">302 无感跳转 · 过滤爬虫</span>
+            </h2>
+            <span class="card-sub">随顶部近 \${d.days} 天周期联动 · 按日加盐去重 UV（不存明文 IP）</span>
+          </div>
+
+          <div class="grid-kpi">
+            <div class="card">
+              <div class="kpi-label">累计总点击 (PV)</div>
+              <div class="kpi-value">\${fmt(ss.totalClicks)}</div>
+              <div class="kpi-sub">累计日去重 UV \${fmt(ss.totalUniqueClicks)}</div>
+            </div>
+            <div class="card">
+              <div class="kpi-label">近 \${d.days} 天点击 (PV)</div>
+              <div class="kpi-value">\${fmt(ss.rangeClicks)}</div>
+              <div class="kpi-sub">周期日去重 UV \${fmt(ss.rangeUniqueClicks)}</div>
+            </div>
+            <div class="card">
+              <div class="kpi-label">今日点击 (PV)</div>
+              <div class="kpi-value">\${fmt(ss.todayClicks)}</div>
+              <div class="kpi-sub">今日去重 UV \${fmt(ss.todayUniqueClicks)}</div>
+            </div>
+            <div class="card">
+              <div class="kpi-label">近 \${d.days} 天热门赞助商</div>
+              <div class="kpi-value" style="font-size:20px;line-height:1.4">\${topSponsor ? esc(topSponsor.name) : "—"}</div>
+              <div class="kpi-sub">\${topSponsor && ss.rangeClicks > 0 ? fmt(topSponsor.rangeClicks) + " 次 · 占比 " + pct(topSponsor.rangeClicks, ss.rangeClicks) : items.length + " 个白名单跳转位"}</div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-title">赞助商总点击趋势 <span class="card-sub">近 \${d.days} 天 (UTC) · PV vs 去重 UV</span></div>
+              \${renderLineChart(series, [
+                { key: "clicks", label: "总点击 (PV)", color: "var(--accent)" },
+                { key: "uniqueClicks", label: "按日去重 (UV)", color: "var(--green)" },
+              ])}
+            </div>
+            <div class="card">
+              <div class="card-title">各赞助商按天点击对比 <span class="card-sub">近 \${d.days} 天 (UTC) · PV</span></div>
+              \${slugLines.length > 0 ? renderLineChart(slugSeries, slugLines) : '<div class="empty">暂无赞助商配置</div>'}
+            </div>
+          </div>
+
+          <div class="card" style="margin-bottom:16px">
+            <div class="card-title">赞助商点击明细 <span class="card-sub">总 PV / 周期 PV / 去重 UV · 来源与地区 (\${modeLabel})</span></div>
+            <div class="table-wrap"><table>
+              <thead><tr>
+                <th>赞助商</th>
+                <th class="num">总 PV</th>
+                <th class="num">总 UV</th>
+                <th class="num">近\${d.days}天 PV</th>
+                <th class="num">近\${d.days}天 UV</th>
+                <th class="num">今日 PV / UV</th>
+                <th>README 语言来源 (\${modeLabel})</th>
+                <th>地区 Top (\${modeLabel})</th>
+              </tr></thead>
+              <tbody>
+                \${items.length === 0
+                  ? '<tr><td colspan="8" class="empty">暂无赞助商数据</td></tr>'
+                  : items.map((item) => \`<tr>
+                    <td>
+                      <div class="sponsor-meta">
+                        <strong>\${esc(item.name)}</strong>
+                        <code>\${esc(item.goPath)}</code>
+                      </div>
+                    </td>
+                    <td class="num"><strong>\${fmt(item.totalClicks)}</strong></td>
+                    <td class="num">\${fmt(item.totalUniqueClicks)}</td>
+                    <td class="num"><strong>\${fmt(item.rangeClicks)}</strong></td>
+                    <td class="num">\${fmt(item.rangeUniqueClicks)}</td>
+                    <td class="num">\${fmt(item.todayClicks)} / \${fmt(item.todayUniqueClicks)}</td>
+                    <td>\${renderTagPills(pick(item.sources), 4)}</td>
+                    <td>\${renderTagPills(pick(item.countries), 3)}</td>
+                  </tr>\`).join("")}
+              </tbody>
+            </table></div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-title">README 语言来源分布 <span class="card-sub">\${modeLabel} · en / zh / ko / web</span></div>
+              \${renderBars(pick(sp.breakdowns?.sources), SPONSOR_SOURCE_LABELS, "purple", 10, "暂无赞助商点击来源数据")}
+            </div>
+            <div class="card">
+              <div class="card-title">赞助商点击地区分布 <span class="card-sub">\${modeLabel} · CF 边缘国家码，不存 IP</span></div>
+              \${renderBars(pick(sp.breakdowns?.countries), {}, "green", 12, "暂无赞助商点击地区数据")}
+            </div>
+          </div>
+        </section>\`;
     }
 
     function renderLogin() {
@@ -471,6 +632,8 @@ export function renderDashboardHtml({ authenticated, configured }) {
                 </tbody>
               </table></div>
             </section>
+
+            \${renderSponsorSection(d, mode)}
 
             <footer>
               <span>数据生成时间 (UTC)：\${esc(d.generatedAt)}</span>

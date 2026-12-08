@@ -81,6 +81,28 @@ export const ALLOWED_REMOTE_ACCESS_CHANNELS = new Set([
   "remote-peer",
 ]);
 
+export const SPONSOR_LIST = Object.freeze([
+  Object.freeze({
+    slug: "vibeapi",
+    name: "VibeAPI",
+    url: "https://vibeapi.cc/sign-up?aff=AOYp",
+  }),
+  Object.freeze({
+    slug: "mtnapi",
+    name: "Mountains API",
+    url: "https://mtnapi.com/r/chosde",
+  }),
+]);
+
+export const SPONSOR_MAP = new Map(SPONSOR_LIST.map((item) => [item.slug, item]));
+export const SPONSOR_FALLBACK_URL = "https://chost.dev";
+export const ALLOWED_SPONSOR_SOURCES = new Set(["en", "zh", "ko", "web"]);
+
+const SPONSOR_BOT_UA_PATTERN =
+  /(?:bot|crawl|spider|slurp|mediapartners|bingpreview|facebookexternalhit|facebot|twitterbot|slackbot|discordbot|telegrambot|whatsapp|linkedinbot|embedly|quora link preview|pinterest|skypeuripreview|vkshare|w3c_validator|redditbot|applebot|yandex|baiduspider|duckduckbot|sogou|exabot|ia_archiver|bytespider|gptbot|chatgpt-user|claudebot|anthropic-ai|ccbot|petalbot|semrush|ahrefs|mj12bot|dotbot|rogerbot|screaming frog|headless|phantomjs|puppeteer|playwright|selenium|lighthouse|pagespeed|gtmetrix|pingdom|uptimerobot|statuscake|datadog|newrelic|github-camo|github-hookshot|curl\/|wget\/|python-requests|python-urllib|httpx|aiohttp|go-http-client|java\/|okhttp|axios\/|node-fetch|undici|libwww-perl|scrapy|postman|insomnia|httpie)/iu;
+
+const PREFETCH_HEADER_PATTERN = /\b(?:prefetch|prerender|preview)\b/iu;
+
 const MAX_HEARTBEAT_BYTES = 4 * 1024;
 const DASHBOARD_COOKIE_HTTPS = "__Host-ch_dash_session";
 const DASHBOARD_COOKIE_HTTP = "ch_dash_session";
@@ -564,6 +586,416 @@ export async function writeWorkerMetaD1(db, key, value, nowMs = Date.now()) {
   }
 }
 
+// --- Sponsor redirect allowlist & privacy-safe click analytics ---
+
+export function resolveSponsorTarget(rawSlug) {
+  if (typeof rawSlug !== "string") return null;
+  const trimmed = rawSlug.trim().replace(/\/$/u, "");
+  if (!trimmed || trimmed.includes("/")) return null;
+  return SPONSOR_MAP.get(trimmed.toLowerCase()) ?? null;
+}
+
+export function normalizeSponsorSource(rawSource) {
+  if (typeof rawSource !== "string") return "direct";
+  const trimmed = rawSource.trim().toLowerCase();
+  if (!trimmed || trimmed === "direct") return "direct";
+  return ALLOWED_SPONSOR_SOURCES.has(trimmed) ? trimmed : "other";
+}
+
+export function normalizeSponsorCountry(cfCountry) {
+  if (typeof cfCountry !== "string") return null;
+  const upper = cfCountry.trim().toUpperCase();
+  return COUNTRY_PATTERN.test(upper) ? upper : null;
+}
+
+export function isAutomatedSponsorRequest(request) {
+  if (!request || request.method !== "GET") return true;
+  const headers = request.headers;
+  for (const name of ["sec-purpose", "purpose", "x-purpose", "x-moz"]) {
+    const val = headers.get(name);
+    if (val && PREFETCH_HEADER_PATTERN.test(val)) return true;
+  }
+  const ua = headers.get("user-agent") || "";
+  if (ua && SPONSOR_BOT_UA_PATTERN.test(ua)) return true;
+  return false;
+}
+
+export async function computeDailySponsorVisitorHash(request, day, slug, salt = "") {
+  const headers = request.headers;
+  const cfIp = headers.get("cf-connecting-ip")?.trim() || "";
+  const xff = headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "";
+  const clientIp = cfIp || xff;
+  const ua = (headers.get("user-agent") || "").trim().slice(0, 128);
+  const acceptLang = (headers.get("accept-language") || "").trim().slice(0, 32);
+  const effectiveSalt = (typeof salt === "string" && salt.trim()) || "codexhost-sponsor-uv-v1";
+  const material = `sponsor-uv:v1|${effectiveSalt}|${day}|${slug}|${clientIp}|${ua}|${acceptLang}`;
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(material));
+  return toHex(digest).slice(0, 32);
+}
+
+const sponsorTablesReady = new WeakSet();
+
+export async function ensureSponsorTablesD1(db) {
+  if (sponsorTablesReady.has(db)) return;
+  await db.batch([
+    db.prepare(
+      `CREATE TABLE IF NOT EXISTS sponsor_clicks (
+        slug TEXT PRIMARY KEY,
+        clicks INTEGER NOT NULL DEFAULT 0,
+        unique_clicks INTEGER NOT NULL DEFAULT 0,
+        updated_at TEXT NOT NULL
+      )`,
+    ),
+    db.prepare(
+      `CREATE TABLE IF NOT EXISTS sponsor_clicks_daily (
+        day TEXT NOT NULL,
+        slug TEXT NOT NULL,
+        clicks INTEGER NOT NULL DEFAULT 0,
+        unique_clicks INTEGER NOT NULL DEFAULT 0,
+        PRIMARY KEY (day, slug)
+      )`,
+    ),
+    db.prepare(
+      `CREATE INDEX IF NOT EXISTS idx_sponsor_clicks_daily_day
+        ON sponsor_clicks_daily(day)`,
+    ),
+    db.prepare(
+      `CREATE TABLE IF NOT EXISTS sponsor_clicks_dims_daily (
+        day TEXT NOT NULL,
+        slug TEXT NOT NULL,
+        dim_type TEXT NOT NULL,
+        dim_value TEXT NOT NULL,
+        clicks INTEGER NOT NULL DEFAULT 0,
+        PRIMARY KEY (day, slug, dim_type, dim_value)
+      )`,
+    ),
+    db.prepare(
+      `CREATE INDEX IF NOT EXISTS idx_sponsor_clicks_dims_daily_day
+        ON sponsor_clicks_dims_daily(day)`,
+    ),
+    db.prepare(
+      `CREATE TABLE IF NOT EXISTS sponsor_click_dedup (
+        day TEXT NOT NULL,
+        slug TEXT NOT NULL,
+        visitor_hash TEXT NOT NULL,
+        PRIMARY KEY (day, slug, visitor_hash)
+      )`,
+    ),
+    db.prepare(
+      `CREATE INDEX IF NOT EXISTS idx_sponsor_click_dedup_day
+        ON sponsor_click_dedup(day)`,
+    ),
+  ]);
+  sponsorTablesReady.add(db);
+}
+
+export async function recordSponsorClickD1(
+  db,
+  { slug, source = "direct", country = null, visitorHash, nowMs = Date.now() },
+) {
+  if (!SPONSOR_MAP.has(slug)) {
+    throw new Error("Unknown sponsor slug");
+  }
+  await ensureSponsorTablesD1(db);
+  const day = utcDayString(nowMs);
+  const nowIso = new Date(nowMs).toISOString();
+  const normalizedSource = normalizeSponsorSource(source);
+  const normalizedCountry = normalizeSponsorCountry(country);
+
+  let uvDelta = 1;
+  if (typeof visitorHash === "string" && visitorHash.length > 0) {
+    const dedupRes = await db
+      .prepare(
+        `INSERT OR IGNORE INTO sponsor_click_dedup (day, slug, visitor_hash) VALUES (?, ?, ?)`,
+      )
+      .bind(day, slug, visitorHash)
+      .run();
+    uvDelta = Number(dedupRes?.meta?.changes ?? 0) > 0 ? 1 : 0;
+  }
+
+  const pruneBeforeDay = addUtcDays(day, -1);
+  const statements = [
+    db
+      .prepare(
+        `INSERT INTO sponsor_clicks (slug, clicks, unique_clicks, updated_at) VALUES (?, 1, ?, ?)
+         ON CONFLICT(slug) DO UPDATE SET
+           clicks = clicks + 1,
+           unique_clicks = unique_clicks + excluded.unique_clicks,
+           updated_at = excluded.updated_at`,
+      )
+      .bind(slug, uvDelta, nowIso),
+    db
+      .prepare(
+        `INSERT INTO sponsor_clicks_daily (day, slug, clicks, unique_clicks) VALUES (?, ?, 1, ?)
+         ON CONFLICT(day, slug) DO UPDATE SET
+           clicks = clicks + 1,
+           unique_clicks = unique_clicks + excluded.unique_clicks`,
+      )
+      .bind(day, slug, uvDelta),
+    db
+      .prepare(
+        `INSERT INTO sponsor_clicks_dims_daily (day, slug, dim_type, dim_value, clicks) VALUES (?, ?, 'source', ?, 1)
+         ON CONFLICT(day, slug, dim_type, dim_value) DO UPDATE SET clicks = clicks + 1`,
+      )
+      .bind(day, slug, normalizedSource),
+    db.prepare(`DELETE FROM sponsor_click_dedup WHERE day < ?`).bind(pruneBeforeDay),
+  ];
+
+  if (normalizedCountry) {
+    statements.push(
+      db
+        .prepare(
+          `INSERT INTO sponsor_clicks_dims_daily (day, slug, dim_type, dim_value, clicks) VALUES (?, ?, 'country', ?, 1)
+           ON CONFLICT(day, slug, dim_type, dim_value) DO UPDATE SET clicks = clicks + 1`,
+        )
+        .bind(day, slug, normalizedCountry),
+    );
+  }
+
+  await db.batch(statements);
+  return {
+    ok: true,
+    day,
+    slug,
+    source: normalizedSource,
+    country: normalizedCountry,
+    isUnique: uvDelta === 1,
+  };
+}
+
+function buildEmptySponsorOverview(dayList) {
+  return {
+    summary: {
+      totalClicks: 0,
+      totalUniqueClicks: 0,
+      rangeClicks: 0,
+      rangeUniqueClicks: 0,
+      todayClicks: 0,
+      todayUniqueClicks: 0,
+    },
+    items: SPONSOR_LIST.map((s) => ({
+      slug: s.slug,
+      name: s.name,
+      url: s.url,
+      goPath: `/go/${s.slug}`,
+      active: true,
+      totalClicks: 0,
+      totalUniqueClicks: 0,
+      rangeClicks: 0,
+      rangeUniqueClicks: 0,
+      todayClicks: 0,
+      todayUniqueClicks: 0,
+      updatedAt: null,
+      sources: { today: [], range: [] },
+      countries: { today: [], range: [] },
+    })),
+    series: dayList.map((day) => ({
+      day,
+      clicks: 0,
+      uniqueClicks: 0,
+      bySlug: Object.fromEntries(SPONSOR_LIST.map((s) => [s.slug, 0])),
+    })),
+    breakdowns: {
+      sources: { today: [], range: [] },
+      countries: { today: [], range: [] },
+    },
+  };
+}
+
+async function querySponsorOverviewD1(db, startDay, today, dayList) {
+  try {
+    await ensureSponsorTablesD1(db);
+    const [totalsRes, dailyRes, dimsRes] = await Promise.all([
+      db
+        .prepare(`SELECT slug, clicks, unique_clicks, updated_at FROM sponsor_clicks`)
+        .all(),
+      db
+        .prepare(
+          `SELECT day, slug, clicks, unique_clicks FROM sponsor_clicks_daily WHERE day >= ? AND day <= ?`,
+        )
+        .bind(startDay, today)
+        .all(),
+      db
+        .prepare(
+          `SELECT day, slug, dim_type, dim_value, clicks FROM sponsor_clicks_dims_daily WHERE day >= ? AND day <= ?`,
+        )
+        .bind(startDay, today)
+        .all(),
+    ]);
+
+    const itemMap = new Map();
+    const ensureItem = (slug) => {
+      let item = itemMap.get(slug);
+      if (!item) {
+        const meta = SPONSOR_MAP.get(slug);
+        item = {
+          slug,
+          name: meta?.name ?? slug,
+          url: meta?.url ?? null,
+          goPath: `/go/${slug}`,
+          active: Boolean(meta),
+          totalClicks: 0,
+          totalUniqueClicks: 0,
+          rangeClicks: 0,
+          rangeUniqueClicks: 0,
+          todayClicks: 0,
+          todayUniqueClicks: 0,
+          updatedAt: null,
+          sourceRangeMap: new Map(),
+          sourceTodayMap: new Map(),
+          countryRangeMap: new Map(),
+          countryTodayMap: new Map(),
+        };
+        itemMap.set(slug, item);
+      }
+      return item;
+    };
+
+    for (const s of SPONSOR_LIST) ensureItem(s.slug);
+
+    for (const row of totalsRes?.results ?? []) {
+      if (typeof row?.slug !== "string" || !row.slug) continue;
+      const item = ensureItem(row.slug);
+      item.totalClicks = Number(row.clicks) || 0;
+      item.totalUniqueClicks = Number(row.unique_clicks) || 0;
+      item.updatedAt = typeof row.updated_at === "string" ? row.updated_at : null;
+    }
+
+    const allSlugs = [...itemMap.keys()];
+    const dayIndex = new Map(dayList.map((d, idx) => [d, idx]));
+    const series = dayList.map((day) => ({
+      day,
+      clicks: 0,
+      uniqueClicks: 0,
+      bySlug: Object.fromEntries(allSlugs.map((slug) => [slug, 0])),
+    }));
+
+    for (const row of dailyRes?.results ?? []) {
+      if (typeof row?.slug !== "string" || !row.slug) continue;
+      const clicks = Number(row.clicks) || 0;
+      const uniqueClicks = Number(row.unique_clicks) || 0;
+      if (clicks <= 0 && uniqueClicks <= 0) continue;
+      const item = ensureItem(row.slug);
+      item.rangeClicks += clicks;
+      item.rangeUniqueClicks += uniqueClicks;
+      if (row.day === today) {
+        item.todayClicks += clicks;
+        item.todayUniqueClicks += uniqueClicks;
+      }
+      const idx = dayIndex.get(row.day);
+      if (idx !== undefined) {
+        series[idx].clicks += clicks;
+        series[idx].uniqueClicks += uniqueClicks;
+        series[idx].bySlug[row.slug] = (series[idx].bySlug[row.slug] ?? 0) + clicks;
+      }
+    }
+
+    const totalSourcesRange = new Map();
+    const totalSourcesToday = new Map();
+    const totalCountriesRange = new Map();
+    const totalCountriesToday = new Map();
+
+    const incMap = (map, key, delta) => {
+      map.set(key, (map.get(key) ?? 0) + delta);
+    };
+
+    for (const row of dimsRes?.results ?? []) {
+      if (typeof row?.slug !== "string" || typeof row?.dim_value !== "string") continue;
+      const clicks = Number(row.clicks) || 0;
+      if (clicks <= 0) continue;
+      const item = ensureItem(row.slug);
+      if (row.dim_type === "source") {
+        incMap(item.sourceRangeMap, row.dim_value, clicks);
+        incMap(totalSourcesRange, row.dim_value, clicks);
+        if (row.day === today) {
+          incMap(item.sourceTodayMap, row.dim_value, clicks);
+          incMap(totalSourcesToday, row.dim_value, clicks);
+        }
+      } else if (row.dim_type === "country") {
+        incMap(item.countryRangeMap, row.dim_value, clicks);
+        incMap(totalCountriesRange, row.dim_value, clicks);
+        if (row.day === today) {
+          incMap(item.countryTodayMap, row.dim_value, clicks);
+          incMap(totalCountriesToday, row.dim_value, clicks);
+        }
+      }
+    }
+
+    const configOrder = new Map(SPONSOR_LIST.map((s, i) => [s.slug, i]));
+    const items = [...itemMap.values()]
+      .sort((a, b) => {
+        if (b.rangeClicks !== a.rangeClicks) return b.rangeClicks - a.rangeClicks;
+        if (b.totalClicks !== a.totalClicks) return b.totalClicks - a.totalClicks;
+        const orderA = configOrder.has(a.slug) ? configOrder.get(a.slug) : Number.MAX_SAFE_INTEGER;
+        const orderB = configOrder.has(b.slug) ? configOrder.get(b.slug) : Number.MAX_SAFE_INTEGER;
+        if (orderA !== orderB) return orderA - orderB;
+        return a.slug.localeCompare(b.slug);
+      })
+      .map((item) => ({
+        slug: item.slug,
+        name: item.name,
+        url: item.url,
+        goPath: item.goPath,
+        active: item.active,
+        totalClicks: item.totalClicks,
+        totalUniqueClicks: item.totalUniqueClicks,
+        rangeClicks: item.rangeClicks,
+        rangeUniqueClicks: item.rangeUniqueClicks,
+        todayClicks: item.todayClicks,
+        todayUniqueClicks: item.todayUniqueClicks,
+        updatedAt: item.updatedAt,
+        sources: {
+          today: sortBreakdown(item.sourceTodayMap),
+          range: sortBreakdown(item.sourceRangeMap),
+        },
+        countries: {
+          today: sortBreakdown(item.countryTodayMap),
+          range: sortBreakdown(item.countryRangeMap),
+        },
+      }));
+
+    let totalClicks = 0;
+    let totalUniqueClicks = 0;
+    let rangeClicks = 0;
+    let rangeUniqueClicks = 0;
+    let todayClicks = 0;
+    let todayUniqueClicks = 0;
+    for (const item of items) {
+      totalClicks += item.totalClicks;
+      totalUniqueClicks += item.totalUniqueClicks;
+      rangeClicks += item.rangeClicks;
+      rangeUniqueClicks += item.rangeUniqueClicks;
+      todayClicks += item.todayClicks;
+      todayUniqueClicks += item.todayUniqueClicks;
+    }
+
+    return {
+      summary: {
+        totalClicks,
+        totalUniqueClicks,
+        rangeClicks,
+        rangeUniqueClicks,
+        todayClicks,
+        todayUniqueClicks,
+      },
+      items,
+      series,
+      breakdowns: {
+        sources: {
+          today: sortBreakdown(totalSourcesToday),
+          range: sortBreakdown(totalSourcesRange),
+        },
+        countries: {
+          today: sortBreakdown(totalCountriesToday),
+          range: sortBreakdown(totalCountriesRange),
+        },
+      },
+    };
+  } catch {
+    return buildEmptySponsorOverview(dayList);
+  }
+}
+
 function buildDaySeries(startDay, days) {
   const list = [];
   for (let i = 0; i < days; i += 1) {
@@ -589,35 +1021,38 @@ export async function queryDashboardOverview(db, requestedDays = 30, nowMs = Dat
   const currentWeek = isoWeekString(today);
   const currentMonth = utcMonthString(today);
 
-  const [dailyMetricsRes, periodRes, extTotalRes, extDailyRes, syncMeta] = await Promise.all([
-    db
-      .prepare(`SELECT day, metric, dim, count FROM daily_metrics WHERE day >= ? AND day <= ?`)
-      .bind(startDay, today)
-      .all(),
-    db
-      .prepare(
-        `SELECT period_type, period_key, metric, dim, count FROM period_metrics
+  const dayList = buildDaySeries(startDay, days);
+
+  const [dailyMetricsRes, periodRes, extTotalRes, extDailyRes, syncMeta, sponsors] =
+    await Promise.all([
+      db
+        .prepare(`SELECT day, metric, dim, count FROM daily_metrics WHERE day >= ? AND day <= ?`)
+        .bind(startDay, today)
+        .all(),
+      db
+        .prepare(
+          `SELECT period_type, period_key, metric, dim, count FROM period_metrics
          WHERE period_type = 'lifetime'
             OR (period_type = 'week' AND period_key >= ?)
             OR (period_type = 'month' AND period_key >= ?)`,
-      )
-      .bind(isoWeekString(addUtcDays(today, -84)), utcMonthString(addUtcDays(today, -365)))
-      .all(),
-    db
-      .prepare(
-        `SELECT id, downloads, updated_at FROM extension_downloads ORDER BY downloads DESC, id ASC`,
-      )
-      .all(),
-    db
-      .prepare(
-        `SELECT day, id, downloads FROM extension_downloads_daily WHERE day >= ? AND day <= ?`,
-      )
-      .bind(startDay, today)
-      .all(),
-    readWorkerMetaD1(db, "last-sync-check"),
-  ]);
+        )
+        .bind(isoWeekString(addUtcDays(today, -84)), utcMonthString(addUtcDays(today, -365)))
+        .all(),
+      db
+        .prepare(
+          `SELECT id, downloads, updated_at FROM extension_downloads ORDER BY downloads DESC, id ASC`,
+        )
+        .all(),
+      db
+        .prepare(
+          `SELECT day, id, downloads FROM extension_downloads_daily WHERE day >= ? AND day <= ?`,
+        )
+        .bind(startDay, today)
+        .all(),
+      readWorkerMetaD1(db, "last-sync-check"),
+      querySponsorOverviewD1(db, startDay, today, dayList),
+    ]);
 
-  const dayList = buildDaySeries(startDay, days);
   const dayIndex = new Map(dayList.map((d, idx) => [d, idx]));
   const series = dayList.map((day) => ({
     day,
@@ -770,6 +1205,7 @@ export async function queryDashboardOverview(db, requestedDays = 30, nowMs = Dat
       uiLanguages: breakdownFor("ui_language"),
     },
     extensions,
+    sponsors,
     sync: syncMeta ?? null,
   };
 }

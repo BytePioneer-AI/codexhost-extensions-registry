@@ -58,3 +58,44 @@ CREATE TABLE IF NOT EXISTS extension_likes (
   likes INTEGER NOT NULL DEFAULT 0,
   updated_at TEXT NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS sponsor_clicks (
+  slug TEXT PRIMARY KEY,
+  clicks INTEGER NOT NULL DEFAULT 0,
+  unique_clicks INTEGER NOT NULL DEFAULT 0,
+  updated_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS sponsor_clicks_daily (
+  day TEXT NOT NULL,
+  slug TEXT NOT NULL,
+  clicks INTEGER NOT NULL DEFAULT 0,
+  unique_clicks INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, slug)
+);
+
+CREATE INDEX IF NOT EXISTS idx_sponsor_clicks_daily_day
+  ON sponsor_clicks_daily(day);
+
+CREATE TABLE IF NOT EXISTS sponsor_clicks_dims_daily (
+  day TEXT NOT NULL,
+  slug TEXT NOT NULL,
+  dim_type TEXT NOT NULL,
+  dim_value TEXT NOT NULL,
+  clicks INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, slug, dim_type, dim_value)
+);
+
+CREATE INDEX IF NOT EXISTS idx_sponsor_clicks_dims_daily_day
+  ON sponsor_clicks_dims_daily(day);
+
+-- Ephemeral daily salted one-way hashes (no raw IP or persistent user ID); old days are pruned automatically.
+CREATE TABLE IF NOT EXISTS sponsor_click_dedup (
+  day TEXT NOT NULL,
+  slug TEXT NOT NULL,
+  visitor_hash TEXT NOT NULL,
+  PRIMARY KEY (day, slug, visitor_hash)
+);
+
+CREATE INDEX IF NOT EXISTS idx_sponsor_click_dedup_day
+  ON sponsor_click_dedup(day);
