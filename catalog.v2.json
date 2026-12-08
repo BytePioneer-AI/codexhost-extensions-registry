@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T05:20:42.400Z",
+  "generatedAt": "2026-12-08T05:22:49.128Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1145,7 +1145,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
       "stars": 1,
-      "downloads": 233,
+      "downloads": 232,
       "categories": [
         "tools"
       ],
@@ -2772,7 +2772,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9526,
+      "downloads": 9525,
       "categories": [
         "interface",
         "workflow"
