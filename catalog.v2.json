@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T04:08:38.380Z",
+  "generatedAt": "2026-12-08T04:26:15.507Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 1,
-      "downloads": 297,
+      "downloads": 298,
       "categories": [
         "workflow",
         "tools"
@@ -372,7 +372,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 765,
+      "downloads": 766,
       "categories": [
         "analytics",
         "interface"
@@ -446,7 +446,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 3,
-      "downloads": 388,
+      "downloads": 389,
       "categories": [
         "interface",
         "workflow"
@@ -1574,7 +1574,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 0,
-      "downloads": 109,
+      "downloads": 110,
       "categories": [
         "workflow",
         "tools",
@@ -2065,7 +2065,7 @@
     },
     {
       "id": "mobile-ux",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "Mobile UX",
         "zh-CN": "移动端体验优化"
@@ -2075,29 +2075,29 @@
         "zh-CN": "优化手机上的菜单、滚动和输入体验。快速翻看消息时输入框留在原位，会话、文件夹和分区操作从屏幕底部打开。"
       },
       "details": {
-        "en": "On iPhone, the composer sits above the keyboard. Scroll through a long action sheet with the title and back button in view, then tap above the sheet to return to the sidebar. Settings open one group at a time.",
-        "zh-CN": "在 iPhone 上打字时，输入框贴着键盘。滑动操作列表时，标题和返回键保持可见，最后一项可以滑到手势区上方。轻点面板上方回到侧栏。设置按分组逐级打开。"
+        "en": "On iPhone, the composer sits above the keyboard. Pop-up menus grow out of the button you tapped, with rows sized for a thumb. Scroll through a long action sheet with the title and back button in view, then tap above the sheet to return to the sidebar. Settings open one group at a time.",
+        "zh-CN": "在 iPhone 上打字时，输入框贴着键盘。弹出菜单从点按的按钮处展开，每一行都方便手指点按。滑动操作列表时，标题和返回键保持可见，轻点面板上方回到侧栏。设置按分组逐级打开。"
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 0,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.0.0/icon.png",
+      "icon": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.1.0/icon.png",
       "screenshots": [
-        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.0.0/navigation.png",
-        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.0.0/session-actions.png",
-        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.0.0/scroll.png",
-        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.0.0/keyboard.png"
+        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.1.0/navigation.png",
+        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.1.0/session-actions.png",
+        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.1.0/scroll.png",
+        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.1.0/keyboard.png"
       ],
-      "downloadUrl": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.0.0/mobile-ux-1.0.0.zip",
-      "sha256": "f574f7fd535bd293562a10fe888b97087eb0b13fe9ad664c7b6ca23711981064",
+      "downloadUrl": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.1.0/mobile-ux-1.1.0.zip",
+      "sha256": "532fd9b4726c8020f0b2be9ed63700da3c90a098b2a3dc2c16bb356468b97daf",
       "slots": [],
       "publishedAt": "2026-12-06T05:24:28Z",
-      "updatedAt": "2026-12-06T05:24:28Z",
+      "updatedAt": "2026-12-08T04:24:29Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2106,6 +2106,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-08T04:24:29Z",
+          "notes": "在 CodexHost 插件市场搜索「移动端体验优化」或「Mobile UX」即可安装或更新。手动安装请下载下方的 `mobile-ux-1.1.0.zip`。\n\n- 输入框里的权限、Harness、工作位置和项目菜单换成 iPhone 系统菜单的样式，从点按的按钮处弹出，每一行都方便手指点按。\n- 设置面板升起时走直线，不再斜着滑入；背景改为淡入的暗色遮罩，打开更顺。\n- 设置二级页的返回键在 iOS 26 上恢复为圆形，侧栏操作面板的返回键也一样。\n- 侧栏操作面板改为左右留边的分组列表，遮罩淡入。\n- 减少了对话输出时的样式重算。\n\nPop-up menus now look and open like iOS menus, the Settings sheet rises in a straight line, and round buttons stay round on iOS 26.",
+          "url": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/tag/v1.1.0"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-06T05:24:28Z",
@@ -2132,7 +2138,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 1,
-      "downloads": 394,
+      "downloads": 395,
       "categories": [
         "interface"
       ],
@@ -2292,7 +2298,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 222,
+      "downloads": 223,
       "categories": [
         "appearance",
         "interface",
@@ -2588,7 +2594,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 474,
+      "downloads": 475,
       "categories": [
         "workflow",
         "interface"
@@ -2766,7 +2772,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9507,
+      "downloads": 9516,
       "categories": [
         "interface",
         "workflow"
@@ -2847,7 +2853,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 4912,
+      "downloads": 4941,
       "categories": [
         "interface",
         "workflow"
@@ -2920,7 +2926,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 0,
-      "downloads": 192,
+      "downloads": 193,
       "categories": [
         "tools",
         "workflow"
