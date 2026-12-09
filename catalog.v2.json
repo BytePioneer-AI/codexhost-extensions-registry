@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T05:50:53.195Z",
+  "generatedAt": "2026-12-09T05:57:41.694Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 1,
-      "downloads": 323,
+      "downloads": 324,
       "categories": [
         "workflow",
         "tools"
@@ -431,6 +431,65 @@
       ]
     },
     {
+      "id": "chat-quick-open",
+      "version": "1.0.4",
+      "name": {
+        "en": "Chat Quick Open",
+        "zh-CN": "会话文件直开"
+      },
+      "description": {
+        "en": "Click inline file paths, folders, relative filenames, and links in Codex Desktop and CH Web to open, preview, or reveal them locally.",
+        "zh-CN": "在 Codex Desktop 与 CH Web 会话中直接点击行内文件路径、文件夹、相对文件名和链接，支持本地打开、大图灯箱预览、Quick Look 与 Finder 定位。"
+      },
+      "details": {
+        "en": "Makes inline file paths, directories, tilde paths, relative paths, bare filenames, and URLs in conversations clickable across Codex Desktop and CH Web.\n\n- **Context-aware resolution**: Resolves relative paths and bare filenames using preceding path anchors in the conversation, their immediate parent directories, overlapping folder segments, and the active Thread's working directory — verified via local `fs.stat` so colors like `#FFFFFF` and code snippets stay untouched.\n- **Built-in image lightbox**: Click any image path to open an in-window lightbox and flip through images in that message with `←` / `→` (scaled preview thumbnails are cached temporarily inside the extension's private data directory on macOS and cleaned up on unload).\n- **Quick actions & shortcuts**: `⌘+Click` (Ctrl on Windows/Linux) reveals in Finder/File Manager, `⌥+Click` opens macOS Quick Look, and right-click opens a full action menu.\n- **Security & privacy boundaries**: Runs locally with zero external network requests, does not intercept provider APIs or read account credentials, fails closed on remote SSH or unknown sessions, opens URLs in the client browser and disables local host file launching on non-loopback CH Web clients (browser-side UX guard), and guards scripts, executable binaries, symlinks-to-executables, and macOS `.app`/`.pkg`/`.service` bundles against accidental execution.",
+        "zh-CN": "将 Codex Desktop 与 CH Web 会话中的绝对路径、目录、`~/` 路径、相对路径、纯文件名和链接变为可直接点击打开的入口。\n\n- **上下文锚点解析**：按消息前文路径锚点、锚点上一级目录、重叠目录段和会话工作目录逐层探测，并通过本机真实 `fs.stat` 校验存在性，不误伤 `#FFFFFF` 颜色值或普通代码片段。\n- **对话内图片灯箱**：点击图片路径即可在当前窗口预览大图，并用 `←` / `→` 按页面顺序翻看同条消息里的所有图片（macOS 大图缩略缓存保存在扩展私有数据目录并在停用时自动清理）。\n- **快捷操作与右键菜单**：`⌘ + 点击`（Win/Linux 为 `Ctrl`）在 Finder 中定位，`⌥ + 点击` 触发 macOS 快速查看（Quick Look），右键呼出完整菜单与复制路径。\n- **本地安全与隐私边界**：插件本身零外部网络请求、不劫持官方接口也不读取账号凭据（不在 CodexHost 之外引入额外账号风险）；远端 SSH 或未知会话默认关闭本地文件解析；非本机浏览器访问 CH Web 时链接在浏览器本端打开，本地文件触发仅保留预览与复制（前端防误触保护）；对脚本、可执行二进制、指向可执行文件的符号链接以及 `.app`/`.pkg`/`.service` 目录包启用防误触保护。"
+      },
+      "author": "aabiberyi-prog",
+      "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open/releases/download/v1.0.4/icon.png",
+      "screenshots": [
+        "https://github.com/aabiberyi-prog/codexhost-chat-quick-open/releases/download/v1.0.4/screenshot-hover.png",
+        "https://github.com/aabiberyi-prog/codexhost-chat-quick-open/releases/download/v1.0.4/screenshot-lightbox.png",
+        "https://github.com/aabiberyi-prog/codexhost-chat-quick-open/releases/download/v1.0.4/screenshot-menu.png"
+      ],
+      "downloadUrl": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open/releases/download/v1.0.4/chat-quick-open-1.0.4.zip",
+      "sha256": "2bda438f1b96753d74bcd8eeb793e261a6d622836d34c175efe97bfc4ab0c6c6",
+      "slots": [],
+      "publishedAt": "2026-12-09T05:51:00Z",
+      "updatedAt": "2026-12-09T05:51:00Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "desktop": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.4",
+          "publishedAt": "2026-12-09T05:51:00Z",
+          "notes": "## Chat Quick Open / 会话文件直开 v1.0.4\n\n### Highlights / 更新要点\n- **Marketplace Showcase Screenshots / 新增 3 张市场效果截图（1920×1200, 16:10）**：\n  - `screenshot-hover.png`：浅色模式行内路径直开与图片悬停缩略图卡片（同时展示 `#F6F5F0` / `npm run build` 零误标与脚本安全盾牌）。\n  - `screenshot-lightbox.png`：对话内大图灯箱画廊（支持 `←` / `→` 翻页、Quick Look、Finder 定位与缩放）。\n  - `screenshot-menu.png`：深色模式 CH Web / Codex Desktop 右键完整操作菜单与 `:line:col` 行号跳转。\n- **Build & Packaging**：`scripts/build.mjs` 自动将 `manifest.screenshots` 打包入 Release ZIP，并随 Release 上传字节一致的独立图片资产。\n\n### Release Assets\n- `chat-quick-open-1.0.4.zip` — SHA-256: `2bda438f1b96753d74bcd8eeb793e261a6d622836d34c175efe97bfc4ab0c6c6`\n- `icon.png`, `screenshot-hover.png`, `screenshot-lightbox.png`, `screenshot-menu.png`",
+          "url": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open/releases/tag/v1.0.4"
+        },
+        {
+          "version": "1.0.3",
+          "publishedAt": "2026-12-09T05:41:41Z",
+          "notes": "## Chat Quick Open / 会话文件直开 v1.0.3\n\nMake inline file paths, folders, `~/` paths, relative paths, bare filenames, and links directly clickable across **Codex Desktop** and **CH Web**.\n\n在 **Codex Desktop** 与 **CH Web** 会话中直接点击行内文件路径、文件夹、相对文件名与链接，支持对话内大图灯箱预览、悬停缩略图、macOS Quick Look 与 Finder 定位。\n\n### Highlights / 更新要点\n- **Context-aware path resolution**: Resolves absolute paths, `~/` paths, relative paths, and bare filenames via conversation path anchors, parent directories, overlapping path segments, and active thread `cwd` with local `fs.stat` validation.\n- **In-window image lightbox & clean hover preview**: Click images to browse the turn gallery (`←` / `→`), with automatic suppression of duplicate host tooltips and zero stuck-hover state on detach / `pointercancel` / `focusin`.\n- **Live Codex Desktop & CH Web support**: Supports zero-rect composer portals, live active sidebar row detection, streaming unmark/recovery, nested candidate unwrapping, `path:10:2-12:4` line/column ranges, keyboard `Enter` open, and client-side URL opening for non-loopback CH Web browsers.\n- **Security & resilience**: Zero external network calls, zero credential reads, fail-closed remote session guard, `realpath` relative-probe containment, hung-mount circuit breaker, 1s settings timeout cap, and LaunchServices / Mach-O / ELF / PE / bundle executable guards.\n\n### Release Assets\n- `chat-quick-open-1.0.3.zip` — SHA-256: `157a916b642d073b4c608ceae1a643f9eeb89680371a2b1a7daffbb3f4a57549`\n- `icon.png` — SHA-256: `61308eff228d891fef6ab6aa8bf1a9fb76538392585ac641b1f21f0f202e91f8`",
+          "url": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open/releases/tag/v1.0.3"
+        }
+      ]
+    },
+    {
       "id": "chatgpt-codex-tabs",
       "version": "1.6.0",
       "name": {
@@ -448,7 +507,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 4,
-      "downloads": 445,
+      "downloads": 446,
       "categories": [
         "interface",
         "workflow"
@@ -2007,7 +2066,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 388,
+      "downloads": 389,
       "categories": [
         "integrations",
         "tools",
@@ -2634,6 +2693,137 @@
       ]
     },
     {
+      "id": "remu-studio",
+      "version": "0.3.9",
+      "name": {
+        "en": "reMU Studio UI",
+        "zh-CN": "reMU 界面美学工坊"
+      },
+      "description": {
+        "en": "iCodexHost-inspired visual studio for CodexHost: 9 themes (incl. 5 dark-crafted palettes & fixed Dark Native), 48 icons, circular SVG working rings, Task Packs, 3-tier tabs with VS Code splits, pinnable floating sub-threads, offline EmbedPDF, and inline text editor.",
+        "zh-CN": "源自 iCodexHost (reMU) 的 CodexHost 界面美学与高效工作台：9 套视觉主题（含 5 套护眼夜间配色与深色原生适配）、48 款图标、正圆形 SVG 运行动效、项目任务包、三层联动标签与 VS Code 分屏、可置顶子对话浮窗、离线 EmbedPDF 与文本文件在线编辑保存。"
+      },
+      "details": {
+        "en": "Brings the iCodexHost (reMU) visual craft and multi-tasking ergonomics to CodexHost Web and Desktop Shell.\n\n- **Nine Switchable Themes (Dark Mode First)**: Editorial Studio, Ambient Fluid, Tactical Instrument, CodexHost Native (full Light & Dark parity), plus 5 dark-crafted palettes — Tokyo Midnight, Nordic Aurora, Rosé Velvet, Forest Matcha, and Obsidian Amber.\n- **True Circular Avatars & SVG Working Rings**: 48 curated bundled vector icons across 6 categories, 16 adaptive Light/Dark colors, 4 icon coloring modes, 7 card border styles, 20+ stickers, crisp circular conversation avatars, 8 circular SVG working animations, and a dedicated dual-satellite relay orbit when a parent thread awaits running sub-threads.\n- **Three-Tier Connected Tabs, Task Packs & VS Code Splits**: Connected Project → Conversation → Sub-Thread tab rows with drag-to-reorder, cross-pane moves, arbitrary horizontal/vertical/grid splits, customizable sidebar Task Packs (`任务包`), and compact scrollable/customizable Host tabs.\n- **Smart Sub-Thread Folding & Pinnable Floating Windows**: Folds delegated child threads into right-aligned numeric badges; clicking focuses an open Tab or opens a draggable, always-on-top pinnable / Picture-in-Picture floating window.\n- **Offline EmbedPDF Viewer, Inline Text Editor & Quota Dock**: Replaces default PDF preview with bundled same-origin offline EmbedPDF (PDFium WASM), adds direct text/code/Markdown editing with atomic save & conflict guard, and docks the floating Quota Orb horizontally in the conversation footer.",
+        "zh-CN": "将 iCodexHost (reMU) 的界面美学与多任务效率完整带入 CodexHost Web 与桌面壳。\n\n- **9 套视觉主题（夜间模式全面焕新）**：包含 Editorial Studio、Ambient Fluid、Tactical Instrument、完整深浅色适配的原生默认配色，以及 5 套低眩光夜间配色——**东京午夜、北欧极夜、暮色丝绒、深夜苔林、黑曜流金**。\n- **正圆形头像与 8 款圆形 SVG 运行动效**：内置 6 大分类 48 款矢量图标（零系统字体依赖，Windows/macOS 一致显示）、16 种自适应配色、4 种着色模式、7 种卡片边框、20+ 贴纸；全面覆写圆角裁切确保对话头像与运行流光环呈标准正圆，并为主对话等待子代理运行提供专属双星中继动效。\n- **三层联动标签、项目任务包与 VS Code 风格分屏**：顶部「项目 → 对话 → 子对话」三层融合标签栏支持拖拽重排与任意分屏；左侧支持可自定义样式的项目「任务包」文件夹及紧凑外翻式服务器标签栏；插件管理页支持一键返回上次对话。\n- **子对话折叠与可置顶浮动窗口**：右侧数字徽章按需展开子对话；点击已在标签打开的子对话时直接聚焦，否则以可拖动/缩放/Pin 置顶/跨应用画中画的悬浮窗打开。\n- **离线 EmbedPDF、文本在线编辑与用量球停靠**：离线内置 PDFium WASM 驱动的 EmbedPDF 替代默认 PDF 预览，支持代码/Markdown/文本在线编辑与原子防冲突保存，并将悬浮配额球水平收纳至对话底部状态栏。"
+      },
+      "author": "mythezone",
+      "repository": "https://github.com/mythezone/codexhost-ext-remu-studio",
+      "stars": 0,
+      "categories": [
+        "appearance",
+        "interface",
+        "workflow",
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.9/icon.png",
+      "screenshots": [
+        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.9/screenshot-workspace-dark.png",
+        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.9/screenshot-studio-dark.png",
+        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.9/screenshot-workspace-light.png",
+        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.9/screenshot-native-dark-themes.png"
+      ],
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.9/remu-studio.zip",
+      "sha256": "76109f3c4233b5dcb81ce17c477a8130805c705683793b720bf96ff80043c6f2",
+      "slots": [],
+      "publishedAt": "2026-12-09T05:54:07Z",
+      "updatedAt": "2026-12-09T05:54:07Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.3.9",
+          "publishedAt": "2026-12-09T05:54:07Z",
+          "notes": "## What's New in v0.3.9\n\n### 中文更新说明\n- **修复 Windows 端与远程服务器文件查看/编辑问题**：\n  - 远程文件下载请求保留子路径 / Relay 前缀（改用相对 `api/workspace-file/download`），并自动将 Windows 反斜杠 `\\` 规范化为 POSIX `/`。\n  - 当 CodexHost 预览本身处于错误卡片态（`div[data-textpreview-failed]`）时不再误挂「编辑」按钮或覆盖 EmbedPDF 遮罩。\n  - 远程或受限 PDF 在 EmbedPDF 首次加载失败时自动回退至 CodexHost 原生 PDF 预览，并展示真实错误提示（手动重试失败时也提供一键回退按钮）。\n  - 补全远程会话判定（涵盖 `absolute` 范围与活跃远程会话），避免将远程 Linux 路径误发给本机 Windows 后端。\n- **修复少量本机文件误报「不存在」或「无法编辑」的问题**：\n  - 修复 Windows 前导斜杠盘符路径（`/C:/Users/...`）解析错误，支持 `file://` URI、Windows UNC（`\\\\server\\share`）、`~/` 主目录路径、`:line:col` 后缀容错以及文件名含字面 `%` 的地址解码。\n  - 支持 macOS/Linux 下 Unicode NFC/NFD 文件名自动回退查找。\n  - 新增 Windows 常见 UTF-16 LE / UTF-16 BE BOM 文本文件读写支持（不再误判为二进制文件）。\n  - 编辑器优先按目标文件所属会话解析对应项目 `cwd`（不再局限于当前焦点会话），若直读仍失败则自动回退通过 CodexHost 工作区文件流读取只读副本。\n- **React 挂载安全优化**：预览栏工具按钮改为纯尾部追加，避免在 React 管理的 header 节点间执行 `insertBefore`。\n\n### English Highlights\n- **Windows & Remote Server File Handling**: Normalizes Windows backslashes for remote POSIX peers, preserves subpath/Relay base URLs, skips mounting Edit/EmbedPDF over native error cards, auto-falls back to native PDF preview on remote download errors, and routes remote absolute paths safely.\n- **Local File Path & Encoding Fixes**: Strips leading slashes before Windows drive letters (`/C:/...`), supports `file://`, UNC, `~/`, `:line:col` suffixes, NFC/NFD Unicode fallback, and UTF-16 LE/BE BOM text files; resolves per-session workspace `cwd` with automatic read-only fallback via CodexHost's workspace file stream.",
+          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.9"
+        },
+        {
+          "version": "0.3.8",
+          "publishedAt": "2026-12-09T05:15:51Z",
+          "notes": "## What's New in v0.3.8\n\n### 中文更新说明\n- **正圆形对话头像与真圆形流光动效**：显式覆写宿主 `corner-shape: superellipse(1.5)` 为 `corner-shape: round` 并配合 `clip-path: circle(50%)` 裁切；抽取共享 `src/shared/working-rings.ts`，让侧栏、任务包、样式弹窗与「reMU 界面工坊」全部 8 种运行动效均渲染数学正圆形 SVG 环，彻底消除旋转晃动与圆角矩形畸变。\n- **插件页一键返回按钮**：在「reMU 界面工坊」左上角新增「← 返回对话」按钮，一键退出插件设置页并回到上次活跃会话。\n- **修复深色模式「原生默认配色」割裂发白**：修复基础主题 CSS 变量绑定在 `:root` 导致夜间模式顶部标签栏与左侧服务器栏呈亮白色的问题，原生主题现已完整适配深浅色模式。\n- **新增 5 套护眼夜间主题**：新增 **东京午夜（Tokyo Midnight）**、**北欧极夜（Nordic Aurora）**、**暮色丝绒（Rosé Velvet）**、**深夜苔林（Forest Matcha）**、**黑曜流金（Obsidian Amber）**，工坊画廊升级为对称 3×3 网格并同步至顶部快捷切换器。\n- **全新 README 与市场截图**：重新整理双语 README 并附 4 张高清预览图，补齐插件市场 `screenshots` 清单与 Release 图像资产。\n\n### English Highlights\n- **True Circular Avatars & Circular SVG Working Rings**: Overrides host `corner-shape: superellipse(1.5)` with `corner-shape: round` and circular clipping across all conversation avatars, and shares true geometric SVG `<circle>` working rings across the sidebar, Task Packs, modal previews, and Studio page gallery.\n- **Studio Page Back Button**: Adds a top-left **Back to Chat** button to `reMU Studio` to return immediately to your last active conversation.\n- **Native Dark Mode Fix & 5 New Dark-Crafted Themes**: Fixes bright white top/host tab bars when using **CodexHost Native** in Dark Mode, and adds 5 new low-glare dark palettes (**Tokyo Midnight**, **Nordic Aurora**, **Rosé Velvet**, **Forest Matcha**, **Obsidian Amber**).\n- **Refreshed README & Marketplace Screenshots**: Updated README with 4 showcase screenshots and marketplace-ready `manifest.json` metadata.",
+          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.8"
+        },
+        {
+          "version": "0.3.7",
+          "publishedAt": "2026-12-09T03:58:32Z",
+          "notes": "## What's Fixed in v0.3.7\n\n### 1. Self-Contained Bundled Icons (Zero Blank Icons Across OS & Remote Peers)\n- **Eliminated SVG `url(#id)` gradient paint servers** from all 48 task icons (`duotone` / `multicolor`) and circular working avatar rings (`orbitalSweep` / `prismSpectrum`), fixing blank/invisible icons in Chromium / Edge WebView2 caused by `objectBoundingBox` zero-width/height `<line>` primitives (`analytics`, `branch`, `council`, `calendar`) and `<base href=\"./\">` URL mismatch.\n- **Bundled self-contained inline SVG UI icons** (`src/shared/ui-icons.ts`) replacing OS-font Unicode & emoji chrome glyphs (`◫ ⬓ ⫼ ◧ ⊞ ▢ ▣ ⋯ ∅ ✎ ↳ ▸ ▾ ⇄ 📁 🎨 ✨ ↩ ⌘`) that rendered as blank tofu boxes (`□`) on Windows Segoe UI.\n- **Guaranteed-visible Harness icons** across sidebar circular avatars, top tabs, sub-tabs, task packs, floating windows, and the footer quota dock: captures live native inline SVGs & remote peer `/harness-icons/peer/...` URLs directly from the sidebar DOM, and automatically swaps failed/404 `<img>` loads to bundled self-contained Harness SVGs.\n\n### 2. Remote Connected Server Project & Conversation Classification\n- Fixed `resolveProjectKeyForSession()` treating `__ungrouped__` as truthy and ignoring `activeSession.workspaceId`.\n- Added automatic tab reclassification (`reclassifyThreadsInState()`) that migrates remote server threads opened during async peer startup (or from Recents/Pinned/collapsed folders) out of `其他对话` into their real `remote-workspace:...` project tabs and cleans up emptied ungrouped tabs.\n- Hardened `SidebarIndex` with base64url decoding for `remote-workspace:` and `web-remote:` IDs, `[data-sidebar-group]` & `linked:` row support, nested child-workspace isolation, same-host `cwd` fallback matching, cache non-downgrade protection, and clear `<Host> · 未归类` labels for remote fallback buckets.\n\n### 3. Windows Project Display & Desktop Shell Compatibility\n- Removed `data-window-drag` from `.remu-proj-row` under Windows `[data-windows-titlebar]` so clicking/dragging project tabs never triggers OS window drag or maximize.\n- Shortened full Windows/POSIX paths (`C:\\Users\\...\\project`) to crisp folder names in top Project Tabs (preserving full path in tooltips) and fixed Windows leaf-name smart icon matching.\n- Tuned flared tab seams (`-9.5px`), padding, hidden scrollbars, Windows DirectWrite font weights/line-heights, touch-laptop `.rowActions` collapse, and atomic file save `rename()` retries on Windows `EPERM`/`EBUSY`.\n\n### Download\n- Extension package: `remu-studio.zip` (`SHA-256: 3db51412380a96ed3e93d0f36955b10aa4a01667444afe3f3c203bf06f5efd2c`)",
+          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.7"
+        },
+        {
+          "version": "0.3.6",
+          "publishedAt": "2026-12-08T14:22:35Z",
+          "notes": "## reMU Studio UI (`remu-studio`) v0.3.6\n\niCodexHost (reMU)-inspired visual studio and multi-tasking workspace extension for **CodexHost** (Desktop Shell & Web, compatible with CodexHost 0.34+ through 0.38+).\n\n### Highlights\n- **3 Switchable Themes** (Editorial Studio / Ambient Fluid / Tactical Instrument, Light & Dark)\n- **Custom Icons, Borders, Stickers & Working Animations**: 48 vector icons, 16 adaptive colors, 7 border styles, 8 circular working avatar animations, plus a distinct dual-satellite relay orbit when waiting on running sub-threads\n- **Three-Tier Connected Browser Tabs & VS Code-Style Splits**: Project → Conversation → Sub-Thread connected tabs spanning full width so opening the right sidebar splits only the conversation area underneath; right-click menus for quick-add, native CJK-IME-safe rename, style customization, floating pop-out & split\n- **Sidebar Task Packs (`任务包`)**: Drag-and-drop project folders hosting real native conversation rows with pixel-aligned icons and \"New Chat in This Pack\"\n- **Compact Connected Host Tabs**: Outward-flared project-tab style host switcher with iPad-compatible custom icon, alias & color\n- **Offline EmbedPDF v3 & Inline Text Editor**: 100% local same-origin PDFium WASM reader (no external requests, no system browser pop-outs) + full inline text/code/Markdown/plain-text editor (`0.38+` `/text` & empty-file ready) with `⌘S` atomic save and conflict guard\n- **Horizontal Docked Quota Orb**: Docks CodexHost 0.38+'s right-edge floating quota orb horizontally into the conversation footer bar alongside GitLab Connect, keeping the native account quotas popover anchored directly above the footer\n\n### Install\nDownload **`remu-studio.zip`** below and install it in CodexHost via **Plugins → Install from ZIP**.\n\n- Package: `remu-studio.zip`\n- SHA-256: `2dc0bfce8fc62f8f343e3c5852249806044c2db431d964c23fc4118050f08e16`",
+          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.6"
+        }
+      ]
+    },
+    {
+      "id": "script-runner",
+      "version": "1.0.14",
+      "name": {
+        "en": "Package Script Runner",
+        "zh-CN": "包脚本运行器"
+      },
+      "description": {
+        "en": "Detects package.json in the active workspace and offers a dropdown of all npm-style scripts, running them via pnpm/npm in a managed backend shell.",
+        "zh-CN": "检测工作区根目录的 package.json，提供包含全部 npm run 入口的下拉菜单，点击后由本机后端在命令行运行对应的 pnpm run xx。"
+      },
+      "details": {
+        "en": "# Package Script Runner\n\nWhen the root of the active session workspace contains a `package.json`, this extension adds a **script dropdown** next to the quick actions (Web quick action cards / main window widget):\n\n- Lists **every `npm run` entry** declared in `package.json#scripts`.\n- Click a script to run `pnpm run <script>` (runner configurable: `pnpm` / `npm` / `yarn` / `bun`) in the workspace root via the extension backend's managed shell.\n- Running scripts show a live status dot; click again to stop the process tree.\n- The independent **extension page** shows all known workspaces, script cards and live terminal output.\n\n> The backend runs real commands on your machine with your own user privileges — only enable extensions you trust.",
+        "zh-CN": "# 包脚本运行器\n\n当活动会话的工作区根目录存在 `package.json` 时，本扩展在快捷操作区（Web 首页快捷操作卡片旁）与主窗口挂件中提供**脚本下拉菜单**：\n\n- 列出 `package.json#scripts` 中**所有 `npm run` 入口**。\n- 点击脚本即在工作区根目录通过扩展后端托管的命令行运行 `pnpm run <script>`（运行器可配置：`pnpm` / `npm` / `yarn` / `bun`）。\n- 运行中的脚本显示实时状态点，再次点击即可停止整个进程树。\n- 独立**插件页面**提供全部已知工作区、脚本卡片与实时终端输出。\n\n> 后端将以你本机用户权限运行真实命令——只启用你信任的扩展。"
+      },
+      "author": "mrytsr",
+      "repository": "https://github.com/mrytsr/codexhost-extension-script-runner",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/mrytsr/codexhost-extension-script-runner/releases/download/v1.0.14/icon.png",
+      "screenshots": [
+        "https://github.com/mrytsr/codexhost-extension-script-runner/releases/download/v1.0.14/preview.png"
+      ],
+      "downloadUrl": "https://github.com/mrytsr/codexhost-extension-script-runner/releases/download/v1.0.14/script-runner-1.0.14.zip",
+      "sha256": "213df826e1ff0f94981f8b35d5e09a900a270208357760daaa0dc2e4b7f84ab8",
+      "slots": [],
+      "publishedAt": "2026-12-08T18:34:33Z",
+      "updatedAt": "2026-12-08T18:34:33Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.14",
+          "publishedAt": "2026-12-08T18:34:33Z",
+          "notes": "Add author/repository manifest fields (registry validation).",
+          "url": "https://github.com/mrytsr/codexhost-extension-script-runner/releases/tag/v1.0.14"
+        },
+        {
+          "version": "1.0.13",
+          "publishedAt": "2026-12-08T18:32:30Z",
+          "notes": "Initial release.\n\n- Script dropdown for package.json workspaces (quick-action pill)\n- Runs scripts in the app's own Web terminal via user-path automation (sidebar → 新建终端 → composer send), backend executor fallback\n- Status dots, process-tree stop, workspace guard, bilingual UI, mobile-friendly portal menu",
+          "url": "https://github.com/mrytsr/codexhost-extension-script-runner/releases/tag/v1.0.13"
+        }
+      ]
+    },
+    {
       "id": "second-brain",
       "version": "0.11.1",
       "name": {
@@ -2829,7 +3019,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 7,
-      "downloads": 9737,
+      "downloads": 9739,
       "categories": [
         "interface",
         "workflow"
@@ -2910,7 +3100,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 6166,
+      "downloads": 6183,
       "categories": [
         "interface",
         "workflow"
