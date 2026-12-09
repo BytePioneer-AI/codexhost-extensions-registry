@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T23:41:59.341Z",
+  "generatedAt": "2026-12-09T23:51:39.663Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -3097,7 +3097,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 16,
-      "downloads": 9893,
+      "downloads": 9894,
       "categories": [
         "interface",
         "workflow"
@@ -3604,7 +3604,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 1,
-      "downloads": 71,
+      "downloads": 72,
       "categories": [
         "tools",
         "workflow"
