@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T17:21:55.328Z",
+  "generatedAt": "2026-12-09T17:31:40.680Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -3189,7 +3189,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 11,
-      "downloads": 296,
+      "downloads": 297,
       "categories": [
         "tools",
         "workflow"
