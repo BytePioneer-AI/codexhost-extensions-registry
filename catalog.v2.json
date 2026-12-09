@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T12:49:46.471Z",
+  "generatedAt": "2026-12-09T13:57:18.180Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 2,
-      "downloads": 329,
+      "downloads": 332,
       "categories": [
         "workflow",
         "tools"
@@ -448,7 +448,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "tools",
         "workflow"
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 5,
-      "downloads": 472,
+      "downloads": 477,
       "categories": [
         "interface",
         "workflow"
@@ -957,7 +957,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 160,
+      "downloads": 161,
       "categories": [
         "appearance",
         "interface"
@@ -1370,7 +1370,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 4,
-      "downloads": 148,
+      "downloads": 151,
       "categories": [
         "tools",
         "workflow"
@@ -1440,8 +1440,8 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
-      "stars": 3,
-      "downloads": 38,
+      "stars": 4,
+      "downloads": 43,
       "categories": [
         "tools",
         "workflow"
@@ -1641,8 +1641,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 5,
-      "downloads": 223,
+      "stars": 6,
+      "downloads": 229,
       "categories": [
         "workflow",
         "tools",
@@ -1796,8 +1796,8 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
-      "stars": 0,
-      "downloads": 19,
+      "stars": 1,
+      "downloads": 20,
       "categories": [
         "tools",
         "workflow"
@@ -1996,7 +1996,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 1,
-      "downloads": 259,
+      "downloads": 260,
       "categories": [
         "integrations",
         "tools"
@@ -2073,7 +2073,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 2,
-      "downloads": 411,
+      "downloads": 415,
       "categories": [
         "integrations",
         "tools",
@@ -2151,8 +2151,8 @@
       },
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-mobile-back",
-      "stars": 0,
-      "downloads": 4,
+      "stars": 1,
+      "downloads": 6,
       "categories": [
         "interface"
       ],
@@ -2203,7 +2203,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 3,
-      "downloads": 54,
+      "downloads": 55,
       "categories": [
         "interface"
       ],
@@ -2260,7 +2260,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 4,
-      "downloads": 462,
+      "downloads": 463,
       "categories": [
         "interface"
       ],
@@ -2339,7 +2339,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 90,
+      "downloads": 91,
       "categories": [
         "appearance",
         "workflow",
@@ -2420,7 +2420,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 2,
-      "downloads": 241,
+      "downloads": 243,
       "categories": [
         "appearance",
         "interface",
@@ -2505,8 +2505,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 2,
-      "downloads": 293,
+      "stars": 4,
+      "downloads": 295,
       "categories": [
         "workflow",
         "tools"
@@ -2857,7 +2857,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 3,
-      "downloads": 501,
+      "downloads": 504,
       "categories": [
         "workflow",
         "interface"
@@ -2937,7 +2937,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 0,
-      "downloads": 351,
+      "downloads": 352,
       "categories": [
         "interface",
         "workflow"
@@ -3034,8 +3034,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 11,
-      "downloads": 9811,
+      "stars": 13,
+      "downloads": 9838,
       "categories": [
         "interface",
         "workflow"
@@ -3116,7 +3116,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 6614,
+      "downloads": 6632,
       "categories": [
         "interface",
         "workflow"
@@ -3188,8 +3188,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 7,
-      "downloads": 286,
+      "stars": 9,
+      "downloads": 290,
       "categories": [
         "tools",
         "workflow"
@@ -3245,8 +3245,8 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 7,
-      "downloads": 933,
+      "stars": 8,
+      "downloads": 936,
       "categories": [
         "workflow",
         "tools"
@@ -3447,7 +3447,7 @@
     },
     {
       "id": "theme-background",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "name": {
         "en": "Theme Background",
         "zh-CN": "主题背景"
@@ -3469,18 +3469,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v2.0.1/icon.png",
+      "icon": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v2.0.2/icon.png",
       "screenshots": [
-        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v2.0.1/preview-main.webp",
-        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v2.0.1/preview-settings.webp"
+        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v2.0.2/preview-main.webp",
+        "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v2.0.2/preview-settings.webp"
       ],
-      "downloadUrl": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v2.0.1/theme-background-2.0.1.zip",
-      "sha256": "10b12983cd987375965fee94ae0c4bd254c9b83f02a468b236a570ef1dd0927d",
+      "downloadUrl": "https://github.com/TimYuhong/codexhost-theme-background/releases/download/v2.0.2/theme-background-2.0.2.zip",
+      "sha256": "e742942cd911b14b1f5e89daf5d05bec356a6274d4a0602b9fd21a5ec3fdabd1",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-25T13:42:26Z",
-      "updatedAt": "2026-12-04T11:28:48Z",
+      "updatedAt": "2026-12-09T13:52:19Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3492,6 +3492,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.0.2",
+          "publishedAt": "2026-12-09T13:52:19Z",
+          "notes": "## What's Changed / 更新内容\n\n### Group Chat v0.40.0 Compatibility & Otter Timer Fix / 群聊 v0.40.0 适配与水獭误计时修复\n- Adapted Group Chat DOM detection to CodexHost v0.40.0 (`pageSplit > pageMain > pageBody > timelineFrame > [data-group-timeline-scroll]` and `[data-group-composer-action]` inside `composerToolbarRight`), restoring transparent/frosted group chat header & composer dock.\n- Switched Group Chat running-state detection to `[data-group-live-stack]` / `[data-group-live-member][data-group-live-phase]` (`needs-you` and idle states no longer trigger the timer), eliminating false-positive otter auto-timing from idle `role=status` nodes such as Shared Memory banners.\n\n### Typing Responsiveness & Render Performance / 对话框打字流畅度优化\n- Eliminated unnecessary full-page DOM scans and forced `getComputedStyle` reflows when toggling Group Chat `@` mention popovers (`[role=listbox]`) or handling observer-driven `syncPet` updates.\n- Added O(1) observer fast-path skipping for typing inside any split-pane / multi-composer `[data-composer-input]`, `[contenteditable=true]`, or `<textarea>`.\n- Reduced redundant per-chip GPU `backdrop-filter` passes on small Group Chat pills/chips/buttons and added `contain: style` to the Group Chat `<textarea>`.\n\n### Verification / 验证\n- `typecheck`, `node --test` (97/97), Real Host Zod manifest check, `build`, `verify` (17 files + 5 negative fixtures), dual residual scans (0 hits), and `git diff --check` all passed.\n- Package: `theme-background-2.0.2.zip` (`12,392,681 B`, SHA-256: `e742942cd911b14b1f5e89daf5d05bec356a6274d4a0602b9fd21a5ec3fdabd1`).",
+          "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v2.0.2"
+        },
         {
           "version": "2.0.1",
           "publishedAt": "2026-12-04T11:28:48Z",
@@ -3515,12 +3521,6 @@
           "publishedAt": "2026-11-28T20:27:30Z",
           "notes": "## Theme Background v1.1.5\n\n### Highlights\n- **CodexHost 0.29.0 Compatibility Fixes**: Eliminated the Tauri `window_set_theme` feedback loop under `system` theme source, wired hidden-window pause gates (`__codexhostWindowHidden` / `data-codexhost-window-hidden` / `codexhost:window-hidden-change`), aligned CH Web offscreen `backdrop-filter` clipping, and polished Plugin Center / detail modal & AppFrame visuals.\n- **Settings UI Redesign**: Defaulted to the `Profiles` tab with a single 48px horizontal tab bar and native SVG icons, switched the default Moonlit Sakurabridge accent to soft sakura pink `#e594b8`, elevated sidebar surface readability, removed card thumbnail `backdrop-filter`, added full-width custom theme zerostate and progressive disclosure controls.\n- **Lossless Performance Tuning**: Zero-blur static presets now render directly on native `<img>` (0 extra render canvases), built-in `blurs.settings` defaults to `0`, backdrop layers and otter pet run on filter-free GPU layers, while dynamic wallpapers keep their full `2048px` cap at smooth `60fps`.\n- **Otter Pet Thinking Timer**: Upgraded the 2.5D pixel-voxel otter with lively states and a bubbling thinking timer banner adapted from React Bits `LatticeLoader` + `ThoughtLine` (3×3 pixel orbit morphing into a 3×3 pixel checkmark on completion, shimmer status label, decisecond tabular clock, monotonic host elapsed sync).\n- **Light Wallpaper Readability**: Solidified translucent and pale gray text (sidebar rows, secondary labels, placeholders) into 100% opaque deep ink (`#0b0e14` / `#1b212c`) over light wallpapers without halos or outlines.\n\n### Checksums\n- `theme-background-1.1.5.zip` (`1,376,831 B`)\n- SHA-256: `6371721639b01c8fa99421e13f9620c16f0a75fd22edccf22e380ecf3cc36602`",
           "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v1.1.5"
-        },
-        {
-          "version": "1.1.4",
-          "publishedAt": "2026-11-27T08:25:58Z",
-          "notes": "## Theme Background v1.1.4\n\n### Fixes\n- **Codex Desktop Otter Pet Overflow & Stacking**: Override Codex Desktop's multiline composer `overflow-y: auto` specifically on `[data-composer-surface-variant]:has(> .tb-otter-pet)` and raise `.tb-otter-pet` to `z-index: 12` (above `ComposerLayoutBody`'s `z-index: 10`), so the full 2.5D pixel-voxel otter and mini coding laptop sit cleanly on top of both Thread and Home composers without clipping.\n- **Codex Desktop Above-Composer Rail Riding**: Automatically perch the otter pet on top of Codex Desktop's active attached above-composer rail (`[data-composer-rail][data-composer-rail-placement=\"above\"]`, such as queued follow-up / Steer rows) with intact `16px` top corners and zero obstruction of `Steer` / delete / `...` controls, then hop cleanly back onto the composer as soon as the rail clears.\n- **Active Page Composer Targeting**: Prefer the active page's `[data-codex-composer-root]` composer, skip inline `document` composers, observe `data-app-shell-active-page` and `data-composer-rail-item` transitions with zero streaming overhead, and bind typing listeners to the matching composer root via `closest()`.\n\n### Checksums\n- `theme-background-1.1.4.zip` (`1,357,545 B`)\n- SHA-256: `b97eff3f5cceeb214425b5dd13bf502c72352222fc02a9cb1ac3d06b18b3246d`",
-          "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v1.1.4"
         }
       ]
     },
