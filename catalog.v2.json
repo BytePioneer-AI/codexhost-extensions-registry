@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T22:51:30.012Z",
+  "generatedAt": "2026-12-09T22:56:59.332Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2339,7 +2339,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 93,
+      "downloads": 94,
       "categories": [
         "appearance",
         "workflow",
@@ -2698,7 +2698,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 2,
-      "downloads": 308,
+      "downloads": 309,
       "categories": [
         "tools",
         "workflow"
