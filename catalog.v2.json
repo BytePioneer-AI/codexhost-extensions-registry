@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T15:31:49.904Z",
+  "generatedAt": "2026-12-09T15:36:45.685Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1995,8 +1995,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
-      "stars": 3,
-      "downloads": 261,
+      "stars": 4,
+      "downloads": 262,
       "categories": [
         "integrations",
         "tools"
@@ -2072,8 +2072,8 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 4,
-      "downloads": 423,
+      "stars": 5,
+      "downloads": 424,
       "categories": [
         "integrations",
         "tools",
