@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T18:56:49.662Z",
+  "generatedAt": "2026-12-09T19:51:53.871Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2783,18 +2783,18 @@
     },
     {
       "id": "script-runner",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "name": {
         "en": "Package Script Runner",
         "zh-CN": "包脚本运行器"
       },
       "description": {
-        "en": "Detects package.json in the active workspace and offers a dropdown of all npm-style scripts, running them via pnpm/npm in a managed backend shell.",
-        "zh-CN": "检测工作区根目录的 package.json，提供包含全部 npm run 入口的下拉菜单，点击后由本机后端在命令行运行对应的 pnpm run xx。"
+        "en": "Detects package.json in the active workspace and offers a dropdown of all npm-style scripts, running them via npm/pnpm in a managed backend shell.",
+        "zh-CN": "检测工作区根目录的 package.json，提供包含全部 npm run 入口的下拉菜单，点击后由本机后端在命令行运行对应的 npm/pnpm run xx（默认 npm）。"
       },
       "details": {
-        "en": "# Package Script Runner\n\nWhen the root of the active session workspace contains a `package.json`, this extension adds a **script dropdown** next to the quick actions (Web quick action cards / main window widget):\n\n- Lists **every `npm run` entry** declared in `package.json#scripts`.\n- Click a script to run `pnpm run <script>` (runner configurable: `pnpm` / `npm` / `yarn` / `bun`) in the workspace root via the extension backend's managed shell.\n- Running scripts show a live status dot; click again to stop the process tree.\n- The independent **extension page** shows all known workspaces, script cards and live terminal output.\n\n> The backend runs real commands on your machine with your own user privileges — only enable extensions you trust.",
-        "zh-CN": "# 包脚本运行器\n\n当活动会话的工作区根目录存在 `package.json` 时，本扩展在快捷操作区（Web 首页快捷操作卡片旁）与主窗口挂件中提供**脚本下拉菜单**：\n\n- 列出 `package.json#scripts` 中**所有 `npm run` 入口**。\n- 点击脚本即在工作区根目录通过扩展后端托管的命令行运行 `pnpm run <script>`（运行器可配置：`pnpm` / `npm` / `yarn` / `bun`）。\n- 运行中的脚本显示实时状态点，再次点击即可停止整个进程树。\n- 独立**插件页面**提供全部已知工作区、脚本卡片与实时终端输出。\n\n> 后端将以你本机用户权限运行真实命令——只启用你信任的扩展。"
+        "en": "# Package Script Runner\n\nWhen the root of the active session workspace contains a `package.json`, this extension adds a **script dropdown** next to the quick actions (Web quick action cards / main window widget):\n\n- Lists **every `npm run` entry** declared in `package.json#scripts`.\n- Click a script to run `<runner> run <script>` (runner configurable: `npm` / `pnpm`, default `npm`) in the workspace root via the extension backend's managed shell.\n- Running scripts show a live status dot; click again to stop the process tree.\n- The independent **extension page** shows all known workspaces, script cards and live terminal output.\n\n> The backend runs real commands on your machine with your own user privileges — only enable extensions you trust.",
+        "zh-CN": "# 包脚本运行器\n\n当活动会话的工作区根目录存在 `package.json` 时，本扩展在快捷操作区（Web 首页快捷操作卡片旁）与主窗口挂件中提供**脚本下拉菜单**：\n\n- 列出 `package.json#scripts` 中**所有 `npm run` 入口**。\n- 点击脚本即在工作区根目录通过扩展后端托管的命令行运行 `<runner> run <script>`（运行器可选：`npm` / `pnpm`，默认 `npm`）。\n- 运行中的脚本显示实时状态点，再次点击即可停止整个进程树。\n- 独立**插件页面**提供全部已知工作区、脚本卡片与实时终端输出。\n\n> 后端将以你本机用户权限运行真实命令——只启用你信任的扩展。"
       },
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-extension-script-runner",
@@ -2805,15 +2805,15 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mrytsr/codexhost-extension-script-runner/releases/download/v1.0.14/icon.png",
+      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-extension-script-runner/efe2595e84e1ca10991cb7be01cbe6e17795fe62/assets/icon.png",
       "screenshots": [
-        "https://github.com/mrytsr/codexhost-extension-script-runner/releases/download/v1.0.14/preview.png"
+        "https://raw.githubusercontent.com/mrytsr/codexhost-extension-script-runner/efe2595e84e1ca10991cb7be01cbe6e17795fe62/assets/preview.png"
       ],
-      "downloadUrl": "https://github.com/mrytsr/codexhost-extension-script-runner/releases/download/v1.0.14/script-runner-1.0.14.zip",
-      "sha256": "213df826e1ff0f94981f8b35d5e09a900a270208357760daaa0dc2e4b7f84ab8",
+      "downloadUrl": "https://github.com/mrytsr/codexhost-extension-script-runner/releases/download/v1.0.15/script-runner-1.0.15.zip",
+      "sha256": "5eaaf6ff5838688c2e84f95d3e093b8079b129ab99b006dc1211b5ca1cc3fa59",
       "slots": [],
       "publishedAt": "2026-12-08T18:34:33Z",
-      "updatedAt": "2026-12-08T18:34:33Z",
+      "updatedAt": "2026-12-09T19:50:05Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2825,6 +2825,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.15",
+          "publishedAt": "2026-12-09T19:50:05Z",
+          "notes": "- 纯图标入口：胶囊只保留 ▶ 图标，运行中变绿、悬停显示标题与运行数\n- 运行器改为下拉选择（npm / pnpm），默认 npm；Web 终端执行命令跟随所选 runner\n- 任务轮询在首次成功获取列表后停止，之后按需刷新（打开菜单 / 运行 / 停止）\n- 修复菜单打开时滚动列表周期性跳回顶部的问题",
+          "url": "https://github.com/mrytsr/codexhost-extension-script-runner/releases/tag/v1.0.15"
+        },
         {
           "version": "1.0.14",
           "publishedAt": "2026-12-08T18:34:33Z",
@@ -3116,7 +3122,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 1,
-      "downloads": 6790,
+      "downloads": 6791,
       "categories": [
         "interface",
         "workflow"
