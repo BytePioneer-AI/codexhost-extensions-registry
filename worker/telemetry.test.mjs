@@ -1184,3 +1184,81 @@ test("/go/:slug prevents open redirects, ignores HEAD/bots/prefetch, and stays r
     ["vibeapi", "mtnapi"],
   );
 });
+
+test("starPromptEvents: aggregates shown, clicked, notClicked, click methods, and daily trend", async () => {
+  const db = createSqliteD1();
+  const env = { STATS_DB: db, DASHBOARD_TOKEN: "star-funnel-secret" };
+
+  const send = async (isoTime, payload) => {
+    await withFakeNow(Date.parse(isoTime), async () => {
+      const res = await worker.fetch(
+        new Request("https://ext-stats.chost.dev/v1/telemetry/heartbeat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        }),
+        env,
+        makeCtx(),
+      );
+      assert.equal(res.status, 200);
+    });
+  };
+
+  // User A: saw card & starred via gh on Day 1
+  await send("2026-12-07T08:00:00Z", { starPromptEvents: ["shown", "clicked", "starred-gh"] });
+  // User B: saw card & dismissed on Day 1
+  await send("2026-12-07T09:00:00Z", { starPromptEvents: ["shown", "dismissed"] });
+  // User C: saw card on Day 2, clicked browser fallback
+  await send("2026-12-08T08:00:00Z", { starPromptEvents: ["shown", "clicked", "opened-browser"] });
+  // User D: saw card on Day 2, neither clicked nor dismissed
+  await send("2026-12-08T09:00:00Z", { starPromptEvents: ["shown"] });
+
+  await withFakeNow(Date.parse("2026-12-08T12:00:00Z"), async () => {
+    const res = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/v1/dashboard/overview?days=7", {
+        headers: { Authorization: "Bearer star-funnel-secret" },
+      }),
+      env,
+      makeCtx(),
+    );
+    assert.equal(res.status, 200);
+    const data = await res.json();
+
+    assert.deepEqual(data.starPrompt.lifetime, {
+      shown: 4,
+      clicked: 2,
+      notClicked: 2,
+      starredGh: 1,
+      openedBrowser: 1,
+      dismissed: 1,
+      clickRate: 0.5,
+    });
+    assert.deepEqual(data.starPrompt.today, {
+      shown: 2,
+      clicked: 1,
+      notClicked: 1,
+      starredGh: 0,
+      openedBrowser: 1,
+      dismissed: 0,
+      clickRate: 0.5,
+    });
+
+    const day1 = data.series.find((p) => p.day === "2026-12-07");
+    const day2 = data.series.find((p) => p.day === "2026-12-08");
+    assert.equal(day1.starShown, 2);
+    assert.equal(day1.starClicked, 1);
+    assert.equal(day1.starDismissed, 1);
+    assert.equal(day2.starShown, 2);
+    assert.equal(day2.starClicked, 1);
+    assert.equal(day2.starDismissed, 0);
+
+    const htmlRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/dashboard"),
+      env,
+      makeCtx(),
+    );
+    const html = await htmlRes.text();
+    assert.ok(html.includes("GitHub Star 引导漏斗"));
+    assert.ok(html.includes("看到但未点击人数"));
+  });
+});

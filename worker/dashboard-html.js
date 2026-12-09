@@ -311,6 +311,80 @@ export function renderDashboardHtml({ authenticated, configured }) {
       ).join("") + '</div>';
     }
 
+    function renderStarPromptSection(d) {
+      const sp = d?.starPrompt;
+      if (!sp) return "";
+      const life = sp.lifetime || { shown: 0, clicked: 0, notClicked: 0, starredGh: 0, openedBrowser: 0, dismissed: 0, clickRate: null };
+      const range = sp.range || { shown: 0, clicked: 0, notClicked: 0, starredGh: 0, openedBrowser: 0, dismissed: 0, clickRate: null };
+      const today = sp.today || { shown: 0, clicked: 0, notClicked: 0, starredGh: 0, openedBrowser: 0, dismissed: 0, clickRate: null };
+      const silentIgnored = Math.max(0, life.notClicked - life.dismissed);
+      const methodTotal = life.starredGh + life.openedBrowser;
+      const ghPct = methodTotal > 0 ? (life.starredGh / methodTotal) * 100 : 50;
+      const funnelRows = [
+        { dim: "shown", count: life.shown },
+        { dim: "clicked", count: life.clicked },
+        { dim: "not-clicked", count: life.notClicked },
+        { dim: "starred-gh", count: life.starredGh },
+        { dim: "opened-browser", count: life.openedBrowser },
+        { dim: "dismissed", count: life.dismissed },
+      ];
+      const FUNNEL_LABELS = {
+        shown: "累计看到卡片",
+        clicked: "点击 Star（总计）",
+        "not-clicked": "看到但未点击",
+        "starred-gh": "其中：gh CLI 原地一键 Star",
+        "opened-browser": "其中：跳转 GitHub 浏览器",
+        dismissed: "主动点击关闭 (×)",
+      };
+      return \`
+        <section style="margin-top:24px">
+          <div class="section-head">
+            <h2>GitHub Star 引导漏斗</h2>
+            <span class="pill">侧边栏卡片 · 本地终身去重 · 零 ID</span>
+          </div>
+          <div class="grid-kpi">
+            <div class="card">
+              <div class="kpi-label">累计看到卡片人数</div>
+              <div class="kpi-value">\${fmt(life.shown)}</div>
+              <div class="kpi-sub">近 \${d.days} 天 +\${fmt(range.shown)} · 今日 +\${fmt(today.shown)}</div>
+            </div>
+            <div class="card">
+              <div class="kpi-label">累计点击 Star 人数</div>
+              <div class="kpi-value">\${fmt(life.clicked)}</div>
+              <div class="kpi-sub">转化率 \${pct(life.clicked, life.shown)} · 近 \${d.days} 天 +\${fmt(range.clicked)}</div>
+            </div>
+            <div class="card">
+              <div class="kpi-label">看到但未点击人数</div>
+              <div class="kpi-value">\${fmt(life.notClicked)}</div>
+              <div class="kpi-sub">主动关闭 \${fmt(life.dismissed)} · 未点也未关 \${fmt(silentIgnored)}</div>
+            </div>
+            <div class="card">
+              <div class="kpi-label">点击方式：gh 一键 / 浏览器</div>
+              <div class="kpi-value">\${fmt(life.starredGh)} / \${fmt(life.openedBrowser)}</div>
+              <div class="kpi-sub">gh 原地完成占比 \${pct(life.starredGh, methodTotal)}</div>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-title">Star 卡片每日曝光与点击趋势 <span class="card-sub">近 \${d.days} 天 (UTC)</span></div>
+              \${renderLineChart(d.series, [
+                { key: "starShown", label: "首次看到卡片", color: "var(--accent)" },
+                { key: "starClicked", label: "点击 Star", color: "var(--green)" },
+                { key: "starDismissed", label: "首次点击关闭", color: "var(--amber)" },
+              ])}
+            </div>
+            <div class="card">
+              <div class="card-title">累计转化漏斗 <span class="card-sub">每台设备终身去重，绝不重复计人</span></div>
+              <div class="split-bar" title="gh 原地一键 vs 浏览器跳转占比">
+                <div style="width:\${ghPct.toFixed(1)}%;background:var(--green)"></div>
+                <div style="width:\${(100 - ghPct).toFixed(1)}%;background:var(--amber)"></div>
+              </div>
+              \${renderBars(funnelRows, FUNNEL_LABELS, "amber", 8, "暂无 Star 引导统计数据")}
+            </div>
+          </div>
+        </section>\`;
+    }
+
     function renderSponsorSection(d, mode) {
       const sp = d?.sponsors;
       if (!sp) return "";
@@ -632,6 +706,8 @@ export function renderDashboardHtml({ authenticated, configured }) {
                 </tbody>
               </table></div>
             </section>
+
+            \${renderStarPromptSection(d)}
 
             \${renderSponsorSection(d, mode)}
 

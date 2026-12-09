@@ -81,6 +81,14 @@ export const ALLOWED_REMOTE_ACCESS_CHANNELS = new Set([
   "remote-peer",
 ]);
 
+export const ALLOWED_STAR_PROMPT_EVENTS = new Set([
+  "shown",
+  "clicked",
+  "starred-gh",
+  "opened-browser",
+  "dismissed",
+]);
+
 export const SPONSOR_LIST = Object.freeze([
   Object.freeze({
     slug: "vibeapi",
@@ -201,6 +209,11 @@ export function parseHeartbeatPayload(body, cfCountry) {
   const surfaces = sanitizeAllowedList(body.surfaces, ALLOWED_SURFACES, 12);
   const harnesses = sanitizeAllowedList(body.harnesses, ALLOWED_HARNESSES, 32);
   const remoteAccess = sanitizeAllowedList(body.remoteAccess, ALLOWED_REMOTE_ACCESS_CHANNELS, 12);
+  const starPromptEvents = sanitizeAllowedList(
+    body.starPromptEvents,
+    ALLOWED_STAR_PROMPT_EVENTS,
+    8,
+  );
 
   const hasSignal =
     dailyActive ||
@@ -217,7 +230,8 @@ export function parseHeartbeatPayload(body, cfCountry) {
     uiLanguage !== null ||
     surfaces.length > 0 ||
     harnesses.length > 0 ||
-    remoteAccess.length > 0;
+    remoteAccess.length > 0 ||
+    starPromptEvents.length > 0;
 
   if (!hasSignal) {
     return { ok: false, error: "Empty telemetry payload" };
@@ -242,6 +256,7 @@ export function parseHeartbeatPayload(body, cfCountry) {
       surfaces,
       harnesses,
       remoteAccess,
+      starPromptEvents,
     },
   };
 }
@@ -340,6 +355,10 @@ export async function recordHeartbeat(db, heartbeat, nowMs = Date.now()) {
   }
   if (heartbeat.remoteAny) {
     statements.push(incDailyStmt(db, day, "remote_access", "_any", 1));
+  }
+  for (const event of heartbeat.starPromptEvents ?? []) {
+    statements.push(incDailyStmt(db, day, "star_prompt", event, 1));
+    statements.push(incPeriodStmt(db, "lifetime", "_all", "star_prompt", event, 1));
   }
 
   if (statements.length > 0) {
@@ -1064,6 +1083,9 @@ export async function queryDashboardOverview(db, requestedDays = 30, nowMs = Dat
     officialRelayUsers: 0,
     selfHostedRelayUsers: 0,
     extensionInstalls: 0,
+    starShown: 0,
+    starClicked: 0,
+    starDismissed: 0,
   }));
 
   const metricTotals = new Map();
@@ -1093,6 +1115,9 @@ export async function queryDashboardOverview(db, requestedDays = 30, nowMs = Dat
         point.officialRelayUsers = count;
       else if (row.metric === "remote_access" && row.dim === "self-hosted-relay")
         point.selfHostedRelayUsers = count;
+      else if (row.metric === "star_prompt" && row.dim === "shown") point.starShown = count;
+      else if (row.metric === "star_prompt" && row.dim === "clicked") point.starClicked = count;
+      else if (row.metric === "star_prompt" && row.dim === "dismissed") point.starDismissed = count;
     }
 
     if (row.dim !== "_all" && row.dim !== "_any") {
@@ -1116,12 +1141,25 @@ export async function queryDashboardOverview(db, requestedDays = 30, nowMs = Dat
   let totalInstalls = 0;
   let wau = 0;
   let mau = 0;
+  const starLifetime = {
+    shown: 0,
+    clicked: 0,
+    starredGh: 0,
+    openedBrowser: 0,
+    dismissed: 0,
+  };
   const weeklySeries = [];
   const monthlySeries = [];
   for (const row of periodRes?.results ?? []) {
     const count = Number(row.count) || 0;
     if (row.period_type === "lifetime" && row.metric === "total_installs") {
       totalInstalls += count;
+    } else if (row.period_type === "lifetime" && row.metric === "star_prompt") {
+      if (row.dim === "shown") starLifetime.shown += count;
+      else if (row.dim === "clicked") starLifetime.clicked += count;
+      else if (row.dim === "starred-gh") starLifetime.starredGh += count;
+      else if (row.dim === "opened-browser") starLifetime.openedBrowser += count;
+      else if (row.dim === "dismissed") starLifetime.dismissed += count;
     } else if (row.period_type === "week" && row.metric === "wau") {
       weeklySeries.push({ period: row.period_key, count });
       if (row.period_key === currentWeek) wau = count;
@@ -1168,6 +1206,41 @@ export async function queryDashboardOverview(db, requestedDays = 30, nowMs = Dat
     range: sortBreakdown(metricTotals.get(metric) ?? new Map()),
   });
 
+  const starRangeMap = metricTotals.get("star_prompt") ?? new Map();
+  const starTodayMap = metricLatestDay.get("star_prompt") ?? new Map();
+  const summarizeStarBucket = (shown, clicked, starredGh, openedBrowser, dismissed) => ({
+    shown,
+    clicked,
+    notClicked: Math.max(0, shown - clicked),
+    starredGh,
+    openedBrowser,
+    dismissed,
+    clickRate: shown > 0 ? Number((clicked / shown).toFixed(4)) : null,
+  });
+  const starPrompt = {
+    lifetime: summarizeStarBucket(
+      starLifetime.shown,
+      starLifetime.clicked,
+      starLifetime.starredGh,
+      starLifetime.openedBrowser,
+      starLifetime.dismissed,
+    ),
+    range: summarizeStarBucket(
+      starRangeMap.get("shown") ?? 0,
+      starRangeMap.get("clicked") ?? 0,
+      starRangeMap.get("starred-gh") ?? 0,
+      starRangeMap.get("opened-browser") ?? 0,
+      starRangeMap.get("dismissed") ?? 0,
+    ),
+    today: summarizeStarBucket(
+      starTodayMap.get("shown") ?? 0,
+      starTodayMap.get("clicked") ?? 0,
+      starTodayMap.get("starred-gh") ?? 0,
+      starTodayMap.get("opened-browser") ?? 0,
+      starTodayMap.get("dismissed") ?? 0,
+    ),
+  };
+
   return {
     generatedAt: new Date(nowMs).toISOString(),
     today,
@@ -1206,6 +1279,7 @@ export async function queryDashboardOverview(db, requestedDays = 30, nowMs = Dat
     },
     extensions,
     sponsors,
+    starPrompt,
     sync: syncMeta ?? null,
   };
 }
