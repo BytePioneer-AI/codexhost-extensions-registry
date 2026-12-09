@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T06:06:07.555Z",
+  "generatedAt": "2026-12-09T10:32:11.116Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -71,7 +71,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 0,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "workflow",
         "tools",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 1,
-      "downloads": 324,
+      "downloads": 326,
       "categories": [
         "workflow",
         "tools"
@@ -296,7 +296,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 2,
-      "downloads": 35,
+      "downloads": 36,
       "categories": [
         "workflow"
       ],
@@ -374,7 +374,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 3,
-      "downloads": 796,
+      "downloads": 798,
       "categories": [
         "analytics",
         "interface"
@@ -448,6 +448,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "tools",
         "workflow"
@@ -507,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 4,
-      "downloads": 446,
+      "downloads": 458,
       "categories": [
         "interface",
         "workflow"
@@ -585,7 +586,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 76,
+      "downloads": 77,
       "categories": [
         "appearance",
         "interface"
@@ -682,8 +683,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 2,
-      "downloads": 361,
+      "stars": 3,
+      "downloads": 365,
       "categories": [
         "appearance",
         "interface"
@@ -813,7 +814,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 32,
+      "downloads": 33,
       "categories": [
         "appearance",
         "interface"
@@ -1020,7 +1021,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 1,
-      "downloads": 100,
+      "downloads": 101,
       "categories": [
         "tools",
         "workflow"
@@ -1086,7 +1087,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 0,
-      "downloads": 69,
+      "downloads": 70,
       "categories": [
         "workflow",
         "tools"
@@ -1267,7 +1268,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-focus-todo",
       "stars": 0,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "workflow",
         "tools"
@@ -1424,7 +1425,7 @@
     },
     {
       "id": "git-chopsticks",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": {
         "en": "Git Chopsticks",
         "zh-CN": "Git 筷子"
@@ -1439,22 +1440,22 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
-      "stars": 2,
+      "stars": 3,
       "downloads": 35,
       "categories": [
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/biground/codexhost-plugin-git-chopsticks/a295fc39486900b48e91a4bf6fd5977b158695fc/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/biground/codexhost-plugin-git-chopsticks/93d505f494d5df43ccc9aa4a509cf32fcf6d2b65/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/biground/codexhost-plugin-git-chopsticks/a295fc39486900b48e91a4bf6fd5977b158695fc/assets/preview.png"
+        "https://raw.githubusercontent.com/biground/codexhost-plugin-git-chopsticks/93d505f494d5df43ccc9aa4a509cf32fcf6d2b65/assets/preview.png"
       ],
-      "downloadUrl": "https://github.com/biground/codexhost-plugin-git-chopsticks/releases/download/v1.0.1/git-chopsticks-1.0.1.zip",
-      "sha256": "60a4336ef37157f52fbd751f0517ba1cc4ed2eab075069b011c2f40c36209e2a",
+      "downloadUrl": "https://github.com/biground/codexhost-plugin-git-chopsticks/releases/download/v1.0.2/git-chopsticks-1.0.2.zip",
+      "sha256": "eec063759c91559632375ed099a1f2bfb0cd28d4d7ef7424f84f59b90a8cc7ea",
       "slots": [],
       "publishedAt": "2026-12-01T03:04:57Z",
-      "updatedAt": "2026-12-02T10:42:48Z",
+      "updatedAt": "2026-12-09T06:47:08Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1466,6 +1467,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.2",
+          "publishedAt": "2026-12-09T06:47:08Z",
+          "notes": "## Git Chopsticks v1.0.2\n\nMajor backend performance overhaul (up to **100x–1,600x** faster on large repositories) and full fix for the CodexHost 10s backend timeout kill (`Extension backend stopped or could not start`).\n\n### Highlights\n- **Eliminate 10s Host Timeout Kills**: Replaced `git submodule status` (~5s on large repos) with fast `.gitmodules` + `git ls-files -s` + direct `HEAD` reads; merged duplicate `git status` calls into a single `--no-optional-locks status --porcelain=v2 --branch -uall -z`; combined `branches`/`tags` and `git show` metadata+stats; enforced unified `8.5s` per-request timeout budgets across all Git calls and parent-repo discovery fallbacks.\n- **Zero-Process Metadata & Smart Caching**: Direct filesystem reads for repo root, worktrees, and stashes; layered LRU caches backed by `.git` refs fingerprints and OS-native `fs.watch` invalidation; owned `Buffer` storage with strict byte limits to prevent V8 `SlicedString` memory retention under CodexHost's 128 MiB heap cap.\n- **Faster `Expand All` & Safe IPC Limits**: Added batched `git.commitDiffs` endpoint with serialized JSON byte budgeting (< 2 MiB host IPC cap), bounded 4-way fallback concurrency, and 256 KiB capped reads for large untracked files.\n- **Edge-Case Compatibility**: Handles `diff.noprefix=true`, `log.diffMerges=off`, reftable repos, `config.worktree` `active=false`, commit bodies containing `\\x1e`, and incomplete `.git` directories.\n\n### Checksum\n- `git-chopsticks-1.0.2.zip` SHA-256: `eec063759c91559632375ed099a1f2bfb0cd28d4d7ef7424f84f59b90a8cc7ea`",
+          "url": "https://github.com/biground/codexhost-plugin-git-chopsticks/releases/tag/v1.0.2"
+        },
         {
           "version": "1.0.1",
           "publishedAt": "2026-12-02T10:42:48Z",
@@ -1634,8 +1641,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 1,
-      "downloads": 203,
+      "stars": 2,
+      "downloads": 215,
       "categories": [
         "workflow",
         "tools",
@@ -1790,7 +1797,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 0,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "tools",
         "workflow"
@@ -1845,7 +1852,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 0,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "interface"
       ],
@@ -1909,7 +1916,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 0,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "integrations",
         "tools",
@@ -1989,7 +1996,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 1,
-      "downloads": 258,
+      "downloads": 259,
       "categories": [
         "integrations",
         "tools"
@@ -2050,7 +2057,7 @@
     },
     {
       "id": "mcp-sync-hub",
-      "version": "2.7.4",
+      "version": "2.7.5",
       "name": {
         "en": "MCP Sync Hub",
         "zh-CN": "MCP 统一中心"
@@ -2066,22 +2073,22 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 1,
-      "downloads": 389,
+      "downloads": 402,
       "categories": [
         "integrations",
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.4/icon.png",
+      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.5/icon.png",
       "screenshots": [
-        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.4/preview.png"
+        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.5/preview.png"
       ],
-      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.4/mcp-sync-hub-2.7.4.zip",
-      "sha256": "09eef4fb903811b8f56cbe88dc9c44255bc9cd0c81b2eb8b604dadd1dc8177ec",
+      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.5/mcp-sync-hub-2.7.5.zip",
+      "sha256": "e05cdfaa262c37b7930bbf2c930e540f368add87ffc839509e9b82066db3ff70",
       "slots": [],
       "publishedAt": "2026-11-26T07:44:25Z",
-      "updatedAt": "2026-12-08T12:35:05Z",
+      "updatedAt": "2026-12-09T09:16:59Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2089,9 +2096,16 @@
       ],
       "apis": {
         "page": 1,
+        "web": 1,
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "2.7.5",
+          "publishedAt": "2026-12-09T09:16:59Z",
+          "notes": "### ✨ CodexHost 侧边栏主面板入口与界面精修\n- **原生侧边栏入口（`web/`）**：支持直接挂载到 CodexHost 左侧导航栏（显示 `MCP 中心` / `MCP Hub`），采用与宿主风格一致的 `1.25px` 镂空线框插头图标，并支持主面板顶部留白适配与实时浅/深色主题、语言同步。\n- **弹窗关闭按钮与双模样式优化**：将居中弹窗右上角关闭按钮升级为无边框 ghost 图标按钮（`18×18`、`stroke-width: 2`），修复已选及深色模式 AI 瓦片的 hover 视觉表现。\n\n### 🛠️ 后端稳定性、OAuth 安全与配置解析加固\n- **消除 OAuth 刷新重入死锁**：`oauthApplyHeader` 在进入串行队列前先完成令牌刷新，`buildOverview` 区分外部与持锁内部调用，杜绝并发刷新/概览保存竞态。\n- **防止状态文件误清空**：`HubStore.load()` 与 `OAuthManager._loadTokens()` 增加瞬态文件锁退避重试，仅在文件不存在或为空时回退空态，避免临时锁或损坏文件被静默覆盖为空；收紧状态与备份文件权限至 `0o600`。\n- **OAuth 回调与中断清理加固**：回调接口先验证 `state` 再处理 `?error=`，防止本地伪造请求终止登录；`cancelLogin()` / `dispose()` 通过 `AbortController` 即时中止发现/DCR 请求并释放临时 loopback 端口。\n- **同步与多格式解析器修复**：\n  - `batchApplyTargets` 在写入成功后再提交 `server.targets` 变更；Auto-Sync `mass-wipe-guard` 熔断时保留原有基线；新建/克隆卡片通过 `allowOverwrite: false` 防止静默覆盖同名同别名服务。\n  - `zcode-json` 首次写入自动迁移旧 `mcpServers`；`hermes-yaml` 兼容 PyYAML 零缩进顶级序列并保留缩进注释；`dsh-yaml` 为 ISO 日期、十六进制/八进制及非 `!!js` 标签加引号；`toml` 支持 `\"\"\"` / `'''` 多行字符串解析。\n\n### 🧭 前端生命周期与交互细节修复\n- 修复 CH Web 浅/深色主题优先级（支持 `data-ds-dark-theme=\"false\"`、显式 `light` 与 `only light/dark`）、已 abort 渲染早退、幂等清理与 `<nav>` 精准监听。\n- `mount()` 支持安全卸载（仅移除自身根节点）、暴露 `ctx.refreshOverview` 修复 Auto-Sync 失败回滚、集中管理 Toast 定时器、`brandIcon()` 生成唯一渐变 ID 避免双实例冲突。\n- 全局快捷键屏蔽中文输入法组合态（`isComposing`）误关弹窗；OAuth 轮询与连通探测不覆盖正在编辑的弹窗；`AI 配置` 页按 `strict-id` 名称去重并禁用未安装客户端开关（共 **100 项自动化测试**全部通过）。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.4...v2.7.5",
+          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.5"
+        },
         {
           "version": "2.7.4",
           "publishedAt": "2026-12-08T12:35:05Z",
@@ -2115,12 +2129,6 @@
           "publishedAt": "2026-12-06T15:57:08Z",
           "notes": "### 🛠️ 稳定性、配置安全与交互体验全面加固\n- **编辑保存与抽屉交互修复**：\n  - 修复「编辑 MCP」普通编辑点击「保存」时因 `managed` 作用域错误导致的 `managed is not defined` 失败；\n  - 支持点击右侧抽屉外空白遮罩直接关闭「编辑 MCP」与「测试结果」抽屉，并防输入框划选拖出误关；\n  - 为普通保存、JSON/目标导入、删除与恢复弹窗补齐 `busy` 防重入锁，并在异步完成时校验 `state.modal === m`，防止旧请求关闭新打开的弹窗。\n- **归属权与内置 MCP 保护加固**：\n  - 批量移除改为严格校验目标当前归属权，不再误删同名另一账户在其他 AI 下的配置；\n  - 在应用单个、批量应用、全量同步与自动同步写入入口全面禁止覆盖所属 AI 的内置 MCP（如 Codex `node_repl`）。\n- **TOML / YAML / JSON 配置保真与写入安全**：\n  - 修复 Codex TOML 局部更新将多行字符串内示例表头误判为真实节区的问题，并在更新时完整保留非 transport 扩展字段（如 `startup_timeout_sec`、`enabled_tools`）与未知子表；落盘前复验生成的 TOML；\n  - 强化原生编辑器 TOML 严格校验，拦截空值（如 `model =`）与重复 key/表定义；\n  - 修复 Copilot 空工具白名单 `tools: []` 被错误扩大为 `[\"*\"]`；\n  - JSON 写回按适配器能力保留禁用态（`standard-json` / `antigravity-json` 正确写出禁用标记，不支持原生禁用的格式拒绝静默改写为启用）；\n  - Hermes 与 DeepSeek YAML 更新检测到 `mcp_servers` 含未加引号的 YAML anchor/alias（`&` / `*`）时拒绝重写，避免破坏节点类型；\n  - 原子写入改为重试瞬态文件锁并保留原文件权限 `mode`，移除可能截断原文件的直接覆写回退。\n- **Auto-Sync 与 OAuth 并发竞态修复**：\n  - 单个损坏 MCP 条目不再被 Auto-Sync 误判为删除并广播，改由 `invalid-entry` 熔断保护；\n  - 文件监听自写抑制窗口升级为内容哈希 + 窗口后复查，避免吞掉 1.8s 内的真实外部编辑；\n  - 修复 OAuth 取消/退出/删除时在途 `code exchange` 仍回写令牌的竞态；\n  - 修复 Probe 触发 OAuth 令牌续期后未同步更新原生 AI 配置的问题，并为后台轮换写回补齐自动备份；\n  - 为 OAuth discovery 与 DCR 流程增加总超时预算，避免串联回退长时间阻塞；\n  - 修复 401/403 探测结果被前端优先显示为「已连接」、Auto-Sync 快速连选目标丢失前一次选择，以及项目同步部分失败缺少错误提示与备份刷新的问题。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.0...v2.7.1",
           "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.1"
-        },
-        {
-          "version": "2.7.0",
-          "publishedAt": "2026-12-04T16:01:30Z",
-          "notes": "### ✨ 全新冷灰蓝工作台改版（零外部依赖原生 ESM + CSS）\n- **视觉体系升级**：全面升级为 Slate 冷灰蓝 + 科技蓝（`#2563EB` / 深色 `#3B82F6`）双模设计语言；页面品牌图标与插件矢量图标 1:1 统一；全站内部滚动容器统一升级为 `6px` 细圆角半透明滚动条；右下角 Toast 升级为卡片式浮层 + 状态光晕点（不再与主按钮撞色）。\n- **两层紧凑工作台顶栏**：将「快速配置」与「+ 添加 MCP」收拢至顶部品牌行右侧，移除重复页面大标题；窄屏 `<= 768px` 单行展示 4 个主标签无裁切。\n- **MCP 服务紧凑数据表与高效交互**：\n  - 顶部统一 `36px` 等高状态分段筛选（`全部` / `需要处理`，0 项时去除虚报警示黄）、淡蓝导入胶囊、搜索框与类型筛选下拉；\n  - 表格支持多配置同名聚合展开（居中 SVG 旋转箭头）、勾选批量操作栏（`批量添加` / `批量移除` / `批量测试` / 轻文字 `取消选择`）、176px 紧凑锚点 `···` 菜单；\n  - **启用开关与已同步 AI 双向实时联动**：无启用 AI 自动关闭；关闭开关立即写入原生配置并自动备份，无需再点「应用」；点击开启直接弹出 AI 选择框，未选择或取消则自动退回关闭。\n- **AI 配置双栏视图与单 AI MCP 实时开关**：\n  - 左侧客户端列表移除歧义开关并补充选中态左侧强调条；右侧详情卡内置「当前 MCP」2 列开关卡片（名称 + `stdio`/`HTTP`/`SSE` 协议标签 + 实时 Toggle），支持直接针对单个 AI 启停指定 MCP 并即时生效；\n  - 原生配置编辑器带严格对齐的行号列并优化工具栏按钮顺序（`复制` / 格式标签），保存后部分同步失败展示真实结果摘要与独立状态徽章。\n- **自动同步与快捷向导重构**：\n  - 「快速配置」将「添加到 AI / 从 AI 移除」分段切换移至 Step 2，移除 Step 1 冗余操作按钮；\n  - 自动同步「仅指定 MCP」升级为与上方「参与同步的 AI」统一的 2 列实体复选框网格，补齐计数、`全选 / 清空` 与限高细滚动；精简「联动移除」为两行卡片并补齐熔断说明与右对齐「清空日志」。\n\n### 🛠️ 优化与修复\n- **手动认证凭据支持直接测试**：自动识别手动填写的 `Authorization` / `x-api-key` 等认证头及 `bearerTokenEnvVar` 环境变量（并在后端 `probeMcpServer` 自动附带环境变量 Bearer 令牌），不再被历史 URL 级 401 缓存误锁为「需登录」；主按钮为「登录」或「应用」时在 `···` 菜单兜底保留「测试连接」。\n- **连通测试实时反馈**：点击「测试」立即展示按钮内旋转加载圈与连接状态列「• 测试中」呼吸态，测试完成后右下角 Toast 清晰汇报工具数、本地路径校验或失败/超时原因。\n- **质量与回归验证**：保持零外部依赖打包，新增前端、开关联动、单 AI MCP 开关、手动认证探测与多语言回归测试，共 **86 项自动化测试**全部通过。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.6.0...v2.7.0",
-          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.0"
         }
       ],
       "featured": true,
@@ -2144,7 +2152,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-mobile-back",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 4,
       "categories": [
         "interface"
       ],
@@ -2194,8 +2202,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
-      "stars": 0,
-      "downloads": 47,
+      "stars": 1,
+      "downloads": 50,
       "categories": [
         "interface"
       ],
@@ -2251,8 +2259,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 1,
-      "downloads": 458,
+      "stars": 2,
+      "downloads": 460,
       "categories": [
         "interface"
       ],
@@ -2331,7 +2339,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 89,
+      "downloads": 90,
       "categories": [
         "appearance",
         "workflow",
@@ -2412,7 +2420,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 1,
-      "downloads": 235,
+      "downloads": 240,
       "categories": [
         "appearance",
         "interface",
@@ -2497,8 +2505,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 1,
-      "downloads": 292,
+      "stars": 2,
+      "downloads": 293,
       "categories": [
         "workflow",
         "tools"
@@ -2557,7 +2565,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 1,
-      "downloads": 191,
+      "downloads": 192,
       "categories": [
         "workflow",
         "tools"
@@ -2634,7 +2642,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 0,
-      "downloads": 304,
+      "downloads": 305,
       "categories": [
         "tools",
         "workflow"
@@ -2694,7 +2702,7 @@
     },
     {
       "id": "remu-studio",
-      "version": "0.3.9",
+      "version": "0.3.12",
       "name": {
         "en": "reMU Studio UI",
         "zh-CN": "reMU 界面美学工坊"
@@ -2710,6 +2718,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-remu-studio",
       "stars": 0,
+      "downloads": 2,
       "categories": [
         "appearance",
         "interface",
@@ -2717,18 +2726,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.9/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.12/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.9/screenshot-workspace-dark.png",
-        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.9/screenshot-studio-dark.png",
-        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.9/screenshot-workspace-light.png",
-        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.9/screenshot-native-dark-themes.png"
+        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.12/screenshot-workspace-dark.png",
+        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.12/screenshot-studio-dark.png",
+        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.12/screenshot-workspace-light.png",
+        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.12/screenshot-native-dark-themes.png"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.9/remu-studio.zip",
-      "sha256": "76109f3c4233b5dcb81ce17c477a8130805c705683793b720bf96ff80043c6f2",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.12/remu-studio.zip",
+      "sha256": "4c7e6b348845ff1733d94e4ae1052af481078d4032f879ac3bb59ff763b0e719",
       "slots": [],
       "publishedAt": "2026-12-09T05:54:07Z",
-      "updatedAt": "2026-12-09T05:54:07Z",
+      "updatedAt": "2026-12-09T09:44:19Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2741,6 +2750,24 @@
       },
       "changelog": [
         {
+          "version": "0.3.12",
+          "publishedAt": "2026-12-09T09:44:19Z",
+          "notes": "## 更新亮点 / Highlights\n\n### 1. 修复左右分屏左侧输入框裁切 + 悬浮球单窗显示 + 上下文长度展示\n- **修复分屏左侧输入框遮挡裁切**：分屏模式下覆写桌面端默认 `680px` 最小聊天列宽下限（`--dsh-chat-user-width` / `--dsh-chat-content-width` / `--dsh-composer-card-max-width`）并加固 flex 链容器与底栏包裹规则，确保左侧输入框、工具栏与状态底栏在任意分屏比例下均 100% 完整展示不溢出。\n- **全局悬浮配额球单窗显示**：多 Harness 全局悬浮球仅在主对话窗（左上角）底部状态栏展示；其余分屏窗口隐藏全局悬浮球，仅保留本对话自身的模型用量、`tok/s` 与上下文长度信息。\n- **底部内联「上下文长度」胶囊**：在所有对话窗底部状态栏中实时展示当前会话的上下文 Token 用量、窗口上限与百分比环形指示（如 `84K/200K · 42%`），并自动收敛原生重复纯百分比显示。\n\n### 2. 左上角折叠控制精简与右对齐\n- 隐藏「新会话」行右侧多余的原生展开按钮，统一交由顶部 Logo 行**右对齐**的单一折叠按钮控制「新会话」与功能导航区（角色/插件/技能鸭）的收起与展开。\n\n### 3. 标签最小可读宽度、Safari 风格置顶标签、状态/数量合并与子对话按需加入\n- **标签最小可读宽度 + 滚轮横向滚动**：为三层标签设置不压缩最小可读宽度（保证至少完整显示首词），标签过多时支持鼠标滚轮顺滑横向滚动并自动记忆位置。\n- **Safari 风格项目标签置顶（Pin）**：右键项目标签可选择「置顶标签页 / 取消置顶」；置顶标签固定在左侧分隔线前，仅显示项目图标与合并后的状态/数量角标，屏蔽鼠标中键误关并持久化保存。\n- **状态图标与数量角标合并**：项目标签与带子对话的对话标签将运行中 / 等待子代理 / 待审批 / 未读完成状态直接融合到数量角标中，移除多余的独立状态圆点。\n- **子对话标签按需加入**：未手动点击/打开的子对话不再自动堆入第三层子对话标签栏，防止子对话过多造成拥挤；手动点击或从二级对话标签右键菜单选择后才会加入，关闭即收起。\n\n## 校验 / Verification\n- `npm run typecheck && npm run build && npm test`（16/16 单元测试通过）\n- 无头 Chrome E2E 实测通过（左右分屏左侧输入框几何边界、单窗悬浮球、上下文长度胶囊、右对齐折叠按钮、12 标签滚轮滑动、Safari 置顶/取消置顶、合并状态角标、子对话按需加入与关闭）\n- `remu-studio.zip` SHA-256: `4c7e6b348845ff1733d94e4ae1052af481078d4032f879ac3bb59ff763b0e719`",
+          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.12"
+        },
+        {
+          "version": "0.3.11",
+          "publishedAt": "2026-12-09T08:51:57Z",
+          "notes": "## v0.3.11 更新内容\n\n### 1. 全界面通用「返回对话」导航条\n- 进入 **技能鸭** 等任意第三方插件页面，以及默认的 **角色 / 插件 / 导入** 等所有非对话主界面时，主区域顶部自动呈现紧凑的 **「← 返回对话」** 顶栏，并显示将返回的原项目与对话标题。\n- 点击一键回到进入之前的对话（并内置容错回退，确保即使原对话被移除或尚未创建会话也能顺利回到对话界面），自动避让 macOS 红绿灯与移动端抽屉按钮，不遮挡各界面原有标题栏；在「reMU 界面工坊」页内自动隐藏重复返回按钮。\n\n### 2. 未读已完成对话 / 子对话 / 项目图标呼吸发光\n- 当任务运行结束且尚未阅读时：\n  - **对话 & 子对话**：22×22 圆形头像外圈呈现柔和的正圆形翡翠绿 SVG 呼吸发光环；含未读子对话的主对话同步显示柔和虚线呼吸光晕；折叠子对话数字徽标（`.is-unread`）同步呼吸提示。\n  - **项目 & 任务包**：不论项目处于展开还是折叠状态，只要内含未读完成会话或子对话，其圆角矩形项目图标（及对应任务包图标）都会柔和呼吸发光。\n  - **顶部三层联动标签**：项目标签、对话标签与子对话标签同步呼吸发光；点开阅读后立即自动消退。\n- 可在「reMU 界面工坊」随时开关（默认开启）。\n\n### 3. 左上角「新会话」与功能导航区支持折叠\n- 在侧栏左上角 **CodexHost 图标与品牌名正后方** 新增紧凑的折叠箭头按钮，点击即可折叠 / 展开「新会话」按钮区及下方导航项，为项目和对话列表释放更多纵向空间。\n- 折叠状态自动持久化保存，并在侧栏收起为窄 Rail 时自动让位，完全兼容 macOS 与 Windows 标题栏拖拽区域。\n\n---\n\n**SHA-256 (`remu-studio.zip`)**: `cab6c264b5f0481a4cf087dfd66f89a583e93ac3860cb1d2e7af0151c9b37f9c`",
+          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.11"
+        },
+        {
+          "version": "0.3.10",
+          "publishedAt": "2026-12-09T08:20:39Z",
+          "notes": "## v0.3.10 更新内容\n\n### 1. 主机标签栏支持勾选显示 / 隐藏\n- 在侧栏主机标签右侧的 **筛选漏斗下拉菜单** 中新增 **「显示的主机标签」** 勾选区：勾选即显示、取消勾选即隐藏对应主机标签。\n- 若取消勾选了当前正在选中的主机标签，会自动平滑切回 **「全部」**，避免停留在不可见标签。\n- 存在被隐藏主机时，漏斗按钮会显示提示圆点，且下拉菜单头部提供一键 **「全部显示」** 快捷复位。\n- 隐藏列表持久化保存（并支持随 JSON 导入/导出），同时也可在 **「reMU 界面工坊」** 设置页中切换显示/隐藏；顺带修正中文宿主下 `本机` 主机键识别。\n\n### 2. 已归属项目的对话与外部「未归类」三层去重\n- **侧栏 DOM 去重**（`SidebarDedupManager`）：已归属到当前在线真实项目（含已折叠项目或项目任务包）的对话，不再重复出现在远程「未归类」或外部未分组列表中；若某外部未归类分组下所有已渲染对话均为重复项，会自动收起空分组。置顶区（`置顶`）不受影响，且一旦项目被移除会自动恢复显示，不会丢失孤立对话。\n- **索引层去重**（`SidebarIndex`）：扫描时真实项目始终优先于远程「未归类」兜底分组，避免兜底分组覆盖真实项目归属或把同一对话写入两处。\n- **顶部双层标签去重**（`split-model` / `workspace-tabs`）：打开或重归类对话时自动将其从 `__ungrouped__` 及远程「未归类」兜底标签中清理并合并至真实项目标签，空兜底标签自动关闭。\n\n---\n\n**SHA-256 (`remu-studio.zip`)**: `880829c4293f3fff3f44e90e421d663183b79b5ddb0285a10b148e82bc1142e2`",
+          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.10"
+        },
+        {
           "version": "0.3.9",
           "publishedAt": "2026-12-09T05:54:07Z",
           "notes": "## What's New in v0.3.9\n\n### 中文更新说明\n- **修复 Windows 端与远程服务器文件查看/编辑问题**：\n  - 远程文件下载请求保留子路径 / Relay 前缀（改用相对 `api/workspace-file/download`），并自动将 Windows 反斜杠 `\\` 规范化为 POSIX `/`。\n  - 当 CodexHost 预览本身处于错误卡片态（`div[data-textpreview-failed]`）时不再误挂「编辑」按钮或覆盖 EmbedPDF 遮罩。\n  - 远程或受限 PDF 在 EmbedPDF 首次加载失败时自动回退至 CodexHost 原生 PDF 预览，并展示真实错误提示（手动重试失败时也提供一键回退按钮）。\n  - 补全远程会话判定（涵盖 `absolute` 范围与活跃远程会话），避免将远程 Linux 路径误发给本机 Windows 后端。\n- **修复少量本机文件误报「不存在」或「无法编辑」的问题**：\n  - 修复 Windows 前导斜杠盘符路径（`/C:/Users/...`）解析错误，支持 `file://` URI、Windows UNC（`\\\\server\\share`）、`~/` 主目录路径、`:line:col` 后缀容错以及文件名含字面 `%` 的地址解码。\n  - 支持 macOS/Linux 下 Unicode NFC/NFD 文件名自动回退查找。\n  - 新增 Windows 常见 UTF-16 LE / UTF-16 BE BOM 文本文件读写支持（不再误判为二进制文件）。\n  - 编辑器优先按目标文件所属会话解析对应项目 `cwd`（不再局限于当前焦点会话），若直读仍失败则自动回退通过 CodexHost 工作区文件流读取只读副本。\n- **React 挂载安全优化**：预览栏工具按钮改为纯尾部追加，避免在 React 管理的 header 节点间执行 `insertBefore`。\n\n### English Highlights\n- **Windows & Remote Server File Handling**: Normalizes Windows backslashes for remote POSIX peers, preserves subpath/Relay base URLs, skips mounting Edit/EmbedPDF over native error cards, auto-falls back to native PDF preview on remote download errors, and routes remote absolute paths safely.\n- **Local File Path & Encoding Fixes**: Strips leading slashes before Windows drive letters (`/C:/...`), supports `file://`, UNC, `~/`, `:line:col` suffixes, NFC/NFD Unicode fallback, and UTF-16 LE/BE BOM text files; resolves per-session workspace `cwd` with automatic read-only fallback via CodexHost's workspace file stream.",
@@ -2751,18 +2778,6 @@
           "publishedAt": "2026-12-09T05:15:51Z",
           "notes": "## What's New in v0.3.8\n\n### 中文更新说明\n- **正圆形对话头像与真圆形流光动效**：显式覆写宿主 `corner-shape: superellipse(1.5)` 为 `corner-shape: round` 并配合 `clip-path: circle(50%)` 裁切；抽取共享 `src/shared/working-rings.ts`，让侧栏、任务包、样式弹窗与「reMU 界面工坊」全部 8 种运行动效均渲染数学正圆形 SVG 环，彻底消除旋转晃动与圆角矩形畸变。\n- **插件页一键返回按钮**：在「reMU 界面工坊」左上角新增「← 返回对话」按钮，一键退出插件设置页并回到上次活跃会话。\n- **修复深色模式「原生默认配色」割裂发白**：修复基础主题 CSS 变量绑定在 `:root` 导致夜间模式顶部标签栏与左侧服务器栏呈亮白色的问题，原生主题现已完整适配深浅色模式。\n- **新增 5 套护眼夜间主题**：新增 **东京午夜（Tokyo Midnight）**、**北欧极夜（Nordic Aurora）**、**暮色丝绒（Rosé Velvet）**、**深夜苔林（Forest Matcha）**、**黑曜流金（Obsidian Amber）**，工坊画廊升级为对称 3×3 网格并同步至顶部快捷切换器。\n- **全新 README 与市场截图**：重新整理双语 README 并附 4 张高清预览图，补齐插件市场 `screenshots` 清单与 Release 图像资产。\n\n### English Highlights\n- **True Circular Avatars & Circular SVG Working Rings**: Overrides host `corner-shape: superellipse(1.5)` with `corner-shape: round` and circular clipping across all conversation avatars, and shares true geometric SVG `<circle>` working rings across the sidebar, Task Packs, modal previews, and Studio page gallery.\n- **Studio Page Back Button**: Adds a top-left **Back to Chat** button to `reMU Studio` to return immediately to your last active conversation.\n- **Native Dark Mode Fix & 5 New Dark-Crafted Themes**: Fixes bright white top/host tab bars when using **CodexHost Native** in Dark Mode, and adds 5 new low-glare dark palettes (**Tokyo Midnight**, **Nordic Aurora**, **Rosé Velvet**, **Forest Matcha**, **Obsidian Amber**).\n- **Refreshed README & Marketplace Screenshots**: Updated README with 4 showcase screenshots and marketplace-ready `manifest.json` metadata.",
           "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.8"
-        },
-        {
-          "version": "0.3.7",
-          "publishedAt": "2026-12-09T03:58:32Z",
-          "notes": "## What's Fixed in v0.3.7\n\n### 1. Self-Contained Bundled Icons (Zero Blank Icons Across OS & Remote Peers)\n- **Eliminated SVG `url(#id)` gradient paint servers** from all 48 task icons (`duotone` / `multicolor`) and circular working avatar rings (`orbitalSweep` / `prismSpectrum`), fixing blank/invisible icons in Chromium / Edge WebView2 caused by `objectBoundingBox` zero-width/height `<line>` primitives (`analytics`, `branch`, `council`, `calendar`) and `<base href=\"./\">` URL mismatch.\n- **Bundled self-contained inline SVG UI icons** (`src/shared/ui-icons.ts`) replacing OS-font Unicode & emoji chrome glyphs (`◫ ⬓ ⫼ ◧ ⊞ ▢ ▣ ⋯ ∅ ✎ ↳ ▸ ▾ ⇄ 📁 🎨 ✨ ↩ ⌘`) that rendered as blank tofu boxes (`□`) on Windows Segoe UI.\n- **Guaranteed-visible Harness icons** across sidebar circular avatars, top tabs, sub-tabs, task packs, floating windows, and the footer quota dock: captures live native inline SVGs & remote peer `/harness-icons/peer/...` URLs directly from the sidebar DOM, and automatically swaps failed/404 `<img>` loads to bundled self-contained Harness SVGs.\n\n### 2. Remote Connected Server Project & Conversation Classification\n- Fixed `resolveProjectKeyForSession()` treating `__ungrouped__` as truthy and ignoring `activeSession.workspaceId`.\n- Added automatic tab reclassification (`reclassifyThreadsInState()`) that migrates remote server threads opened during async peer startup (or from Recents/Pinned/collapsed folders) out of `其他对话` into their real `remote-workspace:...` project tabs and cleans up emptied ungrouped tabs.\n- Hardened `SidebarIndex` with base64url decoding for `remote-workspace:` and `web-remote:` IDs, `[data-sidebar-group]` & `linked:` row support, nested child-workspace isolation, same-host `cwd` fallback matching, cache non-downgrade protection, and clear `<Host> · 未归类` labels for remote fallback buckets.\n\n### 3. Windows Project Display & Desktop Shell Compatibility\n- Removed `data-window-drag` from `.remu-proj-row` under Windows `[data-windows-titlebar]` so clicking/dragging project tabs never triggers OS window drag or maximize.\n- Shortened full Windows/POSIX paths (`C:\\Users\\...\\project`) to crisp folder names in top Project Tabs (preserving full path in tooltips) and fixed Windows leaf-name smart icon matching.\n- Tuned flared tab seams (`-9.5px`), padding, hidden scrollbars, Windows DirectWrite font weights/line-heights, touch-laptop `.rowActions` collapse, and atomic file save `rename()` retries on Windows `EPERM`/`EBUSY`.\n\n### Download\n- Extension package: `remu-studio.zip` (`SHA-256: 3db51412380a96ed3e93d0f36955b10aa4a01667444afe3f3c203bf06f5efd2c`)",
-          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.7"
-        },
-        {
-          "version": "0.3.6",
-          "publishedAt": "2026-12-08T14:22:35Z",
-          "notes": "## reMU Studio UI (`remu-studio`) v0.3.6\n\niCodexHost (reMU)-inspired visual studio and multi-tasking workspace extension for **CodexHost** (Desktop Shell & Web, compatible with CodexHost 0.34+ through 0.38+).\n\n### Highlights\n- **3 Switchable Themes** (Editorial Studio / Ambient Fluid / Tactical Instrument, Light & Dark)\n- **Custom Icons, Borders, Stickers & Working Animations**: 48 vector icons, 16 adaptive colors, 7 border styles, 8 circular working avatar animations, plus a distinct dual-satellite relay orbit when waiting on running sub-threads\n- **Three-Tier Connected Browser Tabs & VS Code-Style Splits**: Project → Conversation → Sub-Thread connected tabs spanning full width so opening the right sidebar splits only the conversation area underneath; right-click menus for quick-add, native CJK-IME-safe rename, style customization, floating pop-out & split\n- **Sidebar Task Packs (`任务包`)**: Drag-and-drop project folders hosting real native conversation rows with pixel-aligned icons and \"New Chat in This Pack\"\n- **Compact Connected Host Tabs**: Outward-flared project-tab style host switcher with iPad-compatible custom icon, alias & color\n- **Offline EmbedPDF v3 & Inline Text Editor**: 100% local same-origin PDFium WASM reader (no external requests, no system browser pop-outs) + full inline text/code/Markdown/plain-text editor (`0.38+` `/text` & empty-file ready) with `⌘S` atomic save and conflict guard\n- **Horizontal Docked Quota Orb**: Docks CodexHost 0.38+'s right-edge floating quota orb horizontally into the conversation footer bar alongside GitLab Connect, keeping the native account quotas popover anchored directly above the footer\n\n### Install\nDownload **`remu-studio.zip`** below and install it in CodexHost via **Plugins → Install from ZIP**.\n\n- Package: `remu-studio.zip`\n- SHA-256: `2dc0bfce8fc62f8f343e3c5852249806044c2db431d964c23fc4118050f08e16`",
-          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.6"
         }
       ]
     },
@@ -2841,7 +2856,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 2,
-      "downloads": 499,
+      "downloads": 500,
       "categories": [
         "workflow",
         "interface"
@@ -3003,7 +3018,7 @@
     },
     {
       "id": "sidebar-thread-tree",
-      "version": "0.6.3",
+      "version": "0.6.4",
       "name": {
         "en": "Sidebar Thread Tree",
         "zh-CN": "侧栏委派树"
@@ -3013,33 +3028,33 @@
         "zh-CN": "把委派出去的子会话收进父会话下方，上下文交接前后的会话并排相连，桌面端和网页端都能用。"
       },
       "details": {
-        "en": "Delegated Threads fold under the Thread that started them, and Threads that continue one another after a context handoff stay side by side, so a busy project reads as a few tidy groups instead of one long list. It works in codexhost Desktop and in codexhost Web.\n\n- **Handoffs stay together, each at its own level.** Hand a conversation's context to another agent and the Threads stay together, each at its own level with no extra indent: the newest one on top, the earlier ones right after its own content. A line below the newest Thread, in the look of the tree's summary line, stands for the earlier ones. They start collapsed, and the line gives their count, adding what among them is running, waiting for you or unread, such as \"2 handed-off sessions · 1 running\". Then it adds what is waiting for you or running among the Threads below the earlier ones, at any depth, such as \"1 handed-off session · children: 1 waiting · 1 running\"; archived and deleted Threads, and those below them, do not count. Expanded, it reads \"Collapse handed-off sessions\", with the earlier Threads listed below it. Select the line, or press Enter or Space on it, to expand or collapse them. The chains you expand are remembered on this device, and opening an earlier Thread expands its chain for the current window only. When the newest Thread's own delegated children are collapsed, their summary line comes first, then the handed-off line, each acting on its own. The earlier Threads' titles take the tertiary text color and their agent icons fade to 45% opacity, unless one is running, waiting for you, unread or open, or has the pointer or keyboard focus. An earlier Thread joins its successor even when it sits far down the list or behind **Show more**. On Web, a chain shows in the list that shows its newest Thread. When no list shows that Thread, a list that shows an earlier one draws it there. Pinned shows only the Threads you pinned; a pinned Thread that handed its context off stays there as it is.\n- **Handoffs between children, and from other extensions.** A handoff between two children of one parent stays under that parent: both Threads hang on its guide at the child level, each with its own elbow, and the earlier ones fold under the same kind of line. The parent's summary still counts all its children. From codexhost 0.38.0 on, an expanded parent on Web first lists only some of its children, with the rest behind **Show more**; in a handoff between two children, the earlier one folds under its successor once Web lists it. A handoff between a child and a top-level Thread, or between children of different parents, is not shown. An extension that starts a Thread to continue another one can report the pair through the documented `codexhost:thread-links` page event, and the two Threads stay together and fold under the same rules as codexhost's own handoffs.\n- **Progress at a glance.** A collapsed parent keeps one summary line, the most urgent first, such as \"1 waiting · 2 running · 1 unread · 5 total\". With nothing running, waiting or unread, it gives just the count, such as \"5 child sessions\".\n- **Expand in place.** Hover anywhere on a parent's row, or on the summary line of a collapsed one, and its agent icon turns into an arrow; at rest the icon shows, expanded or not. This works on Desktop and Web alike; on a touch screen, Web keeps its own arrow. Select the arrow, or the summary line, and nested delegations unfold level by level along rounded guides. On Desktop, hold Option (Alt on Windows) as you select them to expand or collapse the whole tree at once, and in the summary line, \"waiting\" and \"unread\" open the first such child straight away.\n- **Newest delegation first.** On Desktop, a parent's children are listed by when they were delegated, the newest on top, and a child keeps its place as its status changes. This needs a codexhost released after 0.32.1; earlier versions keep the previous order.\n- **See where you are.** On Desktop and Web alike, the guides of the open Thread's tree all take the color you pick: in full color along the way to that Thread, dimmer in the rest of the tree, so you can tell which branch it hangs on. Open the parent itself and the whole tree is in full color. Pick their color under **Lines of the open Thread's tree** in **Settings → Plugins → Sidebar Thread Tree**: neutral gray, the default, your theme's accent color, or purple, blue, cyan, green, amber or rose. Desktop and Web share this setting.\n- **Connected across projects.** A child started in another project still hangs under its parent, and its own project shows that parent above it, so you always see where it belongs.\n- **See what needs you.** Every child row shows its agent, title and live status, and the blue dot Desktop puts on a Thread with a result you have not read, so running work, Threads waiting for you and new results stand out.\n- **Works like a native row.** Select any row to open it. Every row, parents and children alike, offers Desktop's own pin, rename and archive from its hover buttons and right-click menu. A child Desktop does not list in the sidebar, such as one started in a folder that is not a project, offers a **…** button and right-click that open it with Desktop's own **Chat actions** menu, so it can still be renamed, pinned, archived or deleted. On Web, a row moved next to its handoff keeps Web's own look, and its click, right-click menu and buttons act on Web's own row. On Web, the extension also draws a row for a Thread Web lists nowhere. Such a row shows only that Thread's own icon, title and time, without Web's buttons; select it to open the Thread. On Desktop, opening a Thread expands its parents for the current window only; they are not remembered as expanded. Desktop's next and previous Thread shortcuts follow the tree, and on a row the extension draws, → expands a parent or moves to its first child, while ← collapses it or moves to its parent.\n- **Native look and feel.** Rows take their size, fonts and colors from the sidebar they sit in, in light and dark themes. Motion follows Desktop's own curve and is skipped under Reduce Motion. Trees you expand yourself are remembered on this device.\n- **Group chats fold on Web.** From codexhost 0.33.0 on, every member of a group chat has a Thread of its own, and Recent lists the ones the sidebar shows. On Web, the extension folds a group's member Threads under the group's row in Recent, with one summary line in the look of Web's own tree, such as \"7 member sessions · 2 running · 1 waiting\". Hover the group's row and its avatars turn into an arrow; select the arrow, or the summary line, and the members hang one level in on rounded guides, without the group's name before their titles. Their role, title, time and state stay, and a click, right-click menu or row button acts on Web's own row. The rest of the group's row opens the group chat, as before. Groups start collapsed; the ones you expand are remembered on this device, and opening a member expands its group for the current window only. In Web's Compact tree style there is no summary line, as for Web's own trees. When a member's seat moves to a new Thread, the new member stays in the group. The replaced Thread folds under it as a handed-off session, and a pinned member stays in **Pinned**. Turn it off with **Fold group chat members** in **Settings → Plugins → Sidebar Thread Tree**, and Web's sidebar is exactly as before. The extension reads which group a Thread belongs to from the page. From codexhost 0.35.0 on, codexhost keeps the member Threads a group chat starts out of the sidebar by default, so a new group takes a single row in Recent, and the extension folds only the members the sidebar shows: existing Threads brought into a group, members shown from the group's settings, and the members of groups made before 0.35.0. On 0.34.0, every active member shows, and all of them fold. From 0.34.0 on, codexhost counts a group and its members as one row before **Show more**, lists the members it shows under each group it shows, and gives each member's row its group's id, so groups with the same name fold too; the summary line gives the number of members Recent shows. On 0.33.0, that number comes from the group's row in **Group chats** or **Pinned**; while that row shows a status instead of the count, or neither section shows the group, the line says \"Member sessions\" without a number. 0.33.0 also keeps three limits: folded members still count toward the rows Recent shows before **Show more**, so fewer other Threads show there; members Web keeps behind **Show more** are not on the page, so they cannot be listed; and two groups with the same name cannot be told apart, so neither folds.\n\ncodexhost Web already folds delegated Threads in its sidebar; there the extension keeps handoffs together and folds their earlier Threads, draws the guides of the open Thread's tree in the color you pick, keeps an expanded parent's agent icon at rest, folds the members of a group chat under its row, and can hide circular Role avatars under **Hide Role avatars** (off by default; showing the agent icon beside the Role label on expandable parents, and leading directly with the Role label on standalone or child rows; group chat avatars stay as they are). The summary line of delegated Threads, the memory of expanded trees and the keys there are codexhost Web's own; the handed-off line is the extension's, and shows in Web's Compact tree style too.\n\nThe extension never changes a Thread on its own: ownership, execution, titles, pinning, archiving and the sidebar's order stay with you and codexhost, and rows from remote Hosts are left alone. Turn the extension off and the sidebar is exactly as before. It runs no background process of its own: delegations and native handoffs come from codexhost's extension API, and another extension can also report handoffs between Threads it started through strictly validated `codexhost:thread-links` v1 page events on `document` used only to keep Threads joined by a handoff together in the sidebar, on Desktop and Web alike.\n\nNeeds codexhost 0.24.0 or later. Handoff groups, and on Web the colors of the open Thread's tree, need codexhost 0.29.0 or later, which reports handoffs and Web's open Thread to extensions. Unread marks need codexhost 0.31.0 or later, which reports Desktop's unread state to extensions. Listing children by when they were delegated needs a codexhost released after 0.32.1, which reports delegation times to extensions; earlier versions keep the previous order. Folding group chat members needs codexhost 0.33.0 or later, which brings group chats; from 0.34.0 on, its three limits are gone, and from 0.35.0 on, only the members codexhost shows in the sidebar fold.\n\nShares the sidebar badge slot with Sidebar Delegation Badges, so only one of the two can be on at a time.\n\nIdeas and bug reports are welcome in [GitHub Issues](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/issues). I read every one and act on it as soon as I can.\n\n⭐ If Sidebar Thread Tree is useful to you, please give it a star on [GitHub](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree)! ⭐",
-        "zh-CN": "委派出去的子会话会收在发起它的父会话下方，上下文交接前后的会话也会并排相连，项目再忙，侧栏也只是几组层次分明的会话。codexhost 桌面端和网页端都能用。\n\n- **交接的会话排在一起，各在原来的层级。** 把对话的上下文交给另一个 Agent 之后，这几个会话会排在一起，各自保持原来的层级，不额外缩进：最新接手的会话在上，较早的会话紧跟在它自己的内容后面。最新会话下面有一行小结代表较早的会话，样式和委派树的小结一样。较早的会话默认收起，小结写它们的个数，其中有运行中、待处理或未读的会接在后面，例如「2 个已转接会话 · 1 运行中」。再往后是较早会话下面各级子会话里待处理和运行中的个数，例如「1 个已转接会话 · 子会话 1 待处理 · 1 运行中」；已归档、已删除的会话和它们下面的会话不算。展开后小结改成「收起已转接会话」，较早的会话排在它下面。点击这行小结，或焦点在它上面时按回车、空格，可以展开或收起。你展开过的链记在本机；打开较早的某个会话时，它所在的链自动展开，只在当前窗口有效。最新会话自己的委派子会话收起时，先是委派小结，再是已转接小结，各管各的。较早会话的标题用第三级文字色，Agent 图标的不透明度降到 45%；正在运行、等待处理、有未读、当前打开，或鼠标、键盘焦点在这一行上时不变淡。较早的会话即使排得很靠后，或者收在「展开显示」里，也会跟到最新会话下方。在网页端，一条链显示在最新会话所在的列表里。哪个列表都没显示最新会话时，列出较早会话的列表会把它画出来。「置顶」区只显示你置顶的会话；置顶会话交接出去以后，在那里照旧显示。\n- **子会话之间的交接，以及其他插件的交接。** 同一个父会话下两个子会话之间的交接，留在这个父会话下面：两个会话都在子会话那一层，挂在父会话的竖线上，各有自己的弯角，较早的会话同样收进一行小结。父会话的小结照常计入它的全部子会话。从 codexhost 0.38.0 起，网页端展开的父会话先只列出一部分子会话，其余收在「显示更多」后面。同一父会话下交接时，较早那个子会话要等网页列出来，才会收到接手者下面。一端是子会话、另一端是顶层会话，或分属不同父会话的交接，不显示。其他插件新开会话来接续某个会话时，可以通过有文档的页面事件 `codexhost:thread-links` 告诉本插件，这两个会话会和 codexhost 自己的交接一样，按同样的规则排在一起并折叠。\n- **不点开也能看进度。** 父会话收起时保留一行小结，最急的排在前面，例如“1 待处理 · 2 运行中 · 1 未读 · 共 5 个”。没有运行中、待处理或未读的子会话时，小结只写个数，例如“5 个子会话”。\n- **原地展开。** 鼠标停在父会话这一行的任何位置，或收起时停在它的小结行上，Agent 图标就会变成箭头；静止时不论展开与否，都显示 Agent 图标。桌面端和网页端都是这样；在触屏上，网页端保持自己的箭头。点击箭头或小结行，多层委派沿圆角连线逐级展开。在桌面端，按住 Option（Windows 上是 Alt）点击，整棵树一次展开或收起；点小结里的“待处理”或“未读”，会直接打开第一个这样的子会话。\n- **最新委派的在最上面。** 在桌面端，同一个父会话下的子会话按委派先后排列，最新委派的在最上面，状态变化时位置不变。这需要 0.32.1 之后发布的 codexhost；更早的版本保持原来的顺序。\n- **当前路径一眼看清。** 桌面端和网页端一样，当前打开的会话所在的那棵树，连线全部用你选的颜色：通向这个会话的那段保持原色，树里其余的连线调暗，看得出它挂在哪一支上。打开的是父会话时，整棵树都是原色。颜色可以在「设置 → 插件 → 侧栏委派树」的「当前树连线颜色」里选：默认是中性灰，也可以跟随主题强调色，或选紫、蓝、青、绿、琥珀、玫红。桌面端和网页端共用这项设置。\n- **跨项目也连在一起。** 子会话即使属于另一个项目，也挂在父会话下方；在子会话自己的项目里，也会在它上方显示所属的父会话，隶属关系始终清楚。\n- **需要你处理的，一眼就能找到。** 每个子会话都显示 Agent 图标、标题和实时状态；有结果还没看时，还会带上 Desktop 原生的未读蓝点。正在运行、等待处理还是有新结果，一目了然。\n- **和原生行一样操作。** 点击任意一行即可打开。父会话和子会话都能通过悬停按钮和右键菜单，使用 Desktop 自己的置顶、重命名和归档。Desktop 侧栏里没有列出的子会话（比如在非项目文件夹里启动的），悬停时显示 **…** 按钮，点它或右键会打开这个会话，并弹出 Desktop 自己的「聊天操作」菜单，同样可以重命名、置顶、归档和删除。在网页端，挪到交接会话旁边的行保持网页侧栏原本的样子，点击、右键菜单和行上的按钮都交给网页自己的那一行处理。在网页端，插件也会替网页没列出的会话画一行。这种行只显示这个会话自己的图标、标题和时间，不带网页的按钮，点击即可打开会话。在桌面端，打开某个会话时，它的上级会自动展开，但只在当前窗口有效，不会被记住；切换上一个、下一个会话的快捷键也按树的顺序走。在插件画的行上，按 → 展开父会话或移到它的第一个子会话，按 ← 收起父会话或回到上一级。\n- **与原生侧栏浑然一体。** 行高、字体和颜色都取自所在的侧栏，浅色深色主题都合适。展开收起的动效沿用 Desktop 自己的曲线，开启“减少动态效果”时不播放。你自己展开的树会保存在本机。\n- **群聊成员会话收进群聊（网页端）。** 从 codexhost 0.33.0 起，群聊的每个成员各开一个会话，侧栏显示的成员会话都列在「最近」里。在网页端，插件把一个群的成员会话收到「最近」里这个群聊那一行下面，只留一行小结，样式和网页委派树的小结一样，例如「7 个成员会话 · 2 运行中 · 1 待处理」。鼠标停在群聊这一行上，头像组变成箭头；点箭头或小结，成员会话沿圆角连线缩进一层挂在下面，行首不再重复「群名 /」。角色、标题、时间和状态照旧，点击、右键菜单和行上的按钮都交给网页自己的那一行处理。点群聊这一行的其他地方，照旧打开群聊。群默认收起；你展开过的群记在本机，打开某个成员会话时，它所在的群自动展开，只在当前窗口有效。网页树用「简洁」方式时不显示小结，和网页自己的树一样。成员座位换给新会话后，新成员留在群里，被换下那个会话收进它下方「已转接」小结；置顶成员会话仍留在「置顶」里。可以在「设置 → 插件 → 侧栏委派树」里关掉「群聊成员会话收进群聊」，关掉后网页侧栏完全是原样。插件从页面上读会话属于哪个群。从 codexhost 0.35.0 起，群聊新建的成员会话默认不在侧栏显示，新群在「最近」里只占一行；插件只折叠侧栏里显示的成员：拉进群的已有会话、在群设置里打开显示的成员，以及 0.35.0 以前建的群的成员。用 0.34.0 时，全部活跃成员都显示，都会折叠。从 0.34.0 起，群聊和它的成员在「展开显示」前只算一条，每个显示出来的群聊下面都会列出它显示的成员，成员行也带上了群的编号，所以同名的群也能照常折叠；小结里的数字是「最近」里显示出来的成员数。用 0.33.0 时，这个数字取自这个群在「群聊」或「置顶」区块那一行显示的成员数；那一行显示的是状态而不是人数，或两处都没有这个群时，小结只写「成员会话」，不写数字。0.33.0 还有三个限制：收起的成员会话仍占「展开显示」前的条数，「最近」里显示的其他会话会变少；被网页折进「展开显示」的成员，页面上没有这些行，插件列不出来；同名的群分不清，两个都不折叠。\n\n网页端的侧栏本身已经会把委派的子会话收成树，插件在网页端负责把交接的会话排在一起并收起较早的会话，按你选的颜色画出当前会话所在那棵树的连线，让展开的父会话静止时保留 Agent 图标，把群聊的成员会话收进群聊那一行，还可以在「设置 → 插件 → 侧栏委派树」里开启「侧栏不显示角色头像」（默认关闭，开启后有子会话的父行在角色标签左侧显示对应的智能体图标，普通/子会话直接以角色文字标签开头；群聊行头像不受影响）。网页端委派子会话的小结、展开记忆和按键都是 codexhost 网页树自己的行为；已转接小结是插件自己的，网页树用「简洁」方式时也显示。\n\n插件不会自行改动任何会话，归属、执行、标题、置顶、归档和侧栏的排序都由你和 codexhost 决定，远程 Host 的行也不受影响。关闭插件后，侧栏立即恢复原样。插件不运行自己的后台进程，委派和原生交接关系来自 codexhost 的插件接口，其他插件也可以通过 `document` 上经严格校验的 `codexhost:thread-links` v1 页面事件报告它新开的会话之间的交接，且只用来把交接的会话排在一起，桌面端和网页端一样。\n\n需要 codexhost 0.24.0 或更高版本。交接组，以及网页端当前树的连线颜色，需要 codexhost 0.29.0 或更高版本，这一版开始向插件提供交接关系和网页端当前打开的会话。未读蓝点需要 codexhost 0.31.0 或更高版本，这一版开始向插件提供 Desktop 的未读状态。子会话按委派先后排列，需要 0.32.1 之后发布的 codexhost，它开始向插件提供委派的时间；更早的版本保持原来的顺序。群聊成员会话收进群聊，需要 codexhost 0.33.0 或更高版本，这一版开始有群聊；从 0.34.0 起，它的三个限制都已不存在；从 0.35.0 起，只折叠 codexhost 在侧栏里显示的成员会话。\n\n本插件与「侧栏委派角标」共用侧栏角标槽位，两者同一时间只能启用一个。\n\n有任何意见或问题，欢迎到 [GitHub Issues](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/issues) 反馈，每一条我都会认真看，并尽快参考修改。\n\n⭐ 如果侧栏委派树对你有帮助，欢迎到 [GitHub](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) 点个 Star！⭐"
+        "en": "Delegated Threads fold under the Thread that started them, and Threads that continue one another after a context handoff stay side by side, so a busy project reads as a few tidy groups instead of one long list. It works in codexhost Desktop and in codexhost Web.\n\n- **Handoffs stay together, each at its own level.** Hand a conversation's context to another agent and the Threads stay together, each at its own level with no extra indent: the newest one on top, the earlier ones right after its own content. A line below the newest Thread, in the look of the tree's summary line, stands for the earlier ones. They start collapsed, and the line gives their count, adding what among them is running, waiting for you or unread, such as \"2 handed-off sessions · 1 running\". Then it adds what is waiting for you or running among the Threads below the earlier ones, at any depth, such as \"1 handed-off session · children: 1 waiting · 1 running\"; archived and deleted Threads, and those below them, do not count. Expanded, it reads \"Collapse handed-off sessions\", with the earlier Threads listed below it. Select the line, or press Enter or Space on it, to expand or collapse them. The chains you expand are remembered on this device, and opening an earlier Thread expands its chain for the current window only. When the newest Thread's own delegated children are collapsed, their summary line comes first, then the handed-off line, each acting on its own. The earlier Threads' titles take the tertiary text color and their agent icons fade to 45% opacity, unless one is running, waiting for you, unread or open, or has the pointer or keyboard focus. An earlier Thread joins its successor even when it sits far down the list or behind **Show more**. On Web, a chain shows in the list that shows its newest Thread. When no list shows that Thread, a list that shows an earlier one draws it there. Pinned shows only the Threads you pinned; a pinned Thread that handed its context off stays there as it is.\n- **Handoffs between children, and from other extensions.** A handoff between two children of one parent stays under that parent: both Threads hang on its guide at the child level, each with its own elbow, and the earlier ones fold under the same kind of line. The parent's summary still counts all its children. From codexhost 0.38.0 on, an expanded parent on Web first lists only some of its children, with the rest behind **Show more**; in a handoff between two children, the earlier one folds under its successor once Web lists it. A handoff between a child and a top-level Thread, or between children of different parents, is not shown. An extension that starts a Thread to continue another one can report the pair through the documented `codexhost:thread-links` page event, and the two Threads stay together and fold under the same rules as codexhost's own handoffs.\n- **Progress at a glance.** A collapsed parent keeps one summary line, the most urgent first, such as \"1 waiting · 2 running · 1 unread · 5 total\". With nothing running, waiting or unread, it gives just the count, such as \"5 child sessions\".\n- **Expand in place.** Hover anywhere on a parent's row, or on the summary line of a collapsed one, and its agent icon turns into an arrow; at rest the icon shows, expanded or not. This works on Desktop and Web alike; on a touch screen, Web keeps its own arrow. Select the arrow, or the summary line, and nested delegations unfold level by level along rounded guides. On Desktop, hold Option (Alt on Windows) as you select them to expand or collapse the whole tree at once, and in the summary line, \"waiting\" and \"unread\" open the first such child straight away.\n- **Newest delegation first.** On Desktop, a parent's children are listed by when they were delegated, the newest on top, and a child keeps its place as its status changes. This needs a codexhost released after 0.32.1; earlier versions keep the previous order.\n- **See where you are.** On Desktop and Web alike, the guides of the open Thread's tree all take the color you pick: in full color along the way to that Thread, dimmer in the rest of the tree, so you can tell which branch it hangs on. Open the parent itself and the whole tree is in full color. Pick their color under **Lines of the open Thread's tree** in **Settings → Plugins → Sidebar Thread Tree**: neutral gray, the default, your theme's accent color, or purple, blue, cyan, green, amber or rose. Desktop and Web share this setting.\n- **Connected across projects.** A child started in another project still hangs under its parent, and its own project shows that parent above it, so you always see where it belongs. On Desktop, you can also turn on **Don't repeat project trees in Recents** in **Settings → Plugins → Sidebar Thread Tree** (off by default) so a child listed in Recents does not draw a duplicate copy of a parent whose tree is already shown in a visible project list (whether that tree is folded or unfolded): idle, confirmed-read children are hidden there, while unread (or unknown-unread, including on hosts without unread marks), running, waiting, pinned, selected, busy or focused rows stay visible as their own rows. A child that just finished or just appeared stays visible for a moment, until Desktop reports its new unread mark or it starts running, and while a Thread is open, its row in Recents stays as it is, hidden or shown, so the rows below it do not move. When Recents itself lists the parent or a top-level handoff peer, Recents keeps its own tree as it is.\n- **See what needs you.** Every child row shows its agent, title and live status, and the blue dot Desktop puts on a Thread with a result you have not read, so running work, Threads waiting for you and new results stand out.\n- **Works like a native row.** Select any row to open it. Every row, parents and children alike, offers Desktop's own pin, rename and archive from its hover buttons and right-click menu. A child Desktop does not list in the sidebar, such as one started in a folder that is not a project, offers a **…** button and right-click that open it with Desktop's own **Chat actions** menu, so it can still be renamed, pinned, archived or deleted. On Web, a row moved next to its handoff keeps Web's own look, and its click, right-click menu and buttons act on Web's own row. On Web, the extension also draws a row for a Thread Web lists nowhere. Such a row shows only that Thread's own icon, title and time, without Web's buttons; select it to open the Thread. On Desktop, opening a Thread expands its parents for the current window only; they are not remembered as expanded. Desktop's next and previous Thread shortcuts follow the tree, and on a row the extension draws, → expands a parent or moves to its first child, while ← collapses it or moves to its parent.\n- **Native look and feel.** Rows take their size, fonts and colors from the sidebar they sit in, in light and dark themes. Motion follows Desktop's own curve and is skipped under Reduce Motion. Trees you expand yourself are remembered on this device.\n- **Group chats fold on Web.** From codexhost 0.33.0 on, every member of a group chat has a Thread of its own, and Recent lists the ones the sidebar shows. On Web, the extension folds a group's member Threads under the group's row in Recent, with one summary line in the look of Web's own tree, such as \"7 member sessions · 2 running · 1 waiting\". Hover the group's row and its avatars turn into an arrow; select the arrow, or the summary line, and the members hang one level in on rounded guides, without the group's name before their titles. Their role, title, time and state stay, and a click, right-click menu or row button acts on Web's own row. The rest of the group's row opens the group chat, as before. Groups start collapsed; the ones you expand are remembered on this device, and opening a member expands its group for the current window only. In Web's Compact tree style there is no summary line, as for Web's own trees. When a member's seat moves to a new Thread, the new member stays in the group. The replaced Thread folds under it as a handed-off session, and a pinned member stays in **Pinned**. Turn it off with **Fold group chat members** in **Settings → Plugins → Sidebar Thread Tree**, and Web's sidebar is exactly as before. The extension reads which group a Thread belongs to from the page. From codexhost 0.35.0 on, codexhost keeps the member Threads a group chat starts out of the sidebar by default, so a new group takes a single row in Recent, and the extension folds only the members the sidebar shows: existing Threads brought into a group, members shown from the group's settings, and the members of groups made before 0.35.0. On 0.34.0, every active member shows, and all of them fold. From 0.34.0 on, codexhost counts a group and its members as one row before **Show more**, lists the members it shows under each group it shows, and gives each member's row its group's id, so groups with the same name fold too; the summary line gives the number of members Recent shows. On 0.33.0, that number comes from the group's row in **Group chats** or **Pinned**; while that row shows a status instead of the count, or neither section shows the group, the line says \"Member sessions\" without a number. 0.33.0 also keeps three limits: folded members still count toward the rows Recent shows before **Show more**, so fewer other Threads show there; members Web keeps behind **Show more** are not on the page, so they cannot be listed; and two groups with the same name cannot be told apart, so neither folds.\n\ncodexhost Web already folds delegated Threads in its sidebar; there the extension keeps handoffs together and folds their earlier Threads, draws the guides of the open Thread's tree in the color you pick, keeps an expanded parent's agent icon at rest, folds the members of a group chat under its row, and can hide circular Role avatars under **Hide Role avatars** (off by default; showing the agent icon beside the Role label on expandable parents, and leading directly with the Role label on standalone or child rows; group chat avatars stay as they are). The summary line of delegated Threads, the memory of expanded trees and the keys there are codexhost Web's own; the handed-off line is the extension's, and shows in Web's Compact tree style too.\n\nThe extension never changes a Thread on its own: ownership, execution, titles, pinning, archiving and the sidebar's order stay with you and codexhost, and rows from remote Hosts are left alone. Turn the extension off and the sidebar is exactly as before. It runs no background process of its own: delegations and native handoffs come from codexhost's extension API, and another extension can also report handoffs between Threads it started through strictly validated `codexhost:thread-links` v1 page events on `document` used only to keep Threads joined by a handoff together in the sidebar, on Desktop and Web alike.\n\nNeeds codexhost 0.24.0 or later. Handoff groups, and on Web the colors of the open Thread's tree, need codexhost 0.29.0 or later, which reports handoffs and Web's open Thread to extensions. Unread marks need codexhost 0.31.0 or later, which reports Desktop's unread state to extensions. Listing children by when they were delegated needs a codexhost released after 0.32.1, which reports delegation times to extensions; earlier versions keep the previous order. Folding group chat members needs codexhost 0.33.0 or later, which brings group chats; from 0.34.0 on, its three limits are gone, and from 0.35.0 on, only the members codexhost shows in the sidebar fold.\n\nShares the sidebar badge slot with Sidebar Delegation Badges, so only one of the two can be on at a time.\n\nIdeas and bug reports are welcome in [GitHub Issues](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/issues). I read every one and act on it as soon as I can.\n\n⭐ If Sidebar Thread Tree is useful to you, please give it a star on [GitHub](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree)! ⭐",
+        "zh-CN": "委派出去的子会话会收在发起它的父会话下方，上下文交接前后的会话也会并排相连，项目再忙，侧栏也只是几组层次分明的会话。codexhost 桌面端和网页端都能用。\n\n- **交接的会话排在一起，各在原来的层级。** 把对话的上下文交给另一个 Agent 之后，这几个会话会排在一起，各自保持原来的层级，不额外缩进：最新接手的会话在上，较早的会话紧跟在它自己的内容后面。最新会话下面有一行小结代表较早的会话，样式和委派树的小结一样。较早的会话默认收起，小结写它们的个数，其中有运行中、待处理或未读的会接在后面，例如「2 个已转接会话 · 1 运行中」。再往后是较早会话下面各级子会话里待处理和运行中的个数，例如「1 个已转接会话 · 子会话 1 待处理 · 1 运行中」；已归档、已删除的会话和它们下面的会话不算。展开后小结改成「收起已转接会话」，较早的会话排在它下面。点击这行小结，或焦点在它上面时按回车、空格，可以展开或收起。你展开过的链记在本机；打开较早的某个会话时，它所在的链自动展开，只在当前窗口有效。最新会话自己的委派子会话收起时，先是委派小结，再是已转接小结，各管各的。较早会话的标题用第三级文字色，Agent 图标的不透明度降到 45%；正在运行、等待处理、有未读、当前打开，或鼠标、键盘焦点在这一行上时不变淡。较早的会话即使排得很靠后，或者收在「展开显示」里，也会跟到最新会话下方。在网页端，一条链显示在最新会话所在的列表里。哪个列表都没显示最新会话时，列出较早会话的列表会把它画出来。「置顶」区只显示你置顶的会话；置顶会话交接出去以后，在那里照旧显示。\n- **子会话之间的交接，以及其他插件的交接。** 同一个父会话下两个子会话之间的交接，留在这个父会话下面：两个会话都在子会话那一层，挂在父会话的竖线上，各有自己的弯角，较早的会话同样收进一行小结。父会话的小结照常计入它的全部子会话。从 codexhost 0.38.0 起，网页端展开的父会话先只列出一部分子会话，其余收在「显示更多」后面。同一父会话下交接时，较早那个子会话要等网页列出来，才会收到接手者下面。一端是子会话、另一端是顶层会话，或分属不同父会话的交接，不显示。其他插件新开会话来接续某个会话时，可以通过有文档的页面事件 `codexhost:thread-links` 告诉本插件，这两个会话会和 codexhost 自己的交接一样，按同样的规则排在一起并折叠。\n- **不点开也能看进度。** 父会话收起时保留一行小结，最急的排在前面，例如“1 待处理 · 2 运行中 · 1 未读 · 共 5 个”。没有运行中、待处理或未读的子会话时，小结只写个数，例如“5 个子会话”。\n- **原地展开。** 鼠标停在父会话这一行的任何位置，或收起时停在它的小结行上，Agent 图标就会变成箭头；静止时不论展开与否，都显示 Agent 图标。桌面端和网页端都是这样；在触屏上，网页端保持自己的箭头。点击箭头或小结行，多层委派沿圆角连线逐级展开。在桌面端，按住 Option（Windows 上是 Alt）点击，整棵树一次展开或收起；点小结里的“待处理”或“未读”，会直接打开第一个这样的子会话。\n- **最新委派的在最上面。** 在桌面端，同一个父会话下的子会话按委派先后排列，最新委派的在最上面，状态变化时位置不变。这需要 0.32.1 之后发布的 codexhost；更早的版本保持原来的顺序。\n- **当前路径一眼看清。** 桌面端和网页端一样，当前打开的会话所在的那棵树，连线全部用你选的颜色：通向这个会话的那段保持原色，树里其余的连线调暗，看得出它挂在哪一支上。打开的是父会话时，整棵树都是原色。颜色可以在「设置 → 插件 → 侧栏委派树」的「当前树连线颜色」里选：默认是中性灰，也可以跟随主题强调色，或选紫、蓝、青、绿、琥珀、玫红。桌面端和网页端共用这项设置。\n- **跨项目也连在一起。** 子会话即使属于另一个项目，也挂在父会话下方；在子会话自己的项目里，也会在它上方显示所属的父会话，隶属关系始终清楚。在桌面端，还可以在「设置 → 插件 → 侧栏委派树」里开启「最近列表不重复显示项目树」（默认关闭）：当某个可见项目列表已经显示了父会话的树（无论这棵树展开或收起）时，「最近」里的子会话不再重复画出父会话，空闲且确认已读的子会话会被隐藏，未读（或未读状态未知，包括不支持未读标记的旧版宿主）、运行中、待处理、置顶、选中、忙碌或带有焦点的子会话则保留为各自原本的行；刚跑完或刚出现的子会话会先保留片刻，等 Desktop 报来它新的未读状态或它开始运行再决定；某个会话打开期间，它在「最近」里的那一行保持原样（藏着就继续藏着，显示着就继续显示），下面的行不会跟着挪动；当「最近」本身就列出了父会话或顶层交接会话时，保留「最近」自己的树不动。\n- **需要你处理的，一眼就能找到。** 每个子会话都显示 Agent 图标、标题和实时状态；有结果还没看时，还会带上 Desktop 原生的未读蓝点。正在运行、等待处理还是有新结果，一目了然。\n- **和原生行一样操作。** 点击任意一行即可打开。父会话和子会话都能通过悬停按钮和右键菜单，使用 Desktop 自己的置顶、重命名和归档。Desktop 侧栏里没有列出的子会话（比如在非项目文件夹里启动的），悬停时显示 **…** 按钮，点它或右键会打开这个会话，并弹出 Desktop 自己的「聊天操作」菜单，同样可以重命名、置顶、归档和删除。在网页端，挪到交接会话旁边的行保持网页侧栏原本的样子，点击、右键菜单和行上的按钮都交给网页自己的那一行处理。在网页端，插件也会替网页没列出的会话画一行。这种行只显示这个会话自己的图标、标题和时间，不带网页的按钮，点击即可打开会话。在桌面端，打开某个会话时，它的上级会自动展开，但只在当前窗口有效，不会被记住；切换上一个、下一个会话的快捷键也按树的顺序走。在插件画的行上，按 → 展开父会话或移到它的第一个子会话，按 ← 收起父会话或回到上一级。\n- **与原生侧栏浑然一体。** 行高、字体和颜色都取自所在的侧栏，浅色深色主题都合适。展开收起的动效沿用 Desktop 自己的曲线，开启“减少动态效果”时不播放。你自己展开的树会保存在本机。\n- **群聊成员会话收进群聊（网页端）。** 从 codexhost 0.33.0 起，群聊的每个成员各开一个会话，侧栏显示的成员会话都列在「最近」里。在网页端，插件把一个群的成员会话收到「最近」里这个群聊那一行下面，只留一行小结，样式和网页委派树的小结一样，例如「7 个成员会话 · 2 运行中 · 1 待处理」。鼠标停在群聊这一行上，头像组变成箭头；点箭头或小结，成员会话沿圆角连线缩进一层挂在下面，行首不再重复「群名 /」。角色、标题、时间和状态照旧，点击、右键菜单和行上的按钮都交给网页自己的那一行处理。点群聊这一行的其他地方，照旧打开群聊。群默认收起；你展开过的群记在本机，打开某个成员会话时，它所在的群自动展开，只在当前窗口有效。网页树用「简洁」方式时不显示小结，和网页自己的树一样。成员座位换给新会话后，新成员留在群里，被换下那个会话收进它下方「已转接」小结；置顶成员会话仍留在「置顶」里。可以在「设置 → 插件 → 侧栏委派树」里关掉「群聊成员会话收进群聊」，关掉后网页侧栏完全是原样。插件从页面上读会话属于哪个群。从 codexhost 0.35.0 起，群聊新建的成员会话默认不在侧栏显示，新群在「最近」里只占一行；插件只折叠侧栏里显示的成员：拉进群的已有会话、在群设置里打开显示的成员，以及 0.35.0 以前建的群的成员。用 0.34.0 时，全部活跃成员都显示，都会折叠。从 0.34.0 起，群聊和它的成员在「展开显示」前只算一条，每个显示出来的群聊下面都会列出它显示的成员，成员行也带上了群的编号，所以同名的群也能照常折叠；小结里的数字是「最近」里显示出来的成员数。用 0.33.0 时，这个数字取自这个群在「群聊」或「置顶」区块那一行显示的成员数；那一行显示的是状态而不是人数，或两处都没有这个群时，小结只写「成员会话」，不写数字。0.33.0 还有三个限制：收起的成员会话仍占「展开显示」前的条数，「最近」里显示的其他会话会变少；被网页折进「展开显示」的成员，页面上没有这些行，插件列不出来；同名的群分不清，两个都不折叠。\n\n网页端的侧栏本身已经会把委派的子会话收成树，插件在网页端负责把交接的会话排在一起并收起较早的会话，按你选的颜色画出当前会话所在那棵树的连线，让展开的父会话静止时保留 Agent 图标，把群聊的成员会话收进群聊那一行，还可以在「设置 → 插件 → 侧栏委派树」里开启「侧栏不显示角色头像」（默认关闭，开启后有子会话的父行在角色标签左侧显示对应的智能体图标，普通/子会话直接以角色文字标签开头；群聊行头像不受影响）。网页端委派子会话的小结、展开记忆和按键都是 codexhost 网页树自己的行为；已转接小结是插件自己的，网页树用「简洁」方式时也显示。\n\n插件不会自行改动任何会话，归属、执行、标题、置顶、归档和侧栏的排序都由你和 codexhost 决定，远程 Host 的行也不受影响。关闭插件后，侧栏立即恢复原样。插件不运行自己的后台进程，委派和原生交接关系来自 codexhost 的插件接口，其他插件也可以通过 `document` 上经严格校验的 `codexhost:thread-links` v1 页面事件报告它新开的会话之间的交接，且只用来把交接的会话排在一起，桌面端和网页端一样。\n\n需要 codexhost 0.24.0 或更高版本。交接组，以及网页端当前树的连线颜色，需要 codexhost 0.29.0 或更高版本，这一版开始向插件提供交接关系和网页端当前打开的会话。未读蓝点需要 codexhost 0.31.0 或更高版本，这一版开始向插件提供 Desktop 的未读状态。子会话按委派先后排列，需要 0.32.1 之后发布的 codexhost，它开始向插件提供委派的时间；更早的版本保持原来的顺序。群聊成员会话收进群聊，需要 codexhost 0.33.0 或更高版本，这一版开始有群聊；从 0.34.0 起，它的三个限制都已不存在；从 0.35.0 起，只折叠 codexhost 在侧栏里显示的成员会话。\n\n本插件与「侧栏委派角标」共用侧栏角标槽位，两者同一时间只能启用一个。\n\n有任何意见或问题，欢迎到 [GitHub Issues](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/issues) 反馈，每一条我都会认真看，并尽快参考修改。\n\n⭐ 如果侧栏委派树对你有帮助，欢迎到 [GitHub](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) 点个 Star！⭐"
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 7,
-      "downloads": 9739,
+      "stars": 8,
+      "downloads": 9760,
       "categories": [
         "interface",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.3/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.4/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.3/expanded.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.3/handoff.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.3/collapsed.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.3/dark.png"
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.4/expanded.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.4/handoff.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.4/collapsed.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.4/dark.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.3/sidebar-thread-tree.zip",
-      "sha256": "8ed0a0dbe985a77c26f2295e0c3f2542fec686b7e3613c5dbdde04462f430406",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.4/sidebar-thread-tree.zip",
+      "sha256": "d17460b7b5ccc43704e69e1ea52fec67400b63b672d300ee3f75e30533105256",
       "slots": [
         "sidebar.thread-badge",
         "sidebar.thread-layout"
       ],
       "publishedAt": "2026-11-20T16:00:04Z",
-      "updatedAt": "2026-12-08T05:18:54Z",
+      "updatedAt": "2026-12-09T09:06:02Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3050,6 +3065,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.6.4",
+          "publishedAt": "2026-12-09T09:06:02Z",
+          "notes": "- **新功能（桌面端）：「最近」不再重复画项目树。** 在「设置 → 插件 → 侧栏委派树」里新增设置「最近列表不重复显示项目树」（默认关闭）。开启后，某个项目列表已经显示了一棵会话树时，「最近」里它的子会话不再把父会话重画一遍：空闲且已读的子会话隐藏；未读、运行中、待处理、置顶或选中的照旧显示。感谢 @aabiberyi-prog 的贡献（#12）。\n- **改进（桌面端）：** 冷启动时，如果未读标记的订阅没连上，会自动重试，未读标记不再丢失。\n- **修复（网页端）：群聊收起时，群聊行和下面的「N 个成员会话」小结连成一块高亮。** 以前悬停或选中时，是上下叠着的两块；现在连成一块，点小结照旧只展开或收起成员。\n- **修复（网页端，codexhost 0.38 及更早版本）：开着壁纸时，选中或悬停群聊行不再发黑，头像外面的粗框改成浅灰细框。** codexhost 0.39.0 起自带同样的修复（[codexhost #1868](https://github.com/BytePioneer-AI/codex-host/pull/1868)），两边效果一样。\n- **已在 codexhost 0.40.0 上核对。**\n- 其他功能和 0.6.3 相同：网页端群座位交接与群聊成员收进群聊、交接组平级可折叠且收起时写出子会话状态、桌面端打开树里画出的子会话时侧栏不跳回顶部、当前树连线颜色等。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同。\n\n---\n\n- **New (Desktop): Recents no longer repeats project trees.** Adds the **Don't repeat project trees in Recents** setting under **Settings → Plugins → Sidebar Thread Tree** (off by default). When turned on, if a project list already shows a Thread's tree, its children in Recents no longer draw that parent again: idle, read children are hidden, while unread, running, waiting, pinned or selected ones stay visible. Thanks to @aabiberyi-prog for the contribution (#12).\n- **Improvement (Desktop):** on cold start, if the unread-mark subscription does not connect, it retries automatically so unread marks are no longer lost.\n- **Fix (Web): when a group chat is collapsed, the group row and the \"N member sessions\" summary line below it now highlight as one.** Previously, hovering or selecting them painted two stacked blocks; they now highlight together, and clicking the summary line still only expands or collapses members.\n- **Fix (Web, codexhost 0.38 and earlier): with wallpaper enabled, selected or hovered group chat rows no longer turn dark, and the thick outline around group avatars becomes a thin light ring.** codexhost 0.39.0 and later include the same fix ([codexhost #1868](https://github.com/BytePioneer-AI/codex-host/pull/1868)), and both look the same.\n- **Verified on codexhost 0.40.0.**\n- Everything else is as in 0.6.3: Web group seat handoffs and group chat folding, same-level collapsible handoff groups with child status on the folded line, keeping Desktop's sidebar scroll position when opening a drawn child Thread, and open-tree path colors.\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before.",
+          "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.4"
+        },
         {
           "version": "0.6.3",
           "publishedAt": "2026-12-08T05:18:54Z",
@@ -3073,12 +3094,6 @@
           "publishedAt": "2026-12-05T14:40:28Z",
           "notes": "### 这一版的亮点\n\n1. **交接组更清爽。** 左侧的箭头线和长链胶囊都去掉了。较早的会话收进接手会话下面一行「N 个已转接会话」，默认收起，点开再看。侧栏少了两种符号，信息都用和委派树一样的小结行来写。\n2. **交接后，子会话一个不丢。** 有子会话的会话交接给新会话后，收起时那一行也写出它下面子会话的状态，例如「1 个已转接会话 · 子会话 1 待处理 · 1 运行中」。新会话自己的子会话由它自己的小结显示，两边各管一摊，父子关系照实画。\n3. **子会话之间的交接也排在一起。** 同一父会话下的子会话前后交接时，平级挨着排，同样可以折叠。\n4. **群聊成员收进群聊（网页端）。** 「最近」里每个群只留一行「N 个成员会话」，点开再看；已适配 codexhost 0.33.0 到 0.35.0。\n5. **看得更清楚，也更省力。** 较早的会话变淡得更明显，深色下也看得出来；桌面端同一次刷新里少做重复的布局检查（#8）。\n\n### 详细说明\n\n- **交接的会话排在一起，较早的收进一行小结。** 桌面端和网页端都有。上下文交接前后的会话照旧排在一起，各在原来的层级、不额外缩进：最新接手的会话在上，较早的会话紧跟在它自己的内容后面。最新会话下面多了一行已转接小结，样式和委派树的小结一样：默认收起，写「N 个已转接会话」，其中有运行中、待处理或未读的会接在后面，例如「2 个已转接会话 · 1 运行中」。再往后是较早会话下面各级子会话里待处理和运行中的个数，例如「1 个已转接会话 · 子会话 1 待处理 · 1 运行中」，交接后留在较早会话下面的子会话也看得见；已归档、已删除的会话和它们下面的会话不算。点这行小结，或焦点在它上面时按回车、空格，它改成「收起已转接会话」，较早的会话排在下面。你展开过的链记在本机；打开较早的某个会话时，它所在的链自动展开，只在当前窗口有效。较早的会话变淡得更明显：标题从次要文字色改成第三级文字色，Agent 图标的不透明度降到 45%；正在运行、等待处理、有未读、当前打开，或鼠标、键盘焦点在这一行上时不变淡。网页树用「简洁」方式时，这行小结也显示。需要 codexhost 0.29.0 或更高版本，和原来的交接连线相同。\n- **同一个父会话下，子会话之间的交接也显示。** 桌面端和网页端都有。codexhost 自己的交接，和其他插件通过 `codexhost:thread-links` 报告的外部连线，用同一套规则：两端是同一个父会话的直接子会话时，这组交接留在父会话下面，两个会话都在子会话那一层、挂在父会话的竖线上，较早的会话同样收进一行小结；父会话的小结照常计入它的全部子会话。一端是子会话、另一端是顶层会话，或分属不同父会话的交接，仍然不显示。链在顶层和每个父会话的子会话里分开算，两个会话不会隔着别的层级的会话连成一条链。\n- **群聊成员会话收进群聊。** 只在网页端，桌面端没有群聊。从 codexhost 0.33.0 起，群聊的每个成员各开一个会话，侧栏显示的成员会话都列在「最近」里。现在它们收到「最近」里这个群聊那一行下面，只留一行小结，例如「7 个成员会话 · 2 运行中 · 1 待处理」。鼠标停在群聊这一行上，头像组变成箭头；点箭头或小结，成员会话沿圆角连线缩进一层挂在下面，行首不再重复「群名 /」，点击、右键菜单和行上的按钮都交给网页自己的那一行处理。群默认收起；你展开过的群记在本机，打开某个成员会话时，它所在的群自动展开，只在当前窗口有效。在交接组里的成员会话跟着交接组走，置顶的成员会话留在「置顶」里。从 codexhost 0.35.0 起，群聊新建的成员会话由 codexhost 默认隐藏，新群在「最近」里只占一行；插件只折叠侧栏里显示的成员：拉进群的已有会话、在群设置里打开显示的成员，以及 0.35.0 以前建的群的成员，小结里的数字是显示出来的成员数。用 0.34.0 时，全部活跃成员都显示，都能折叠；成员行带上了群的编号，同名的群也能折叠，群聊和它的成员在「展开显示」前只算一条。用 0.33.0 时，小结的数字取自「群聊」或「置顶」区块那一行显示的人数，还有三个限制：收起的成员会话仍占「展开显示」前的条数，「最近」里显示的其他会话会变少；被网页折进「展开显示」的成员，页面上没有这些行，插件列不出来；同名的群分不清，两个都不折叠。\n- **新设置「群聊成员会话收进群聊」。** 在「设置 → 插件 → 侧栏委派树」里，默认打开；关掉后网页侧栏完全是原样。\n- **桌面端少做重复的布局检查（#8）。** 同一次刷新里，侧栏每个列表的可见性只量一次；没有插件标记、也没有残留容器的普通行，不再做清理扫描。\n- **升级后你会看到的变化。** 顶层交接左侧不再有箭头连线；较早的会话默认收起在「N 个已转接会话」这行小结里，点它就能展开。原来长交接链的胶囊（「+N 个会话」和状态圆点）也换成了这行小结。\n- 升级：从插件市场装的，直接在插件市场里更新。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同。交接组需要 0.29.0 或更高版本；群聊成员会话收进群聊需要 0.33.0 或更高版本，0.34.0 起没有上面那三个限制，0.35.0 起只折叠 codexhost 在侧栏里显示的成员会话。\n\n---\n\n### Highlights\n\n1. **Cleaner handoff groups.** The arrow lines on the left and the long-chain pill are gone. The earlier Threads fold under one line below the Thread that took over, \"N handed-off sessions\", collapsed until you open it. The sidebar has two fewer kinds of marks; everything reads as summary lines, as in the delegation tree.\n2. **No child is lost after a handoff.** When a Thread with children hands off to a new one, the folded line still shows what those children are doing, such as \"1 handed-off session · children: 1 waiting · 1 running\". The new Thread's own children show in its own summary line; each line counts its own, and parents stay as they really are.\n3. **Handoffs between children of one parent stay together**, at the same level, and fold the same way.\n4. **Group chat members fold under their group (Web).** Recent keeps one line per group, \"N member sessions\", until you open it; works with codexhost 0.33.0 through 0.35.0.\n5. **Easier to read, lighter to run.** Earlier Threads fade more, so they stand back in the dark theme too; Desktop measures each sidebar list only once per refresh (#8).\n\n### Details\n\n- **Handoffs stay together, and earlier Threads fold into one line.** On Desktop and Web. Threads joined by a context handoff still stand together, each at its own level with no extra indent: the newest on top, the earlier ones right after its own content. A new handed-off line below the newest Thread, in the look of the tree's summary line, stands for the earlier ones. It starts collapsed and reads \"N handed-off sessions\", adding what among them is running, waiting for you or unread, such as \"2 handed-off sessi…",
           "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.0"
-        },
-        {
-          "version": "0.5.2",
-          "publishedAt": "2026-12-04T14:44:20Z",
-          "notes": "- **默认保留宿主原生的角色头像。** 将「设置 → 插件 → 侧栏委派树」中的「侧栏不显示角色头像」（`hideRoleAvatars`）默认值改为关闭（`false`），避免升级后默认隐藏宿主原生的角色头像渲染。偏好无头像、以智能体图标 + 角色标签展示的用户，可在上述设置中手动开启；手机端收起角色父行时的标签重叠布局修复不依赖该开关，默认关闭时同样生效。\n- **显著降低对话流式输出期间的主线程开销（Web 端与桌面端）。** Web 端的角色行、交接连线与当前树路径观察者现均直接监听侧栏容器（`[data-cx-region=\"sidebar\"]`），配合非子树祖先生命周期观察器自动处理延迟挂载与桌面侧栏/手机抽屉重挂载，关闭「侧栏不显示角色头像」时彻底断开角色行观察者；桌面端主观察者同样直接收窄到侧栏滚动容器（`[data-app-action-sidebar-scroll]`），并通过仅监听属性的观察器跟踪当前打开会话，避免流式输出时对聊天区新增节点反复执行 `querySelector` 或触发全量侧栏扫描。\n- 升级：从插件市场装的，直接在插件市场里更新。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同。网页端的交接连线和当前树连线颜色需要 0.29.0 或更高版本，桌面端未读蓝点需要 0.31.0 或更高版本，角色会话相关调整对应带角色侧栏行的 codexhost Web（0.33.0 及以上）。\n\n---\n\n- **Keep native Role avatars visible by default.** Changed **Hide Role avatars** (`hideRoleAvatars`) under **Settings → Plugins → Sidebar Thread Tree** to default to off (`false`) so upgrading does not hide host-rendered Role avatars unexpectedly. Users who prefer the compact label-only look (with the agent icon on expandable parents) can opt in from settings; the collapsed phone-drawer Role badge overlap grid fix remains active even when the setting is off.\n- **Reduce main-thread overhead during conversation streaming (Web & Desktop).** Web's Role-row, handoff, and open-Thread path observers now observe `[data-cx-region=\"sidebar\"]` directly once mounted (using a non-subtree ancestor lifecycle observer to handle late mounts and desktop ↔ phone drawer remounts, and disconnecting Role-row observation completely while `hideRoleAvatars` is off). Desktop's main observer likewise scopes directly to `[data-app-action-sidebar-scroll]` and tracks the active composer attribute without `childList`, avoiding per-frame sidebar scans and subtree `querySelector` walks over streamed conversation nodes.\n- Updating: if you installed it from the extension marketplace, update it there. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before. Handoff links and Web's tree colors need 0.29.0 or later, Desktop unread marks need 0.31.0 or later, and the Role-row improvements apply to codexhost Web with Role sidebar rows (0.33.0+).",
-          "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.5.2"
         }
       ]
     },
@@ -3100,7 +3115,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 0,
-      "downloads": 6188,
+      "downloads": 6539,
       "categories": [
         "interface",
         "workflow"
@@ -3172,8 +3187,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 2,
-      "downloads": 271,
+      "stars": 4,
+      "downloads": 283,
       "categories": [
         "tools",
         "workflow"
@@ -3229,8 +3244,8 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 4,
-      "downloads": 923,
+      "stars": 5,
+      "downloads": 926,
       "categories": [
         "workflow",
         "tools"
@@ -3526,7 +3541,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 0,
-      "downloads": 68,
+      "downloads": 69,
       "categories": [
         "tools",
         "workflow"
