@@ -1,0 +1,6 @@
+{
+  "id": "script-runner",
+  "repository": "https://github.com/mrytsr/codexhost-extension-script-runner",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
