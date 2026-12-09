@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T16:17:00.453Z",
+  "generatedAt": "2026-12-09T16:21:57.328Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 4,
-      "downloads": 335,
+      "downloads": 336,
       "categories": [
         "workflow",
         "tools"
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 7,
-      "downloads": 487,
+      "downloads": 488,
       "categories": [
         "interface",
         "workflow"
@@ -1441,7 +1441,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 7,
-      "downloads": 47,
+      "downloads": 48,
       "categories": [
         "tools",
         "workflow"
@@ -1642,7 +1642,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 8,
-      "downloads": 239,
+      "downloads": 241,
       "categories": [
         "workflow",
         "tools",
@@ -2260,7 +2260,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 6,
-      "downloads": 466,
+      "downloads": 468,
       "categories": [
         "interface"
       ],
@@ -2506,7 +2506,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 7,
-      "downloads": 298,
+      "downloads": 299,
       "categories": [
         "workflow",
         "tools"
@@ -3035,7 +3035,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 16,
-      "downloads": 9876,
+      "downloads": 9877,
       "categories": [
         "interface",
         "workflow"
@@ -3116,7 +3116,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 1,
-      "downloads": 6713,
+      "downloads": 6724,
       "categories": [
         "interface",
         "workflow"
@@ -3189,7 +3189,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 11,
-      "downloads": 295,
+      "downloads": 296,
       "categories": [
         "tools",
         "workflow"
@@ -3246,7 +3246,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 10,
-      "downloads": 940,
+      "downloads": 941,
       "categories": [
         "workflow",
         "tools"
