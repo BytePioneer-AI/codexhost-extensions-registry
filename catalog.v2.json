@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T23:11:55.086Z",
+  "generatedAt": "2026-12-09T23:16:45.025Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -374,7 +374,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 7,
-      "downloads": 802,
+      "downloads": 803,
       "categories": [
         "analytics",
         "interface"
@@ -447,8 +447,8 @@
       },
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
-      "stars": 1,
-      "downloads": 5,
+      "stars": 2,
+      "downloads": 6,
       "categories": [
         "tools",
         "workflow"
@@ -957,7 +957,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 161,
+      "downloads": 162,
       "categories": [
         "appearance",
         "interface"
@@ -1796,8 +1796,8 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
-      "stars": 2,
-      "downloads": 21,
+      "stars": 3,
+      "downloads": 22,
       "categories": [
         "tools",
         "workflow"
@@ -2774,7 +2774,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-remu-studio",
       "stars": 1,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "appearance",
         "interface",
@@ -2918,8 +2918,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
-      "stars": 4,
-      "downloads": 509,
+      "stars": 5,
+      "downloads": 510,
       "categories": [
         "workflow",
         "interface"
@@ -3097,7 +3097,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 16,
-      "downloads": 9889,
+      "downloads": 9890,
       "categories": [
         "interface",
         "workflow"
@@ -3250,8 +3250,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 11,
-      "downloads": 299,
+      "stars": 12,
+      "downloads": 300,
       "categories": [
         "tools",
         "workflow"
@@ -3308,7 +3308,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 10,
-      "downloads": 943,
+      "downloads": 944,
       "categories": [
         "workflow",
         "tools"
@@ -3603,8 +3603,8 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
-      "stars": 0,
-      "downloads": 70,
+      "stars": 1,
+      "downloads": 71,
       "categories": [
         "tools",
         "workflow"
