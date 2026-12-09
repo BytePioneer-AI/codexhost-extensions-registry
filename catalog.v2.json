@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T23:16:45.025Z",
+  "generatedAt": "2026-12-09T23:26:33.651Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -374,7 +374,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 7,
-      "downloads": 803,
+      "downloads": 804,
       "categories": [
         "analytics",
         "interface"
@@ -2919,7 +2919,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 5,
-      "downloads": 510,
+      "downloads": 511,
       "categories": [
         "workflow",
         "interface"
@@ -3097,7 +3097,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 16,
-      "downloads": 9890,
+      "downloads": 9891,
       "categories": [
         "interface",
         "workflow"
@@ -3308,7 +3308,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 10,
-      "downloads": 944,
+      "downloads": 945,
       "categories": [
         "workflow",
         "tools"
