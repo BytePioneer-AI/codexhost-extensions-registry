@@ -75,6 +75,8 @@ const registryStateQuery = `query RegistryState($owner: String!, $name: String!)
     }
     catalog: object(expression: "main:catalog.v2.json") {
       ... on Blob {
+        oid
+        isTruncated
         text
       }
     }
@@ -142,6 +144,22 @@ async function fetchGitHubGraphQL(query, variables, token) {
   return payload;
 }
 
+async function fetchGitHubRawBlob(owner, name, oid, token) {
+  if (typeof oid !== "string" || !shaPattern.test(oid)) {
+    throw new SyncCheckError("Invalid catalog blob OID");
+  }
+  const response = await fetch(
+    `https://api.github.com/repos/${owner}/${name}/git/blobs/${oid}`,
+    {
+      headers: githubHeaders(token, "application/vnd.github.raw+json"),
+    },
+  );
+  if (!response.ok) {
+    throw new SyncCheckError(`GitHub blob HTTP ${response.status}`);
+  }
+  return response.text();
+}
+
 async function readRegistryState(registryRepo, token) {
   const { owner, name } = parseRepoSlug(registryRepo);
   const { data } = await fetchGitHubGraphQL(registryStateQuery, { owner, name }, token);
@@ -166,9 +184,17 @@ async function readRegistryState(registryRepo, token) {
     sources.push(source);
   }
 
-  const catalogText = repoData.catalog?.text;
-  if (typeof catalogText !== "string") {
+  const catalogBlob = repoData.catalog;
+  if (!catalogBlob || typeof catalogBlob !== "object") {
     throw new SyncCheckError("Missing catalog.v2.json");
+  }
+  let catalogText = catalogBlob.text;
+  if (catalogBlob.isTruncated === true || typeof catalogText !== "string") {
+    if (typeof catalogBlob.oid === "string" && shaPattern.test(catalogBlob.oid)) {
+      catalogText = await fetchGitHubRawBlob(owner, name, catalogBlob.oid, token);
+    } else {
+      throw new SyncCheckError("Missing catalog.v2.json");
+    }
   }
   const catalogDoc = JSON.parse(catalogText);
   return { sources, catalogDoc };

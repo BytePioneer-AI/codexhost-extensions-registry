@@ -319,23 +319,30 @@ export function renderDashboardHtml({ authenticated, configured }) {
       const today = sp.today || { shown: 0, clicked: 0, notClicked: 0, starredGh: 0, openedBrowser: 0, dismissed: 0, clickRate: null };
       const silentIgnored = Math.max(0, life.notClicked - life.dismissed);
       const methodTotal = life.starredGh + life.openedBrowser;
-      const ghPct = methodTotal > 0 ? (life.starredGh / methodTotal) * 100 : 50;
+      const ghPct = methodTotal > 0 ? (life.starredGh / methodTotal) * 100 : 0;
+      const browserPct = methodTotal > 0 ? (life.openedBrowser / methodTotal) * 100 : 0;
+      const funnelBase = Math.max(life.shown, life.clicked, 1);
       const funnelRows = [
-        { dim: "shown", count: life.shown },
-        { dim: "clicked", count: life.clicked },
-        { dim: "not-clicked", count: life.notClicked },
-        { dim: "starred-gh", count: life.starredGh },
-        { dim: "opened-browser", count: life.openedBrowser },
-        { dim: "dismissed", count: life.dismissed },
+        { label: "累计看到卡片", count: life.shown, cls: "" },
+        { label: "点击 Star（总计）", count: life.clicked, cls: "green" },
+        { label: "看到但未点击", count: life.notClicked, cls: "amber" },
+        { label: "其中：gh CLI 原地一键 Star", count: life.starredGh, cls: "green" },
+        { label: "其中：跳转 GitHub 浏览器", count: life.openedBrowser, cls: "purple" },
+        { label: "主动点击关闭 (×)", count: life.dismissed, cls: "amber" },
       ];
-      const FUNNEL_LABELS = {
-        shown: "累计看到卡片",
-        clicked: "点击 Star（总计）",
-        "not-clicked": "看到但未点击",
-        "starred-gh": "其中：gh CLI 原地一键 Star",
-        "opened-browser": "其中：跳转 GitHub 浏览器",
-        dismissed: "主动点击关闭 (×)",
-      };
+      const funnelBarsHtml = life.shown === 0 && life.clicked === 0
+        ? '<div class="empty">暂无 Star 引导统计数据</div>'
+        : \`<div class="bar-list">\${funnelRows.map((row) => {
+            const width = Math.min(100, (row.count / funnelBase) * 100).toFixed(1);
+            const rate = life.shown > 0 ? pct(row.count, life.shown) : "—";
+            return \`<div class="bar-row">
+              <div class="bar-head">
+                <span class="bar-name">\${esc(row.label)}</span>
+                <span class="bar-num">\${fmt(row.count)} (\${rate})</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill \${row.cls}" style="width:\${width}%"></div></div>
+            </div>\`;
+          }).join("")}</div>\`;
       return \`
         <section style="margin-top:24px">
           <div class="section-head">
@@ -374,12 +381,17 @@ export function renderDashboardHtml({ authenticated, configured }) {
               ])}
             </div>
             <div class="card">
-              <div class="card-title">累计转化漏斗 <span class="card-sub">每台设备终身去重，绝不重复计人</span></div>
-              <div class="split-bar" title="gh 原地一键 vs 浏览器跳转占比">
-                <div style="width:\${ghPct.toFixed(1)}%;background:var(--green)"></div>
-                <div style="width:\${(100 - ghPct).toFixed(1)}%;background:var(--amber)"></div>
-              </div>
-              \${renderBars(funnelRows, FUNNEL_LABELS, "amber", 8, "暂无 Star 引导统计数据")}
+              <div class="card-title">累计转化漏斗 <span class="card-sub">以「累计看到卡片」为 100% 基准</span></div>
+              \${methodTotal > 0 ? \`
+                <div class="split-bar" title="点击方式占比：gh 原地一键 vs 浏览器跳转">
+                  <div style="width:\${ghPct.toFixed(1)}%;background:var(--green)"></div>
+                  <div style="width:\${browserPct.toFixed(1)}%;background:var(--purple)"></div>
+                </div>
+                <div class="legend" style="margin-top:-6px;margin-bottom:12px">
+                  <span><i class="dot" style="background:var(--green)"></i>gh 一键 \${pct(life.starredGh, methodTotal)}</span>
+                  <span><i class="dot" style="background:var(--purple)"></i>浏览器跳转 \${pct(life.openedBrowser, methodTotal)}</span>
+                </div>\` : ""}
+              \${funnelBarsHtml}
             </div>
           </div>
         </section>\`;

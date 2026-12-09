@@ -1369,3 +1369,82 @@ test("/extensions/likes.json uses Edge Cache, POST /extensions/like updates KV c
     },
   );
 });
+
+test("readRegistryState falls back to GitHub raw blob API when GraphQL truncates catalog.v2.json over 512KB", async () => {
+  const blobOid = "a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2";
+  const commitSha = "1111111111111111111111111111111111111111";
+  let blobFetchCount = 0;
+
+  await withMockedGlobals(
+    {
+      fetchImpl: async (url, init) => {
+        const target = String(url);
+        if (target === "https://api.github.com/graphql") {
+          const body = JSON.parse(init.body);
+          if (body.query.includes("query RegistryState")) {
+            return Response.json({
+              data: {
+                repository: {
+                  sources: {
+                    entries: [
+                      {
+                        name: "demo-ext.json",
+                        type: "blob",
+                        object: {
+                          text: JSON.stringify({
+                            id: "demo-ext",
+                            repository: "https://github.com/acme/demo-ext",
+                          }),
+                        },
+                      },
+                    ],
+                  },
+                  catalog: {
+                    oid: blobOid,
+                    isTruncated: true,
+                    text: '{"extensions":[{"id":"demo-ext","broken":',
+                  },
+                },
+              },
+            });
+          }
+          return Response.json({
+            data: {
+              r0: {
+                latestRelease: null,
+                defaultBranchRef: { target: { oid: commitSha } },
+              },
+            },
+          });
+        }
+        if (
+          target ===
+          `https://api.github.com/repos/BytePioneer-AI/codexhost-extensions-registry/git/blobs/${blobOid}`
+        ) {
+          blobFetchCount += 1;
+          assert.equal(init.headers.Accept, "application/vnd.github.raw+json");
+          return new Response(
+            JSON.stringify({
+              extensions: [
+                {
+                  id: "demo-ext",
+                  downloadUrl: `https://api.github.com/repos/acme/demo-ext/zipball/${commitSha}`,
+                },
+              ],
+            }),
+            { status: 200 },
+          );
+        }
+        throw new Error(`Unexpected fetch: ${target}`);
+      },
+    },
+    async () => {
+      const summary = await checkAndDispatchSync({ GITHUB_TOKEN: "test-token" });
+      assert.equal(summary.ok, true);
+      assert.equal(summary.error, null);
+      assert.equal(summary.sourceCount, 1);
+      assert.equal(summary.needsSync, false);
+      assert.equal(blobFetchCount, 1);
+    },
+  );
+});
