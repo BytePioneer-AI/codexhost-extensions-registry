@@ -1,0 +1,123 @@
+name: Propose featured extensions rotation
+
+on:
+  schedule:
+    # Every Tuesday and Friday at 02:00 UTC (10:00 CST)
+    - cron: "0 2 * * 2,5"
+  workflow_dispatch:
+    inputs:
+      rotate_count:
+        description: Number of featured slots to rotate (default 2)
+        required: false
+        default: "2"
+        type: string
+      min_tenure_days:
+        description: Minimum days on featured for rolling slots #2-#5 (default 3)
+        required: false
+        default: "3"
+        type: string
+      anchor_tenure_days:
+        description: Minimum days on featured for anchor slots #0-#1 (default 7)
+        required: false
+        default: "7"
+        type: string
+      cooldown_days:
+        description: Cooldown days before a recently graduated extension can re-enter (default 14)
+        required: false
+        default: "14"
+        type: string
+      dry_run:
+        description: Preview proposal in Actions summary without opening/updating a PR
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: featured-rotation
+  cancel-in-progress: false
+
+jobs:
+  propose:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+      STATS_URL: ${{ vars.STATS_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - run: npm ci --ignore-scripts
+
+      - name: Compute featured rotation proposal
+        id: plan
+        env:
+          ROTATE_COUNT: ${{ inputs.rotate_count || '2' }}
+          MIN_TENURE_DAYS: ${{ inputs.min_tenure_days || '3' }}
+          ANCHOR_TENURE_DAYS: ${{ inputs.anchor_tenure_days || '7' }}
+          COOLDOWN_DAYS: ${{ inputs.cooldown_days || '14' }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+        run: |
+          EXTRA_ARGS=""
+          if [ "$DRY_RUN" = "true" ]; then
+            EXTRA_ARGS="--dry-run"
+          else
+            EXTRA_ARGS="--apply"
+          fi
+          node scripts/propose-featured-rotation.mjs \
+            $EXTRA_ARGS \
+            --rotate "$ROTATE_COUNT" \
+            --min-tenure-days "$MIN_TENURE_DAYS" \
+            --anchor-tenure-days "$ANCHOR_TENURE_DAYS" \
+            --cooldown-days "$COOLDOWN_DAYS" \
+            --pr-body-out featured-rotation-pr.md
+
+      - name: Publish proposal preview to job summary
+        if: always() && hashFiles('featured-rotation-pr.md') != ''
+        run: cat featured-rotation-pr.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Validate touched sources before opening PR
+        if: steps.plan.outputs.changed == 'true' && inputs.dry_run != true
+        env:
+          TOUCHED_FILES: ${{ steps.plan.outputs.touched_files }}
+        run: |
+          node --test scripts/propose-featured-rotation.test.mjs
+          # shellcheck disable=SC2086
+          node validate-and-build-catalog.mjs --check-only --sources $TOUCHED_FILES
+
+      - name: Push branch and open or update rotation PR
+        if: steps.plan.outputs.changed == 'true' && inputs.dry_run != true
+        env:
+          PR_TITLE: ${{ steps.plan.outputs.pr_title }}
+          TOUCHED_FILES: ${{ steps.plan.outputs.touched_files }}
+        run: |
+          BRANCH="chore/featured-rotation"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout -B "$BRANCH"
+          # shellcheck disable=SC2086
+          git add -- $TOUCHED_FILES
+          git diff --cached --quiet && { echo "No source diff to commit."; exit 0; }
+          git commit -m "$PR_TITLE"
+          git push --force origin "HEAD:$BRANCH"
+
+          EXISTING_PR="$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" --title "$PR_TITLE" --body-file featured-rotation-pr.md
+          else
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "$PR_TITLE" \
+              --body-file featured-rotation-pr.md
+          fi
