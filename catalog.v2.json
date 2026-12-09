@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T05:47:24.115Z",
+  "generatedAt": "2026-12-09T05:50:53.195Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -193,7 +193,9 @@
           "notes": "## What is New in v1.1.0\n\n- **Updated Default Rules**: Default retention is **3 days**, scan interval **1440 minutes (24h)**, age reference **last activity**, skip pinned **on**, and floating widget **on**.\n- **Post-Scan Archive Delay (graceMinutes, default 30 min)**: When an automated scan detects expired sessions, they enter a persistent countdown queue (pending-archives.json) and wait **30 minutes** before archiving (set to 0 for immediate archiving).\n- **Cancel Anytime During Grace Window**: Marking a session as Keep from Auto-Archive (from the More menu or management page) or reactivating it automatically removes it from the pending countdown queue.\n- **Live Countdown UI**: Both the management page and floating widget show remaining minutes until auto-archive, plus quick presets (3d retention and 0/15/30/60/120m grace delay).",
           "url": "https://github.com/biground/codexhost-plugin-auto-archive/releases/tag/v1.1.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 5
     },
     {
       "id": "background-shells",
