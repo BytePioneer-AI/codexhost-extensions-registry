@@ -1,0 +1,6 @@
+{
+  "id": "chat-quick-open",
+  "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
