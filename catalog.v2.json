@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T20:32:16.953Z",
+  "generatedAt": "2026-12-09T20:37:09.432Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -988,6 +988,18 @@
           "publishedAt": "2026-12-03T04:58:19Z",
           "notes": "更新市场简介和安装说明。进入「设置 → 个性化」，在「Codex 记忆」旁选择本机或已连接的 SSH 主机，再打开「自定义指令」下的 AGENTS.md。\n\nThe marketplace description and README now explain how to choose a computer before opening the custom instructions editor.\n\nThis release updates the listing and documentation.",
           "url": "https://github.com/NIU-001-LIU/codexhost-island/releases/tag/v0.1.2"
+        },
+        {
+          "version": "0.1.1",
+          "publishedAt": "2026-12-03T04:47:56Z",
+          "notes": "## Island 0.1.1\n\n- 在 Codex 的「个性化 → 自定义指令」中编辑受支持 CLI 的全局指令，按需同步 Codex 的 AGENTS.md。重复同步只更新同步段。\n- 插件文案随 Codex 的界面语言切换，支持中文和英文。\n- 统一悬浮岛间距，去掉标题栏和侧栏交界处残留的分隔线。\n- 更新市场封面和图标。\n\n## English\n\n- Edit supported CLI instruction files from Codex's native Personalization settings. Sync updates a marked block while preserving the rest of the file.\n- Island follows Codex's display language in Chinese and English.\n- Consistent panel spacing and fewer visible dividers.\n- New marketplace cover and icon.",
+          "url": "https://github.com/NIU-001-LIU/codexhost-island/releases/tag/v0.1.1"
+        },
+        {
+          "version": "0.1.0",
+          "publishedAt": "2026-11-27T03:28:00Z",
+          "notes": "Island for Codex 0.1.0 is the first public release for CodexHost Desktop.\n\n- A compact floating-panel layout in light and dark mode\n- Separate, resettable colors for the window background, conversation list, chat area, and right panel\n- Drag either edge of the conversation to adjust its width, or double-click to reset\n\nImport the ZIP in CodexHost's extension center. In Codex, choose the Island theme under **Settings → Appearance → Theme → Custom themes**.\n\n---\n\nIsland 的首个公开版本，适用于 CodexHost 桌面端。\n\n- 支持浅色和深色的简洁悬浮岛布局\n- 窗口底色、会话栏、对话区和右侧面板可独立设置颜色，随时恢复默认\n- 拖动聊天内容两侧调整宽度，双击恢复默认\n\n在 CodexHost 插件中心导入 ZIP，再到 Codex 的「设置 → 外观 → 主题 → 自定义主题」选择「island 毛玻璃」。",
+          "url": "https://github.com/NIU-001-LIU/codexhost-island/releases/tag/v0.1.0"
         }
       ]
     },
@@ -3166,7 +3178,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 1,
-      "downloads": 6791,
+      "downloads": 6792,
       "categories": [
         "interface",
         "workflow"
