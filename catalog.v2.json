@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T16:06:48.775Z",
+  "generatedAt": "2026-12-09T16:12:05.446Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2339,7 +2339,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 92,
+      "downloads": 93,
       "categories": [
         "appearance",
         "workflow",
@@ -3035,7 +3035,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 16,
-      "downloads": 9875,
+      "downloads": 9876,
       "categories": [
         "interface",
         "workflow"
