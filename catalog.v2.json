@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T05:11:48.345Z",
+  "generatedAt": "2026-12-10T05:16:45.394Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 8,
-      "downloads": 498,
+      "downloads": 499,
       "categories": [
         "interface",
         "workflow"
@@ -1717,7 +1717,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 133,
+      "downloads": 134,
       "categories": [
         "appearance",
         "interface",
@@ -2920,7 +2920,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 5,
-      "downloads": 516,
+      "downloads": 517,
       "categories": [
         "workflow",
         "interface"
@@ -3098,7 +3098,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 17,
-      "downloads": 9950,
+      "downloads": 9952,
       "categories": [
         "interface",
         "workflow"
@@ -3179,7 +3179,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7032,
+      "downloads": 7033,
       "categories": [
         "interface",
         "workflow"
@@ -3526,7 +3526,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 1,
-      "downloads": 182,
+      "downloads": 183,
       "categories": [
         "appearance",
         "interface"
@@ -3605,7 +3605,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 1,
-      "downloads": 73,
+      "downloads": 74,
       "categories": [
         "tools",
         "workflow"
