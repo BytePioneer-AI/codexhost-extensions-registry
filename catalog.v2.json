@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T14:17:34.492Z",
+  "generatedAt": "2026-12-10T14:26:52.400Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -71,7 +71,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 1,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "workflow",
         "tools",
@@ -296,7 +296,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 4,
-      "downloads": 44,
+      "downloads": 45,
       "categories": [
         "workflow"
       ],
@@ -1642,7 +1642,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 10,
-      "downloads": 311,
+      "downloads": 312,
       "categories": [
         "workflow",
         "tools",
@@ -2075,7 +2075,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 6,
-      "downloads": 267,
+      "downloads": 268,
       "categories": [
         "integrations",
         "tools"
@@ -2282,7 +2282,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 3,
-      "downloads": 61,
+      "downloads": 62,
       "categories": [
         "interface"
       ],
@@ -3177,7 +3177,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 20,
-      "downloads": 10050,
+      "downloads": 10051,
       "categories": [
         "interface",
         "workflow"
