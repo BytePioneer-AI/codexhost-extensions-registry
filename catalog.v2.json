@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T10:26:40.231Z",
+  "generatedAt": "2026-12-10T10:31:56.146Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1087,7 +1087,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 1,
-      "downloads": 73,
+      "downloads": 74,
       "categories": [
         "workflow",
         "tools"
@@ -1797,7 +1797,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 3,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "tools",
         "workflow"
@@ -3171,7 +3171,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 19,
-      "downloads": 10007,
+      "downloads": 10008,
       "categories": [
         "interface",
         "workflow"
@@ -3252,7 +3252,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7419,
+      "downloads": 7424,
       "categories": [
         "interface",
         "workflow"
@@ -3677,7 +3677,7 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
-      "stars": 1,
+      "stars": 2,
       "downloads": 75,
       "categories": [
         "tools",
