@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T01:01:45.950Z",
+  "generatedAt": "2026-12-10T01:07:02.024Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -957,7 +957,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 162,
+      "downloads": 163,
       "categories": [
         "appearance",
         "interface"
@@ -3097,7 +3097,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 16,
-      "downloads": 9905,
+      "downloads": 9906,
       "categories": [
         "interface",
         "workflow"
@@ -3178,7 +3178,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 1,
-      "downloads": 6814,
+      "downloads": 6823,
       "categories": [
         "interface",
         "workflow"
