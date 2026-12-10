@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T04:46:44.436Z",
+  "generatedAt": "2026-12-10T04:51:24.111Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2203,7 +2203,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 3,
-      "downloads": 58,
+      "downloads": 59,
       "categories": [
         "interface"
       ],
@@ -3179,7 +3179,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 6989,
+      "downloads": 7008,
       "categories": [
         "interface",
         "workflow"
