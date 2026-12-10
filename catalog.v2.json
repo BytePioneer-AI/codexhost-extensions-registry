@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T10:56:34.727Z",
+  "generatedAt": "2026-12-10T11:01:50.321Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -448,7 +448,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 2,
-      "downloads": 8,
+      "downloads": 9,
       "categories": [
         "tools",
         "workflow"
@@ -1642,7 +1642,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 9,
-      "downloads": 279,
+      "downloads": 280,
       "categories": [
         "workflow",
         "tools",
@@ -2418,7 +2418,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 2,
-      "downloads": 97,
+      "downloads": 98,
       "categories": [
         "appearance",
         "workflow",
@@ -3177,7 +3177,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 19,
-      "downloads": 10011,
+      "downloads": 10012,
       "categories": [
         "interface",
         "workflow"
@@ -3258,7 +3258,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7431,
+      "downloads": 7434,
       "categories": [
         "interface",
         "workflow"
@@ -3388,7 +3388,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 11,
-      "downloads": 959,
+      "downloads": 960,
       "categories": [
         "workflow",
         "tools"
