@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T08:06:36.684Z",
+  "generatedAt": "2026-12-10T08:09:13.494Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -957,7 +957,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 163,
+      "downloads": 164,
       "categories": [
         "appearance",
         "interface"
@@ -1895,6 +1895,60 @@
           "publishedAt": "2026-12-03T12:50:37Z",
           "notes": "## Codex 风格模型选择器 0.3.0\n\n把 CodexHost 外部 Harness（Claude Code 等）会话的模型菜单换成 Codex 原生样式的弹层：思考强度滑杆与模型列表在同一个弹层里切换。\n\n### 功能\n- 默认显示思考强度滑杆（从低到高排列，最高档紫色）；点模型名切换到模型列表，选中后回到滑杆。\n- 支持拖动、点刻度、方向键、Home/End、滚轮；键盘调整停顿约 320 ms 后只提交一次。\n- Fast 开关移入弹层，开启后触发按钮显示闪电。\n- 模型列表收藏置顶，超过 8 个模型显示搜索框，保留刷新按钮。\n- 纯前端扩展：读取 CodexHost 自带模型控件并点击其选项，选择、收藏与错误提示仍由 CodexHost 负责；原生 Codex 会话不受影响。\n\n### 安装\n- 插件市场上架后可直接在「设置 → 插件」安装；\n- 或下载下方 `intelligence-picker-0.3.0.zip`，在 Desktop「设置 → 插件 → 导入」或 Web「插件」工作区选择该 .zip 导入并启用。\n\n> 与 ThinkShift（model-tier-picker）会接管同一个按钮，请勿同时启用。\n\n---\n\n## Codex-style Model Picker 0.3.0\n\nReplaces the External Harness model menu with Codex's popover: a Thinking slider and a Model list in one place. Install it from the marketplace, or import `intelligence-picker-0.3.0.zip` from Settings → Extensions. Do not enable it together with ThinkShift (model-tier-picker).\n\nTested with CodexHost 0.33.0.",
           "url": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/tag/v0.3.0"
+        }
+      ]
+    },
+    {
+      "id": "magpie-manager",
+      "version": "1.6.1",
+      "name": {
+        "en": "Magpie Manager",
+        "zh-CN": "Magpie 管家"
+      },
+      "description": {
+        "en": "Monitor and manage the local Magpie gateway: service status, per-agent models, provider quotas, usage, and live service logs.",
+        "zh-CN": "监控并管理本机 Magpie 网关：服务状态、各 agent 当前模型、provider 额度、用量统计与服务日志实时流。"
+      },
+      "details": {
+        "en": "# Magpie Manager\n\nA read-only control panel for the [Magpie](https://usemagpie.ai) gateway on this machine:\n\n- **Overview** — service state, gateway version/uptime, statusline, usage summary (today / 7d / 30d), provider quota bars.\n- **Agents** — every agent Magpie manages and the model each one currently uses.\n- **Quotas & Usage** — quota windows per provider and the latest gateway requests.\n- **Profiles** — saved model profiles.\n- **Service & Logs** — live `journalctl` stream for the Magpie service with pause/filter.\n\nAll data comes from Magpie's local gateway (`127.0.0.1:3425`) and the `magpie` CLI; the extension never writes Magpie's config files. Model switching, profiles, service control and install/uninstall arrive in later versions.",
+        "zh-CN": "# Magpie 管家\n\n本机 [Magpie](https://usemagpie.ai) 网关的只读控制面板：\n\n- **概览** —— 服务状态、网关版本/运行时长、statusline、用量摘要（今日 / 7 天 / 30 天）、provider 额度进度条。\n- **Agents** —— Magpie 托管的全部 agent 及各自当前使用的模型。\n- **额度与用量** —— 各 provider 的额度窗口与最近的网关请求明细。\n- **Profiles** —— 已保存的模型快照。\n- **服务与日志** —— Magpie 服务的 `journalctl` 实时日志流，支持暂停与过滤。\n\n数据全部来自 Magpie 本地网关（`127.0.0.1:3425`）与 `magpie` CLI，本扩展绝不直接写 Magpie 的配置文件。切模型、profiles、服务控制与安装/卸载将在后续版本提供。"
+      },
+      "author": "mrytsr",
+      "repository": "https://github.com/mrytsr/codexhost-extension-magpie-manager",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "integrations"
+      ],
+      "trustTier": "community",
+      "icon": "https://raw.githubusercontent.com/mrytsr/magpie-manager/72318b1d0b15d1997cba3f628beeeb364d6a1df2/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/magpie-manager/releases/download/v1.6.1/magpie-manager-1.6.1.zip",
+      "sha256": "5da347769040551ae75167c7cf013adcf6cf06566301f2971c89ae90ba624937",
+      "slots": [],
+      "publishedAt": "2026-12-10T07:36:27Z",
+      "updatedAt": "2026-12-10T07:36:27Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.6.1",
+          "publishedAt": "2026-12-10T07:36:27Z",
+          "notes": "最新稳定版：测试连通按钮（Provider + Account 卡片）、移除状态行、移除登录/加账号模块",
+          "url": "https://github.com/mrytsr/magpie-manager/releases/tag/v1.6.1"
+        },
+        {
+          "version": "1.4.8",
+          "publishedAt": "2026-12-10T05:14:47Z",
+          "notes": "全部功能可用版本：\n- Providers·账号：预设/自定义添加、本机扫描导入、链接导入、测试连通、删除、订阅账号列表、插件登录（OAuth 链接流）、订阅登录、续签/签到/切换\n- Agents：25 个托管 agent、内联切模型、断开\n- 概览：服务/网关、状态行、用量摘要、额度条、最近请求（折叠）\n- 维护：安装/升级/卸载、服务启停、Profiles、折叠日志、跨机迁移（备份/恢复）\n- 移动端卡片布局、防横向溢出",
+          "url": "https://github.com/mrytsr/magpie-manager/releases/tag/v1.4.8"
         }
       ]
     },
@@ -3098,7 +3152,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 18,
-      "downloads": 9973,
+      "downloads": 9974,
       "categories": [
         "interface",
         "workflow"
