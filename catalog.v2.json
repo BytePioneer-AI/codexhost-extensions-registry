@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T06:16:45.558Z",
+  "generatedAt": "2026-12-10T06:21:30.013Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -20,7 +20,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 3,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "tools",
         "analytics"
@@ -71,7 +71,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 1,
-      "downloads": 26,
+      "downloads": 27,
       "categories": [
         "workflow",
         "tools",
@@ -296,7 +296,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 4,
-      "downloads": 40,
+      "downloads": 41,
       "categories": [
         "workflow"
       ],
@@ -374,7 +374,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 7,
-      "downloads": 810,
+      "downloads": 811,
       "categories": [
         "analytics",
         "interface"
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 8,
-      "downloads": 500,
+      "downloads": 501,
       "categories": [
         "interface",
         "workflow"
@@ -632,7 +632,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 1,
-      "downloads": 10,
+      "downloads": 11,
       "categories": [
         "interface",
         "appearance"
@@ -1021,7 +1021,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 3,
-      "downloads": 102,
+      "downloads": 103,
       "categories": [
         "tools",
         "workflow"
@@ -1087,7 +1087,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 1,
-      "downloads": 72,
+      "downloads": 73,
       "categories": [
         "workflow",
         "tools"
@@ -1370,7 +1370,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 5,
-      "downloads": 154,
+      "downloads": 155,
       "categories": [
         "tools",
         "workflow"
@@ -1441,7 +1441,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 7,
-      "downloads": 52,
+      "downloads": 53,
       "categories": [
         "tools",
         "workflow"
@@ -1717,7 +1717,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 134,
+      "downloads": 135,
       "categories": [
         "appearance",
         "interface",
@@ -1916,7 +1916,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 27,
+      "downloads": 28,
       "categories": [
         "integrations",
         "tools",
@@ -1951,6 +1951,30 @@
           "publishedAt": "2026-12-07T09:55:47Z",
           "notes": "## v0.6.1 — 全仓安全与协议深度审查加固\n\n本版本基于全仓高信噪比静态代码审查，集中修复 21 项安全、协议、数据完整性与交互边界问题，并新增端到端自动化回归测试：\n\n### 1. RSS 引擎 SSRF 防护、私有认证头隔离与分类作用域加固\n- 完整 128 位 IPv6 展开校验，拦截 WHATWG URL 十六进制规范化后的 IPv4-mapped IPv6（如 `[::ffff:7f00:1]`、`[::ffff:a9fe:a9fe]`）、NAT64（`64:ff9b::/96`）、6to4、Teredo、ULA 与链路本地地址，并以 DNS 结果固定连接（`performPinnedRequest`）消除 DNS rebinding TOCTOU 窗口，原生支持 `gzip`/`deflate`/`br` 有界解压。\n- `fetchSingleFeed` 全面接入安全重定向校验（`fetchWithSafeRedirects`），阻断公网 RSS 源 30x 跳转至内网/本机服务，且跨源重定向自动剥离 `Authorization`、`Cookie`、`Proxy-Authorization` 及自定义请求头。\n- 本地白名单与私有 `feed.headers` 附带严格收敛至完整 `origin`（含协议与端口），阻断外链泄露私有订阅源凭据及本机任意端口扫描；`knownItems` 升级为 `Set<feedId>` 多归属索引并移除反向父域匹配，封堵同主机跨分类绕过 `/mcp/c/<slug>` 隔离的风险；内存缓存增加上限与过期驱逐并修正 `cacheTtlSec` 非数字 `NaN` 边界。\n\n### 2. OAuth 2.1 协议校验与回调状态机加固\n- 前后端统一校验 OAuth 端点协议（仅允许 `https:` 与回环 `http://127.0.0.1` / `localhost` / `[::1]`），拦截恶意上游注入 `javascript:` 或本地 URI Scheme。\n- 回调处理增加 `exchanging` 原子状态锁防并发重入，错误 `state` 或缺少 `code` 的探测请求仅返回 400 而不再摧毁等待中的登录会话；`getValidAccessToken` 在强制刷新失败或令牌已过期无法刷新时返回 `null`。\n\n### 3. 上游 MCP 并发稳定、Legacy SSE 完整实现与 JSON-RPC 2.0 合规\n- 区分 `UpstreamRpcError`（业务/参数错误）与传输故障，避免单个工具参数错误误杀并发 `stdio` 子进程；`HttpMcpConnection.ensureReady` 补充 `initPromise` 并发去重锁。\n- 完整实现 Legacy MCP `sse` 客户端（`GET /sse` 发现 `event: endpoint` + 持续事件流收包 + 405 自动回退），并为 Streamable HTTP `text/event-stream` 支持匹配 `id` 后立即取消流提前返回。\n- 按 JSON-RPC 2.0 规范区分无 `id` 通知（所有方法返回 HTTP 202 空体）与显式 `id: null` 请求；修复 `/mcp/c/uncategorized` 初始化提示。\n\n### 4. 数据安全、配置脱敏与前端交互修复\n- 修复 `patchCodexToml` 漏匹配 `[[...]]` 数组表头导致误删后续配置；AI 客户端配置同步（含 Bearer Token）与备份恢复保持/收紧为 `0600` 文件权限。\n- `redactExportBundle` 补全 `upstreams[].args` 及 URL 内联密码/敏感查询参数脱敏；`saveToolOverride` 拦截原型污染键与非法前缀；`importBundle({ replace: true })` 同步清理孤儿 OAuth 令牌。\n- 修复同步页修改「写入后的 MCP 名称」被陈旧闭包忽略、工具配置弹窗冻结 RSS 动态默认描述的问题；串行化日志落盘写入、补全会话解析 Prompt 的 `feeds` Schema，并统一复用有界流读取器。",
           "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.6.1"
+        },
+        {
+          "version": "0.6.0",
+          "publishedAt": "2026-12-07T04:24:55Z",
+          "notes": "## 核心更新\n\n- **模式 A 零依赖 RSS / Atom / JSON Feed / Reddit 聚合引擎**（`backend/upstream-rss.mjs`）：纯 Node 22 ESM 零外部依赖，支持 RSS 2.0、Atom 1.0、JSON Feed 1.1 与 Reddit 公开 `.json`（带点赞/评论/Flair，失败自动回退 `.rss`），支持按需拉取 + 短期内存 TTL 缓存（零本地文章数据库）、`${ENV_VAR}` 私有请求头展开与 2 MiB 有界读取。\n- **恒定 3 个对外聚合工具**：无论管理多少条 RSS 源，对外固定仅暴露 `rss_list_feeds`、`rss_fetch_feeds`、`rss_fetch_item`，完整支持单工具开关、别名覆写、Token 估算、调试台试跑与审计日志；`rss_fetch_item` 内置 SSRF 防护与重定向安全校验。\n- **严格 `/mcp/c/<slug>` 分类作用域硬隔离**：无 RSS 源的分类零工具污染；有 RSS 源的分类强制锁定在当前分类内，拒绝跨分类参数与跨分类 `feedIds` 越权。\n- **纯治理工作台 + OPML 导入导出 + 智能导入识别**：新增「添加 RSS 源」右侧抽屉（12 款含 Reddit/HN/GitHub/AI 精选预设 + 手动表单 + OPML 批量导入/导出）、右侧「连通性诊断」抽屉（仅展示格式状态与最多 5 条验活样本，无信息流阅读 UI）以及 Smart Import 对 OPML、RSS 与 Reddit 板块链接的自动识别。",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.6.0"
+        },
+        {
+          "version": "0.5.1",
+          "publishedAt": "2026-12-06T02:21:21Z",
+          "notes": "## 更新内容\n\n### 运行期 `${ENV_VAR}` 真实展开与 OAuth 占位符兼容\n- 上游 `stdio` MCP（`command`、`args`、`cwd`、`env`）、远程 `HTTP/SSE` MCP（`url`、`headers`）以及自定义 HTTP API（`url`、`headers`、`auth`）在运行期真正展开系统环境变量中的 `${ENV_VAR}`（不干扰 `${userHome}` 与 REST 路径模板 `{param}`），避免内置预设中的 `TAVILY_API_KEY: \"${TAVILY_API_KEY}\"` 或 `Bearer ${GITHUB_TOKEN}` 将真实环境变量覆盖为字面量。\n- 远程 MCP 鉴权识别自动忽略未展开的 `${VAR}` / `<REDACTED>` 占位符，未配置环境变量时可顺畅交由 OAuth 2.1 浏览器授权接管。\n\n### 全链路安全加固与协议边界修复\n- 新增纯 Node 有界 HTTP 响应流读取（`backend/http-utils.mjs`），为上游 HTTP MCP（4 MiB）、官方 MCP Registry（2 MiB）、OAuth 2.1 接口（512 KiB）与 CodexHost 本地会话接口（4 MiB）统一加上响应体体积上限并释放未消费响应流；为 `stdio` 子进程标准输出缓冲增加 16 MiB 防护上限与断管保护。\n- 修复 IPv6 监听地址（如 `::1`）在本地网关与前端拼接 URL 时缺少方括号导致的请求解析失败；按 JSON-RPC 2.0 规范对空批量请求 `[]` 返回 `-32600 Invalid Request`，并对非对象数组 `arguments` 增加类型校验。\n- 原子文件写入失败时自动清理 `.tmp` 临时文件；全面清洗 `bundle/import` 外部配置导入并过滤 `__proto__` / `constructor` / `prototype` 原型污染键，支持合并重映射 `toolOverrides` 与 `customTargets`，并提示含 `<REDACTED>` 的脱敏字段数量。\n- 修复 Codex TOML 单引号表头局部更新、Hermes YAML 同级注释保留与单行 `{ k: v }` 请求头解析，并移除后端重复函数声明。\n\n### 前端交互、CodexHost Web 侧边栏与移动端窄屏优化\n- 修复「网关与存储」手动粘贴 JSON 到导入框后「导入配置」按钮未即时解锁的问题；修复「调试与日志」在选中工具被删除后未自动回退到可用首项的问题。\n- 修复 CodexHost Web 左侧一级侧边栏深色模式在缺少 `--cx-page-*` 宿主变量时未回退深色底的问题，补全 `html[data-ds-dark-theme]` 监听与信号中止自动清理；加固全局快捷键（`/`、`N`、`R`、`Esc`）可见性与宿主焦点隔离，防止面板隐藏或焦点在宿主控件时误触发。\n- 为备份快照恢复补充二次确认弹窗，修复 OAuth 回调端口输入框敲键失焦与内置目标格式下拉框状态，消除右侧抽屉滑入半透明透影，补齐双语词条并加固 390px 移动窄屏防横向溢出。",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.5.1"
+        },
+        {
+          "version": "0.5.0",
+          "publishedAt": "2026-12-06T01:35:15Z",
+          "notes": "## 更新内容\n\n- **「添加 MCP」内置搜索、22 款精选预设与官方 MCP Registry 在线检索**\n  - 在「添加上游 MCP」右侧抽屉新增默认标签页「搜索与预设」（4 标签：`搜索与预设 | 手动表单 | 粘贴 JSON 批量导入 | 本机扫描导入`），内置 **22 款高频精选 MCP 预设**支持 0ms 本地筛选、热门快捷搜索胶囊与免密钥一键添加。\n  - 实时检索官方 `registry.modelcontextprotocol.io/v0/servers`（自动附加 `version=latest`、过滤非 `active` 版本、官方命名空间加权与第三方封装降权、按端点去重、10 分钟 TTL 缓存与离线优雅降级）。\n  - 支持直接粘贴远程 MCP URL、`@scope/pkg`、npmjs / PyPI 链接或 GitHub `owner/repo` 智能识别预填；搜索框常驻不重建 DOM，中文输入法全程零失焦；手动表单 `stdio` 启动命令框支持粘贴单行完整命令自动拆解参数与环境变量。\n- **单工具即时开关 & 上下文 Token 省流估算**\n  - 为每个工具实时估算上下文 Token 消耗；在卡片展开工具行与右侧「探测结果与工具清单」抽屉内均新增单工具即时切换开关（Switch）与 `~N tok` 徽标，抽屉顶部展示启用/禁用 Token 预算汇总并支持「全部启用」，顶栏实时显示渐进式发现模式每轮节省的上下文 Token。\n- **安全诊断、默认脱敏导出与备份快照源码预览**\n  - 自动扫描上游 MCP 与 HTTP API 中未定义的 `${ENV_VAR}` 环境变量（排除 `${userHome}` 等编辑器变量），在卡片上即时展示「缺 N 环境变量」告警徽章并纳入「需要处理」筛选。\n  - 全量配置导出默认勾选**脱敏导出**，自动将明文 Token / API Key / 密码替换为 `<REDACTED>` / `Bearer <REDACTED>`（保留 `${ENV_VAR}` 占位符）。\n  - 备份列表新增**预览快照**按钮，恢复前可通过右侧带行号只读抽屉查看完整备份源码并一键恢复。\n- **CodexHost Web 一级侧边栏直达 + 全局键盘快捷键**\n  - 新增 `web/index.mjs` 与 `web/style.css`，在 CodexHost Web 直接挂载至左侧一级导航栏「MCP 聚合网关」，与 Desktop 插件页保持一致体验。\n  - 新增焦点安全快捷键：`/` 聚焦搜索、`N` 打开「搜索与预设」添加 MCP、`R` 刷新概览、`Esc` 关闭抽屉/弹窗。",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.5.0"
+        },
+        {
+          "version": "0.4.0",
+          "publishedAt": "2026-12-06T01:22:45Z",
+          "notes": "## 更新内容\n\n- **本机已有 MCP 一键扫描收拢**\n  - 自动扫描本机已安装的 AI 客户端配置文件（JSON / JSONC / Codex TOML / OpenCode / Antigravity / Copilot / ZCode / Hermes YAML），按签名合并跨客户端重复项并标注发现来源，一键收拢进聚合网关统一归类管理。\n  - 自动展开 VS Code `${userHome}` 路径变量，自动保护并跳过厂商内置 MCP（如 Codex `node_repl`、Claude plugin cache、Antigravity builtin）及指向本聚合网关与 CodexHost `:4398/mcp` 的本地回环条目（防套娃）。\n  - 在「分类与工具」工具栏新增柔和发现胶囊「发现 N 个本机 MCP · 一键收拢」，并在「添加上游 MCP」抽屉新增「本机扫描导入」标签页。\n- **22 个内置 AI 同步目标 + 主从分栏工作台**\n  - 内置同步目标从 8 个扩充至 **22 个**（新增 GitHub Copilot CLI、Grok、Pi、Oh My Pi `omp`、CodeBuddy、Qwen Code、Kiro CLI、Kimi Code、WorkBuddy、Qoder、Qoder CN、ZCode、Devin CLI、Hermes 等），并支持更精准的安装文件探测与多格式原生写入（Antigravity `serverUrl`、Copilot 保留 `tools` 白名单、VS Code JSONC 保留 `inputs`/`gallery`/`version` 元数据、ZCode `mcp.servers`、Hermes YAML 注释保留型局部更新）。\n  - 「一键分发与同步」重构为**左侧客户端列表 + 右侧详情主从分栏视图**，默认聚焦已检测/已接入/自定义客户端并可按需展开未检测客户端；右侧支持行内修改路径与一键恢复默认路径、展示该客户端原生已配置 MCP 芯片，以及通过带行号只读抽屉查看原生配置文件原文。\n- **右侧滑出抽屉、带行号代码编辑器与工作台效率升级**\n  - 编辑/添加 MCP 与 HTTP API、工具级覆写、探测结果与工具清单查看、原生配置查看全部升级为**右侧滑出抽屉**，保留左侧主工作台上下文。\n  - 粘贴 JSON 与 OpenAPI 导入区引入**带行号同步滚动代码编辑器**，粘贴 JSON 支持边输入边实时识别 MCP 名称/数量或提示语法错误，并内置官方 MCP Registry 与 MCP.so 社区目录快捷入口（按语言自动切换中英文站）。\n  - 工具栏新增「全部 / 需要处理」分段计数筛选与「批量探测」并发探测按钮；`stdio` 上游启动前增加 `${userHome}` 自动展开及可执行文件/脚本/工作目录预检诊断，HTTP 探测遇到 404/405 自动补充 SSE 鉴权探针。",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.4.0"
         }
       ]
     },
@@ -1972,7 +1996,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 5,
-      "downloads": 265,
+      "downloads": 266,
       "categories": [
         "integrations",
         "tools"
@@ -2315,7 +2339,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 1,
-      "downloads": 95,
+      "downloads": 96,
       "categories": [
         "appearance",
         "workflow",
@@ -2539,7 +2563,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 8,
-      "downloads": 302,
+      "downloads": 303,
       "categories": [
         "workflow",
         "tools"
@@ -2597,8 +2621,8 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
-      "stars": 2,
-      "downloads": 193,
+      "stars": 3,
+      "downloads": 194,
       "categories": [
         "workflow",
         "tools"
@@ -2675,7 +2699,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 2,
-      "downloads": 311,
+      "downloads": 312,
       "categories": [
         "tools",
         "workflow"
@@ -2896,7 +2920,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 5,
-      "downloads": 518,
+      "downloads": 519,
       "categories": [
         "workflow",
         "interface"
@@ -3073,8 +3097,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 17,
-      "downloads": 9957,
+      "stars": 18,
+      "downloads": 9959,
       "categories": [
         "interface",
         "workflow"
@@ -3227,7 +3251,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 12,
+      "stars": 13,
       "downloads": 318,
       "categories": [
         "tools",
@@ -3285,7 +3309,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 11,
-      "downloads": 954,
+      "downloads": 955,
       "categories": [
         "workflow",
         "tools"
@@ -3502,7 +3526,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 1,
-      "downloads": 183,
+      "downloads": 184,
       "categories": [
         "appearance",
         "interface"
