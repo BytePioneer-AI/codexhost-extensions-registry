@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T08:43:59.037Z",
+  "generatedAt": "2026-12-10T08:51:58.736Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1989,7 +1989,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 30,
+      "downloads": 31,
       "categories": [
         "integrations",
         "tools",
@@ -2333,7 +2333,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 7,
-      "downloads": 476,
+      "downloads": 477,
       "categories": [
         "interface"
       ],
@@ -3252,7 +3252,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7186,
+      "downloads": 7187,
       "categories": [
         "interface",
         "workflow"
