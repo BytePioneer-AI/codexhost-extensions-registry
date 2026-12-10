@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T08:18:50.261Z",
+  "generatedAt": "2026-12-10T08:22:05.853Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -296,7 +296,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 4,
-      "downloads": 42,
+      "downloads": 43,
       "categories": [
         "workflow"
       ],
@@ -1916,6 +1916,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "tools",
         "integrations"
@@ -2139,7 +2140,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 5,
-      "downloads": 455,
+      "downloads": 456,
       "categories": [
         "integrations",
         "tools",
