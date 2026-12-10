@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T14:56:47.108Z",
+  "generatedAt": "2026-12-10T14:58:30.218Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -570,7 +570,7 @@
     },
     {
       "id": "claude-brand",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "name": {
         "en": "Claude Logo",
         "zh-CN": "Claude 图标"
@@ -580,8 +580,8 @@
         "zh-CN": "将 CH Web 左上角与新对话区域的品牌替换为 Claude 星芒和字标。纯前端、无后台，不修改 CodexHost 主程序。"
       },
       "details": {
-        "en": "### Claude Logo\n\nA small, independent CH Web appearance extension.\n\n- Replaces the sidebar mark and CodexHost wordmark with the Claude spark and wordmark.\n- Replaces the new-conversation hero mark with the Claude spark.\n- Preserves original SVG nodes, layout, pointer events, and sidebar interactions.\n- Uses inline SVG vectors and requires no network requests, backend, settings, or host patches.\n\nThis is an unofficial community appearance extension and is not affiliated with or endorsed by Anthropic.",
-        "zh-CN": "### Claude 图标\n\n一个独立、轻量的 CH Web 外观扩展。\n\n- 将左上角图标与 CodexHost 字标替换为 Claude 星芒和字标。\n- 将新对话区域的图标替换为 Claude 星芒。\n- 保留原始 SVG 节点、布局、指针事件和侧栏交互。\n- 使用内嵌 SVG 矢量图形，无网络请求、无后台、无设置项，也不修改宿主文件。\n\n这是非官方社区外观扩展，与 Anthropic 无隶属关系，也未获得其背书。"
+        "en": "### Claude Logo\n\nA small, independent CH Web appearance extension.\n\n- Uses the Claude spark for both states of the left sidebar toggle, with no separate icon next to the Claude wordmark.\n- Replaces the new-conversation hero mark with the Claude spark.\n- Preserves the native sidebar button and its interactions.\n- Uses inline SVG vectors and requires no network requests, backend, settings, or host patches.\n\nThis is an unofficial community appearance extension and is not affiliated with or endorsed by Anthropic.",
+        "zh-CN": "### Claude 图标\n\n一个独立、轻量的 CH Web 外观扩展。\n\n- 左上角展开和收起侧栏都使用 Claude 星芒；Claude 字标旁不再单独显示图标。\n- 将新对话区域的图标替换为 Claude 星芒。\n- 保留原生侧栏按钮和交互。\n- 使用内嵌 SVG 矢量图形，无网络请求、无后台、无设置项，也不修改宿主文件。\n\n这是非官方社区外观扩展，与 Anthropic 无隶属关系，也未获得其背书。"
       },
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
@@ -592,12 +592,12 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/hhucz/codexhost-claude-brand/releases/download/v1.2.0/icon.png",
-      "downloadUrl": "https://github.com/hhucz/codexhost-claude-brand/releases/download/v1.2.0/claude-brand-1.2.0.zip",
-      "sha256": "c4da5e66ce20c1be6964ed21bc3fd73f137d345f74b017dc6d2fda17d3c242d2",
+      "icon": "https://github.com/hhucz/codexhost-claude-brand/releases/download/v1.2.1/icon.png",
+      "downloadUrl": "https://github.com/hhucz/codexhost-claude-brand/releases/download/v1.2.1/claude-brand-1.2.1.zip",
+      "sha256": "eafd2f51b85bd0ab9160d98174184d7026ba9d60325e9d9e84642db1c0e99be8",
       "slots": [],
       "publishedAt": "2026-11-29T09:54:46Z",
-      "updatedAt": "2026-11-29T09:54:46Z",
+      "updatedAt": "2026-12-10T14:56:35Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -606,6 +606,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.2.1",
+          "publishedAt": "2026-12-10T14:56:35Z",
+          "notes": "适配新版 CodexHost Web：侧栏展开和收起按钮统一使用 Claude 星芒，不改变原生按钮布局和交互。 / Use the Claude spark for both states of the CodexHost Web sidebar toggle without changing its layout or interaction.",
+          "url": "https://github.com/hhucz/codexhost-claude-brand/releases/tag/v1.2.1"
+        },
         {
           "version": "1.2.0",
           "publishedAt": "2026-11-29T09:54:46Z",
@@ -744,7 +750,7 @@
     },
     {
       "id": "claude-style-plus-plus",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "name": {
         "en": "Claude Style --",
         "zh-CN": "Claude Style --"
@@ -766,18 +772,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.7/icon.png",
+      "icon": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.8/icon.png",
       "screenshots": [
-        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.7/preview-light.png",
-        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.7/preview-dark.png"
+        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.8/preview-light.png",
+        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.8/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.7/claude-style-plus-plus-1.0.7.zip",
-      "sha256": "d196ad0d69dc66d06acab21a6a3b0c2446069c8f69ea362464a6de1bada53671",
+      "downloadUrl": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.8/claude-style-plus-plus-1.0.8.zip",
+      "sha256": "9babc18982b5be4bc5f955491037c7648f7ff2680b7f7488797b225d9cb594cd",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-29T09:54:48Z",
-      "updatedAt": "2026-11-29T09:54:48Z",
+      "updatedAt": "2026-12-10T14:56:35Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -788,6 +794,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.0.8",
+          "publishedAt": "2026-12-10T14:56:35Z",
+          "notes": "适配新版 CodexHost Web：侧栏展开和收起按钮统一使用 Claude 星芒，不改变原生按钮布局和交互。 / Use the Claude spark for both states of the CodexHost Web sidebar toggle without changing its layout or interaction.",
+          "url": "https://github.com/hhucz/claude-style-plus-plus/releases/tag/v1.0.8"
+        },
         {
           "version": "1.0.7",
           "publishedAt": "2026-11-29T09:54:48Z",
@@ -1642,7 +1654,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 10,
-      "downloads": 315,
+      "downloads": 314,
       "categories": [
         "workflow",
         "tools",
