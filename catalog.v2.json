@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T13:31:55.301Z",
+  "generatedAt": "2026-12-10T13:36:33.904Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -373,7 +373,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 7,
+      "stars": 8,
       "downloads": 819,
       "categories": [
         "analytics",
@@ -1369,7 +1369,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
-      "stars": 5,
+      "stars": 6,
       "downloads": 155,
       "categories": [
         "tools",
@@ -2700,7 +2700,7 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
-      "stars": 3,
+      "stars": 4,
       "downloads": 196,
       "categories": [
         "workflow",
@@ -2998,7 +2998,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
-      "stars": 5,
+      "stars": 6,
       "downloads": 528,
       "categories": [
         "workflow",
@@ -3177,7 +3177,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 20,
-      "downloads": 10044,
+      "downloads": 10045,
       "categories": [
         "interface",
         "workflow"
