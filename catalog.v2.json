@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T15:21:50.926Z",
+  "generatedAt": "2026-12-10T15:26:48.424Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2351,7 +2351,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 7,
-      "downloads": 484,
+      "downloads": 485,
       "categories": [
         "interface"
       ],
@@ -3130,7 +3130,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 2,
-      "downloads": 27,
+      "downloads": 28,
       "categories": [
         "interface"
       ],
@@ -3189,7 +3189,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 20,
-      "downloads": 10059,
+      "downloads": 10060,
       "categories": [
         "interface",
         "workflow"
@@ -3400,7 +3400,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 11,
-      "downloads": 966,
+      "downloads": 967,
       "categories": [
         "workflow",
         "tools"
