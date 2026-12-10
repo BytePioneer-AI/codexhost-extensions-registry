@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T03:51:52.203Z",
+  "generatedAt": "2026-12-10T03:56:54.186Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 7,
-      "downloads": 496,
+      "downloads": 498,
       "categories": [
         "interface",
         "workflow"
@@ -684,7 +684,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 5,
-      "downloads": 372,
+      "downloads": 373,
       "categories": [
         "appearance",
         "interface"
@@ -2203,7 +2203,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 3,
-      "downloads": 57,
+      "downloads": 58,
       "categories": [
         "interface"
       ],
@@ -2420,7 +2420,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "interface"
       ],
@@ -3098,7 +3098,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 16,
-      "downloads": 9943,
+      "downloads": 9944,
       "categories": [
         "interface",
         "workflow"
@@ -3179,7 +3179,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 1,
-      "downloads": 6912,
+      "downloads": 6932,
       "categories": [
         "interface",
         "workflow"
@@ -3309,7 +3309,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 10,
-      "downloads": 953,
+      "downloads": 954,
       "categories": [
         "workflow",
         "tools"
