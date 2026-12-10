@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T08:42:02.437Z",
+  "generatedAt": "2026-12-10T08:43:59.037Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 6,
-      "downloads": 340,
+      "downloads": 341,
       "categories": [
         "workflow",
         "tools"
@@ -374,7 +374,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 7,
-      "downloads": 812,
+      "downloads": 813,
       "categories": [
         "analytics",
         "interface"
@@ -1642,7 +1642,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 9,
-      "downloads": 271,
+      "downloads": 272,
       "categories": [
         "workflow",
         "tools",
@@ -2146,7 +2146,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 5,
-      "downloads": 457,
+      "downloads": 459,
       "categories": [
         "integrations",
         "tools",
@@ -2333,7 +2333,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 7,
-      "downloads": 474,
+      "downloads": 476,
       "categories": [
         "interface"
       ],
@@ -2550,7 +2550,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 3,
-      "downloads": 254,
+      "downloads": 255,
       "categories": [
         "appearance",
         "interface",
@@ -2832,7 +2832,7 @@
     },
     {
       "id": "remu-studio",
-      "version": "0.3.12",
+      "version": "0.3.13",
       "name": {
         "en": "reMU Studio UI",
         "zh-CN": "reMU 界面美学工坊"
@@ -2856,18 +2856,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.12/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.13/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.12/screenshot-workspace-dark.png",
-        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.12/screenshot-studio-dark.png",
-        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.12/screenshot-workspace-light.png",
-        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.12/screenshot-native-dark-themes.png"
+        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.13/screenshot-workspace-dark.png",
+        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.13/screenshot-studio-dark.png",
+        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.13/screenshot-workspace-light.png",
+        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.13/screenshot-native-dark-themes.png"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.12/remu-studio.zip",
-      "sha256": "4c7e6b348845ff1733d94e4ae1052af481078d4032f879ac3bb59ff763b0e719",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.13/remu-studio.zip",
+      "sha256": "0f61d40d08e573372cde24566a5f271c878e8da0ca0fd155dbdda3f1c43ca679",
       "slots": [],
       "publishedAt": "2026-12-09T05:54:07Z",
-      "updatedAt": "2026-12-09T09:44:19Z",
+      "updatedAt": "2026-12-10T08:43:11Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2879,6 +2879,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.3.13",
+          "publishedAt": "2026-12-10T08:43:11Z",
+          "notes": "## 更新亮点 / Highlights\n\n### 1. 对话框回车仅换行（`⌘+Enter` / `Ctrl+Enter` 快捷发送）\n- 禁止在主窗口与分屏/浮窗对话框中直接按回车发送消息：普通 `Enter` 始终插入换行符（同时兼容 Chromium/Electron 与 Safari/WKWebView 的 Lexical 编辑器）。\n- 快捷发送在 **macOS** 上使用 `⌘+Enter`，在 **Windows/Linux** 上使用 `Ctrl+Enter`。\n- 完整保留中文/日文输入法组字选词回车，以及 `/` 命令、`@` 引用补全菜单高亮项回车确认；可在「reMU 界面工坊」随时开关。\n\n### 2. 两层标签栏分段状态排序 & 对话置顶\n- 在第一层（项目标签）与第二层（对话标签）右侧分别新增**分段排序**按钮，状态持久化保存。\n- 开启后标签不再紧贴左对齐排列，而是以清晰视觉间隔分为四段：\n  1. **已固定（Pin）标签**（置于最左侧分隔线前）\n  2. **最新有完成未读任务**（按最新完成时间倒序）\n  3. *(小段间隔)* → **正在运行 / 等待处理任务**\n  4. *(小段间隔)* → **已完成并已查看**\n- 第二层对话标签同步支持右键「固定对话标签 / 取消固定」与完全一致的四段分组逻辑。\n\n### 3. 更紧凑的标签布局 + 移除 `×` 按钮改为双击关闭\n- 全面收紧三层标签栏高度、内边距与单标签宽度，同屏可显示更多项目与对话标签，同时保留首词可读与滚轮横向滑动。\n- 移除三层标签上的 `×` 关闭按钮，改为**双击标签直接关闭**（内部追踪双击时序，即使首次点击触发 DOM 重绘也不丢击；已固定标签与主线根标签自动防误关，右键菜单与鼠标中键仍保留关闭入口）。\n\n## 校验 / Verification\n- `npm run typecheck && npm run build && npm test`（19/19 单元测试通过）\n- 无头 Chrome E2E 实测通过（macOS/Windows 回车换行与快捷发送、IME 与补全菜单兼容、次级分屏窗格、两层分段排序与间隔宽度、对话置顶、零 `×` 按钮、跨重绘双击关闭与固定标签防误关）\n- `remu-studio.zip` SHA-256: `0f61d40d08e573372cde24566a5f271c878e8da0ca0fd155dbdda3f1c43ca679`",
+          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.13"
+        },
         {
           "version": "0.3.12",
           "publishedAt": "2026-12-09T09:44:19Z",
@@ -2902,12 +2908,6 @@
           "publishedAt": "2026-12-09T05:54:07Z",
           "notes": "## What's New in v0.3.9\n\n### 中文更新说明\n- **修复 Windows 端与远程服务器文件查看/编辑问题**：\n  - 远程文件下载请求保留子路径 / Relay 前缀（改用相对 `api/workspace-file/download`），并自动将 Windows 反斜杠 `\\` 规范化为 POSIX `/`。\n  - 当 CodexHost 预览本身处于错误卡片态（`div[data-textpreview-failed]`）时不再误挂「编辑」按钮或覆盖 EmbedPDF 遮罩。\n  - 远程或受限 PDF 在 EmbedPDF 首次加载失败时自动回退至 CodexHost 原生 PDF 预览，并展示真实错误提示（手动重试失败时也提供一键回退按钮）。\n  - 补全远程会话判定（涵盖 `absolute` 范围与活跃远程会话），避免将远程 Linux 路径误发给本机 Windows 后端。\n- **修复少量本机文件误报「不存在」或「无法编辑」的问题**：\n  - 修复 Windows 前导斜杠盘符路径（`/C:/Users/...`）解析错误，支持 `file://` URI、Windows UNC（`\\\\server\\share`）、`~/` 主目录路径、`:line:col` 后缀容错以及文件名含字面 `%` 的地址解码。\n  - 支持 macOS/Linux 下 Unicode NFC/NFD 文件名自动回退查找。\n  - 新增 Windows 常见 UTF-16 LE / UTF-16 BE BOM 文本文件读写支持（不再误判为二进制文件）。\n  - 编辑器优先按目标文件所属会话解析对应项目 `cwd`（不再局限于当前焦点会话），若直读仍失败则自动回退通过 CodexHost 工作区文件流读取只读副本。\n- **React 挂载安全优化**：预览栏工具按钮改为纯尾部追加，避免在 React 管理的 header 节点间执行 `insertBefore`。\n\n### English Highlights\n- **Windows & Remote Server File Handling**: Normalizes Windows backslashes for remote POSIX peers, preserves subpath/Relay base URLs, skips mounting Edit/EmbedPDF over native error cards, auto-falls back to native PDF preview on remote download errors, and routes remote absolute paths safely.\n- **Local File Path & Encoding Fixes**: Strips leading slashes before Windows drive letters (`/C:/...`), supports `file://`, UNC, `~/`, `:line:col` suffixes, NFC/NFD Unicode fallback, and UTF-16 LE/BE BOM text files; resolves per-session workspace `cwd` with automatic read-only fallback via CodexHost's workspace file stream.",
           "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.9"
-        },
-        {
-          "version": "0.3.8",
-          "publishedAt": "2026-12-09T05:15:51Z",
-          "notes": "## What's New in v0.3.8\n\n### 中文更新说明\n- **正圆形对话头像与真圆形流光动效**：显式覆写宿主 `corner-shape: superellipse(1.5)` 为 `corner-shape: round` 并配合 `clip-path: circle(50%)` 裁切；抽取共享 `src/shared/working-rings.ts`，让侧栏、任务包、样式弹窗与「reMU 界面工坊」全部 8 种运行动效均渲染数学正圆形 SVG 环，彻底消除旋转晃动与圆角矩形畸变。\n- **插件页一键返回按钮**：在「reMU 界面工坊」左上角新增「← 返回对话」按钮，一键退出插件设置页并回到上次活跃会话。\n- **修复深色模式「原生默认配色」割裂发白**：修复基础主题 CSS 变量绑定在 `:root` 导致夜间模式顶部标签栏与左侧服务器栏呈亮白色的问题，原生主题现已完整适配深浅色模式。\n- **新增 5 套护眼夜间主题**：新增 **东京午夜（Tokyo Midnight）**、**北欧极夜（Nordic Aurora）**、**暮色丝绒（Rosé Velvet）**、**深夜苔林（Forest Matcha）**、**黑曜流金（Obsidian Amber）**，工坊画廊升级为对称 3×3 网格并同步至顶部快捷切换器。\n- **全新 README 与市场截图**：重新整理双语 README 并附 4 张高清预览图，补齐插件市场 `screenshots` 清单与 Release 图像资产。\n\n### English Highlights\n- **True Circular Avatars & Circular SVG Working Rings**: Overrides host `corner-shape: superellipse(1.5)` with `corner-shape: round` and circular clipping across all conversation avatars, and shares true geometric SVG `<circle>` working rings across the sidebar, Task Packs, modal previews, and Studio page gallery.\n- **Studio Page Back Button**: Adds a top-left **Back to Chat** button to `reMU Studio` to return immediately to your last active conversation.\n- **Native Dark Mode Fix & 5 New Dark-Crafted Themes**: Fixes bright white top/host tab bars when using **CodexHost Native** in Dark Mode, and adds 5 new low-glare dark palettes (**Tokyo Midnight**, **Nordic Aurora**, **Rosé Velvet**, **Forest Matcha**, **Obsidian Amber**).\n- **Refreshed README & Marketplace Screenshots**: Updated README with 4 showcase screenshots and marketplace-ready `manifest.json` metadata.",
-          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.8"
         }
       ]
     },
@@ -3171,7 +3171,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 18,
-      "downloads": 9981,
+      "downloads": 9982,
       "categories": [
         "interface",
         "workflow"
@@ -3252,7 +3252,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7185,
+      "downloads": 7186,
       "categories": [
         "interface",
         "workflow"
@@ -3325,7 +3325,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 13,
-      "downloads": 321,
+      "downloads": 323,
       "categories": [
         "tools",
         "workflow"
@@ -3382,7 +3382,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 11,
-      "downloads": 957,
+      "downloads": 958,
       "categories": [
         "workflow",
         "tools"
