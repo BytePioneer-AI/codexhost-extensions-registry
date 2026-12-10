@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T15:26:48.424Z",
+  "generatedAt": "2026-12-10T15:32:08.857Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 9,
-      "downloads": 514,
+      "downloads": 515,
       "categories": [
         "interface",
         "workflow"
@@ -3617,7 +3617,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 1,
-      "downloads": 190,
+      "downloads": 191,
       "categories": [
         "appearance",
         "interface"
