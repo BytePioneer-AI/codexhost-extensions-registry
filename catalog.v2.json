@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T08:32:05.495Z",
+  "generatedAt": "2026-12-10T08:42:02.437Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1900,7 +1900,7 @@
     },
     {
       "id": "magpie-manager",
-      "version": "1.6.3",
+      "version": "1.6.5",
       "name": {
         "en": "Magpie Manager",
         "zh-CN": "Magpie 管家"
@@ -1922,12 +1922,12 @@
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/magpie-manager/6857b786b4afa861be4244fb678ea5cb2ecc2f00/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/magpie-manager/releases/download/v1.6.3/magpie-manager-1.6.3.zip",
-      "sha256": "ae0b410f5f268c5044a2968b48e3f96cc7e13203d6a8b89a438398ae97ae0a79",
+      "icon": "https://raw.githubusercontent.com/mrytsr/magpie-manager/1d59349782cd3ab3f9a233fef76f8081677c5a6a/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/magpie-manager/releases/download/v1.6.5/magpie-manager-1.6.5.zip",
+      "sha256": "ffba7a146f654c85d83ee1af2a79683de1a069df8f8910f77d93afdc4f3eabca",
       "slots": [],
       "publishedAt": "2026-12-10T07:36:27Z",
-      "updatedAt": "2026-12-10T08:15:30Z",
+      "updatedAt": "2026-12-10T08:36:41Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1939,6 +1939,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.6.5",
+          "publishedAt": "2026-12-10T08:36:41Z",
+          "notes": "Widget 弹窗：Agent 下拉只显示已接管的 agent（走 magpie 网关路由），选 agent 后自动选中当前模型",
+          "url": "https://github.com/mrytsr/magpie-manager/releases/tag/v1.6.5"
+        },
         {
           "version": "1.6.3",
           "publishedAt": "2026-12-10T08:15:30Z",
@@ -1967,7 +1973,7 @@
     },
     {
       "id": "mcp-gateway",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "name": {
         "en": "MCP Unified Gateway",
         "zh-CN": "MCP 聚合网关"
@@ -1990,18 +1996,18 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/898cfcde2071b50c3ccfa340254c432c1da87ff7/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/f3b6211396e8b9f0c354addb924be4120b2327ff/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/898cfcde2071b50c3ccfa340254c432c1da87ff7/assets/preview-catalog.png",
-        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/898cfcde2071b50c3ccfa340254c432c1da87ff7/assets/preview-targets.png",
-        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/898cfcde2071b50c3ccfa340254c432c1da87ff7/assets/preview-smart-import.png",
-        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/898cfcde2071b50c3ccfa340254c432c1da87ff7/assets/preview-dark-drawer.png"
+        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/f3b6211396e8b9f0c354addb924be4120b2327ff/assets/preview-catalog.png",
+        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/f3b6211396e8b9f0c354addb924be4120b2327ff/assets/preview-targets.png",
+        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/f3b6211396e8b9f0c354addb924be4120b2327ff/assets/preview-smart-import.png",
+        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/f3b6211396e8b9f0c354addb924be4120b2327ff/assets/preview-dark-drawer.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.7.1/mcp-gateway-0.7.1.zip",
-      "sha256": "acf2247186a631e3ce3b99879efe050fceb6ed1e6cd42ba2684e4f4eb08bffc9",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.7.2/mcp-gateway-0.7.2.zip",
+      "sha256": "70691389f21285490891a49e38c263c01e9b0a3f3c1d272b656ec6bf3e114fa6",
       "slots": [],
       "publishedAt": "2026-12-05T06:12:53Z",
-      "updatedAt": "2026-12-10T08:15:13Z",
+      "updatedAt": "2026-12-10T08:40:12Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2013,6 +2019,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.7.2",
+          "publishedAt": "2026-12-10T08:40:12Z",
+          "notes": "## 0.7.2 更新内容\n\n- **后端端口冲突结构化诊断**：本地网关监听失败时自动记录结构化 `errorCode`（如 `EADDRINUSE` / `EACCES`），在端口被占用时自动探测本机下一个可用空闲端口 `suggestedPort`。\n- **全局启动异常诊断横幅与一键恢复**：\n  - 网关启动异常时在所有标签页顶部醒目展示诊断横幅，端口冲突场景明确提示占用端口号与排查建议，并展示原始错误信息。\n  - 提供**「一键改用空闲端口」**、**「重试启动」**与**「前往网关设置」**快捷操作。\n  - 顶栏状态徽章在端口冲突时升级为可点击的「端口 {port} 冲突」，悬浮可看完整报错，点击直达网关设置页。\n  - 设置页错误区同步升级为友好中英双语冲突提示。\n- **验证**：17/17 单元测试通过，已完成桌面端与 390px 移动端真实浏览器端到端实测，静态安全扫描 0 告警。",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.7.2"
+        },
         {
           "version": "0.7.1",
           "publishedAt": "2026-12-10T08:15:13Z",
@@ -2036,12 +2048,6 @@
           "publishedAt": "2026-12-07T04:24:55Z",
           "notes": "## 核心更新\n\n- **模式 A 零依赖 RSS / Atom / JSON Feed / Reddit 聚合引擎**（`backend/upstream-rss.mjs`）：纯 Node 22 ESM 零外部依赖，支持 RSS 2.0、Atom 1.0、JSON Feed 1.1 与 Reddit 公开 `.json`（带点赞/评论/Flair，失败自动回退 `.rss`），支持按需拉取 + 短期内存 TTL 缓存（零本地文章数据库）、`${ENV_VAR}` 私有请求头展开与 2 MiB 有界读取。\n- **恒定 3 个对外聚合工具**：无论管理多少条 RSS 源，对外固定仅暴露 `rss_list_feeds`、`rss_fetch_feeds`、`rss_fetch_item`，完整支持单工具开关、别名覆写、Token 估算、调试台试跑与审计日志；`rss_fetch_item` 内置 SSRF 防护与重定向安全校验。\n- **严格 `/mcp/c/<slug>` 分类作用域硬隔离**：无 RSS 源的分类零工具污染；有 RSS 源的分类强制锁定在当前分类内，拒绝跨分类参数与跨分类 `feedIds` 越权。\n- **纯治理工作台 + OPML 导入导出 + 智能导入识别**：新增「添加 RSS 源」右侧抽屉（12 款含 Reddit/HN/GitHub/AI 精选预设 + 手动表单 + OPML 批量导入/导出）、右侧「连通性诊断」抽屉（仅展示格式状态与最多 5 条验活样本，无信息流阅读 UI）以及 Smart Import 对 OPML、RSS 与 Reddit 板块链接的自动识别。",
           "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.6.0"
-        },
-        {
-          "version": "0.5.1",
-          "publishedAt": "2026-12-06T02:21:21Z",
-          "notes": "## 更新内容\n\n### 运行期 `${ENV_VAR}` 真实展开与 OAuth 占位符兼容\n- 上游 `stdio` MCP（`command`、`args`、`cwd`、`env`）、远程 `HTTP/SSE` MCP（`url`、`headers`）以及自定义 HTTP API（`url`、`headers`、`auth`）在运行期真正展开系统环境变量中的 `${ENV_VAR}`（不干扰 `${userHome}` 与 REST 路径模板 `{param}`），避免内置预设中的 `TAVILY_API_KEY: \"${TAVILY_API_KEY}\"` 或 `Bearer ${GITHUB_TOKEN}` 将真实环境变量覆盖为字面量。\n- 远程 MCP 鉴权识别自动忽略未展开的 `${VAR}` / `<REDACTED>` 占位符，未配置环境变量时可顺畅交由 OAuth 2.1 浏览器授权接管。\n\n### 全链路安全加固与协议边界修复\n- 新增纯 Node 有界 HTTP 响应流读取（`backend/http-utils.mjs`），为上游 HTTP MCP（4 MiB）、官方 MCP Registry（2 MiB）、OAuth 2.1 接口（512 KiB）与 CodexHost 本地会话接口（4 MiB）统一加上响应体体积上限并释放未消费响应流；为 `stdio` 子进程标准输出缓冲增加 16 MiB 防护上限与断管保护。\n- 修复 IPv6 监听地址（如 `::1`）在本地网关与前端拼接 URL 时缺少方括号导致的请求解析失败；按 JSON-RPC 2.0 规范对空批量请求 `[]` 返回 `-32600 Invalid Request`，并对非对象数组 `arguments` 增加类型校验。\n- 原子文件写入失败时自动清理 `.tmp` 临时文件；全面清洗 `bundle/import` 外部配置导入并过滤 `__proto__` / `constructor` / `prototype` 原型污染键，支持合并重映射 `toolOverrides` 与 `customTargets`，并提示含 `<REDACTED>` 的脱敏字段数量。\n- 修复 Codex TOML 单引号表头局部更新、Hermes YAML 同级注释保留与单行 `{ k: v }` 请求头解析，并移除后端重复函数声明。\n\n### 前端交互、CodexHost Web 侧边栏与移动端窄屏优化\n- 修复「网关与存储」手动粘贴 JSON 到导入框后「导入配置」按钮未即时解锁的问题；修复「调试与日志」在选中工具被删除后未自动回退到可用首项的问题。\n- 修复 CodexHost Web 左侧一级侧边栏深色模式在缺少 `--cx-page-*` 宿主变量时未回退深色底的问题，补全 `html[data-ds-dark-theme]` 监听与信号中止自动清理；加固全局快捷键（`/`、`N`、`R`、`Esc`）可见性与宿主焦点隔离，防止面板隐藏或焦点在宿主控件时误触发。\n- 为备份快照恢复补充二次确认弹窗，修复 OAuth 回调端口输入框敲键失焦与内置目标格式下拉框状态，消除右侧抽屉滑入半透明透影，补齐双语词条并加固 390px 移动窄屏防横向溢出。",
-          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.5.1"
         }
       ]
     },
