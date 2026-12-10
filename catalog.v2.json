@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T03:12:00.632Z",
+  "generatedAt": "2026-12-10T03:21:26.266Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -374,7 +374,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 7,
-      "downloads": 807,
+      "downloads": 808,
       "categories": [
         "analytics",
         "interface"
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 7,
-      "downloads": 494,
+      "downloads": 495,
       "categories": [
         "interface",
         "workflow"
@@ -684,7 +684,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 5,
-      "downloads": 371,
+      "downloads": 372,
       "categories": [
         "appearance",
         "interface"
@@ -1319,7 +1319,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 1,
-      "downloads": 72,
+      "downloads": 73,
       "categories": [
         "interface",
         "tools"
@@ -1370,7 +1370,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 5,
-      "downloads": 151,
+      "downloads": 153,
       "categories": [
         "tools",
         "workflow"
@@ -1580,7 +1580,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 2,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "integrations",
         "workflow",
@@ -1642,7 +1642,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 9,
-      "downloads": 255,
+      "downloads": 256,
       "categories": [
         "workflow",
         "tools",
@@ -2477,7 +2477,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 3,
-      "downloads": 248,
+      "downloads": 249,
       "categories": [
         "appearance",
         "interface",
@@ -2699,7 +2699,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 2,
-      "downloads": 309,
+      "downloads": 310,
       "categories": [
         "tools",
         "workflow"
@@ -3098,7 +3098,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 16,
-      "downloads": 9938,
+      "downloads": 9939,
       "categories": [
         "interface",
         "workflow"
@@ -3179,7 +3179,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 1,
-      "downloads": 6887,
+      "downloads": 6890,
       "categories": [
         "interface",
         "workflow"
