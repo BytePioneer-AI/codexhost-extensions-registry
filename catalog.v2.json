@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T03:06:26.783Z",
+  "generatedAt": "2026-12-10T03:12:00.632Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -374,7 +374,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 7,
-      "downloads": 806,
+      "downloads": 807,
       "categories": [
         "analytics",
         "interface"
@@ -1642,7 +1642,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 9,
-      "downloads": 253,
+      "downloads": 255,
       "categories": [
         "workflow",
         "tools",
@@ -2073,7 +2073,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 5,
-      "downloads": 444,
+      "downloads": 445,
       "categories": [
         "integrations",
         "tools",
@@ -3098,7 +3098,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 16,
-      "downloads": 9937,
+      "downloads": 9938,
       "categories": [
         "interface",
         "workflow"
@@ -3252,7 +3252,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 12,
-      "downloads": 308,
+      "downloads": 310,
       "categories": [
         "tools",
         "workflow"
