@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T07:16:41.218Z",
+  "generatedAt": "2026-12-10T07:21:41.633Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -3179,7 +3179,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7113,
+      "downloads": 7117,
       "categories": [
         "interface",
         "workflow"
