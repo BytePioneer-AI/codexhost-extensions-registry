@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T03:36:29.573Z",
+  "generatedAt": "2026-12-10T03:41:49.351Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -3039,7 +3039,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 2,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "interface"
       ],
@@ -3179,7 +3179,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 1,
-      "downloads": 6907,
+      "downloads": 6911,
       "categories": [
         "interface",
         "workflow"
@@ -3526,7 +3526,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 1,
-      "downloads": 181,
+      "downloads": 182,
       "categories": [
         "appearance",
         "interface"
@@ -3605,7 +3605,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 1,
-      "downloads": 72,
+      "downloads": 73,
       "categories": [
         "tools",
         "workflow"
