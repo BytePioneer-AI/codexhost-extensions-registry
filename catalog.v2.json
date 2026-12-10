@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T13:26:51.301Z",
+  "generatedAt": "2026-12-10T13:31:55.301Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -374,7 +374,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 7,
-      "downloads": 818,
+      "downloads": 819,
       "categories": [
         "analytics",
         "interface"
@@ -632,7 +632,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 1,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "interface",
         "appearance"
@@ -684,7 +684,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 6,
-      "downloads": 375,
+      "downloads": 376,
       "categories": [
         "appearance",
         "interface"
@@ -1087,7 +1087,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 1,
-      "downloads": 74,
+      "downloads": 75,
       "categories": [
         "workflow",
         "tools"
@@ -1642,7 +1642,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 10,
-      "downloads": 305,
+      "downloads": 307,
       "categories": [
         "workflow",
         "tools",
@@ -2642,7 +2642,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 8,
-      "downloads": 305,
+      "downloads": 306,
       "categories": [
         "workflow",
         "tools"
@@ -2778,7 +2778,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 2,
-      "downloads": 313,
+      "downloads": 314,
       "categories": [
         "tools",
         "workflow"
@@ -2999,7 +2999,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 5,
-      "downloads": 527,
+      "downloads": 528,
       "categories": [
         "workflow",
         "interface"
@@ -3177,7 +3177,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 20,
-      "downloads": 10043,
+      "downloads": 10044,
       "categories": [
         "interface",
         "workflow"
@@ -3258,7 +3258,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7510,
+      "downloads": 7511,
       "categories": [
         "interface",
         "workflow"
