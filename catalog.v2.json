@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T00:01:51.007Z",
+  "generatedAt": "2026-12-10T00:12:04.308Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2774,7 +2774,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-remu-studio",
       "stars": 1,
-      "downloads": 6,
+      "downloads": 7,
       "categories": [
         "appearance",
         "interface",
@@ -3178,7 +3178,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 1,
-      "downloads": 6793,
+      "downloads": 6804,
       "categories": [
         "interface",
         "workflow"
