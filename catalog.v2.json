@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T15:41:50.943Z",
+  "generatedAt": "2026-12-10T15:46:56.102Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -374,7 +374,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 9,
-      "downloads": 821,
+      "downloads": 822,
       "categories": [
         "analytics",
         "interface"
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 9,
-      "downloads": 516,
+      "downloads": 517,
       "categories": [
         "interface",
         "workflow"
@@ -1654,7 +1654,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 10,
-      "downloads": 319,
+      "downloads": 320,
       "categories": [
         "workflow",
         "tools",
@@ -2713,7 +2713,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 4,
-      "downloads": 197,
+      "downloads": 198,
       "categories": [
         "workflow",
         "tools"
@@ -3011,7 +3011,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 6,
-      "downloads": 530,
+      "downloads": 531,
       "categories": [
         "workflow",
         "interface"
@@ -3189,7 +3189,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 20,
-      "downloads": 10061,
+      "downloads": 10062,
       "categories": [
         "interface",
         "workflow"
@@ -3270,7 +3270,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7561,
+      "downloads": 7573,
       "categories": [
         "interface",
         "workflow"
@@ -3343,7 +3343,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 13,
-      "downloads": 334,
+      "downloads": 335,
       "categories": [
         "tools",
         "workflow"
