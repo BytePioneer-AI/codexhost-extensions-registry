@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T11:26:54.924Z",
+  "generatedAt": "2026-12-10T11:36:40.384Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1642,7 +1642,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 10,
-      "downloads": 284,
+      "downloads": 285,
       "categories": [
         "workflow",
         "tools",
@@ -1922,7 +1922,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 0,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "tools",
         "integrations"
@@ -2556,7 +2556,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 3,
-      "downloads": 256,
+      "downloads": 257,
       "categories": [
         "appearance",
         "interface",
@@ -3177,7 +3177,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 20,
-      "downloads": 10016,
+      "downloads": 10017,
       "categories": [
         "interface",
         "workflow"
@@ -3258,7 +3258,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7447,
+      "downloads": 7448,
       "categories": [
         "interface",
         "workflow"
