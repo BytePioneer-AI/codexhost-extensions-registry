@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T01:31:49.433Z",
+  "generatedAt": "2026-12-10T01:37:03.770Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -296,7 +296,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 4,
-      "downloads": 38,
+      "downloads": 39,
       "categories": [
         "workflow"
       ],
@@ -2073,7 +2073,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 5,
-      "downloads": 439,
+      "downloads": 440,
       "categories": [
         "integrations",
         "tools",
@@ -2856,7 +2856,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-extension-script-runner",
       "stars": 2,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "tools",
         "workflow"
@@ -3000,7 +3000,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 1,
-      "downloads": 352,
+      "downloads": 353,
       "categories": [
         "interface",
         "workflow"
@@ -3098,7 +3098,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 16,
-      "downloads": 9914,
+      "downloads": 9916,
       "categories": [
         "interface",
         "workflow"
@@ -3179,7 +3179,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 1,
-      "downloads": 6839,
+      "downloads": 6840,
       "categories": [
         "interface",
         "workflow"
