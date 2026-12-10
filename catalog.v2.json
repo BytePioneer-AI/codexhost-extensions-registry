@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T17:32:16.167Z",
+  "generatedAt": "2026-12-10T17:36:37.203Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1033,7 +1033,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 3,
-      "downloads": 103,
+      "downloads": 104,
       "categories": [
         "tools",
         "workflow"
@@ -3011,7 +3011,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 6,
-      "downloads": 533,
+      "downloads": 534,
       "categories": [
         "workflow",
         "interface"
