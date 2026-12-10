@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T09:51:45.111Z",
+  "generatedAt": "2026-12-10T10:01:49.609Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1900,7 +1900,7 @@
     },
     {
       "id": "magpie-manager",
-      "version": "1.6.5",
+      "version": "1.6.6",
       "name": {
         "en": "Magpie Manager",
         "zh-CN": "Magpie 管家"
@@ -1922,12 +1922,12 @@
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/magpie-manager/1d59349782cd3ab3f9a233fef76f8081677c5a6a/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/magpie-manager/releases/download/v1.6.5/magpie-manager-1.6.5.zip",
-      "sha256": "ffba7a146f654c85d83ee1af2a79683de1a069df8f8910f77d93afdc4f3eabca",
+      "icon": "https://raw.githubusercontent.com/mrytsr/magpie-manager/ad7baedc0323ce130863c0350c3967cb3ba9b8f5/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/magpie-manager/releases/download/v1.6.6/magpie-manager-1.6.6.zip",
+      "sha256": "b218230a78d9a733373bd41cfcc2df5386b12078e3c2ab25f50f8657e64a451b",
       "slots": [],
       "publishedAt": "2026-12-10T07:36:27Z",
-      "updatedAt": "2026-12-10T08:36:41Z",
+      "updatedAt": "2026-12-10T09:59:24Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1939,6 +1939,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.6.6",
+          "publishedAt": "2026-12-10T09:59:24Z",
+          "notes": "修复后端进程因未捕获异常频繁退出的问题（Backend stopped or could not start），添加全局错误防护确保后端持续运行。",
+          "url": "https://github.com/mrytsr/magpie-manager/releases/tag/v1.6.6"
+        },
         {
           "version": "1.6.5",
           "publishedAt": "2026-12-10T08:36:41Z",
@@ -1962,12 +1968,6 @@
           "publishedAt": "2026-12-10T07:36:27Z",
           "notes": "最新稳定版：测试连通按钮（Provider + Account 卡片）、移除状态行、移除登录/加账号模块",
           "url": "https://github.com/mrytsr/magpie-manager/releases/tag/v1.6.1"
-        },
-        {
-          "version": "1.4.8",
-          "publishedAt": "2026-12-10T05:14:47Z",
-          "notes": "全部功能可用版本：\n- Providers·账号：预设/自定义添加、本机扫描导入、链接导入、测试连通、删除、订阅账号列表、插件登录（OAuth 链接流）、订阅登录、续签/签到/切换\n- Agents：25 个托管 agent、内联切模型、断开\n- 概览：服务/网关、状态行、用量摘要、额度条、最近请求（折叠）\n- 维护：安装/升级/卸载、服务启停、Profiles、折叠日志、跨机迁移（备份/恢复）\n- 移动端卡片布局、防横向溢出",
-          "url": "https://github.com/mrytsr/magpie-manager/releases/tag/v1.4.8"
         }
       ]
     },
@@ -3171,7 +3171,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 19,
-      "downloads": 9999,
+      "downloads": 10001,
       "categories": [
         "interface",
         "workflow"
@@ -3252,7 +3252,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7274,
+      "downloads": 7307,
       "categories": [
         "interface",
         "workflow"
