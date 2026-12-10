@@ -1,0 +1,6 @@
+{
+  "id": "magpie-manager",
+  "repository": "https://github.com/mrytsr/magpie-manager",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
