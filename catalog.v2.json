@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T09:36:50.326Z",
+  "generatedAt": "2026-12-10T09:41:51.140Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -760,7 +760,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 45,
+      "downloads": 46,
       "categories": [
         "appearance",
         "interface"
@@ -814,7 +814,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 34,
+      "downloads": 35,
       "categories": [
         "appearance",
         "interface"
@@ -3171,7 +3171,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 19,
-      "downloads": 9994,
+      "downloads": 9995,
       "categories": [
         "interface",
         "workflow"
@@ -3252,7 +3252,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7250,
+      "downloads": 7251,
       "categories": [
         "interface",
         "workflow"
