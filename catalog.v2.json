@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T08:51:58.736Z",
+  "generatedAt": "2026-12-10T08:56:46.178Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -683,7 +683,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 5,
+      "stars": 6,
       "downloads": 374,
       "categories": [
         "appearance",
@@ -1642,7 +1642,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 9,
-      "downloads": 272,
+      "downloads": 273,
       "categories": [
         "workflow",
         "tools",
@@ -1916,7 +1916,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "tools",
         "integrations"
@@ -2333,7 +2333,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 7,
-      "downloads": 477,
+      "downloads": 478,
       "categories": [
         "interface"
       ],
@@ -3170,7 +3170,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 18,
+      "stars": 19,
       "downloads": 9982,
       "categories": [
         "interface",
@@ -3252,7 +3252,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7187,
+      "downloads": 7189,
       "categories": [
         "interface",
         "workflow"
@@ -3325,7 +3325,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 13,
-      "downloads": 323,
+      "downloads": 324,
       "categories": [
         "tools",
         "workflow"
