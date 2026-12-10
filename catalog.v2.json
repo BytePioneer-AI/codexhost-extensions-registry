@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T00:16:28.415Z",
+  "generatedAt": "2026-12-10T00:21:41.201Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2073,7 +2073,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 5,
-      "downloads": 432,
+      "downloads": 433,
       "categories": [
         "integrations",
         "tools",
@@ -2919,7 +2919,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 5,
-      "downloads": 511,
+      "downloads": 512,
       "categories": [
         "workflow",
         "interface"
@@ -3097,7 +3097,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 16,
-      "downloads": 9896,
+      "downloads": 9898,
       "categories": [
         "interface",
         "workflow"
@@ -3178,7 +3178,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 1,
-      "downloads": 6805,
+      "downloads": 6810,
       "categories": [
         "interface",
         "workflow"
@@ -3251,7 +3251,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 12,
-      "downloads": 300,
+      "downloads": 301,
       "categories": [
         "tools",
         "workflow"
