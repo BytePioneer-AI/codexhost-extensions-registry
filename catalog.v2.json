@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T16:56:56.118Z",
+  "generatedAt": "2026-12-10T17:06:53.039Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -71,7 +71,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 1,
-      "downloads": 31,
+      "downloads": 32,
       "categories": [
         "workflow",
         "tools",
@@ -1870,7 +1870,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 1,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "interface"
       ],
@@ -2007,7 +2007,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 35,
+      "downloads": 36,
       "categories": [
         "integrations",
         "tools",
@@ -2713,7 +2713,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 4,
-      "downloads": 198,
+      "downloads": 199,
       "categories": [
         "workflow",
         "tools"
@@ -3189,7 +3189,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 20,
-      "downloads": 10064,
+      "downloads": 10065,
       "categories": [
         "interface",
         "workflow"
