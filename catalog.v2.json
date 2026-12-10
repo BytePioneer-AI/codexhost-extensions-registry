@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T01:12:20.330Z",
+  "generatedAt": "2026-12-10T01:16:33.623Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 7,
-      "downloads": 491,
+      "downloads": 492,
       "categories": [
         "interface",
         "workflow"
@@ -1642,7 +1642,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 8,
-      "downloads": 245,
+      "downloads": 246,
       "categories": [
         "workflow",
         "tools",
@@ -3038,7 +3038,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 2,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "interface"
       ],
@@ -3097,7 +3097,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 16,
-      "downloads": 9907,
+      "downloads": 9909,
       "categories": [
         "interface",
         "workflow"
@@ -3251,7 +3251,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 12,
-      "downloads": 303,
+      "downloads": 304,
       "categories": [
         "tools",
         "workflow"
@@ -3308,7 +3308,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 10,
-      "downloads": 945,
+      "downloads": 946,
       "categories": [
         "workflow",
         "tools"
@@ -3384,7 +3384,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
       "stars": 1,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "workflow",
         "tools"
@@ -3444,7 +3444,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 1,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "workflow",
         "tools"
