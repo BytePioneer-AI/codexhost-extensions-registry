@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T12:02:45.602Z",
+  "generatedAt": "2026-12-10T12:07:08.761Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -19,6 +19,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
+      "stars": 3,
       "downloads": 20,
       "categories": [
         "tools",
@@ -69,6 +70,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
+      "stars": 1,
       "downloads": 28,
       "categories": [
         "workflow",
@@ -212,6 +214,7 @@
       },
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
+      "stars": 2,
       "downloads": 37,
       "categories": [
         "workflow",
@@ -582,6 +585,7 @@
       },
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
+      "stars": 0,
       "downloads": 77,
       "categories": [
         "appearance",
@@ -627,6 +631,7 @@
       },
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
+      "stars": 1,
       "downloads": 11,
       "categories": [
         "interface",
@@ -754,6 +759,7 @@
       },
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
+      "stars": 1,
       "downloads": 46,
       "categories": [
         "appearance",
@@ -807,6 +813,7 @@
       },
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
+      "stars": 0,
       "downloads": 35,
       "categories": [
         "appearance",
@@ -868,6 +875,7 @@
       },
       "author": "vv-get-ti",
       "repository": "https://github.com/vv-get-ti/claude-vps-bridge",
+      "stars": 6,
       "downloads": 6,
       "categories": [
         "workflow",
@@ -1012,6 +1020,7 @@
       },
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
+      "stars": 3,
       "downloads": 103,
       "categories": [
         "tools",
@@ -3168,7 +3177,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 20,
-      "downloads": 10019,
+      "downloads": 10020,
       "categories": [
         "interface",
         "workflow"
@@ -3249,7 +3258,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7478,
+      "downloads": 7488,
       "categories": [
         "interface",
         "workflow"
