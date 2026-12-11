@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T16:02:47.200Z",
+  "generatedAt": "2026-12-11T16:06:47.596Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -296,7 +296,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 4,
-      "downloads": 53,
+      "downloads": 54,
       "categories": [
         "workflow"
       ],
@@ -374,7 +374,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 10,
-      "downloads": 835,
+      "downloads": 836,
       "categories": [
         "analytics",
         "interface"
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 10,
-      "downloads": 533,
+      "downloads": 534,
       "categories": [
         "interface",
         "workflow"
@@ -1388,7 +1388,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 6,
-      "downloads": 159,
+      "downloads": 160,
       "categories": [
         "tools",
         "workflow"
@@ -1459,7 +1459,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 8,
-      "downloads": 62,
+      "downloads": 63,
       "categories": [
         "tools",
         "workflow"
@@ -1660,7 +1660,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 16,
-      "downloads": 440,
+      "downloads": 442,
       "categories": [
         "workflow",
         "tools",
@@ -2170,7 +2170,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 8,
-      "downloads": 495,
+      "downloads": 496,
       "categories": [
         "integrations",
         "tools",
@@ -3017,7 +3017,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 7,
-      "downloads": 544,
+      "downloads": 545,
       "categories": [
         "workflow",
         "interface"
@@ -3195,7 +3195,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 24,
-      "downloads": 10195,
+      "downloads": 10197,
       "categories": [
         "interface",
         "workflow"
@@ -3276,7 +3276,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 6,
-      "downloads": 8472,
+      "downloads": 8481,
       "categories": [
         "interface",
         "workflow"
@@ -3349,7 +3349,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 17,
-      "downloads": 362,
+      "downloads": 363,
       "categories": [
         "tools",
         "workflow"
