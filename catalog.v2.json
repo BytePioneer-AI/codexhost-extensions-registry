@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T18:41:41.850Z",
+  "generatedAt": "2026-12-11T18:54:12.588Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -328,6 +328,61 @@
           "publishedAt": "2026-12-11T11:58:14Z",
           "notes": "## 更好的插件（Better Plugins）v1.0.0\n\n面向 CodexHost（`manifestVersion: 2`）的首个正式发布版本：纯前端架构（`web` + `page`），零后台 Node 子进程，禁用即完整清理所有节点与标记。\n\n### 主要功能\n\n- **右侧会话旁「插件」原生同屏坞**：通过原生 `api.rightSidebar.registerTab` 注册，支持在看报告/对话的同时并行浏览其他已启用的 `page` 插件；每个插件在独立 Shadow DOM 中原样挂载，严守他人 UI 不改写。\n- **左侧栏插件标识、选择性折叠与自定义排序**：自动识别插件注入的左侧入口（`cx-ext-panel:*`）并可选展示拼图图标或轻标签；支持对任意官方与插件入口 `↑ / ↓` 排序与「直显 / 折叠进更多 / 隐藏」，兼容官方「全局面板」。\n- **悬浮挂件（`widget`）一键专注静默与逐项显隐**：支持在左侧「更多」浮层一键静默全部悬浮挂件，或在管理页按扩展逐项开关；仅通过标记隐藏外观，不销毁 Shadow DOM、不中断计时器等运行态。\n- **「插件」工作区顶部切页栏可视化整理**：支持对主界面「插件」顶部切页条进行 `↑ / ↓` 排序、折叠进「更多」浮层或隐藏，并始终锁定「插件中心」在首位。\n- **跨端独立管理页、运行体检与本地开发一键热重载**：在 Web 与 Codex Desktop 均可打开完整工作台，一屏查看全部扩展能力标签与后台状态、一键复制诊断摘要，并支持记住本机目录后一键原地热重载。\n\n### 安装与更新方式\n\n- **通过 GitHub 仓库导入（推荐，支持后续自动拉取更新）**：在 CodexHost「插件 → 导入插件 → GitHub 仓库」输入 `https://github.com/Star-Ring/better-plugins` 并启用。\n- **手动导入 ZIP**：下载下方 `better-plugins-1.0.0.zip`（包根包含 `manifest.json`），在 Desktop「设置 → 插件」或 Web「插件」工作区导入并启用。\n\n---\n\n### English Summary\n\nFirst public release of **Better Plugins (`better-plugins` v1.0.0)** — a lightweight, frontend-only (`web` + `page`, zero Node backend) CodexHost extension (`manifestVersion: 2`):\n\n- Native right-sidebar **Plugins** tab mounting enabled `page` plugins inside isolated Shadow DOM containers without modifying other plugins' UI.\n- Left-sidebar plugin badges (`cx-ext-panel:*`), non-destructive CSS `order` reordering, and per-entry tri-state visibility (**Show / More / Hide**).\n- Non-destructive one-click **Widget Focus Mute** & per-widget visibility toggles (preserves Shadow DOM and active timers).\n- **Plugins** workspace top tab bar organizer (reordering, overflow **More** popover, and hiding, with **Plugin Center** locked first).\n- Cross-platform standalone management `page` with runtime health check, copyable summary, and remembered one-click `localDir` dev hot-reload.",
           "url": "https://github.com/Star-Ring/better-plugins/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "better-text-generator",
+      "version": "1.0",
+      "name": {
+        "en": "Better Text Generator",
+        "zh-CN": "更好的文本生成器"
+      },
+      "description": {
+        "en": "Configure OpenAI-compatible/Anthropic API providers or reuse CodexHost models to generate session titles, Git commit messages, PR descriptions, branch names, and clean voice transcripts across Desktop and Web.",
+        "zh-CN": "更好的文本生成插件：通过配置自定义 API（OpenAI 兼容 / Anthropic）或直接复用 CodexHost 当前模型，跨 Desktop 与 Web 快速生成会话标题、Git 提交信息、PR 描述、分支名称并整理语音转写文本；支持单会话 AI/原生标题即时切换与可选生成工作台（Beta）。"
+      },
+      "details": {
+        "en": "## Better Text Generator for CodexHost\n\nGenerate short operational texts—**session titles**, **Git commit messages / PR descriptions / branch names**, **voice transcription cleanup**, and **quick short texts**—without spinning up a full coding agent.\n\n### Highlights\n\n- **Bring Your Own API or Reuse CodexHost Models**: Connect any OpenAI-compatible (`/v1/models`, `/v1/chat/completions`) or Anthropic (`/v1/messages`) endpoint (including local relays such as `http://localhost:11434/v1`), or route directly to models already connected in **CodexHost**.\n- **Global & Per-Session AI / Native Title Controls**: Switch globally between **Auto-First AI + Manual**, **Manual AI**, and **Native** titles, and toggle any session between custom AI and CodexHost native titles in its `...` More menu with automatic title snapshot & restore.\n- **Hideable Inline Controls**: Minimal `✦` buttons in session rows (auto-hide after first AI title), session `...` More menu (between Archive and Delete), chat composer toolbar, and Git commit boxes—all toggleable.\n- **Optional Generation Workbench (Beta)**: Disabled by default; enable in Settings to unlock the Workbench tab plus its draggable edge-tucked floating widget and keyboard shortcut.\n\n### Privacy & Credential Storage\n\n- API keys are persisted only in `$CODEXHOST_DATA_DIR/host-extension-data/better-text-generator/provider-credentials.json` with `0600` permissions and are never written to `settings.json` or returned to frontend views.",
+        "zh-CN": "## 更好的文本生成器（Better Text Generator）\n\n无需启动完整的编程智能体，即可快速生成日常开发中的轻量短文本：**会话标题**、**Git 提交信息 / Pull Request 描述 / 分支名称**、**语音转写文本整理**与**自由短文本**。\n\n### 核心特性\n\n- **自定义 API 与 CodexHost 当前模型双轨支持**：支持任意 OpenAI 兼容接口（含 `http://localhost:11434/v1` 等本地模型服务、Ollama、DeepSeek、OpenRouter 等）与 Anthropic 接口，也可直接选用当前 **CodexHost** 已接入的原生与 Harness 模型。\n- **总开关 + 单会话 AI / 原生真实切换**：全局自由切换「新会话自动生成 + 手动生成」「仅手动 AI 生成」或「使用原生标题」；在任意会话「更多 (`...`)」菜单中可在自定义 AI 标题与 CodexHost 原生标题间真实切换并自动保留/还原原标题。\n- **可隐藏的多处内联按键**：支持在会话行前（首次生成标题后自动隐藏）、会话「更多」菜单（归档与删除之间）、聊天输入框工具栏与 Git 提交框旁一键触发生成，随时可一键隐藏。\n- **可选生成工作台（Beta）**：默认关闭，按需在设置中开启后解锁顶部工作台标签页，以及可拖动贴边半隐藏的右下角悬浮挂件与快捷键。\n\n### 隐私与凭据安全\n\n- 所有 API 密钥仅保存在 `$CODEXHOST_DATA_DIR/host-extension-data/better-text-generator/provider-credentials.json`（`0600` 权限），绝不写入 `settings.json`，也不会以明文形式下发到前端页面。"
+      },
+      "author": "Star-Ring",
+      "repository": "https://github.com/Star-Ring/better-text-generator",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/Star-Ring/better-text-generator/releases/download/v1.0/icon.png",
+      "screenshots": [
+        "https://github.com/Star-Ring/better-text-generator/releases/download/v1.0/screenshot-page.png",
+        "https://github.com/Star-Ring/better-text-generator/releases/download/v1.0/screenshot-wizard.png",
+        "https://github.com/Star-Ring/better-text-generator/releases/download/v1.0/screenshot-workbench.png"
+      ],
+      "downloadUrl": "https://github.com/Star-Ring/better-text-generator/releases/download/v1.0/better-text-generator-1.0.zip",
+      "sha256": "b1161eaaa6a9b7544646c70564ec83680c7b768f81470e33c206be95d0c4b5a7",
+      "slots": [],
+      "publishedAt": "2026-12-11T11:45:43Z",
+      "updatedAt": "2026-12-11T11:45:43Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "widget": 1,
+        "desktop": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0",
+          "publishedAt": "2026-12-11T11:45:43Z",
+          "notes": "## 更好的文本生成器（Better Text Generator）v1.0\n\n面向 **CodexHost（Codex Desktop & CH Web）** 的统一 Host 插件（`manifestVersion: 2`），无需启动完整编程智能体即可通过自定义 API 或复用 CodexHost 当前模型完成轻量短文本生成。\n\n### 核心功能\n- **双轨模型来源**：支持任意 OpenAI 兼容（`/v1/models`, `/v1/chat/completions`）或 Anthropic（`/v1/messages`）接口，也可直接复用 CodexHost 当前已接入模型；两步式连接与用途分配向导。\n- **全局与单会话 AI / 原生标题控制**：默认支持「新会话自动生成 + 手动生成」，也可切换为仅手动或原生模式；在任意会话 `...` 菜单中可在自定义 AI 标题与 CodexHost 原生标题间真实切换并自动保留/还原原标题。\n- **可隐藏的多处快捷按键**：侧栏会话行前 `✦`（首次生成后可自动隐藏）、会话「更多」菜单、输入框工具栏与 Git 提交框内联按钮。\n- **可选生成工作台（Beta）**：默认关闭，在设置中手动开启后解锁「生成工作台」标签页（支持会话标题、Commit/PR/分支名、语音转写整理、自由短文本与段落级流式输出）及其右下角可拖动贴边悬浮窗与快捷键。\n- **隐私与安全**：API 密钥仅保存在本机 `$CODEXHOST_DATA_DIR/host-extension-data/better-text-generator/provider-credentials.json`（`0600` 权限），绝不写入 `settings.json` 或回传前端。\n\n### 安装与自动更新\n- **GitHub 直接导入（推荐，支持后续一键拉取更新）**：在 CodexHost 插件中心选择「导入插件 → GitHub」，填入 `Star-Ring/better-text-generator` 或 `https://github.com/Star-Ring/better-text-generator`。\n- **离线 ZIP 导入**：下载下方资产 `better-text-generator-1.0.zip`（SHA-256: `b1161eaaa6a9b7544646c70564ec83680c7b768f81470e33c206be95d0c4b5a7`）并在插件中心导入启用。",
+          "url": "https://github.com/Star-Ring/better-text-generator/releases/tag/v1.0"
         }
       ]
     },
@@ -1713,7 +1768,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 16,
-      "downloads": 448,
+      "downloads": 449,
       "categories": [
         "workflow",
         "tools",
@@ -3248,7 +3303,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 24,
-      "downloads": 10200,
+      "downloads": 10201,
       "categories": [
         "interface",
         "workflow"
