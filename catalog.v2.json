@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T10:36:30.991Z",
+  "generatedAt": "2026-12-11T10:41:48.408Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 6,
-      "downloads": 356,
+      "downloads": 357,
       "categories": [
         "workflow",
         "tools"
@@ -1660,7 +1660,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 14,
-      "downloads": 417,
+      "downloads": 418,
       "categories": [
         "workflow",
         "tools",
@@ -2170,7 +2170,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 8,
-      "downloads": 488,
+      "downloads": 489,
       "categories": [
         "integrations",
         "tools",
@@ -2357,7 +2357,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 8,
-      "downloads": 495,
+      "downloads": 496,
       "categories": [
         "interface"
       ],
@@ -2574,7 +2574,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 4,
-      "downloads": 275,
+      "downloads": 276,
       "categories": [
         "appearance",
         "interface",
@@ -3195,7 +3195,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 24,
-      "downloads": 10175,
+      "downloads": 10176,
       "categories": [
         "interface",
         "workflow"
@@ -3276,7 +3276,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 5,
-      "downloads": 8225,
+      "downloads": 8229,
       "categories": [
         "interface",
         "workflow"
@@ -3349,7 +3349,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 17,
-      "downloads": 350,
+      "downloads": 351,
       "categories": [
         "tools",
         "workflow"
