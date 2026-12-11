@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T05:36:35.468Z",
+  "generatedAt": "2026-12-11T05:46:33.683Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -638,7 +638,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 1,
-      "downloads": 13,
+      "downloads": 14,
       "categories": [
         "interface",
         "appearance"
@@ -826,7 +826,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 37,
+      "downloads": 38,
       "categories": [
         "appearance",
         "interface"
@@ -2568,7 +2568,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 4,
-      "downloads": 268,
+      "downloads": 269,
       "categories": [
         "appearance",
         "interface",
@@ -3189,7 +3189,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 22,
-      "downloads": 10138,
+      "downloads": 10139,
       "categories": [
         "interface",
         "workflow"
@@ -3270,7 +3270,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 4,
-      "downloads": 7831,
+      "downloads": 7851,
       "categories": [
         "interface",
         "workflow"
