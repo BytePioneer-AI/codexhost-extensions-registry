@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T07:51:30.687Z",
+  "generatedAt": "2026-12-11T07:57:03.781Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -215,7 +215,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
       "stars": 2,
-      "downloads": 37,
+      "downloads": 38,
       "categories": [
         "workflow",
         "tools",
@@ -975,7 +975,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 166,
+      "downloads": 167,
       "categories": [
         "appearance",
         "interface"
@@ -1523,7 +1523,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 138,
+      "downloads": 139,
       "categories": [
         "appearance",
         "interface"
@@ -3097,7 +3097,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 1,
-      "downloads": 356,
+      "downloads": 357,
       "categories": [
         "interface",
         "workflow"
@@ -3276,7 +3276,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 4,
-      "downloads": 8094,
+      "downloads": 8095,
       "categories": [
         "interface",
         "workflow"
