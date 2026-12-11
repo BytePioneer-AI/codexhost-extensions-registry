@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T19:42:04.277Z",
+  "generatedAt": "2026-12-11T19:46:35.619Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 6,
-      "downloads": 360,
+      "downloads": 361,
       "categories": [
         "workflow",
         "tools"
@@ -2465,7 +2465,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 9,
-      "downloads": 504,
+      "downloads": 505,
       "categories": [
         "interface"
       ],
