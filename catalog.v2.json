@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T19:26:42.107Z",
+  "generatedAt": "2026-12-11T19:31:47.613Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -3650,7 +3650,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 1,
-      "downloads": 26,
+      "downloads": 27,
       "categories": [
         "workflow",
         "tools"
@@ -3731,7 +3731,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 3,
-      "downloads": 200,
+      "downloads": 201,
       "categories": [
         "appearance",
         "interface"
