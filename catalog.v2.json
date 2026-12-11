@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T16:37:03.595Z",
+  "generatedAt": "2026-12-11T16:42:12.606Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2154,7 +2154,7 @@
     },
     {
       "id": "mcp-sync-hub",
-      "version": "2.7.5",
+      "version": "2.7.6",
       "name": {
         "en": "MCP Sync Hub",
         "zh-CN": "MCP 统一中心"
@@ -2177,15 +2177,15 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.5/icon.png",
+      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.6/icon.png",
       "screenshots": [
-        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.5/preview.png"
+        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.6/preview.png"
       ],
-      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.5/mcp-sync-hub-2.7.5.zip",
-      "sha256": "e05cdfaa262c37b7930bbf2c930e540f368add87ffc839509e9b82066db3ff70",
+      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.6/mcp-sync-hub-2.7.6.zip",
+      "sha256": "2faf8a7462ca6de645a0a410d205d5d401a1a515a54413543ad5b2b587e90bd8",
       "slots": [],
       "publishedAt": "2026-11-26T07:44:25Z",
-      "updatedAt": "2026-12-09T09:16:59Z",
+      "updatedAt": "2026-12-11T16:38:10Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2197,6 +2197,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "2.7.6",
+          "publishedAt": "2026-12-11T16:38:10Z",
+          "notes": "### ✨ AI 配置页主从重构与界面精修\n- **左右主从布局（Master-Detail）**：重构 AI 配置页为 `256px` 左侧客户端导航栏 + 右侧等高自适应详情工作区；左侧统一滚动展示已检测客户端与默认展开的淡色「未检测到的客户端」分组（隐藏多余竖向滚动条保持滚轮流畅），窄屏（`<= 760px`）自动折叠回顶部横向切换。\n- **画布层次与卡片去噪**：浅色模式画布升级为 `#f6f8fb` 衬托纯白卡片；将「配置路径」收拢进详情头部单行轻量条，去掉灰色全宽分隔带与冗余底部提示；MCP 开关卡片改为自适应多列网格（启用态浅蓝高亮、长名称完整显示），预览区「编辑」按钮降噪为柔和浅蓝强调态，突出全局主按钮焦点。\n- **原生配置只读预览升级**：MCP 下方新增当前 AI 真实原生配置文件只读预览（调用 `targets/read-raw`，支持 JSON/JSONC/TOML/YAML，含复制、「编辑」及异步竞态/卸载保护）；改为逐行网格渲染与自动软换行，彻底消除底部横向滚动条并确保行号与代码严格对齐。\n- **精简插件设置**：移除 `manifest.json` 中冗余的 WorkBuddy/CodeBuddy 目录输入框，统一通过 AI 配置页「修改路径」管理（保留环境变量与旧配置兼容）。\n\n### 🔍 三端本机 AI 识别与同步优化\n- **覆盖桌面端与多盘符安装**：在 [backend/detection.mjs](backend/detection.mjs) 中补齐与 CLI 共用配置的桌面客户端识别——Windows 商店 MSIX（Codex、Claude Desktop）、Windows 自定义盘符安装（通过开始菜单 `.lnk` 只读解析 + 真实文件校验，自动发现 `D:\\WorkBuddy`、`D:\\ VS Code` 等任意目录，并加入 `cacheMs` 级目录缓存去重）、macOS `.app` 大小写/Tauri 二进制与 `fnm`/`pnpm`/`mise`/`asdf`/`cargo`，以及 Linux Snap、Linuxbrew、`/usr/share/<app>`。\n- **仅发现配置默认参与同步**：将程序入口识别与配置文件发现分离，保留「已发现程序 / 仅发现配置 / 手动指定 / 安装状态未确认 / 未检测到程序」准确状态展示；「仅发现配置」目标默认开启「参与 MCP 统一管理」方便便携版与自定义安装开箱即用，同时永久记住用户的手动关闭选择。\n- **WorkBuddy / CodeBuddy 有效路径与单 AI 隔离写入**：WorkBuddy 路径按明确路径/运行目录与候选顺序解析并在切换路径或共享文件时暂停写入防误覆盖；单 AI MCP 开关通过 `servers/apply-single` 按目标隔离写入，不顺带改写其他 AI 待处理变更。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.5...v2.7.6",
+          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.6"
+        },
         {
           "version": "2.7.5",
           "publishedAt": "2026-12-09T09:16:59Z",
@@ -2220,12 +2226,6 @@
           "publishedAt": "2026-12-07T07:52:48Z",
           "notes": "### ⚡ 启动性能与后台稳定性修复\n- **非阻塞插件激活**：修复 `activate()` 在宿主启动阶段同步等待 `initAutoSync()` 扫描磁盘与设置读取导致的 `Backend activate timed out`（5 秒超时）问题；所有 RPC 处理器现改为立即注册，`initAutoSync()` 延后异步初始化，并补充 `disposed` 生命周期守卫、并发串行化与启动瞬态异常自动重试。\n\n### ✨ 视觉体系、图标与顶部排版精修\n- **全新钴蓝轨道同步环品牌图标**：重绘 `brandIcon()` 矢量图标并重新导出 `256×256` 透明圆角真抗锯齿 `assets/icon.png`，使宿主标签栏、插件标题栏与页头品牌标识高度统一；同步统一全站线性图标描边粗细（`1.8`）。\n- **视觉令牌与双模质感升级**：统一 Slate + Cobalt Blue 语义变量（阴影、焦环、开关轨道、遮罩层与边框），优化深色抽屉/弹窗对比度并移除抽屉程序聚焦误显的左边框，为数字计数/时间/协议标签补齐 `tabular-nums` 与等宽排版。\n- **顶部栏像素精修**：优化页头主次按钮尺寸（`13px` / `14px` 图标 / `10px` 间距）、Logo 与双行标题行高对齐、导航栏未选中 Tab 字重层级与压底指示线，并将右侧「● 自动同步」状态胶囊升级为可点击直达「自动同步」页。\n- **Toast 防遮挡定位**：将 Toast 浮层由右下角调整为顶部居中轻柔滑入，彻底解决遮挡右侧抽屉底部操作按钮及 AI 配置页底部按钮的问题。\n\n### 🧭 布局与组件交互优化\n- **AI 配置 MCP 卡片增强**：受管 MCP 卡片支持整卡点击快速切换（未托管卡片保持只读），开启态采用浅钴蓝高亮、关闭态标题降权，开关状态一目了然。\n- **行内键盘快捷操作与自动聚焦**：AI 配置文件路径编辑器点击「修改路径」自动聚焦末尾并支持 `Enter` 保存 / `Escape` 取消；「项目与备份」目录输入框支持 `Enter` 直接触发扫描。\n- **表单防误关与内联报错**：原生配置编辑器存在未保存修改时忽略遮罩层误点关闭；「编辑 MCP」抽屉补充 `role=\"alert\"` 内联错误横幅，失败时保留已填内容并在修改后自动清除。\n- **可访问性与多端细节**：补充 Toast `aria-live` 实时区域与弹窗关闭后焦点自动回退；多账号展开列表末行树状线精准收口（`└─`）；「自动同步 · 同步范围」改用真实 DOM 标题栏；优化移动端（`<= 768px`）右上角开关与 `···` 触控热区，实测横向溢出 `0px`。\n- **自动化测试**：补充激活非阻塞与全套前端交互/可访问性回归测试，共 **93 项自动化测试**全部通过。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.1...v2.7.2",
           "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.2"
-        },
-        {
-          "version": "2.7.1",
-          "publishedAt": "2026-12-06T15:57:08Z",
-          "notes": "### 🛠️ 稳定性、配置安全与交互体验全面加固\n- **编辑保存与抽屉交互修复**：\n  - 修复「编辑 MCP」普通编辑点击「保存」时因 `managed` 作用域错误导致的 `managed is not defined` 失败；\n  - 支持点击右侧抽屉外空白遮罩直接关闭「编辑 MCP」与「测试结果」抽屉，并防输入框划选拖出误关；\n  - 为普通保存、JSON/目标导入、删除与恢复弹窗补齐 `busy` 防重入锁，并在异步完成时校验 `state.modal === m`，防止旧请求关闭新打开的弹窗。\n- **归属权与内置 MCP 保护加固**：\n  - 批量移除改为严格校验目标当前归属权，不再误删同名另一账户在其他 AI 下的配置；\n  - 在应用单个、批量应用、全量同步与自动同步写入入口全面禁止覆盖所属 AI 的内置 MCP（如 Codex `node_repl`）。\n- **TOML / YAML / JSON 配置保真与写入安全**：\n  - 修复 Codex TOML 局部更新将多行字符串内示例表头误判为真实节区的问题，并在更新时完整保留非 transport 扩展字段（如 `startup_timeout_sec`、`enabled_tools`）与未知子表；落盘前复验生成的 TOML；\n  - 强化原生编辑器 TOML 严格校验，拦截空值（如 `model =`）与重复 key/表定义；\n  - 修复 Copilot 空工具白名单 `tools: []` 被错误扩大为 `[\"*\"]`；\n  - JSON 写回按适配器能力保留禁用态（`standard-json` / `antigravity-json` 正确写出禁用标记，不支持原生禁用的格式拒绝静默改写为启用）；\n  - Hermes 与 DeepSeek YAML 更新检测到 `mcp_servers` 含未加引号的 YAML anchor/alias（`&` / `*`）时拒绝重写，避免破坏节点类型；\n  - 原子写入改为重试瞬态文件锁并保留原文件权限 `mode`，移除可能截断原文件的直接覆写回退。\n- **Auto-Sync 与 OAuth 并发竞态修复**：\n  - 单个损坏 MCP 条目不再被 Auto-Sync 误判为删除并广播，改由 `invalid-entry` 熔断保护；\n  - 文件监听自写抑制窗口升级为内容哈希 + 窗口后复查，避免吞掉 1.8s 内的真实外部编辑；\n  - 修复 OAuth 取消/退出/删除时在途 `code exchange` 仍回写令牌的竞态；\n  - 修复 Probe 触发 OAuth 令牌续期后未同步更新原生 AI 配置的问题，并为后台轮换写回补齐自动备份；\n  - 为 OAuth discovery 与 DCR 流程增加总超时预算，避免串联回退长时间阻塞；\n  - 修复 401/403 探测结果被前端优先显示为「已连接」、Auto-Sync 快速连选目标丢失前一次选择，以及项目同步部分失败缺少错误提示与备份刷新的问题。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.0...v2.7.1",
-          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.1"
         }
       ],
       "featured": true,
@@ -3276,7 +3276,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 6,
-      "downloads": 8562,
+      "downloads": 8581,
       "categories": [
         "interface",
         "workflow"
