@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T07:16:35.300Z",
+  "generatedAt": "2026-12-11T07:21:32.262Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1660,7 +1660,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 13,
-      "downloads": 394,
+      "downloads": 396,
       "categories": [
         "workflow",
         "tools",
@@ -1940,7 +1940,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 10,
+      "downloads": 11,
       "categories": [
         "tools",
         "integrations"
@@ -3276,7 +3276,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 4,
-      "downloads": 8031,
+      "downloads": 8060,
       "categories": [
         "interface",
         "workflow"
@@ -3702,7 +3702,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 2,
-      "downloads": 76,
+      "downloads": 77,
       "categories": [
         "tools",
         "workflow"
