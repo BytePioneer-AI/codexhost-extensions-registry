@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T18:26:28.827Z",
+  "generatedAt": "2026-12-11T18:38:16.137Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -275,6 +275,59 @@
           "publishedAt": "2026-12-02T17:03:03Z",
           "notes": "## 1.2.2\n\n- By default, the composer pill now looks exactly like CH Web's own stats next to it. It uses the same font, size and grey text colour, has no background or border, and has the same hover highlight. All colours are removed.\n- The clock and timer icons are monochrome line icons instead of colour emoji.\n- New setting **Pill style**: *Plain* (default) or *Accent colours* (the coloured look of 1.1.1).\n\n### 中文\n- 默认情况下，输入框下方的标记现在与旁边 CH Web 自带的状态信息完全一致：相同的字体、字号和灰色文字，没有背景和边框，悬停效果也相同。所有颜色都已去掉。\n- 时钟和计时器图标改为单色线条图标，不再使用彩色 emoji。\n- 新增设置「标记样式」：朴素（默认）/ 彩色强调（即 1.1.1 的彩色样式）。",
           "url": "https://github.com/SgAlice/codexhost-background-shells/releases/tag/v1.2.2"
+        }
+      ]
+    },
+    {
+      "id": "better-plugins",
+      "version": "1.0.0",
+      "name": {
+        "en": "Better Plugins",
+        "zh-CN": "更好的插件"
+      },
+      "description": {
+        "en": "Lightweight plugin UX enhancer for CodexHost: side-by-side right-sidebar plugin dock (preserving original UI), left-sidebar badges/folding/ordering, non-destructive widget focus mute, Plugins workspace top tab bar organizer, and one-click local dev hot-reload with health check.",
+        "zh-CN": "CodexHost 纯前端零后台轻量插件体验增强套件：右侧会话旁插件同屏浏览（严守原 UI）、左侧栏插件标识/选择性折叠/自定义排序、悬浮挂件一键专注静默与逐项显隐、「插件」顶部切页栏可视化整理，以及本地目录一键热重载与运行体检。"
+      },
+      "details": {
+        "en": "## Better Plugins for CodexHost\n\nA lightweight, frontend-only extension (zero Node backend process) that enhances navigation, visibility, focus, and local plugin development across CodexHost Web and CodexHost Desktop Shell—without altering any other plugin's UI.\n\n### Key Features\n\n- **Right-Sidebar Side-by-Side Plugin Dock**: Registers a native **Plugins** tab via `api.rightSidebar.registerTab` (shown in the right-sidebar start page alongside Files, Terminal, Git, and Browser, plus an optional pinned strip shortcut). Mounts enabled `page` plugins inside isolated Shadow DOM containers with 100% original UI preserved.\n- **Left-Sidebar Badges, Selective Folding & Custom Ordering**: Automatically marks plugin-contributed left-sidebar entries (`cx-ext-panel:*`), lets you reorder any built-in or plugin button via non-destructive CSS order, and assign each entry to **Show**, **More**, or **Hide**.\n- **Non-Destructive Widget Focus Mute**: One-click **Focus Mute** hides all floating `widget` capsules (`[data-cx-host-widget]`)—or toggles individual widgets—via CSS markers without destroying Shadow DOM or interrupting timers.\n- **Plugins Workspace Top Tab Bar Organizer**: Reorder, fold into an overflow **More** popover, or hide low-frequency plugin tabs in `[data-plugins-section] [role=\"tablist\"]` while always keeping **Plugin Center** pinned first.\n- **One-Click Local Dev Hot-Reload & Runtime Health Check**: Inspect all installed extensions' capabilities and `backendState`, copy a clean health summary, and remember local folder paths to hot-reload `localDir` plugins in one click.\n\n### Notes\n\n- Pure frontend (`web` + `page`), zero background Node process.\n- Cleanly removes all DOM containers, markers, and styles when disabled or uninstalled.",
+        "zh-CN": "## 更好的插件（CodexHost）\n\n一款纯前端、零后台进程的轻量级 CodexHost 插件体验增强套件，贯通左侧全局导航、悬浮挂件、「插件」顶部切页栏、右侧会话工作区与本地开发调试，并严格保留其他插件的原有 UI 与样式。\n\n### 核心功能\n\n- **右侧会话旁「插件」同屏坞**：通过原生 `api.rightSidebar.registerTab` 在右侧栏「开始」页与顶栏快捷区注册「插件」入口，采用独立 **Shadow DOM 强隔离**原样挂载其他已启用 `page` 插件，看报告与用插件两不误，绝不改写他人插件 UI。\n- **左侧栏插件标识、选择性折叠与自定义排序**：自动识别插件注册的左侧导航按钮（`cx-ext-panel:*`）并可选展示极简拼图图标或轻量标签；支持对任意官方与插件入口进行 `↑ / ↓` 排序与**「直显 / 折叠进更多 / 隐藏」**，折叠项收入 CodexHost 风格的「更多 >」浮层或内联菜单。\n- **悬浮挂件（`widget`）一键专注静默 / 逐项显隐**：一键隐藏全部屏幕边缘悬浮球（或按扩展逐项开关），仅通过标记隐藏外观，**不销毁 Shadow DOM、不中断番茄钟等运行态**。\n- **「插件」工作区顶部切页栏可视化整理**：支持对主界面「插件」顶部切页栏进行 `↑ / ↓` 排序、收纳进「更多切页」浮层或隐藏（始终锁定保留「插件中心」在首位）。\n- **本地目录插件一键热重载 & 轻量运行体检**：在独立管理页一屏查看全部扩展的能力角标、后台进程状态与异常信息，支持一键复制体检摘要；记住本地开发插件目录路径，修改代码后一键热重载。\n\n### 说明\n\n- 纯前端架构（`web` + `page`），不启动任何 Node 后台子进程。\n- 禁用或卸载时自动完整回收全部挂载节点、DOM 标记与样式。"
+      },
+      "author": "Star-Ring",
+      "repository": "https://github.com/Star-Ring/better-plugins",
+      "stars": 0,
+      "categories": [
+        "interface",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/Star-Ring/better-plugins/releases/download/v1.0.0/icon.png",
+      "screenshots": [
+        "https://github.com/Star-Ring/better-plugins/releases/download/v1.0.0/screenshot-right-dock.png",
+        "https://github.com/Star-Ring/better-plugins/releases/download/v1.0.0/screenshot-left-more.png",
+        "https://github.com/Star-Ring/better-plugins/releases/download/v1.0.0/screenshot-customizer.png",
+        "https://github.com/Star-Ring/better-plugins/releases/download/v1.0.0/screenshot-page.png"
+      ],
+      "downloadUrl": "https://github.com/Star-Ring/better-plugins/releases/download/v1.0.0/better-plugins-1.0.0.zip",
+      "sha256": "e88127a0cc53c284c94952fe5928bf2a797a5e28c973f5eb1df534101d6fe049",
+      "slots": [],
+      "publishedAt": "2026-12-11T11:58:14Z",
+      "updatedAt": "2026-12-11T11:58:14Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-11T11:58:14Z",
+          "notes": "## 更好的插件（Better Plugins）v1.0.0\n\n面向 CodexHost（`manifestVersion: 2`）的首个正式发布版本：纯前端架构（`web` + `page`），零后台 Node 子进程，禁用即完整清理所有节点与标记。\n\n### 主要功能\n\n- **右侧会话旁「插件」原生同屏坞**：通过原生 `api.rightSidebar.registerTab` 注册，支持在看报告/对话的同时并行浏览其他已启用的 `page` 插件；每个插件在独立 Shadow DOM 中原样挂载，严守他人 UI 不改写。\n- **左侧栏插件标识、选择性折叠与自定义排序**：自动识别插件注入的左侧入口（`cx-ext-panel:*`）并可选展示拼图图标或轻标签；支持对任意官方与插件入口 `↑ / ↓` 排序与「直显 / 折叠进更多 / 隐藏」，兼容官方「全局面板」。\n- **悬浮挂件（`widget`）一键专注静默与逐项显隐**：支持在左侧「更多」浮层一键静默全部悬浮挂件，或在管理页按扩展逐项开关；仅通过标记隐藏外观，不销毁 Shadow DOM、不中断计时器等运行态。\n- **「插件」工作区顶部切页栏可视化整理**：支持对主界面「插件」顶部切页条进行 `↑ / ↓` 排序、折叠进「更多」浮层或隐藏，并始终锁定「插件中心」在首位。\n- **跨端独立管理页、运行体检与本地开发一键热重载**：在 Web 与 Codex Desktop 均可打开完整工作台，一屏查看全部扩展能力标签与后台状态、一键复制诊断摘要，并支持记住本机目录后一键原地热重载。\n\n### 安装与更新方式\n\n- **通过 GitHub 仓库导入（推荐，支持后续自动拉取更新）**：在 CodexHost「插件 → 导入插件 → GitHub 仓库」输入 `https://github.com/Star-Ring/better-plugins` 并启用。\n- **手动导入 ZIP**：下载下方 `better-plugins-1.0.0.zip`（包根包含 `manifest.json`），在 Desktop「设置 → 插件」或 Web「插件」工作区导入并启用。\n\n---\n\n### English Summary\n\nFirst public release of **Better Plugins (`better-plugins` v1.0.0)** — a lightweight, frontend-only (`web` + `page`, zero Node backend) CodexHost extension (`manifestVersion: 2`):\n\n- Native right-sidebar **Plugins** tab mounting enabled `page` plugins inside isolated Shadow DOM containers without modifying other plugins' UI.\n- Left-sidebar plugin badges (`cx-ext-panel:*`), non-destructive CSS `order` reordering, and per-entry tri-state visibility (**Show / More / Hide**).\n- Non-destructive one-click **Widget Focus Mute** & per-widget visibility toggles (preserves Shadow DOM and active timers).\n- **Plugins** workspace top tab bar organizer (reordering, overflow **More** popover, and hiding, with **Plugin Center** locked first).\n- Cross-platform standalone management `page` with runtime health check, copyable summary, and remembered one-click `localDir` dev hot-reload.",
+          "url": "https://github.com/Star-Ring/better-plugins/releases/tag/v1.0.0"
         }
       ]
     },
