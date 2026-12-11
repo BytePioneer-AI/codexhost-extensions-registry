@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T11:06:42.571Z",
+  "generatedAt": "2026-12-11T11:17:09.916Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -638,7 +638,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 1,
-      "downloads": 16,
+      "downloads": 17,
       "categories": [
         "interface",
         "appearance"
@@ -1660,7 +1660,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 14,
-      "downloads": 418,
+      "downloads": 419,
       "categories": [
         "workflow",
         "tools",
@@ -3195,7 +3195,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 24,
-      "downloads": 10177,
+      "downloads": 10178,
       "categories": [
         "interface",
         "workflow"
@@ -3276,7 +3276,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 5,
-      "downloads": 8250,
+      "downloads": 8251,
       "categories": [
         "interface",
         "workflow"
