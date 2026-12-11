@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T14:51:45.373Z",
+  "generatedAt": "2026-12-11T15:01:48.890Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -638,7 +638,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 1,
-      "downloads": 19,
+      "downloads": 20,
       "categories": [
         "interface",
         "appearance"
