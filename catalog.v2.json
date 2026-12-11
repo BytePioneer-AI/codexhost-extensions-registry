@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T08:51:30.373Z",
+  "generatedAt": "2026-12-11T09:01:33.121Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 6,
-      "downloads": 354,
+      "downloads": 355,
       "categories": [
         "workflow",
         "tools"
@@ -374,7 +374,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 10,
-      "downloads": 828,
+      "downloads": 829,
       "categories": [
         "analytics",
         "interface"
@@ -1660,7 +1660,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 14,
-      "downloads": 406,
+      "downloads": 408,
       "categories": [
         "workflow",
         "tools",
@@ -2170,7 +2170,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 8,
-      "downloads": 485,
+      "downloads": 486,
       "categories": [
         "integrations",
         "tools",
@@ -2300,7 +2300,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 3,
-      "downloads": 67,
+      "downloads": 68,
       "categories": [
         "interface"
       ],
@@ -2357,7 +2357,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 8,
-      "downloads": 492,
+      "downloads": 493,
       "categories": [
         "interface"
       ],
@@ -2574,7 +2574,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 4,
-      "downloads": 272,
+      "downloads": 273,
       "categories": [
         "appearance",
         "interface",
@@ -3017,7 +3017,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 7,
-      "downloads": 542,
+      "downloads": 543,
       "categories": [
         "workflow",
         "interface"
@@ -3406,7 +3406,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 13,
-      "downloads": 980,
+      "downloads": 981,
       "categories": [
         "workflow",
         "tools"
