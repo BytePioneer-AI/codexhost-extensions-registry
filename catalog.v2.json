@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T02:06:53.151Z",
+  "generatedAt": "2026-12-11T02:11:38.917Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -373,7 +373,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 9,
+      "stars": 10,
       "downloads": 824,
       "categories": [
         "analytics",
@@ -689,7 +689,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 6,
+      "stars": 7,
       "downloads": 378,
       "categories": [
         "appearance",
@@ -1654,7 +1654,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 10,
-      "downloads": 355,
+      "downloads": 356,
       "categories": [
         "workflow",
         "tools",
@@ -2086,7 +2086,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
-      "stars": 6,
+      "stars": 7,
       "downloads": 268,
       "categories": [
         "integrations",
@@ -2568,7 +2568,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 3,
-      "downloads": 265,
+      "downloads": 266,
       "categories": [
         "appearance",
         "interface",
@@ -3189,7 +3189,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 20,
-      "downloads": 10109,
+      "downloads": 10111,
       "categories": [
         "interface",
         "workflow"
