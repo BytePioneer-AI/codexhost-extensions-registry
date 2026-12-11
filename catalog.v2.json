@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T03:06:35.100Z",
+  "generatedAt": "2026-12-11T03:21:33.619Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1170,7 +1170,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 2,
-      "downloads": 45,
+      "downloads": 46,
       "categories": [
         "interface",
         "workflow"
@@ -3189,7 +3189,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 21,
-      "downloads": 10125,
+      "downloads": 10126,
       "categories": [
         "interface",
         "workflow"
@@ -3270,7 +3270,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 3,
-      "downloads": 7723,
+      "downloads": 7734,
       "categories": [
         "interface",
         "workflow"
