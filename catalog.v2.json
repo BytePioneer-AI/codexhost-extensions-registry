@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T19:31:47.613Z",
+  "generatedAt": "2026-12-11T19:36:42.662Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1147,7 +1147,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 3,
-      "downloads": 105,
+      "downloads": 106,
       "categories": [
         "tools",
         "workflow"
