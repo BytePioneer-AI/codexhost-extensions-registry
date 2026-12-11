@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T19:36:42.662Z",
+  "generatedAt": "2026-12-11T19:42:04.277Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -404,7 +404,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 4,
-      "downloads": 57,
+      "downloads": 58,
       "categories": [
         "workflow"
       ],
