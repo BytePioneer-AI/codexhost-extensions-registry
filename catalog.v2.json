@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T10:11:48.126Z",
+  "generatedAt": "2026-12-11T10:16:33.231Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -3622,7 +3622,7 @@
       },
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
-      "stars": 2,
+      "stars": 3,
       "downloads": 196,
       "categories": [
         "appearance",
