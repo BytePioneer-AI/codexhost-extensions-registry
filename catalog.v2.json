@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T09:01:33.121Z",
+  "generatedAt": "2026-12-11T09:06:46.779Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1176,7 +1176,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 2,
-      "downloads": 46,
+      "downloads": 47,
       "categories": [
         "interface",
         "workflow"
@@ -3276,7 +3276,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 5,
-      "downloads": 8167,
+      "downloads": 8184,
       "categories": [
         "interface",
         "workflow"
@@ -3702,7 +3702,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 2,
-      "downloads": 77,
+      "downloads": 78,
       "categories": [
         "tools",
         "workflow"
