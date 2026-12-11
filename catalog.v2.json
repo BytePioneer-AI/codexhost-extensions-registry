@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T08:36:30.353Z",
+  "generatedAt": "2026-12-11T08:41:54.188Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1523,7 +1523,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 139,
+      "downloads": 140,
       "categories": [
         "appearance",
         "interface"
@@ -1876,7 +1876,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 1,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "interface"
       ],
@@ -3195,7 +3195,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 24,
-      "downloads": 10165,
+      "downloads": 10166,
       "categories": [
         "interface",
         "workflow"
@@ -3276,7 +3276,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 5,
-      "downloads": 8164,
+      "downloads": 8165,
       "categories": [
         "interface",
         "workflow"
