@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T01:36:33.776Z",
+  "generatedAt": "2026-12-11T01:46:59.113Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1453,7 +1453,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 8,
-      "downloads": 55,
+      "downloads": 56,
       "categories": [
         "tools",
         "workflow"
@@ -1654,7 +1654,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 10,
-      "downloads": 350,
+      "downloads": 353,
       "categories": [
         "workflow",
         "tools",
@@ -2164,7 +2164,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 6,
-      "downloads": 475,
+      "downloads": 476,
       "categories": [
         "integrations",
         "tools",
@@ -2790,7 +2790,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 2,
-      "downloads": 316,
+      "downloads": 317,
       "categories": [
         "tools",
         "workflow"
@@ -3011,7 +3011,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 6,
-      "downloads": 536,
+      "downloads": 537,
       "categories": [
         "workflow",
         "interface"
@@ -3189,7 +3189,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 20,
-      "downloads": 10102,
+      "downloads": 10105,
       "categories": [
         "interface",
         "workflow"
@@ -3270,7 +3270,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7631,
+      "downloads": 7632,
       "categories": [
         "interface",
         "workflow"
