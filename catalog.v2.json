@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T21:11:56.186Z",
+  "generatedAt": "2026-12-11T22:16:29.434Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -694,7 +694,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 86,
+      "downloads": 87,
       "categories": [
         "appearance",
         "interface"
@@ -1147,7 +1147,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 3,
-      "downloads": 106,
+      "downloads": 107,
       "categories": [
         "tools",
         "workflow"
@@ -2032,7 +2032,7 @@
     },
     {
       "id": "magpie-manager",
-      "version": "1.6.6",
+      "version": "1.7.14",
       "name": {
         "en": "Magpie Manager",
         "zh-CN": "Magpie 管家"
@@ -2054,12 +2054,12 @@
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/magpie-manager/ad7baedc0323ce130863c0350c3967cb3ba9b8f5/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/magpie-manager/releases/download/v1.6.6/magpie-manager-1.6.6.zip",
-      "sha256": "b218230a78d9a733373bd41cfcc2df5386b12078e3c2ab25f50f8657e64a451b",
+      "icon": "https://raw.githubusercontent.com/mrytsr/magpie-manager/270cc04d818f9377259070b9ed7b1bda26bdc03c/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/magpie-manager/releases/download/v1.7.14/magpie-manager-1.7.14.zip",
+      "sha256": "0ecc7aa8930d5da8deda7f8f0421d74e389591befd5dc85e9e76facf88444174",
       "slots": [],
       "publishedAt": "2026-12-10T07:36:27Z",
-      "updatedAt": "2026-12-10T09:59:24Z",
+      "updatedAt": "2026-12-11T22:10:42Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2071,6 +2071,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.7.14",
+          "publishedAt": "2026-12-11T22:10:42Z",
+          "notes": "v1.7.x 系列改进汇总：\n\n**Providers·账号**\n- Provider/账号卡片测试按钮统一走 testProvider（等效 Provider 测试连通，含重试）\n- 账号卡片按钮整合：续签/签到/测试/删除，移除独立操作卡片\n- 移除登录/加账号模块、状态行\n\n**Widget 胶囊**\n- 官方 magpie logo（assets 路由 PNG）\n- 额度显示统一为已用百分比（月限优先，与 magpie statusline 语义一致）\n- 缓存优先渲染：agents/quotas/模型列表 localStorage 持久化，弹窗零 loading\n- Provider 选择：手动选定 > connected 推断 > 第一个；弹窗选择跨刷新记住\n- 弹窗定位修复（visibility hidden → 定位 → 显示，不再闪现在错误位置）\n\n**其他**\n- 后端全局错误防护（不再频繁 Backend stopped）\n- Agent 下拉只显示已接管（走 magpie 网关路由）的 agent",
+          "url": "https://github.com/mrytsr/magpie-manager/releases/tag/v1.7.14"
+        },
         {
           "version": "1.6.6",
           "publishedAt": "2026-12-10T09:59:24Z",
@@ -2094,12 +2100,6 @@
           "publishedAt": "2026-12-10T08:11:33Z",
           "notes": "维护者审核修复版：\n1. 修正 manifest.json repository 地址 → mrytsr/magpie-manager\n2. 清理 Release zip 中的未入库冗余文件（console/bundle.json、page/kernel.mjs 等），从 git archive 打包\n3. 更新 manifest.json details 为实际支持的管理功能",
           "url": "https://github.com/mrytsr/magpie-manager/releases/tag/v1.6.2"
-        },
-        {
-          "version": "1.6.1",
-          "publishedAt": "2026-12-10T07:36:27Z",
-          "notes": "最新稳定版：测试连通按钮（Provider + Account 卡片）、移除状态行、移除登录/加账号模块",
-          "url": "https://github.com/mrytsr/magpie-manager/releases/tag/v1.6.1"
         }
       ]
     },
@@ -3045,7 +3045,7 @@
     },
     {
       "id": "script-runner",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "name": {
         "en": "Package Script Runner",
         "zh-CN": "包脚本运行器"
@@ -3067,15 +3067,15 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-extension-script-runner/efe2595e84e1ca10991cb7be01cbe6e17795fe62/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-extension-script-runner/a50abc748c1a3742ba12768b4550d9dbb8ee7c74/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/mrytsr/codexhost-extension-script-runner/efe2595e84e1ca10991cb7be01cbe6e17795fe62/assets/preview.png"
+        "https://raw.githubusercontent.com/mrytsr/codexhost-extension-script-runner/a50abc748c1a3742ba12768b4550d9dbb8ee7c74/assets/preview.png"
       ],
-      "downloadUrl": "https://github.com/mrytsr/codexhost-extension-script-runner/releases/download/v1.0.15/script-runner-1.0.15.zip",
-      "sha256": "5eaaf6ff5838688c2e84f95d3e093b8079b129ab99b006dc1211b5ca1cc3fa59",
+      "downloadUrl": "https://github.com/mrytsr/codexhost-extension-script-runner/releases/download/v1.0.16/script-runner-1.0.16.zip",
+      "sha256": "09d0982f8b7144d0266ee06c94c1567110ac19ffb4993327f995649aaf43c708",
       "slots": [],
       "publishedAt": "2026-12-08T18:34:33Z",
-      "updatedAt": "2026-12-09T19:50:05Z",
+      "updatedAt": "2026-12-11T22:12:44Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3087,6 +3087,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.16",
+          "publishedAt": "2026-12-11T22:12:44Z",
+          "notes": "- 空闲脚本行不再显示 Run 文字，只留状态点（运行中 Stop / 退出码保留）\n- 入口胶囊与图标再缩小 25%\n- 最近执行过的脚本置顶并高亮（localStorage 本地记录，含终端执行路径）\n- 脚本列表整表缓存（stale-while-revalidate）：刷新后秒开，后台静默校验更新\n- 脚本列表为空或工作区没有 package.json 时入口禁用灰显\n- 修复菜单打开时滚动位置被轮询重置的问题；任务轮询首次成功后停止",
+          "url": "https://github.com/mrytsr/codexhost-extension-script-runner/releases/tag/v1.0.16"
+        },
         {
           "version": "1.0.15",
           "publishedAt": "2026-12-09T19:50:05Z",
@@ -3303,7 +3309,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 24,
-      "downloads": 10203,
+      "downloads": 10204,
       "categories": [
         "interface",
         "workflow"
