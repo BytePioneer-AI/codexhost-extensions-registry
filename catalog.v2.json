@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T08:21:51.646Z",
+  "generatedAt": "2026-12-11T08:26:24.896Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 10,
-      "downloads": 528,
+      "downloads": 529,
       "categories": [
         "interface",
         "workflow"
@@ -3195,7 +3195,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 23,
-      "downloads": 10163,
+      "downloads": 10164,
       "categories": [
         "interface",
         "workflow"
@@ -3348,7 +3348,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 16,
+      "stars": 17,
       "downloads": 347,
       "categories": [
         "tools",
