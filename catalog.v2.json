@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T02:56:36.654Z",
+  "generatedAt": "2026-12-11T03:01:48.169Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1453,7 +1453,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 8,
-      "downloads": 56,
+      "downloads": 57,
       "categories": [
         "tools",
         "workflow"
@@ -1653,7 +1653,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 12,
+      "stars": 13,
       "downloads": 363,
       "categories": [
         "workflow",
@@ -2350,7 +2350,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 7,
+      "stars": 8,
       "downloads": 488,
       "categories": [
         "interface"
@@ -3189,7 +3189,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 21,
-      "downloads": 10123,
+      "downloads": 10124,
       "categories": [
         "interface",
         "workflow"
@@ -3270,7 +3270,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 3,
-      "downloads": 7716,
+      "downloads": 7721,
       "categories": [
         "interface",
         "workflow"
@@ -3342,7 +3342,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 14,
+      "stars": 15,
       "downloads": 341,
       "categories": [
         "tools",
