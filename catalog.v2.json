@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T17:56:27.679Z",
+  "generatedAt": "2026-12-11T18:06:42.680Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -280,7 +280,7 @@
     },
     {
       "id": "big-feature-panel",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "name": {
         "en": "Crew",
         "zh-CN": "Crew"
@@ -301,18 +301,18 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.0/crew-icon.png",
+      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.1/crew-icon.png",
       "screenshots": [
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.0/crew-launch.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.0/crew-roles.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.0/crew-stages.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.0/crew-progress.png"
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.1/crew-launch.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.1/crew-roles.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.1/crew-stages.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.1/crew-progress.png"
       ],
-      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.0/crew.zip",
-      "sha256": "bc61e8ef90963e31b32fe6cea44f147417c6f347719dd05e03758fcf93fa9bd4",
+      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.1/crew.zip",
+      "sha256": "6f39e855ca778387284dd827b24c7b02c0ff851e53fef47105dc130c853c00cc",
       "slots": [],
       "publishedAt": "2026-12-04T08:09:37Z",
-      "updatedAt": "2026-12-10T19:20:02Z",
+      "updatedAt": "2026-12-11T18:00:58Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -324,6 +324,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.4.1",
+          "publishedAt": "2026-12-11T18:00:58Z",
+          "notes": "Crew follows CodexHost's light, dark, system, and custom color themes. The launcher, role and stage editors, and progress panel update when the Host theme changes.\n\n[Full changelog](https://github.com/merfmerfeg/codexhost-crew/compare/v1.4.0...v1.4.1)",
+          "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.4.1"
+        },
         {
           "version": "1.4.0",
           "publishedAt": "2026-12-10T19:20:02Z",
@@ -347,12 +353,6 @@
           "publishedAt": "2026-12-05T19:14:03Z",
           "notes": "# Crew 1.1.5\n\nThe coordinator now asks CodexHost for a one-time notification whenever it assigns work or sends a role a follow-up. Once its own work is done, the coordinator can end its turn while the role continues. The stage stays active in the Crew panel.\n\nWhen the role finishes or asks a question, the coordinator resumes and reads the thread before deciding what to do next. It reads a result immediately if the role has already stopped. If the notification times out while work is still running, the coordinator renews the watch.\n\nUpdate Crew from **Plugins → Marketplace**. New runs use the revised coordinator instructions.",
           "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.1.5"
-        },
-        {
-          "version": "1.1.4",
-          "publishedAt": "2026-12-05T17:28:41Z",
-          "notes": "# Crew 1.1.4\n\nCrew now provides revised English instructions for all five built-in roles and seven stages. Each role describes the executor's responsibilities, and each stage defines the work to deliver.\n\n- Architects weigh complexity against maintenance cost, document acceptable limitations, and ask about future plans when they affect a design decision.\n- Development and Code review cover project style, documentation, and practical use of SOLID. Upgrade checks begin with data or work in progress from the previous version.\n- Reviewers look for inputs that expose plausible errors. Testers record results by acceptance criterion and check calculated or generated content against its source.\n- When a finding introduces another deliverable, the coordinator identifies which acceptance criterion it affects and brings the broader work to the user for a decision.\n\nUpdate from **Plugins → Marketplace**. New runs use the revised defaults. Crew preserves edited prompts, custom roles and stages, presets, and the instructions already captured by existing runs.",
-          "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.1.4"
         }
       ]
     },
