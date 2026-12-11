@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T02:31:33.629Z",
+  "generatedAt": "2026-12-11T02:36:45.122Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2429,7 +2429,7 @@
       },
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
-      "stars": 2,
+      "stars": 3,
       "downloads": 98,
       "categories": [
         "appearance",
@@ -2654,7 +2654,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 8,
-      "downloads": 307,
+      "downloads": 308,
       "categories": [
         "workflow",
         "tools"
@@ -3010,8 +3010,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
-      "stars": 6,
-      "downloads": 537,
+      "stars": 7,
+      "downloads": 538,
       "categories": [
         "workflow",
         "interface"
@@ -3188,8 +3188,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 20,
-      "downloads": 10116,
+      "stars": 21,
+      "downloads": 10118,
       "categories": [
         "interface",
         "workflow"
@@ -3399,8 +3399,8 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 11,
-      "downloads": 969,
+      "stars": 12,
+      "downloads": 970,
       "categories": [
         "workflow",
         "tools"
@@ -3616,7 +3616,7 @@
       },
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
-      "stars": 1,
+      "stars": 2,
       "downloads": 192,
       "categories": [
         "appearance",
