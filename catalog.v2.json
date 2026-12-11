@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T13:41:42.039Z",
+  "generatedAt": "2026-12-11T13:46:31.923Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -3276,7 +3276,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 6,
-      "downloads": 8324,
+      "downloads": 8335,
       "categories": [
         "interface",
         "workflow"
@@ -3349,7 +3349,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 17,
-      "downloads": 357,
+      "downloads": 358,
       "categories": [
         "tools",
         "workflow"
