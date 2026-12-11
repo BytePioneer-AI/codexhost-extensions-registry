@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T03:21:33.619Z",
+  "generatedAt": "2026-12-11T03:31:52.090Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1654,7 +1654,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 13,
-      "downloads": 364,
+      "downloads": 367,
       "categories": [
         "workflow",
         "tools",
@@ -2351,7 +2351,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 8,
-      "downloads": 488,
+      "downloads": 489,
       "categories": [
         "interface"
       ],
@@ -3189,7 +3189,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 21,
-      "downloads": 10126,
+      "downloads": 10129,
       "categories": [
         "interface",
         "workflow"
@@ -3270,7 +3270,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 3,
-      "downloads": 7734,
+      "downloads": 7737,
       "categories": [
         "interface",
         "workflow"
@@ -3400,7 +3400,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 12,
-      "downloads": 970,
+      "downloads": 972,
       "categories": [
         "workflow",
         "tools"
