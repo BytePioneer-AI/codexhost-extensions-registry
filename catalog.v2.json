@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T08:31:29.300Z",
+  "generatedAt": "2026-12-11T08:36:30.353Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -696,7 +696,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 7,
-      "downloads": 381,
+      "downloads": 382,
       "categories": [
         "appearance",
         "interface"
@@ -1659,8 +1659,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 13,
-      "downloads": 403,
+      "stars": 14,
+      "downloads": 405,
       "categories": [
         "workflow",
         "tools",
@@ -1741,7 +1741,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 136,
+      "downloads": 137,
       "categories": [
         "appearance",
         "interface",
@@ -2574,7 +2574,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 4,
-      "downloads": 271,
+      "downloads": 272,
       "categories": [
         "appearance",
         "interface",
@@ -3194,8 +3194,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 23,
-      "downloads": 10164,
+      "stars": 24,
+      "downloads": 10165,
       "categories": [
         "interface",
         "workflow"
@@ -3275,8 +3275,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 4,
-      "downloads": 8153,
+      "stars": 5,
+      "downloads": 8164,
       "categories": [
         "interface",
         "workflow"
