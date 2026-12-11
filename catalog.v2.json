@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T16:32:54.804Z",
+  "generatedAt": "2026-12-11T16:37:03.595Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -296,7 +296,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 4,
-      "downloads": 54,
+      "downloads": 55,
       "categories": [
         "workflow"
       ],
@@ -1660,7 +1660,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 16,
-      "downloads": 446,
+      "downloads": 447,
       "categories": [
         "workflow",
         "tools",
@@ -3195,7 +3195,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 24,
-      "downloads": 10197,
+      "downloads": 10198,
       "categories": [
         "interface",
         "workflow"
@@ -3276,7 +3276,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 6,
-      "downloads": 8557,
+      "downloads": 8562,
       "categories": [
         "interface",
         "workflow"
@@ -3623,7 +3623,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 3,
-      "downloads": 199,
+      "downloads": 200,
       "categories": [
         "appearance",
         "interface"
