@@ -1,0 +1,6 @@
+{
+  "id": "better-text-generator",
+  "repository": "https://github.com/Star-Ring/better-text-generator",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
