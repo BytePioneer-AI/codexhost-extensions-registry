@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T18:38:16.137Z",
+  "generatedAt": "2026-12-11T18:41:41.850Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -825,7 +825,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 51,
+      "downloads": 52,
       "categories": [
         "appearance",
         "interface"
