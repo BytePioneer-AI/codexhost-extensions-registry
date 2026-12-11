@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T23:16:29.765Z",
+  "generatedAt": "2026-12-11T23:21:45.376Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2609,7 +2609,7 @@
     },
     {
       "id": "phone-tweaks",
-      "version": "1.8.1",
+      "version": "1.9.0",
       "name": {
         "en": "Phone Tweaks",
         "zh-CN": "手机版优化"
@@ -2630,12 +2630,12 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/127453bb7681a6cd7aa0fa8dcd9eee59b13edd21/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v1.8.1/phone-tweaks-1.8.1.zip",
-      "sha256": "97f98fa4b05dea73b0a93f0f627fb3a334b0d50d99740bf5ae43886e64f3792d",
+      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/e6f403d00da8200c23147579334e833b90031be9/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v1.9.0/phone-tweaks-1.9.0.zip",
+      "sha256": "50e9db9655430500510a7ee7c8522c5b0ea82a003790ea09c93bc9ee65b8dc55",
       "slots": [],
       "publishedAt": "2026-12-09T19:47:52Z",
-      "updatedAt": "2026-12-09T19:47:52Z",
+      "updatedAt": "2026-12-11T23:17:49Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2644,6 +2644,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.9.0",
+          "publishedAt": "2026-12-11T23:17:49Z",
+          "notes": "## phone-tweaks（手机版优化）v1.9.0\n\n新增：**隐藏上下文用量胶囊**（`hideContextPill`，默认开）——隐藏输入框上方 composer 底条里的上下文占用圆环胶囊。\n\n全部开关：返回键接管（开）/ 抽屉 logo 行 icon 控件（开）/ 侧边栏紧凑列表（开）/ 会话列表自动展开（关）/ 插件入口新窗口打开（开）/ 隐藏上下文用量胶囊（开）。",
+          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v1.9.0"
+        },
         {
           "version": "1.8.1",
           "publishedAt": "2026-12-09T19:47:52Z",
@@ -3309,7 +3315,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 24,
-      "downloads": 10204,
+      "downloads": 10205,
       "categories": [
         "interface",
         "workflow"
