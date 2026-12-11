@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T02:41:39.497Z",
+  "generatedAt": "2026-12-11T02:46:40.496Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 9,
-      "downloads": 520,
+      "downloads": 522,
       "categories": [
         "interface",
         "workflow"
@@ -1219,7 +1219,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
       "stars": 3,
-      "downloads": 236,
+      "downloads": 237,
       "categories": [
         "tools"
       ],
@@ -1654,7 +1654,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 11,
-      "downloads": 360,
+      "downloads": 361,
       "categories": [
         "workflow",
         "tools",
@@ -2430,7 +2430,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 3,
-      "downloads": 98,
+      "downloads": 100,
       "categories": [
         "appearance",
         "workflow",
@@ -3011,7 +3011,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 7,
-      "downloads": 538,
+      "downloads": 539,
       "categories": [
         "workflow",
         "interface"
@@ -3189,7 +3189,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 21,
-      "downloads": 10118,
+      "downloads": 10121,
       "categories": [
         "interface",
         "workflow"
@@ -3270,7 +3270,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7677,
+      "downloads": 7698,
       "categories": [
         "interface",
         "workflow"
@@ -3343,7 +3343,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 13,
-      "downloads": 339,
+      "downloads": 340,
       "categories": [
         "tools",
         "workflow"
@@ -3617,7 +3617,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 2,
-      "downloads": 192,
+      "downloads": 194,
       "categories": [
         "appearance",
         "interface"
