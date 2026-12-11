@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T04:26:44.307Z",
+  "generatedAt": "2026-12-11T04:31:27.205Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2850,14 +2850,14 @@
     },
     {
       "id": "remu-studio",
-      "version": "0.3.13",
+      "version": "0.3.14",
       "name": {
         "en": "reMU Studio UI",
         "zh-CN": "reMU 界面美学工坊"
       },
       "description": {
-        "en": "iCodexHost-inspired visual studio for CodexHost: 9 themes (incl. 5 dark-crafted palettes & fixed Dark Native), 48 icons, circular SVG working rings, Task Packs, 3-tier tabs with VS Code splits, pinnable floating sub-threads, offline EmbedPDF, and inline text editor.",
-        "zh-CN": "源自 iCodexHost (reMU) 的 CodexHost 界面美学与高效工作台：9 套视觉主题（含 5 套护眼夜间配色与深色原生适配）、48 款图标、正圆形 SVG 运行动效、项目任务包、三层联动标签与 VS Code 分屏、可置顶子对话浮窗、离线 EmbedPDF 与文本文件在线编辑保存。"
+        "en": "iCodexHost-inspired visual studio for CodexHost: 9 themes, 48 Nano Banana 3D & vector icons, circular SVG working rings, Task Packs, 3-tier tabs with VS Code splits, pinnable floating sub-threads, offline EmbedPDF, and inline text editor.",
+        "zh-CN": "源自 iCodexHost (reMU) 的 CodexHost 界面美学与高效工作台：9 套视觉主题、48 款 Nano Banana 3D 质感与矢量图标、正圆形 SVG 运行动效、项目任务包、三层联动标签与 VS Code 分屏、可置顶子对话浮窗、离线 EmbedPDF 与文本文件在线编辑保存。"
       },
       "details": {
         "en": "Brings the iCodexHost (reMU) visual craft and multi-tasking ergonomics to CodexHost Web and Desktop Shell.\n\n- **Nine Switchable Themes (Dark Mode First)**: Editorial Studio, Ambient Fluid, Tactical Instrument, CodexHost Native (full Light & Dark parity), plus 5 dark-crafted palettes — Tokyo Midnight, Nordic Aurora, Rosé Velvet, Forest Matcha, and Obsidian Amber.\n- **True Circular Avatars & SVG Working Rings**: 48 curated bundled vector icons across 6 categories, 16 adaptive Light/Dark colors, 4 icon coloring modes, 7 card border styles, 20+ stickers, crisp circular conversation avatars, 8 circular SVG working animations, and a dedicated dual-satellite relay orbit when a parent thread awaits running sub-threads.\n- **Three-Tier Connected Tabs, Task Packs & VS Code Splits**: Connected Project → Conversation → Sub-Thread tab rows with drag-to-reorder, cross-pane moves, arbitrary horizontal/vertical/grid splits, customizable sidebar Task Packs (`任务包`), and compact scrollable/customizable Host tabs.\n- **Smart Sub-Thread Folding & Pinnable Floating Windows**: Folds delegated child threads into right-aligned numeric badges; clicking focuses an open Tab or opens a draggable, always-on-top pinnable / Picture-in-Picture floating window.\n- **Offline EmbedPDF Viewer, Inline Text Editor & Quota Dock**: Replaces default PDF preview with bundled same-origin offline EmbedPDF (PDFium WASM), adds direct text/code/Markdown editing with atomic save & conflict guard, and docks the floating Quota Orb horizontally in the conversation footer.",
@@ -2874,18 +2874,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.13/icon.png",
+      "icon": "https://raw.githubusercontent.com/mythezone/codexhost-ext-remu-studio/5b72e94bc72d9868dd4bca70dacc000894cedee0/assets/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.13/screenshot-workspace-dark.png",
-        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.13/screenshot-studio-dark.png",
-        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.13/screenshot-workspace-light.png",
-        "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.13/screenshot-native-dark-themes.png"
+        "https://raw.githubusercontent.com/mythezone/codexhost-ext-remu-studio/5b72e94bc72d9868dd4bca70dacc000894cedee0/assets/screenshot-workspace-dark.png",
+        "https://raw.githubusercontent.com/mythezone/codexhost-ext-remu-studio/5b72e94bc72d9868dd4bca70dacc000894cedee0/assets/screenshot-studio-dark.png",
+        "https://raw.githubusercontent.com/mythezone/codexhost-ext-remu-studio/5b72e94bc72d9868dd4bca70dacc000894cedee0/assets/screenshot-workspace-light.png",
+        "https://raw.githubusercontent.com/mythezone/codexhost-ext-remu-studio/5b72e94bc72d9868dd4bca70dacc000894cedee0/assets/screenshot-native-dark-themes.png"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.13/remu-studio.zip",
-      "sha256": "0f61d40d08e573372cde24566a5f271c878e8da0ca0fd155dbdda3f1c43ca679",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/download/v0.3.14/remu-studio.zip",
+      "sha256": "5f3610300736ae0bdf10a168a9c3974b279eb90d5403ca0f4cd4fa8a34940731",
       "slots": [],
       "publishedAt": "2026-12-09T05:54:07Z",
-      "updatedAt": "2026-12-10T08:43:11Z",
+      "updatedAt": "2026-12-11T04:30:00Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2897,6 +2897,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.3.14",
+          "publishedAt": "2026-12-11T04:30:00Z",
+          "notes": "## v0.3.14 更新内容\n\n- **全新 48 款 Nano Banana 3D 质感图标系统（支持同步至 iCodexHost App）**：使用 Nano Banana 3 统一生成 6 大分类全套 48 款 Apple macOS / visionOS 空间质感 3D 微缩图标（`192×192` 透明底无白边 RGBA PNG，离线随扩展同源打包，深浅色主题自适应），并生成独立 App 同步清单 `assets/icons/index.json`；在「reMU 界面工坊」可一键在「Nano Banana 3D 质感模型」与「经典双色矢量图标」之间实时切换。\n- **归档对话自动从任务包与标签页清除**：结合 `watchTree` 归档状态、原生侧栏归档操作与已展开项目列表追踪，同步剔除本地 `meta-cache`——归档后的对话将自动从任务包（消除幽灵占位行并更新计数）、第二层对话标签、第三层子对话标签、置顶对话与空项目标签中清除；取消归档后自动恢复。\n- **修复切换标签被已归档对话卡住报错**：切换项目标签、关闭标签或点击「返回对话」前均自动跳过并清理已归档对话，自动切至同项目下一个可用会话；若远程对话在其他客户端被归档而触发宿主「已归档对话暂时无法查看」提示，将自动拦截并清理失效标签、切回可用会话。\n\n**SHA-256 (`remu-studio.zip`):** `5f3610300736ae0bdf10a168a9c3974b279eb90d5403ca0f4cd4fa8a34940731`",
+          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.14"
+        },
         {
           "version": "0.3.13",
           "publishedAt": "2026-12-10T08:43:11Z",
@@ -2920,12 +2926,6 @@
           "publishedAt": "2026-12-09T08:20:39Z",
           "notes": "## v0.3.10 更新内容\n\n### 1. 主机标签栏支持勾选显示 / 隐藏\n- 在侧栏主机标签右侧的 **筛选漏斗下拉菜单** 中新增 **「显示的主机标签」** 勾选区：勾选即显示、取消勾选即隐藏对应主机标签。\n- 若取消勾选了当前正在选中的主机标签，会自动平滑切回 **「全部」**，避免停留在不可见标签。\n- 存在被隐藏主机时，漏斗按钮会显示提示圆点，且下拉菜单头部提供一键 **「全部显示」** 快捷复位。\n- 隐藏列表持久化保存（并支持随 JSON 导入/导出），同时也可在 **「reMU 界面工坊」** 设置页中切换显示/隐藏；顺带修正中文宿主下 `本机` 主机键识别。\n\n### 2. 已归属项目的对话与外部「未归类」三层去重\n- **侧栏 DOM 去重**（`SidebarDedupManager`）：已归属到当前在线真实项目（含已折叠项目或项目任务包）的对话，不再重复出现在远程「未归类」或外部未分组列表中；若某外部未归类分组下所有已渲染对话均为重复项，会自动收起空分组。置顶区（`置顶`）不受影响，且一旦项目被移除会自动恢复显示，不会丢失孤立对话。\n- **索引层去重**（`SidebarIndex`）：扫描时真实项目始终优先于远程「未归类」兜底分组，避免兜底分组覆盖真实项目归属或把同一对话写入两处。\n- **顶部双层标签去重**（`split-model` / `workspace-tabs`）：打开或重归类对话时自动将其从 `__ungrouped__` 及远程「未归类」兜底标签中清理并合并至真实项目标签，空兜底标签自动关闭。\n\n---\n\n**SHA-256 (`remu-studio.zip`)**: `880829c4293f3fff3f44e90e421d663183b79b5ddb0285a10b148e82bc1142e2`",
           "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.10"
-        },
-        {
-          "version": "0.3.9",
-          "publishedAt": "2026-12-09T05:54:07Z",
-          "notes": "## What's New in v0.3.9\n\n### 中文更新说明\n- **修复 Windows 端与远程服务器文件查看/编辑问题**：\n  - 远程文件下载请求保留子路径 / Relay 前缀（改用相对 `api/workspace-file/download`），并自动将 Windows 反斜杠 `\\` 规范化为 POSIX `/`。\n  - 当 CodexHost 预览本身处于错误卡片态（`div[data-textpreview-failed]`）时不再误挂「编辑」按钮或覆盖 EmbedPDF 遮罩。\n  - 远程或受限 PDF 在 EmbedPDF 首次加载失败时自动回退至 CodexHost 原生 PDF 预览，并展示真实错误提示（手动重试失败时也提供一键回退按钮）。\n  - 补全远程会话判定（涵盖 `absolute` 范围与活跃远程会话），避免将远程 Linux 路径误发给本机 Windows 后端。\n- **修复少量本机文件误报「不存在」或「无法编辑」的问题**：\n  - 修复 Windows 前导斜杠盘符路径（`/C:/Users/...`）解析错误，支持 `file://` URI、Windows UNC（`\\\\server\\share`）、`~/` 主目录路径、`:line:col` 后缀容错以及文件名含字面 `%` 的地址解码。\n  - 支持 macOS/Linux 下 Unicode NFC/NFD 文件名自动回退查找。\n  - 新增 Windows 常见 UTF-16 LE / UTF-16 BE BOM 文本文件读写支持（不再误判为二进制文件）。\n  - 编辑器优先按目标文件所属会话解析对应项目 `cwd`（不再局限于当前焦点会话），若直读仍失败则自动回退通过 CodexHost 工作区文件流读取只读副本。\n- **React 挂载安全优化**：预览栏工具按钮改为纯尾部追加，避免在 React 管理的 header 节点间执行 `insertBefore`。\n\n### English Highlights\n- **Windows & Remote Server File Handling**: Normalizes Windows backslashes for remote POSIX peers, preserves subpath/Relay base URLs, skips mounting Edit/EmbedPDF over native error cards, auto-falls back to native PDF preview on remote download errors, and routes remote absolute paths safely.\n- **Local File Path & Encoding Fixes**: Strips leading slashes before Windows drive letters (`/C:/...`), supports `file://`, UNC, `~/`, `:line:col` suffixes, NFC/NFD Unicode fallback, and UTF-16 LE/BE BOM text files; resolves per-session workspace `cwd` with automatic read-only fallback via CodexHost's workspace file stream.",
-          "url": "https://github.com/mythezone/codexhost-ext-remu-studio/releases/tag/v0.3.9"
         }
       ]
     },
