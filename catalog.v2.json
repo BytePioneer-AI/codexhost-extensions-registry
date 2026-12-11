@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T06:51:49.738Z",
+  "generatedAt": "2026-12-11T06:56:45.722Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -622,18 +622,18 @@
     },
     {
       "id": "claude-effort-slider",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "name": {
         "en": "claude-effort-slider",
         "zh-CN": "claude-effort-slider"
       },
       "description": {
-        "en": "Replaces the reasoning-effort menu with a Codex-style centered slider card in Claude visual language. Best paired with Claude Style.",
-        "zh-CN": "将推理等级菜单替换为 Codex 风格的居中滑杆卡片，视觉采用 Claude 风格。搭配Claude风格主题食用风味更佳"
+        "en": "A Codex-style popover in Claude's visual language: a magnetic thinking slider, an in-place model list and a Fast bolt in one card. Runs on its own. Best paired with Claude Style.",
+        "zh-CN": "Claude 视觉风格的 Codex 式弹层：磁吸思考滑杆、同弹层模型列表与 Fast 闪电开关集于一张卡片，可独立运行。搭配Claude风格主题食用风味更佳"
       },
       "details": {
-        "en": "## claude-effort-slider\n\nTurns the native thinking-effort radio list into a **Codex-style centered slider card**, crafted in Claude's warm visual language (best paired with **Claude Style**):\n\n- **1:1 Centered Slider Card**: Crisp layered borders & elevation, large live tier title (`Minimal` / `Low` / `Medium` / `High` / `Max` / `Ultra`), and a `Model ›` row that opens the native model list with one click.\n- **Tactile Magnetic Detents & Spring Motion**: Strong detent snapping on every stop, silky pointer drag + click selection, and stays open after picking a tier (click outside or press `Esc` to dismiss).\n- **Maxed-Out Codex Flowing Shimmer**: Dragging to the top tier triggers the signature Codex flowing violet shimmer, aura pulse, and burst animation (switchable to Claude terracotta in Studio).\n- **Bilingual & Keyboard Complete**: Supports Follow Host / Chinese / English language switching, full keyboard navigation (`←/→/↑/↓`, `Home/End`, `Enter/Space`, `Esc`), and an `Auto` capsule when offered by the model. Models without reasoning tiers are untouched.\n\n### Works with claude-style\n\nWhen `claude-style` is enabled, the card reads its live `--dsw-*` tokens — terracotta accent, ivory or ink surfaces, frosted menus, corner presets, high-contrast, and reduced-motion flags. Standalone it falls back to a faithful Claude palette of its own.\n\n### Studio Page\n\nThe bundled page provides a live playground (4-tier Claude, 6-tier Codex, or Auto layouts; light/dark preview) and preferences synced instantly to Web: language, maxed-out animation style, color source, title typeface, composer pill badge, magnetic detents, and motion.\n\n> If you also run `model-tier-picker`, disable it before enabling this extension — both replace the same menu.",
-        "zh-CN": "## claude-effort-slider\n\n将原生的思考强度单选列表替换为 **Codex 同款居中滑杆卡片**，视觉采用 Claude 暖调编辑风格，**搭配Claude风格主题食用风味更佳**：\n\n- **1:1 居中滑杆卡片**：清晰的边框层级与多层阴影、顶部大号实时档位标题（极低 / 低 / 中 / 高 / 极高 / Ultra），以及一键呼出原生模型列表的 `模型名 ›` 行。\n- **强磁吸刻度与灵动弹簧动效**：每个档位具备清晰的阻尼吸附与回弹反馈，支持点击与顺滑拖拽；选完档位后保持浮层展开方便继续微调（点击外部或按 `Esc` 关闭）。\n- **拉满流光动效**：拖到最高档时触发 Codex 同款流光紫光带、呼吸光晕与脉冲动画（也可在设置页切换为 Claude 暖陶土风格）。\n- **双语切换与完整键盘支持**：支持跟随宿主 / 中文 / English 切换，支持 `←/→/↑/↓`、`Home/End`、`Enter/Space`、`Esc`，模型含 `自动 / Auto` 档时提供独立切换胶囊；无推理等级的模型保持原生不变。\n\n### 与 claude-style 协同\n\n启用 `claude-style` 后，卡片实时消费其 `--dsw-*` 令牌（暖陶土主色、浅深色表面、毛玻璃、圆角、高对比与减弱动效标记）；独立运行时自动使用内置 Claude 配色。\n\n### 独立配置与预览页\n\n内置页面提供实时预览台（6 档 Codex / 4 档 Claude / 含 Auto 布局、浅深色切换）与偏好设置，实时同步至 Web 主界面：语言、拉满动效风格、配色来源、标题字体、输入框徽标、磁吸与动效开关。\n\n> 若同时启用 `model-tier-picker`（思考换挡），请先关闭它——两者接管同一个菜单。"
+        "en": "## claude-effort-slider\n\nReplaces the composer model menu with a **Codex-style popover** in Claude's warm editorial look. Best paired with **Claude Style**.\n\n- **One popover, two views**: the thinking slider opens first. Click `Model ›` to switch to the model list in the same card; picking a model returns to the slider. Models without thinking tiers open the list directly.\n- **Model list**: follows the host order with favorites first, shows a search box above 8 models, keeps the refresh button, and lets you star or unstar a model in place.\n- **Fast & Ultrafast bolts**: top-left single bolt toggles `Fast`, and on Ultrafast-capable models a top-right twin bolt toggles `Ultrafast`. The active single or twin bolt mirrors on the composer button.\n- **Per-tier color spectrum & backwards particles**: every tier carries its own high-contrast color synced across title, model name, slider fill, and composer button (`Low` emerald → `Medium` golden amber → `High` terracotta → `Extra High` crimson → `Max` plum → `Ultra` flowing violet). Enabling `Fast` streams backwards particles in the current tier color; `Maxed + Fast` and `Ultrafast` accelerate and densify them.\n- **Tactile magnetic slider**: strong detents with spring snapping, locked card position once opened, and an `Auto` capsule when offered.\n- **Keyboard complete**: `←/→/↑/↓`, `Home/End`, `Enter/Space` on the slider; `↑/↓`, `Enter` in search, `Tab` cycling and `Esc` to close.\n- **Standalone**: built-in light and dark Claude palettes following the host theme. No other extension is required.\n\n### How it works\n\nFrontend only. It reads CodexHost's own model control and clicks its options, briefly opening the official menu invisibly, so selection, favorites, refresh and errors stay with CodexHost.\n\n### Studio Page\n\nA live playground (6-tier Codex, 4-tier Claude, or Auto layouts; light/dark; demo model list, Fast & Ultrafast bolts) plus preferences synced to Web: language, maxed-out animation style, title typeface, composer pill, magnetic detents and motion.\n\n> If you also run `intelligence-picker` or `model-tier-picker`, disable it first. They replace the same menu.",
+        "zh-CN": "## claude-effort-slider\n\n把输入框的模型菜单替换为 **Codex 式弹层**，视觉采用 Claude 暖调编辑风格，**搭配Claude风格主题食用风味更佳**。\n\n- **一个弹层、两个视图**：默认显示思考强度滑杆；点击 `模型名 ›` 在同一张卡片里切换到模型列表，选中模型后回到滑杆。没有思考档位的模型直接显示列表。\n- **模型列表**：沿用宿主顺序、收藏置顶；超过 8 个模型显示搜索框；保留刷新按钮；悬停即可收藏或取消收藏。\n- **Fast / Ultrafast 双闪电开关**：原生速度控件移入卡片——左上角单闪电切换 `Fast`，支持 Ultrafast 的模型在右上角提供独立双闪电切换 `Ultrafast`；开启后输入框模型名前同步显示单/双闪电。\n- **全档位高对比色阶与后退粒子**：各档位拥有独立简约配色（低翠绿→中浅金琥珀→高暖陶土→极高深绯红→最大兰紫→最高流光紫），标题、卡片模型名、滑杆与底部输入框模型名实时同步变色（浅/深色均满足高可读对比度）；开启 Fast 后填充呈现保色后退粒子流，拉满或开启 Ultrafast 粒子更密集且进一步加速。\n- **磁吸滑杆手感**：强磁吸刻度与弹簧回弹、点开后锁定卡片坐标不抽动，模型含 `自动 / Auto` 档时提供独立胶囊。\n- **完整键盘支持**：滑杆支持 `←/→/↑/↓`、`Home/End`、`Enter/Space`；列表支持 `↑/↓`、搜索框内 `Enter` 选中首项、`Tab` 循环焦点、`Esc` 关闭。\n- **独立运行**：内置浅色与深色两套 Claude 配色，自动跟随宿主明暗主题，不依赖其他扩展。\n\n### 实现方式\n\n纯前端扩展：读取 CodexHost 自带模型控件的状态，选择时点击它的选项（短暂在后台不可见地打开官方菜单），选择、收藏、刷新与错误提示仍由 CodexHost 负责。\n\n### 独立配置与预览页\n\n内置实时预览台（6 档 Codex / 4 档 Claude / 含 Auto 布局、浅深色切换，可体验模型列表与 Fast/Ultrafast 双闪电）与偏好设置，实时同步至 Web 主界面：语言、拉满动效风格、标题字体、输入框模型按钮、磁吸与动效开关。\n\n> 若同时启用 `intelligence-picker`（Codex 风格模型选择器）或 `model-tier-picker`（思考换挡），请先关闭它们——它们接管同一个菜单。"
       },
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
@@ -644,16 +644,16 @@
         "appearance"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.1.2/icon.png",
+      "icon": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.0/icon.png",
       "screenshots": [
-        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.1.2/preview-light.png",
-        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.1.2/preview-dark.png"
+        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.0/preview-light.png",
+        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.0/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.1.2/claude-effort-slider-v1.1.2.zip",
-      "sha256": "afff4d408f5c21144709922a57c471b7a0c9d100ee9cf0be32c421cdc577b977",
+      "downloadUrl": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.0/claude-effort-slider-v1.2.0.zip",
+      "sha256": "8108b24443aae6b7100106384c8cfc9ae2c32356df554f42c7e2fb441d3122f6",
       "slots": [],
       "publishedAt": "2026-12-07T13:02:09Z",
-      "updatedAt": "2026-12-07T13:02:09Z",
+      "updatedAt": "2026-12-11T06:54:58Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -664,6 +664,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-12-11T06:54:58Z",
+          "notes": "### 中文\n- **同弹层模型选择**：点击卡片内 `模型名 ›` 即可在同一张卡片内切换模型（收藏置顶、超过 8 个模型出现搜索框、保留刷新与悬停收藏、支持加载失败重试及同名模型回退宿主菜单），单次选中即直回滑杆不回弹；无思考档位的模型直接展示列表。\n- **Fast / Ultrafast 双闪电开关**：原生速度控件移入卡片——左上角单闪电切换 `Fast`，支持 Ultrafast 的模型在右上角提供独立双闪电切换 `Ultrafast`；开启后输入框模型名前同步显示单/双闪电。\n- **全档位高对比色阶与后退粒子**：各档位拥有独立简约配色（无灰绿 → 低翠绿 → 中浅金琥珀 → 高暖陶土 → 极高深绯红 → 最大兰紫 → 最高流光紫），标题、卡片模型名、滑杆与底部输入框模型名实时同步变色（浅/深色均满足 WCAG AA 可读性）；开启 Fast 后填充呈现保色后退粒子流，拉满或开启 Ultrafast 粒子更密集且加速后退。\n- **彻底独立运行与稳定性**：内置浅/深色两套 Claude 配色自动跟随宿主主题，不再依赖 `claude-style`（仅保留推荐搭配文字说明）；打开弹层后锁定锚点坐标消除卡片抽动，并通过 Top Layer 语义挂载避免误触宿主界面遮挡判定。\n\n### English\n- **In-popover model selector**: click `Model ›` to switch models inside the same card (favorites pinned first, search box above 8 models, refresh, in-place starring, provider warning/retry notices, and safe handoff for ambiguous duplicate names); selecting a model returns to the slider in one click. Models without thinking tiers open the list directly.\n- **Fast & Ultrafast dual bolts**: standalone speed controls move into the card — top-left single bolt toggles `Fast`, and on Ultrafast-capable models a distinct top-right twin bolt toggles `Ultrafast`, mirrored on the composer button.\n- **Per-tier high-contrast spectrum & backwards particles**: each tier carries a distinct minimalist WCAG AA color synced across title, card model row, slider fill, and composer model name. Enabling `Fast` streams backwards particles in the current tier color; `Maxed + Fast` accelerates them and `Ultrafast` engages a denser 3rd warp particle layer.\n- **Standalone & rock-solid positioning**: self-contained light/dark Claude palette following host theme with zero runtime dependency on `claude-style`; anchor coordinates lock upon opening to eliminate horizontal jitter.",
+          "url": "https://github.com/HanMo-max/claude-effort-slider/releases/tag/v1.2.0"
+        },
         {
           "version": "1.1.2",
           "publishedAt": "2026-12-07T13:02:09Z",
@@ -3270,7 +3276,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 4,
-      "downloads": 7998,
+      "downloads": 8013,
       "categories": [
         "interface",
         "workflow"
@@ -3342,7 +3348,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 15,
+      "stars": 16,
       "downloads": 343,
       "categories": [
         "tools",
