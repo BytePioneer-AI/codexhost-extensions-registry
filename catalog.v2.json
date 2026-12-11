@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T09:56:40.764Z",
+  "generatedAt": "2026-12-11T10:01:50.312Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1105,7 +1105,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 1,
-      "downloads": 77,
+      "downloads": 78,
       "categories": [
         "workflow",
         "tools"
@@ -3349,7 +3349,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 17,
-      "downloads": 347,
+      "downloads": 348,
       "categories": [
         "tools",
         "workflow"
