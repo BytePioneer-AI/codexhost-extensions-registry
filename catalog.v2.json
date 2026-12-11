@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T02:16:40.077Z",
+  "generatedAt": "2026-12-11T02:26:23.497Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1653,8 +1653,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 10,
-      "downloads": 356,
+      "stars": 11,
+      "downloads": 357,
       "categories": [
         "workflow",
         "tools",
@@ -3189,7 +3189,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 20,
-      "downloads": 10112,
+      "downloads": 10113,
       "categories": [
         "interface",
         "workflow"
@@ -3270,7 +3270,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 2,
-      "downloads": 7665,
+      "downloads": 7667,
       "categories": [
         "interface",
         "workflow"
