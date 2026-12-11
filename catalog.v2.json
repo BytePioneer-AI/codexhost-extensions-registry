@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T04:06:48.455Z",
+  "generatedAt": "2026-12-11T04:11:52.969Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -508,7 +508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 9,
-      "downloads": 522,
+      "downloads": 523,
       "categories": [
         "interface",
         "workflow"
@@ -638,7 +638,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 1,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "interface",
         "appearance"
@@ -2351,7 +2351,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 8,
-      "downloads": 489,
+      "downloads": 490,
       "categories": [
         "interface"
       ],
@@ -3011,7 +3011,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 7,
-      "downloads": 539,
+      "downloads": 540,
       "categories": [
         "workflow",
         "interface"
@@ -3189,7 +3189,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 21,
-      "downloads": 10134,
+      "downloads": 10135,
       "categories": [
         "interface",
         "workflow"
@@ -3400,7 +3400,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 12,
-      "downloads": 973,
+      "downloads": 974,
       "categories": [
         "workflow",
         "tools"
@@ -3617,7 +3617,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 2,
-      "downloads": 194,
+      "downloads": 195,
       "categories": [
         "appearance",
         "interface"
