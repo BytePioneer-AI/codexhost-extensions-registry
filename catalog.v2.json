@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T11:17:09.916Z",
+  "generatedAt": "2026-12-11T11:21:36.074Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2170,7 +2170,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 8,
-      "downloads": 489,
+      "downloads": 490,
       "categories": [
         "integrations",
         "tools",
@@ -3276,7 +3276,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 5,
-      "downloads": 8251,
+      "downloads": 8253,
       "categories": [
         "interface",
         "workflow"
@@ -3349,7 +3349,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 17,
-      "downloads": 351,
+      "downloads": 352,
       "categories": [
         "tools",
         "workflow"
