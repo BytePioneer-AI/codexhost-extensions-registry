@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T19:52:06.565Z",
+  "generatedAt": "2026-12-11T19:57:11.409Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2048,7 +2048,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "tools",
         "integrations"
@@ -3303,7 +3303,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 24,
-      "downloads": 10201,
+      "downloads": 10202,
       "categories": [
         "interface",
         "workflow"
