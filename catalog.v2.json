@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T07:41:41.319Z",
+  "generatedAt": "2026-12-12T07:46:42.771Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 6,
-      "downloads": 366,
+      "downloads": 367,
       "categories": [
         "workflow",
         "tools"
@@ -1782,7 +1782,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 18,
-      "downloads": 486,
+      "downloads": 487,
       "categories": [
         "workflow",
         "tools",
@@ -3416,7 +3416,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 7,
-      "downloads": 9341,
+      "downloads": 9342,
       "categories": [
         "interface",
         "workflow"
@@ -3489,7 +3489,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 18,
-      "downloads": 375,
+      "downloads": 376,
       "categories": [
         "tools",
         "workflow"
@@ -3546,7 +3546,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 14,
-      "downloads": 1006,
+      "downloads": 1007,
       "categories": [
         "workflow",
         "tools"
@@ -3622,7 +3622,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
       "stars": 1,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "workflow",
         "tools"
