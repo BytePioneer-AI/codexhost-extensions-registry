@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T20:16:23.500Z",
+  "generatedAt": "2026-12-12T20:21:36.058Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -741,7 +741,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 90,
+      "downloads": 91,
       "categories": [
         "appearance",
         "interface"
@@ -933,7 +933,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 60,
+      "downloads": 61,
       "categories": [
         "appearance",
         "interface"
@@ -1510,7 +1510,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 1,
-      "downloads": 79,
+      "downloads": 80,
       "categories": [
         "interface",
         "tools"
