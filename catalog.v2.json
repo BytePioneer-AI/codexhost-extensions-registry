@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T10:51:25.288Z",
+  "generatedAt": "2026-12-12T10:56:44.266Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -732,7 +732,7 @@
     },
     {
       "id": "claude-effort-slider",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "name": {
         "en": "claude-effort-slider",
         "zh-CN": "claude-effort-slider"
@@ -754,16 +754,16 @@
         "appearance"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.0/icon.png",
+      "icon": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.1/icon.png",
       "screenshots": [
-        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.0/preview-light.png",
-        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.0/preview-dark.png"
+        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.1/preview-light.png",
+        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.1/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.0/claude-effort-slider-v1.2.0.zip",
-      "sha256": "8108b24443aae6b7100106384c8cfc9ae2c32356df554f42c7e2fb441d3122f6",
+      "downloadUrl": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.1/claude-effort-slider-v1.2.1.zip",
+      "sha256": "329cf424314207f29d704e97caa4be9f964e0ce4ba775bc76c8d74cc485e2e60",
       "slots": [],
       "publishedAt": "2026-12-07T13:02:09Z",
-      "updatedAt": "2026-12-11T06:54:58Z",
+      "updatedAt": "2026-12-12T10:51:24Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -774,6 +774,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.2.1",
+          "publishedAt": "2026-12-12T10:51:24Z",
+          "notes": "### Fixed\n- Support CodexHost 0.44.x Vite CSS Module class names (`_local_hash_line`) while retaining legacy `_hash_local` compatibility.\n- Prefer model-trigger semantics and constrain the structural fallback to the model root and composer, preventing Permission controls from being intercepted.\n\n### Verified\n- Legacy CSS Module fixture: 78/78 checks passed.\n- CodexHost V44 CSS Module fixture: 80/80 checks passed.\n- Real CodexHost model switching confirmed by the user.",
+          "url": "https://github.com/HanMo-max/claude-effort-slider/releases/tag/v1.2.1"
+        },
         {
           "version": "1.2.0",
           "publishedAt": "2026-12-11T06:54:58Z",
@@ -3416,7 +3422,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9607,
+      "downloads": 9608,
       "categories": [
         "interface",
         "workflow"
