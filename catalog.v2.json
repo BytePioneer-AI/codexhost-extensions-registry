@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T11:16:39.436Z",
+  "generatedAt": "2026-12-12T11:21:30.577Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1788,7 +1788,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 19,
-      "downloads": 501,
+      "downloads": 502,
       "categories": [
         "workflow",
         "tools",
@@ -2298,7 +2298,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 9,
-      "downloads": 533,
+      "downloads": 534,
       "categories": [
         "integrations",
         "tools",
@@ -3163,7 +3163,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 9,
-      "downloads": 550,
+      "downloads": 551,
       "categories": [
         "workflow",
         "interface"
@@ -3341,7 +3341,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 27,
-      "downloads": 10237,
+      "downloads": 10238,
       "categories": [
         "interface",
         "workflow"
@@ -3422,7 +3422,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9623,
+      "downloads": 9627,
       "categories": [
         "interface",
         "workflow"
@@ -3552,7 +3552,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1019,
+      "downloads": 1020,
       "categories": [
         "workflow",
         "tools"
