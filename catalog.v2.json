@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T00:11:58.704Z",
+  "generatedAt": "2026-12-12T00:26:47.714Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -404,7 +404,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 4,
-      "downloads": 58,
+      "downloads": 59,
       "categories": [
         "workflow"
       ],
@@ -694,7 +694,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 87,
+      "downloads": 88,
       "categories": [
         "appearance",
         "interface"
@@ -746,7 +746,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 1,
-      "downloads": 20,
+      "downloads": 21,
       "categories": [
         "interface",
         "appearance"
@@ -880,7 +880,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 52,
+      "downloads": 53,
       "categories": [
         "appearance",
         "interface"
@@ -1567,7 +1567,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 8,
-      "downloads": 63,
+      "downloads": 64,
       "categories": [
         "tools",
         "workflow"
@@ -1768,7 +1768,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 16,
-      "downloads": 452,
+      "downloads": 453,
       "categories": [
         "workflow",
         "tools",
@@ -2121,7 +2121,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 39,
+      "downloads": 40,
       "categories": [
         "integrations",
         "tools",
@@ -2278,7 +2278,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 8,
-      "downloads": 501,
+      "downloads": 502,
       "categories": [
         "integrations",
         "tools",
@@ -3315,7 +3315,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 24,
-      "downloads": 10207,
+      "downloads": 10208,
       "categories": [
         "interface",
         "workflow"
@@ -3743,7 +3743,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 3,
-      "downloads": 201,
+      "downloads": 202,
       "categories": [
         "appearance",
         "interface"
