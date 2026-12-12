@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T02:56:46.822Z",
+  "generatedAt": "2026-12-12T03:01:35.124Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -350,7 +350,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-text-generator",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "tools",
         "workflow"
@@ -2050,7 +2050,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 13,
+      "downloads": 14,
       "categories": [
         "tools",
         "integrations"
@@ -3404,7 +3404,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 6,
-      "downloads": 8984,
+      "downloads": 9011,
       "categories": [
         "interface",
         "workflow"
