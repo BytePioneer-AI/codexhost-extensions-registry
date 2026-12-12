@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T19:41:32.454Z",
+  "generatedAt": "2026-12-12T19:46:50.930Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 7,
-      "downloads": 372,
+      "downloads": 373,
       "categories": [
         "workflow",
         "tools"
@@ -2406,7 +2406,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 9,
-      "downloads": 551,
+      "downloads": 552,
       "categories": [
         "integrations",
         "tools",
@@ -2822,7 +2822,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 6,
-      "downloads": 298,
+      "downloads": 299,
       "categories": [
         "appearance",
         "interface",
