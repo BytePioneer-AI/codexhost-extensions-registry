@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T04:41:53.773Z",
+  "generatedAt": "2026-12-12T04:46:30.660Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -806,7 +806,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 7,
-      "downloads": 387,
+      "downloads": 388,
       "categories": [
         "appearance",
         "interface"
@@ -2473,7 +2473,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 9,
-      "downloads": 506,
+      "downloads": 507,
       "categories": [
         "interface"
       ],
@@ -3410,7 +3410,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 6,
-      "downloads": 9038,
+      "downloads": 9040,
       "categories": [
         "interface",
         "workflow"
@@ -3763,7 +3763,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 3,
-      "downloads": 203,
+      "downloads": 204,
       "categories": [
         "appearance",
         "interface"
