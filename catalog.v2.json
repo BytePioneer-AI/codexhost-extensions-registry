@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T13:19:12.307Z",
+  "generatedAt": "2026-12-12T13:27:04.297Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -872,7 +872,7 @@
     },
     {
       "id": "claude-style-plus-plus",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "name": {
         "en": "Claude Style --",
         "zh-CN": "Claude Style --"
@@ -894,18 +894,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.8/icon.png",
+      "icon": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.9/icon.png",
       "screenshots": [
-        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.8/preview-light.png",
-        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.8/preview-dark.png"
+        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.9/preview-light.png",
+        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.9/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.8/claude-style-plus-plus-1.0.8.zip",
-      "sha256": "9babc18982b5be4bc5f955491037c7648f7ff2680b7f7488797b225d9cb594cd",
+      "downloadUrl": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.9/claude-style-plus-plus-1.0.9.zip",
+      "sha256": "69d9959c8d28f5588030352ede7fc86c16674088b91bd46d1ed89806f0debe58",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-29T09:54:48Z",
-      "updatedAt": "2026-12-10T14:56:35Z",
+      "updatedAt": "2026-12-12T13:24:33Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -916,6 +916,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.0.9",
+          "publishedAt": "2026-12-12T13:24:33Z",
+          "notes": "小螃蟹跟随 CH 原生分屏中选中的对话：位置、运行与打字状态一起切换，切换本身不会触发完成提示。仅保留像素蟹；素材加载失败时不再切换为 SVG。",
+          "url": "https://github.com/hhucz/claude-style-plus-plus/releases/tag/v1.0.9"
+        },
         {
           "version": "1.0.8",
           "publishedAt": "2026-12-10T14:56:35Z",
