@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T08:21:33.119Z",
+  "generatedAt": "2026-12-12T08:26:22.919Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1569,7 +1569,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 8,
-      "downloads": 66,
+      "downloads": 67,
       "categories": [
         "tools",
         "workflow"
@@ -3416,7 +3416,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 8,
-      "downloads": 9364,
+      "downloads": 9372,
       "categories": [
         "interface",
         "workflow"
@@ -3546,7 +3546,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 14,
-      "downloads": 1009,
+      "downloads": 1010,
       "categories": [
         "workflow",
         "tools"
