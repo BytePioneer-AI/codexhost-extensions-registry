@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T04:46:30.660Z",
+  "generatedAt": "2026-12-12T04:51:47.218Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1692,7 +1692,7 @@
     },
     {
       "id": "gitlab-connect",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "name": {
         "en": "GitLab Connect",
         "zh-CN": "GitLab 连接"
@@ -1715,17 +1715,17 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.2/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.3/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.2/gitlab-light.webp",
-        "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.2/gitlab-dark.webp",
-        "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.2/gitlab-sidebar.webp"
+        "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.3/gitlab-light.webp",
+        "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.3/gitlab-dark.webp",
+        "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.3/gitlab-sidebar.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.2/gitlab-connect.zip",
-      "sha256": "913a948ffcf12f0491509d2fa465af50ba127db5739b4454071073da18c202d2",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.3/gitlab-connect.zip",
+      "sha256": "ba4b742c4813bd3c03999c3c1e6e7e69ff6980ac625d44bfb2cefce436ea9dcd",
       "slots": [],
       "publishedAt": "2026-12-05T05:33:09Z",
-      "updatedAt": "2026-12-12T04:38:24Z",
+      "updatedAt": "2026-12-12T04:50:41Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1738,6 +1738,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.3",
+          "publishedAt": "2026-12-12T04:50:41Z",
+          "notes": "修复 Codex Desktop（CodexHost 套壳）中插件工作台覆盖层定位、层级与切换行为：\n\n- **防止自动打开与左上角错位**：使用 Shadow DOM 主工作区覆盖层替代原 Light-DOM `<dialog>`，严格定位在左侧导航栏/停靠侧栏右侧及 macOS 顶栏拖动区（`>= 40px`）下方；入口按钮追加在左侧导航栏末尾并拒绝非用户触发的合成点击。\n- **关闭按钮可正常点击**：独立顶栏与关闭按钮显式声明 `-webkit-app-region: no-drag`，不再被 macOS 窗口拖动区拦截，也不再与工具栏重叠；内部弹窗使用 `contain: layout style` 限制在工作区内。\n- **原生层级与侧栏切换联动**：覆盖层 `z-index` 对齐 CodexHost 原生表面（`40`，低于原生弹窗与导航提示），点击左侧导航栏中的任意原生项、CodexHost 设置/角色/群组入口或会话行会自动关闭工作台；侧栏折叠/展开或浮动侧栏状态下自动同步边界，并过滤内部 DOM 变更以消除多余重排。\n\n---\n\nFixes Codex Desktop workspace overlay positioning, layering, and navigation handoff:\n\n- **No auto-open or top-left misplacement**: Renders inside a Shadow DOM main-pane overlay positioned right of the navigation rail / docked sidebar and below macOS's frameless titlebar drag zone (`>= 40px`), with the compact rail entry appended last and guarding against untrusted synthetic clicks.\n- **Reliable Close button & scoped modals**: Dedicated no-drag top bar and Close button avoid Electron titlebar drag interception; `contain: layout style` keeps inner modal backdrops scoped inside the workspace pane.\n- **Native layering & navigation dismissal**: Matches CodexHost's `z-index: 40` surface layer (below native popovers and rail tooltips), dismisses automatically when clicking CodexHost Settings, Roles, Groups, or any other rail/thread item, ignores floating left panels, tracks dynamic sidebar toggles, and filters self-mutations in the DOM observer.\n\n## 安装 / Install\n\n在 CodexHost 插件中心更新或导入 `gitlab-connect.zip` 并启用。\n\nUpdate or import `gitlab-connect.zip` in the CodexHost extension manager and enable it.\n\nSHA-256: `ba4b742c4813bd3c03999c3c1e6e7e69ff6980ac625d44bfb2cefce436ea9dcd`",
+          "url": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/tag/v1.0.3"
+        },
         {
           "version": "1.0.2",
           "publishedAt": "2026-12-12T04:38:24Z",
@@ -3410,7 +3416,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 6,
-      "downloads": 9040,
+      "downloads": 9041,
       "categories": [
         "interface",
         "workflow"
