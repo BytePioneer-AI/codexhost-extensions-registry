@@ -93,7 +93,9 @@ jobs:
         run: |
           node --test scripts/propose-featured-rotation.test.mjs
           # shellcheck disable=SC2086
-          node validate-and-build-catalog.mjs --check-only --sources $TOUCHED_FILES
+          for file in $TOUCHED_FILES; do
+            node validate-and-build-catalog.mjs --check-only --sources "$file"
+          done
 
       - name: Push branch and open or update rotation PR
         if: steps.plan.outputs.changed == 'true' && inputs.dry_run != true
