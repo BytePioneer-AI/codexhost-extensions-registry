@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T11:02:05.206Z",
+  "generatedAt": "2026-12-12T11:11:28.637Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2629,14 +2629,14 @@
     },
     {
       "id": "phone-tweaks",
-      "version": "1.11.0",
+      "version": "2.0.0",
       "name": {
         "en": "Phone Tweaks",
         "zh-CN": "手机版优化"
       },
       "description": {
-        "en": "Phone usability pack: (1) re-claims the system back key with layered close + leave confirmation; (2) trims the phone drawer logo row to icon-only controls; (3) compact sidebar rows (~30% more rows visible). Each feature has its own switch.",
-        "zh-CN": "手机端体验优化集合：① 接管系统返回键——逐层关闭弹层、离开前确认；② 精简手机抽屉 logo 行；③ 侧边栏紧凑列表——行高、字号、行距整体压缩，同屏多显示约 30% 行数。各功能有独立开关。"
+        "en": "Phone usability pack: compact sidebar rows, icon-only drawer logo row, auto-expand session lists, hide the context-usage pill, and long-press the header title for the session menu. Each feature has its own switch.",
+        "zh-CN": "手机端体验优化集合：侧边栏紧凑列表、抽屉 logo 行 icon 控件、会话列表自动展开、隐藏上下文用量胶囊、长按对话窗顶栏标题打开当前会话菜单。每个功能都有独立开关。"
       },
       "details": {
         "en": "# Mobile Back Key\n\nRe-claims the system back gesture / hardware back key inside the CodexHost Web (PWA) on phones:\n\n- **Layered close**: while any overlay is in front of the conversation (settings sheet, phone sidebar drawer and its sub-views, menus, lightbox, right sidebar with terminal / files / browser…), each back press closes exactly one layer until the conversation window is back.\n- **Leave confirmation**: when the conversation window is fully visible, a back press opens a \"leave?\" confirmation card instead of exiting immediately.\n- **Session menu on the card**: long-pressing the card's title dismisses the card and opens the current session's sidebar context menu (the drawer is reopened first if needed); haptic feedback signals when the menu cannot be opened.\n- **Second back cancels**: while the confirmation card is open, another back press dismisses it and stays.\n\nOnly engages on coarse-pointer (touch) devices — desktop browsers keep the native back behavior. Implemented purely with a `history.pushState` guard plus the app's own modal-layer Escape contract, so no app code is patched.",
@@ -2650,12 +2650,12 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/ab3865b68e5c6f0752e044cf3ecf31d63fed99b2/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v1.11.0/phone-tweaks-1.11.0.zip",
-      "sha256": "d90c12cb0eaa44ac16eaab06dd51451bafbc567491cf08d832375e1a5470332e",
+      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/6f97053b459c67cf2a1f4dc77add02fff22a1db9/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v2.0.0/phone-tweaks-2.0.0.zip",
+      "sha256": "070b59e34b59fd20a603db67a7187ff95f7b14994afcd0abbf4268ee44b00115",
       "slots": [],
       "publishedAt": "2026-12-09T19:47:52Z",
-      "updatedAt": "2026-12-12T10:57:53Z",
+      "updatedAt": "2026-12-12T11:08:10Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2664,6 +2664,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.0.0",
+          "publishedAt": "2026-12-12T11:08:10Z",
+          "notes": "## phone-tweaks（手机版优化）v2.0.0\n\n变更：**移除「接管返回键」**（`backGuard`）——历史哨兵、逐层关闭、离开确认卡片全部移除，返回键恢复浏览器原生行为。\n\n保留的开关（四个）：\n\n- 抽屉 logo 行 icon 控件（默认开）\n- 侧边栏紧凑列表（默认开）\n- 会话列表自动展开（默认关）\n- 隐藏上下文用量胶囊（默认开）\n\n另有独立手势：长按对话窗顶栏标题打开当前会话菜单。",
+          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.0.0"
+        },
         {
           "version": "1.11.0",
           "publishedAt": "2026-12-12T10:57:53Z",
@@ -2687,12 +2693,6 @@
           "publishedAt": "2026-12-11T23:17:49Z",
           "notes": "## phone-tweaks（手机版优化）v1.9.0\n\n新增：**隐藏上下文用量胶囊**（`hideContextPill`，默认开）——隐藏输入框上方 composer 底条里的上下文占用圆环胶囊。\n\n全部开关：返回键接管（开）/ 抽屉 logo 行 icon 控件（开）/ 侧边栏紧凑列表（开）/ 会话列表自动展开（关）/ 插件入口新窗口打开（开）/ 隐藏上下文用量胶囊（开）。",
           "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v1.9.0"
-        },
-        {
-          "version": "1.8.1",
-          "publishedAt": "2026-12-09T19:47:52Z",
-          "notes": "## phone-tweaks（手机版优化）v1.8.1\n\n四个可独立开关的手机端功能：\n\n1. **接管返回键**（默认开）：系统返回键逐层关闭弹层 + 离开确认卡片，避免误触退出；顶栏标题长按打开当前会话菜单。\n2. **抽屉 logo 行 icon 控件**（默认开）：logo 行精简为纯 icon——去掉新会话钮、设置只留齿轮 icon，隐藏新会话行和底部设置行。\n3. **会话列表自动展开**（默认关）：自动点掉「展开显示」折叠钮，已加载会话全部直接渲染。\n4. **插件入口新窗口打开**（默认开）：点「插件」入口在新浏览器窗口/标签打开插件中心，不再替换当前对话窗。\n\n另含：侧边栏紧凑列表（compactSidebar，默认开）。\n\n安装：插件中心「导入插件」上传 zip，或在目录中直接安装。",
-          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v1.8.1"
         }
       ]
     },
