@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T13:16:38.482Z",
+  "generatedAt": "2026-12-12T13:19:12.307Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1772,18 +1772,18 @@
     },
     {
       "id": "group-chat-usage",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "Group Chat Usage",
         "zh-CN": "群聊用量"
       },
       "description": {
-        "en": "Show total tokens and estimated cost below the main group chat composer.",
-        "zh-CN": "在群聊主会话的输入框下方显示累计 Token 和预估费用。"
+        "en": "See tokens, requests, cache hit rate and estimated cost below the main group chat composer.",
+        "zh-CN": "在群聊主会话输入框下方查看累计 Token、请求数、缓存命中率和预估费用。"
       },
       "details": {
-        "en": "Counts each member thread once, including available former threads. Reused threads may include usage outside the group. Missing data is marked as partial.",
-        "zh-CN": "按成员会话去重，包含群聊记录中保留的历史会话。复用会话时可能包含群外用量，数据不全时显示小计。"
+        "en": "Hover or tap for cache reads and writes, tokens and per-member performance. Includes retained history and any prior usage in reused threads. On older Hosts, optionally look up local Codex requests in usage statistics.",
+        "zh-CN": "悬停或点击查看缓存读写、Token 和成员性能。按会话去重，含保留的历史会话和复用会话的群外用量。旧版 Host 可手动从本机用量统计补充 Codex 请求数。"
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
@@ -1794,11 +1794,11 @@
         "interface"
       ],
       "trustTier": "community",
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-chat-usage/releases/download/v1.0.0/group-chat-usage.zip",
-      "sha256": "026390809b4a8d76308288363516b4bc2b8939b045a423548d196ce070c6d5a0",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-chat-usage/releases/download/v1.1.0/group-chat-usage.zip",
+      "sha256": "9c94196b9a888db6596fefd1b97ab06be668551965d0d9f2d4a9721e1406a880",
       "slots": [],
       "publishedAt": "2026-12-12T12:47:58Z",
-      "updatedAt": "2026-12-12T12:47:58Z",
+      "updatedAt": "2026-12-12T13:17:29Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -1807,6 +1807,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-12T13:17:29Z",
+          "notes": "群聊主会话输入框下方新增请求数、缓存读取量和按输入 Token 加权的缓存命中率。悬停或点击汇总行，查看缓存读写、输入与输出、费用，以及各成员最近缓存命中、上下文占用、输出速度和首 token 延迟。\n\n自动汇总请求数需要 Host 提供 sessionRequestTotals。现有 Host 可在浮窗中手动从本机用量统计补充官方 Codex 会话的请求数，仅匹配会话 ID 和输入、输出都一致的结果。数据不完整时标明覆盖范围，缺失项显示为「—」或隐藏。",
+          "url": "https://github.com/lonehsigle/codexhost-group-chat-usage/releases/tag/v1.1.0"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-12T12:47:58Z",
