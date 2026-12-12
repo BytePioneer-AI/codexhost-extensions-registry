@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T13:46:44.639Z",
+  "generatedAt": "2026-12-12T13:51:52.404Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -215,7 +215,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
       "stars": 2,
-      "downloads": 40,
+      "downloads": 41,
       "categories": [
         "workflow",
         "tools",
@@ -933,7 +933,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 58,
+      "downloads": 59,
       "categories": [
         "appearance",
         "interface"
@@ -1896,7 +1896,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 19,
-      "downloads": 510,
+      "downloads": 511,
       "categories": [
         "workflow",
         "tools",
