@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T02:46:28.144Z",
+  "generatedAt": "2026-12-12T02:52:33.752Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -806,7 +806,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 7,
-      "downloads": 386,
+      "downloads": 387,
       "categories": [
         "appearance",
         "interface"
@@ -882,7 +882,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 53,
+      "downloads": 54,
       "categories": [
         "appearance",
         "interface"
@@ -1835,7 +1835,7 @@
     },
     {
       "id": "hdd-fairy",
-      "version": "2.2.2",
+      "version": "2.3.0",
       "name": {
         "en": "H.D.D + Fairy Theme",
         "zh-CN": "H.D.D + Fairy 主题与眼徽"
@@ -1845,8 +1845,8 @@
         "zh-CN": "绝区零 H.D.D + Fairy 全端视觉扩展：内置黑金重工、新艾利都街头 HUD、绳网高反差浅色三套自动明暗联动预设、Telegram 风格护眼聊天气泡预设、6 大面板独立混搭、元素周期表模型选择器、超频胶囊滑轨、12 项机械交互动效、算力用量终端与跨端 Fairy 动态眼徽。"
       },
       "details": {
-        "en": "## Highlights in v2.2.2\n\n- **Modal & Slash-Command Menu Fixes**: Fixed transparent background (CSS nested-gradient IACVT) on New Section / Rename / Move / Default Harness modals in Amber preset, and fixed white-on-white slash-command & Skills autocomplete menus (`[data-trigger-menu]`, `PopupSelectView`, `PermissionSelect`) by suppressing `MenuSurface` `._material` overlays and rebinding local menu tokens across all 3 presets.\n- **CodexHost v0.32 Compatibility (Backward-Compatible with v0.28+)**: Updated styles and Shadow DOM bridge for CodexHost v0.32 while preserving full compatibility with v0.28–v0.31.\n- **Git Chopsticks Companion Skin**: Added integrated ZZZ-styled CSS & FX support (`git-chopsticks-css.mjs` / `git-chopsticks-fx.mjs`) for the Git Chopsticks extension.\n- **Telegram-Inspired Chat Bubble Presets & 3 Switchable ZZZ Presets**: Switch cleanly between **H.D.D Amber Terminal**, **New Eridu Street HUD**, and **Random Play Archive**, with 6-panel mix-and-match, periodic table model selector, 12-point juice FX, and cross-platform Fairy eye widget.",
-        "zh-CN": "## v2.2.2 核心特性\n\n- **弹窗透明与命令面板变白修复**：修复方案 A（黑金重工）下「新建分区 / 重命名 / 移动分区 / 默认 Harness」弹窗因嵌套渐变触发 CSS IACVT 失效导致背景完全透明的缺陷；修复深色主题下输入框 `/` 斜杠命令与 Skills 补全面板（及同源弹出菜单）被 `MenuSurface` 盖板遮挡变白底白字的问题，三套预设与吸顶分组标题均清晰高对比。\n- **完整适配 CodexHost v0.32（向下兼容 v0.28+）**：同步适配 CodexHost v0.32 新增界面与 Shadow DOM 样式桥接，保持 v0.28–v0.32 全版本兼容。\n- **Git Chopsticks 联动绝区零皮肤**：内置 `git-chopsticks-css.mjs` 与 `git-chopsticks-fx.mjs`，为 Git Chopsticks 扩展提供一致的三预设风格联动。\n- **TG 护眼聊天气泡 · 三预设 6 面板混搭 · 跨端动态眼徽**：一键切换 **H.D.D 黑金重工 / 新艾利都街头 HUD / 绳网高反差白卡**，内置元素周期表模型选择器、12 项交互动效与静音 Fairy 动态眼徽。"
+        "en": "## Highlights in v2.3.0\n\n- **Cassette Blueprint Sidebar Redesign**: Redesigned the sidebar with crisp Cassette Blueprint wireframe styling and fixed Plugin Center grid card overlap.\n- **CodexHost v0.33–v0.43.1 Full Compatibility (Backward-Compatible with v0.28+)**: Added full styling & Shadow DOM bridge support for DockKit separated panes & overflow menus, RelatedThreadViewer, sidebar glide pill, Relay v2 banner/modal, collapsible connection group dividers, Sidebar Browser choice pill & port-forward bar, Harness enablement switches, custom interface/code fonts, FloatingSummaryIsland, GroupQueueDock / GroupMemoryPanel / GroupSenderFilter, Extension Likes & Star Backfill cards, and ThreadTree `moreChildren`.\n- **Git Chopsticks Companion Skin & 3 Switchable ZZZ Presets**: Switch cleanly between **H.D.D Amber Terminal**, **New Eridu Street HUD**, and **Random Play Archive**, with Telegram-inspired chat bubbles, 6-panel mix-and-match, periodic table model selector, 12-point juice FX, and cross-platform Fairy eye widget.",
+        "zh-CN": "## v2.3.0 核心特性\n\n- **侧栏 Cassette Blueprint 线框重构与插件网格修复**：全新 Cassette Blueprint 工业蓝图线框侧栏视觉，同步修复插件中心卡片网格重叠问题。\n- **完整适配 CodexHost v0.33–v0.43.1（向下兼容 v0.28+）**：全面适配 DockKit 分离面板与溢出菜单、RelatedThreadViewer、侧栏滑动胶囊、Relay v2 横幅与弹窗、可折叠连接分组分隔线、Sidebar Browser 端口转发栏与选择胶囊、Harness 启用开关、自定义字体设置、群组队列/记忆/筛选面板、悬浮摘要岛、插件点赞与 Star 卡片及 ThreadTree 展开项。\n- **Git Chopsticks 联动皮肤 · 三预设 6 面板混搭 · 跨端动态眼徽**：一键切换 **H.D.D 黑金重工 / 新艾利都街头 HUD / 绳网高反差白卡**，内置 TG 护眼聊天气泡、元素周期表模型选择器、12 项交互动效与静音 Fairy 动态眼徽。"
       },
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
@@ -1858,18 +1858,18 @@
         "analytics"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/d14a04c0a1bbc1ba3289f604d757bb9146c13d55/assets/icon-180.png",
+      "icon": "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/bd16ac5cd65b19fbac879055698b0a970063a578/assets/icon-180.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/d14a04c0a1bbc1ba3289f604d757bb9146c13d55/docs/screenshots/v2.2.0/01-amber-chat-periodic-slider.png",
-        "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/d14a04c0a1bbc1ba3289f604d757bb9146c13d55/docs/screenshots/v2.2.0/06-street-chat-periodic-slider.png",
-        "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/d14a04c0a1bbc1ba3289f604d757bb9146c13d55/docs/screenshots/v2.2.0/09-archive-chat-periodic-slider.png",
-        "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/d14a04c0a1bbc1ba3289f604d757bb9146c13d55/docs/screenshots/v2.2.0/04-amber-fairy-control.png"
+        "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/bd16ac5cd65b19fbac879055698b0a970063a578/docs/screenshots/v2.2.0/01-amber-chat-periodic-slider.png",
+        "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/bd16ac5cd65b19fbac879055698b0a970063a578/docs/screenshots/v2.2.0/06-street-chat-periodic-slider.png",
+        "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/bd16ac5cd65b19fbac879055698b0a970063a578/docs/screenshots/v2.2.0/09-archive-chat-periodic-slider.png",
+        "https://raw.githubusercontent.com/biground/codex-host-theme-hdd-fairy/bd16ac5cd65b19fbac879055698b0a970063a578/docs/screenshots/v2.2.0/04-amber-fairy-control.png"
       ],
-      "downloadUrl": "https://github.com/biground/codex-host-theme-hdd-fairy/releases/download/v2.2.2/hdd-fairy-2.2.2.zip",
-      "sha256": "fe9baba9e3b041362ff8dddd508b122ec3773ebe529f1031aca445944e464c38",
+      "downloadUrl": "https://github.com/biground/codex-host-theme-hdd-fairy/releases/download/v2.3.0/hdd-fairy-2.3.0.zip",
+      "sha256": "8d0a3da89e78b551acfcf3dc07494af50a6b9a065d49439f1da9a1cef0b86e90",
       "slots": [],
       "publishedAt": "2026-11-24T09:56:17Z",
-      "updatedAt": "2026-12-01T07:44:02Z",
+      "updatedAt": "2026-12-12T02:49:38Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1881,6 +1881,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.3.0",
+          "publishedAt": "2026-12-12T02:49:38Z",
+          "notes": "## Highlights in v2.3.0\n\n- **Cassette Blueprint Sidebar Redesign**: Redesigned the sidebar with crisp Cassette Blueprint wireframe styling and fixed Plugin Center grid card overlap.\n- **CodexHost v0.33–v0.43.1 Full Compatibility (Backward-Compatible with v0.28+)**:\n  - DockKit separated pane header/frame & overflow menus, RelatedThreadViewer, sidebar glide pill\n  - Relay v2 banner/modal & collapsible connection group dividers\n  - Sidebar Browser choice selector pill & port-forward bar, Harness connection enablement switch\n  - Custom interface/code fonts (FontFamilyRow), SidebarStarCard, ExtensionStarBackfillCard, Extension Likes\n  - FloatingSummaryIsland, GroupQueueDock, GroupSubsessionsMenu, GroupSenderFilter, GroupMemoryPanel, Group member reset, DocumentOpenWith, and ThreadTree moreChildren\n- **All 43 automated tests & syntax checks passing**.\n\n---\n\n## v2.3.0 更新内容\n\n- **侧栏 Cassette Blueprint 线框重构与插件网格修复**：全新 Cassette Blueprint 工业蓝图线框侧栏视觉，同步修复插件中心卡片网格重叠问题。\n- **完整适配 CodexHost v0.33–v0.43.1（向下兼容 v0.28+）**：全面适配 DockKit 分离面板与溢出菜单、RelatedThreadViewer、侧栏滑动胶囊、Relay v2 横幅与弹窗、可折叠连接分组分隔线、Sidebar Browser 端口转发栏与选择胶囊、Harness 启用开关、自定义字体设置、群组队列/记忆/筛选面板、悬浮摘要岛、插件点赞与 Star 卡片及 ThreadTree 展开项。\n- **一键安装**：可在 CodexHost 插件市场直接更新，或下载下方 hdd-fairy-2.3.0.zip 导入安装。",
+          "url": "https://github.com/biground/codex-host-theme-hdd-fairy/releases/tag/v2.3.0"
+        },
         {
           "version": "2.2.2",
           "publishedAt": "2026-12-01T07:44:02Z",
@@ -1904,12 +1910,6 @@
           "publishedAt": "2026-11-24T09:56:17Z",
           "notes": "CodexHost 统一扩展（`manifestVersion: 2`），同时适配 Codex Desktop 与 CH Web：\n\n- **跨端开机动画与 Fairy 悬浮眼徽挂件（`widget`）**：静音 Animated WebP 开机动画（`assets/boot.webp`）、全息问候、可拖动停靠眼徽与状态气泡（手机端自动停用）。\n- **跨端独立控制页（`page`）**：支持 Desktop「设置 → 插件页面」与 Web「插件」顶栏切换，集中配置开关、眼徽尺寸、位置复位与开机重播。\n- **CH Web H.D.D 碳纤维暗色皮肤（`web`）**：碳纤维暗色背景、蓝白气泡、暖琥珀金侧栏高亮、矢量居中双波纹进行中状态标、黑白高对比问答面板与微软雅黑界面字体；已修复新会话 Hero 视图 MutationObserver 死循环及侧栏状态槽位对齐问题。\n- **纯前端 · 零后端 · 无音频**：停用即干净回收全部样式、节点与 DOM 标记。",
           "url": "https://github.com/biground/codex-host-theme-hdd-fairy/releases/tag/v2.0.1"
-        },
-        {
-          "version": "1.0.3-codexhost.12",
-          "publishedAt": "2026-11-13T10:19:35Z",
-          "notes": "新增 Telegram 风格的问答引用显示：\n- 原生异步问题的回答显示为「原问题引用 + 回答正文」。\n- 长问题可展开，多条问答分别排列。\n- 复制得到可读的问答文本；普通消息和无法解析的内容保留原生显示。\n- 保留原始历史与模型输入，只调整主题显示。\n\n安装：设置 → 界面扩展 → 添加扩展，输入 https://github.com/biground/codex-host-theme-hdd-fairy ，安装后启用。\n\n基于 AssassinVIX/fairy-zzz-plugin，Fairy 动画来源 Chengzhibense/Fairy-DSH；完整致谢与 MIT / Apache-2.0 许可见 README、CREDITS.md 和 NOTICE。\n\n已通过 Windows Chromium / CodexHost Web 0.18.0-beta.5 隔离回归及公开仓库地址安装，保持无音频。",
-          "url": "https://github.com/biground/codex-host-theme-hdd-fairy/releases/tag/v1.0.3-codexhost.12"
         }
       ]
     },
