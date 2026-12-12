@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T21:22:05.449Z",
+  "generatedAt": "2026-12-12T21:26:41.403Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1212,7 +1212,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 4,
-      "downloads": 108,
+      "downloads": 109,
       "categories": [
         "tools",
         "workflow"
@@ -2753,7 +2753,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "interface"
       ],
@@ -3449,7 +3449,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 27,
-      "downloads": 10256,
+      "downloads": 10257,
       "categories": [
         "interface",
         "workflow"
@@ -3957,7 +3957,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 3,
-      "downloads": 80,
+      "downloads": 81,
       "categories": [
         "tools",
         "workflow"
