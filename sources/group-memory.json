@@ -1,0 +1,6 @@
+{
+  "id": "group-memory",
+  "repository": "https://github.com/lonehsigle/codexhost-group-memory",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
