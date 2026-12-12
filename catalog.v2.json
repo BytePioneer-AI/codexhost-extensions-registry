@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T12:51:24.539Z",
+  "generatedAt": "2026-12-12T12:56:21.205Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -406,7 +406,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 4,
-      "downloads": 60,
+      "downloads": 61,
       "categories": [
         "workflow"
       ],
@@ -2342,7 +2342,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 9,
-      "downloads": 540,
+      "downloads": 541,
       "categories": [
         "integrations",
         "tools",
@@ -3385,7 +3385,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 27,
-      "downloads": 10239,
+      "downloads": 10240,
       "categories": [
         "interface",
         "workflow"
@@ -3596,7 +3596,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1026,
+      "downloads": 1027,
       "categories": [
         "workflow",
         "tools"
