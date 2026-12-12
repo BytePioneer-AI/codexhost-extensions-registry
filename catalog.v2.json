@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T13:35:24.428Z",
+  "generatedAt": "2026-12-12T13:41:33.646Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -916,7 +916,7 @@
     },
     {
       "id": "claude-style-plus-plus",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "name": {
         "en": "Claude Style --",
         "zh-CN": "Claude Style --"
@@ -938,18 +938,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.9/icon.png",
+      "icon": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.10/icon.png",
       "screenshots": [
-        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.9/preview-light.png",
-        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.9/preview-dark.png"
+        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.10/preview-light.png",
+        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.10/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.9/claude-style-plus-plus-1.0.9.zip",
-      "sha256": "69d9959c8d28f5588030352ede7fc86c16674088b91bd46d1ed89806f0debe58",
+      "downloadUrl": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.10/claude-style-plus-plus-1.0.10.zip",
+      "sha256": "f788bff0789fdfe19cc6824bb39bf1db8f9c8a83d5bcef13e67106656aa5786d",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-29T09:54:48Z",
-      "updatedAt": "2026-12-12T13:24:33Z",
+      "updatedAt": "2026-12-12T13:36:15Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -960,6 +960,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.0.10",
+          "publishedAt": "2026-12-12T13:36:15Z",
+          "notes": "滚动对话时，大纲复用已有轮次列表，只更新变化的高亮项；新增、删除或编辑提问仍会刷新大纲。像素蟹首次加载时并行解析两张素材，并合并重复请求。",
+          "url": "https://github.com/hhucz/claude-style-plus-plus/releases/tag/v1.0.10"
+        },
         {
           "version": "1.0.9",
           "publishedAt": "2026-12-12T13:24:33Z",
