@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T06:21:57.209Z",
+  "generatedAt": "2026-12-12T06:31:44.393Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -215,7 +215,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
       "stars": 2,
-      "downloads": 38,
+      "downloads": 39,
       "categories": [
         "workflow",
         "tools",
@@ -618,7 +618,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 10,
-      "downloads": 539,
+      "downloads": 540,
       "categories": [
         "interface",
         "workflow"
@@ -1782,7 +1782,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 17,
-      "downloads": 477,
+      "downloads": 478,
       "categories": [
         "workflow",
         "tools",
@@ -2794,7 +2794,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 8,
-      "downloads": 315,
+      "downloads": 316,
       "categories": [
         "workflow",
         "tools"
@@ -3489,7 +3489,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 18,
-      "downloads": 373,
+      "downloads": 374,
       "categories": [
         "tools",
         "workflow"
@@ -3546,7 +3546,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 13,
-      "downloads": 996,
+      "downloads": 998,
       "categories": [
         "workflow",
         "tools"
