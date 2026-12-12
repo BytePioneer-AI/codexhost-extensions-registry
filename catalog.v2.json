@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T07:01:28.991Z",
+  "generatedAt": "2026-12-12T07:06:39.100Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 6,
-      "downloads": 365,
+      "downloads": 366,
       "categories": [
         "workflow",
         "tools"
@@ -1285,7 +1285,7 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
-      "stars": 2,
+      "stars": 3,
       "downloads": 48,
       "categories": [
         "interface",
@@ -1334,7 +1334,7 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
-      "stars": 3,
+      "stars": 4,
       "downloads": 240,
       "categories": [
         "tools"
@@ -3416,7 +3416,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 7,
-      "downloads": 9292,
+      "downloads": 9295,
       "categories": [
         "interface",
         "workflow"
@@ -3546,7 +3546,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 14,
-      "downloads": 1002,
+      "downloads": 1003,
       "categories": [
         "workflow",
         "tools"
