@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T16:22:05.885Z",
+  "generatedAt": "2026-12-12T16:26:23.549Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -484,7 +484,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 11,
-      "downloads": 848,
+      "downloads": 849,
       "categories": [
         "analytics",
         "interface"
@@ -1896,7 +1896,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 19,
-      "downloads": 517,
+      "downloads": 518,
       "categories": [
         "workflow",
         "tools",
@@ -2908,7 +2908,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 9,
-      "downloads": 320,
+      "downloads": 321,
       "categories": [
         "workflow",
         "tools"
@@ -3271,7 +3271,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 9,
-      "downloads": 558,
+      "downloads": 559,
       "categories": [
         "workflow",
         "interface"
@@ -3449,7 +3449,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 27,
-      "downloads": 10248,
+      "downloads": 10249,
       "categories": [
         "interface",
         "workflow"
@@ -3530,7 +3530,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9968,
+      "downloads": 9975,
       "categories": [
         "interface",
         "workflow"
@@ -3603,7 +3603,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 20,
-      "downloads": 391,
+      "downloads": 392,
       "categories": [
         "tools",
         "workflow"
@@ -3660,7 +3660,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1035,
+      "downloads": 1037,
       "categories": [
         "workflow",
         "tools"
