@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T13:31:41.568Z",
+  "generatedAt": "2026-12-12T13:35:24.428Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -537,6 +537,50 @@
           "publishedAt": "2026-11-26T03:31:12Z",
           "notes": "## What's Changed in v0.3.4\n\nFocused runtime performance, caching, rendering, and CSS optimization release with zero UI or data-honesty regressions.\n\n### Networking, Caching & Live Sync\n- **Overview batch coalescing & bounded LRU cache**: Batches overview `inspectUsage` updates (`120ms / 8 items`, concurrency 4) to reduce full-tree re-renders from up to 50 down to 6–7, and caches verified snapshots by `(sessionId, updatedAt, revision)` for 60s (never caching transient RPC failures) for instant 0-RPC Overview ↔ Inspector round trips.\n- **Session page cache & dormant background hooks**: Caches visited session list pages per revision and suspends Inspector `useUsage` / `useHistory` / SSE connections while browsing Overview.\n- **Incremental history short-circuit (`historySince`)**: Skips `session/page` fetches when `session/projections` reports an unchanged `asOfSeq`, separates explicit loads from live background sync, eliminates initial double `inspectUsage` on first SSE connect, switches NDJSON framing to linear O(n) scanning, and defers background refreshes while `document.visibilityState === 'hidden'`.\n\n### Rendering, Indexing & Algorithms\n- **Single-pass record pre-indexing**: Pre-parses `tool/call` JSON arguments, labels, and lowercased search text once per history window; shares deferred filtered results between `Inspector` and `RecordBrowser`.\n- **Fine-grained `React.memo` isolation**: Memoizes all Inspector cards, `RecordRow`, `FileRow`, `CommandRow` (with cached shell token highlighting), and `OverviewSessionCard`, and reuses `summary` across Inspector and diagnostic report export.\n- **Static SVG timeline & accessible SVG activity strip**: Caches the 200-bar static SVG timeline layer while updating only the cursor/highlight overlays, and consolidates the Performance card's up-to-200 `<button>` strip into a single keyboard-accessible SVG slider (`role=\"slider\"`).\n- **Fast paths**: Direct `indexOf` fast path in `findTextMatches` (retaining full Unicode case-expansion fallback), single-sort Treemap `packRects`, and O(1) Map lookup in `relatedSessions`.\n\n### CSS & Assets\n- **Minified CSS output**: Minifies both `web/style.css` (`79.8 KB → 67.2 KB`, `-15.8%`) and embedded CSS in `lib/client.js`.\n- **Rendering containment**: Adds `flex-shrink: 0` + `content-visibility: auto; contain-intrinsic-block-size: auto 31px` on collapsed scrollable list items and `contain: layout style` on Overview cards.\n\n### Package Checksum\n- `ch-context-0.3.4.zip` SHA-256: `7bf78124d0a79dd0c92d380522c6d995551429d941bac30e5a81aff1a4566e6c`",
           "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.3.4"
+        }
+      ]
+    },
+    {
+      "id": "chat-line-spacing",
+      "version": "1.2.1",
+      "name": {
+        "en": "AGY Reply Spacing",
+        "zh-CN": "AGY 回复排版"
+      },
+      "description": {
+        "en": "Adjust line height, list spacing, paragraph spacing and indentation in Antigravity CLI replies only.",
+        "zh-CN": "只调整 Antigravity CLI（AGY）回复的行高、列表项间距、段距和缩进，不影响你的消息或其他 Agent。"
+      },
+      "details": {
+        "en": "In CH Web, Antigravity CLI replies use double line height and 12 px between list items by default. Paragraph spacing and indentation follow CH until you change them.\n\nAdjust spacing before and after paragraphs or choose a first-line or hanging indent. Select Host default for any setting to leave it unchanged. Each pane is styled independently. Requires a browser with CSS @scope and :has() support.",
+        "zh-CN": "在 CH Web 中为 Antigravity CLI 的长回复增加留白。默认行高为字号的 2 倍，列表项间距为 12 px，段距和缩进沿用 CH 设置。\n\n在插件设置中可分别调整段前、段后间距，选择首行或悬挂缩进。任一选项可单独设为「跟随 CH」。分屏时只调整 AGY 窗格。浏览器需支持 CSS @scope 和 :has()。"
+      },
+      "author": "hhucz",
+      "repository": "https://github.com/hhucz/codexhost-agy-reply-spacing",
+      "stars": 0,
+      "categories": [
+        "appearance"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.2.1/icon.png",
+      "downloadUrl": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.2.1/chat-line-spacing-1.2.1.zip",
+      "sha256": "20ff8b52575bd2d75f8c52751954238ce6bf633d4417ff803b2acae144ae2104",
+      "slots": [],
+      "publishedAt": "2026-12-12T13:33:02Z",
+      "updatedAt": "2026-12-12T13:33:02Z",
+      "format": "codexhost",
+      "targets": [
+        "web"
+      ],
+      "apis": {
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "1.2.1",
+          "publishedAt": "2026-12-12T13:33:02Z",
+          "notes": "仅适用于 CH Web 的 Antigravity CLI 回复。默认行高 2 倍，列表项间距 12 px。段距与缩进默认跟随 CH，可分别调整。分屏时，其他 Agent 的回复保持原样。\n\nFor Antigravity CLI replies in CH Web only. Defaults to double line height and 12 px between list items. Adjust paragraph spacing and first-line or hanging indents independently. Requires CSS @scope and :has() support.\n\nSHA-256 (chat-line-spacing-1.2.1.zip): 20ff8b52575bd2d75f8c52751954238ce6bf633d4417ff803b2acae144ae2104",
+          "url": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/tag/v1.2.1"
         }
       ]
     },
