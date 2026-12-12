@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T06:56:42.414Z",
+  "generatedAt": "2026-12-12T07:01:28.991Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2214,7 +2214,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
-      "stars": 7,
+      "stars": 8,
       "downloads": 270,
       "categories": [
         "integrations",
@@ -2422,7 +2422,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 3,
-      "downloads": 69,
+      "downloads": 70,
       "categories": [
         "interface"
       ],
@@ -2707,7 +2707,7 @@
       },
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
-      "stars": 4,
+      "stars": 5,
       "downloads": 288,
       "categories": [
         "appearance",
@@ -2852,7 +2852,7 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
-      "stars": 4,
+      "stars": 5,
       "downloads": 200,
       "categories": [
         "workflow",
@@ -2929,7 +2929,7 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
-      "stars": 2,
+      "stars": 3,
       "downloads": 317,
       "categories": [
         "tools",
@@ -3156,7 +3156,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
-      "stars": 7,
+      "stars": 8,
       "downloads": 549,
       "categories": [
         "workflow",
@@ -3236,7 +3236,7 @@
       },
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
-      "stars": 1,
+      "stars": 2,
       "downloads": 357,
       "categories": [
         "interface",
@@ -3334,7 +3334,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 24,
+      "stars": 25,
       "downloads": 10225,
       "categories": [
         "interface",
@@ -3415,7 +3415,7 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 6,
+      "stars": 7,
       "downloads": 9292,
       "categories": [
         "interface",
@@ -3545,8 +3545,8 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 13,
-      "downloads": 1001,
+      "stars": 14,
+      "downloads": 1002,
       "categories": [
         "workflow",
         "tools"
@@ -3768,7 +3768,7 @@
       },
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
-      "stars": 3,
+      "stars": 4,
       "downloads": 204,
       "categories": [
         "appearance",
