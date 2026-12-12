@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T15:13:43.390Z",
+  "generatedAt": "2026-12-12T15:16:52.446Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -793,7 +793,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 2,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "interface",
         "appearance"
@@ -3660,7 +3660,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1032,
+      "downloads": 1033,
       "categories": [
         "workflow",
         "tools"
