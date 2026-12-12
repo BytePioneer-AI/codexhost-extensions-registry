@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T11:46:41.963Z",
+  "generatedAt": "2026-12-12T11:52:04.440Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -71,7 +71,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 1,
-      "downloads": 34,
+      "downloads": 35,
       "categories": [
         "workflow",
         "tools",
@@ -2298,7 +2298,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 9,
-      "downloads": 535,
+      "downloads": 536,
       "categories": [
         "integrations",
         "tools",
@@ -3163,7 +3163,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 9,
-      "downloads": 551,
+      "downloads": 552,
       "categories": [
         "workflow",
         "interface"
@@ -3422,7 +3422,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9657,
+      "downloads": 9660,
       "categories": [
         "interface",
         "workflow"
