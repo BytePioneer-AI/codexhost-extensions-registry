@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T12:31:45.891Z",
+  "generatedAt": "2026-12-12T12:36:37.685Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2645,7 +2645,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "interface"
       ],
@@ -2714,7 +2714,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 6,
-      "downloads": 293,
+      "downloads": 294,
       "categories": [
         "appearance",
         "interface",
@@ -3495,7 +3495,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 20,
-      "downloads": 386,
+      "downloads": 388,
       "categories": [
         "tools",
         "workflow"
