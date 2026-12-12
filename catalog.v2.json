@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T20:26:27.498Z",
+  "generatedAt": "2026-12-12T20:56:42.231Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1896,7 +1896,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 19,
-      "downloads": 526,
+      "downloads": 527,
       "categories": [
         "workflow",
         "tools",
@@ -2536,7 +2536,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 3,
-      "downloads": 74,
+      "downloads": 75,
       "categories": [
         "interface"
       ],
@@ -3660,7 +3660,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1038,
+      "downloads": 1039,
       "categories": [
         "workflow",
         "tools"
