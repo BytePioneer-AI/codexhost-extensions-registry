@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T14:26:32.483Z",
+  "generatedAt": "2026-12-12T14:31:57.550Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -3271,7 +3271,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 9,
-      "downloads": 555,
+      "downloads": 556,
       "categories": [
         "workflow",
         "interface"
@@ -3351,7 +3351,7 @@
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
       "stars": 3,
-      "downloads": 357,
+      "downloads": 358,
       "categories": [
         "interface",
         "workflow"
@@ -3530,7 +3530,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9780,
+      "downloads": 9782,
       "categories": [
         "interface",
         "workflow"
