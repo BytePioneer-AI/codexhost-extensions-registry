@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T16:31:47.882Z",
+  "generatedAt": "2026-12-12T16:36:31.094Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 7,
-      "downloads": 369,
+      "downloads": 370,
       "categories": [
         "workflow",
         "tools"
@@ -793,7 +793,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 2,
-      "downloads": 26,
+      "downloads": 27,
       "categories": [
         "interface",
         "appearance"
@@ -857,7 +857,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 8,
-      "downloads": 394,
+      "downloads": 395,
       "categories": [
         "appearance",
         "interface"
@@ -1896,7 +1896,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 19,
-      "downloads": 518,
+      "downloads": 520,
       "categories": [
         "workflow",
         "tools",
@@ -2593,7 +2593,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 10,
-      "downloads": 519,
+      "downloads": 520,
       "categories": [
         "interface"
       ],
@@ -3530,7 +3530,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9981,
+      "downloads": 9996,
       "categories": [
         "interface",
         "workflow"
@@ -3603,7 +3603,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 20,
-      "downloads": 392,
+      "downloads": 393,
       "categories": [
         "tools",
         "workflow"
