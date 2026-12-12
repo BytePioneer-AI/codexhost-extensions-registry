@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T21:56:48.147Z",
+  "generatedAt": "2026-12-12T22:51:29.892Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -793,7 +793,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 2,
-      "downloads": 27,
+      "downloads": 28,
       "categories": [
         "interface",
         "appearance"
@@ -1632,7 +1632,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 8,
-      "downloads": 67,
+      "downloads": 68,
       "categories": [
         "tools",
         "workflow"
@@ -2822,7 +2822,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 6,
-      "downloads": 299,
+      "downloads": 300,
       "categories": [
         "appearance",
         "interface",
@@ -3449,7 +3449,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 28,
-      "downloads": 10258,
+      "downloads": 10259,
       "categories": [
         "interface",
         "workflow"
@@ -3660,7 +3660,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1039,
+      "downloads": 1040,
       "categories": [
         "workflow",
         "tools"
