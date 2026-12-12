@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T12:21:27.505Z",
+  "generatedAt": "2026-12-12T12:26:34.233Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2645,7 +2645,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "interface"
       ],
@@ -3422,7 +3422,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9707,
+      "downloads": 9709,
       "categories": [
         "interface",
         "workflow"
@@ -3495,7 +3495,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 20,
-      "downloads": 385,
+      "downloads": 386,
       "categories": [
         "tools",
         "workflow"
@@ -3552,7 +3552,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1024,
+      "downloads": 1025,
       "categories": [
         "workflow",
         "tools"
