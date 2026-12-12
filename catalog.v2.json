@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T02:21:42.473Z",
+  "generatedAt": "2026-12-12T02:26:26.380Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2611,7 +2611,7 @@
     },
     {
       "id": "phone-tweaks",
-      "version": "1.9.0",
+      "version": "1.10.0",
       "name": {
         "en": "Phone Tweaks",
         "zh-CN": "手机版优化"
@@ -2632,12 +2632,12 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/e6f403d00da8200c23147579334e833b90031be9/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v1.9.0/phone-tweaks-1.9.0.zip",
-      "sha256": "50e9db9655430500510a7ee7c8522c5b0ea82a003790ea09c93bc9ee65b8dc55",
+      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/ef961cad5e180d54c2b8a60586b90dd85f1c930b/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v1.10.0/phone-tweaks-1.10.0.zip",
+      "sha256": "d9ed3a1129bf736b03d27478100a8b6b9485e05b8f71a5d071af0fe3709107e2",
       "slots": [],
       "publishedAt": "2026-12-09T19:47:52Z",
-      "updatedAt": "2026-12-11T23:17:49Z",
+      "updatedAt": "2026-12-12T02:21:25Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2646,6 +2646,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.10.0",
+          "publishedAt": "2026-12-12T02:21:25Z",
+          "notes": "## phone-tweaks（手机版优化）v1.10.0\n\n变更：**插件入口改为底部抽屉打开**（`pluginsDrawer`，默认开，替代旧「新窗口打开」）——点抽屉里的「插件」入口，插件页像设置面板一样从底部滑出（遮罩 + 上滑动画）；点遮罩 / ✕ / 返回键关闭并回到对话窗。\n\n全部开关：返回键接管（开）/ 抽屉 logo 行 icon 控件（开）/ 侧边栏紧凑列表（开）/ 会话列表自动展开（关）/ 隐藏上下文用量胶囊（开）/ 插件入口抽屉打开（开）。",
+          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v1.10.0"
+        },
         {
           "version": "1.9.0",
           "publishedAt": "2026-12-11T23:17:49Z",
