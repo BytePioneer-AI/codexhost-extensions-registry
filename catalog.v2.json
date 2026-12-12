@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T12:41:56.538Z",
+  "generatedAt": "2026-12-12T12:49:45.041Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -406,7 +406,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 4,
-      "downloads": 60,
+      "downloads": 61,
       "categories": [
         "workflow"
       ],
@@ -1771,6 +1771,50 @@
       ]
     },
     {
+      "id": "group-chat-usage",
+      "version": "1.0.0",
+      "name": {
+        "en": "Group Chat Usage",
+        "zh-CN": "群聊用量"
+      },
+      "description": {
+        "en": "Show total tokens and estimated cost below the main group chat composer.",
+        "zh-CN": "在群聊主会话的输入框下方显示累计 Token 和预估费用。"
+      },
+      "details": {
+        "en": "Counts each member thread once, including available former threads. Reused threads may include usage outside the group. Missing data is marked as partial.",
+        "zh-CN": "按成员会话去重，包含群聊记录中保留的历史会话。复用会话时可能包含群外用量，数据不全时显示小计。"
+      },
+      "author": "lonehsigle",
+      "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
+      "stars": 0,
+      "categories": [
+        "analytics",
+        "interface"
+      ],
+      "trustTier": "community",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-chat-usage/releases/download/v1.0.0/group-chat-usage.zip",
+      "sha256": "026390809b4a8d76308288363516b4bc2b8939b045a423548d196ce070c6d5a0",
+      "slots": [],
+      "publishedAt": "2026-12-12T12:47:58Z",
+      "updatedAt": "2026-12-12T12:47:58Z",
+      "format": "codexhost",
+      "targets": [
+        "web"
+      ],
+      "apis": {
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-12T12:47:58Z",
+          "notes": "在 CodexHost 独立桌面端和 Web/PWA 的群聊主会话输入框下方显示累计 Token、输入、输出及预估美元费用。单成员视图隐藏统计。数据不完整时显示小计和覆盖的会话数。\n\n统计按成员会话去重，包含群聊保留的历史会话。复用已有会话时，可能包含群聊外的消耗。\n\n下载 group-chat-usage.zip，在「插件」中导入本地 ZIP 并启用。",
+          "url": "https://github.com/lonehsigle/codexhost-group-chat-usage/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
       "id": "group-task-board",
       "version": "1.3.1",
       "name": {
@@ -2298,7 +2342,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 9,
-      "downloads": 540,
+      "downloads": 541,
       "categories": [
         "integrations",
         "tools",
@@ -3341,7 +3385,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 27,
-      "downloads": 10239,
+      "downloads": 10240,
       "categories": [
         "interface",
         "workflow"
@@ -3552,7 +3596,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1026,
+      "downloads": 1027,
       "categories": [
         "workflow",
         "tools"
