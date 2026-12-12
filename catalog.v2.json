@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T14:06:22.887Z",
+  "generatedAt": "2026-12-12T14:11:53.232Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -558,7 +558,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-agy-reply-spacing",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "appearance"
       ],
@@ -1845,7 +1845,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "analytics",
         "interface"
@@ -1896,7 +1896,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 19,
-      "downloads": 511,
+      "downloads": 513,
       "categories": [
         "workflow",
         "tools",
@@ -3449,7 +3449,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 27,
-      "downloads": 10243,
+      "downloads": 10244,
       "categories": [
         "interface",
         "workflow"
@@ -3530,7 +3530,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9753,
+      "downloads": 9763,
       "categories": [
         "interface",
         "workflow"
