@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T13:41:33.646Z",
+  "generatedAt": "2026-12-12T13:46:44.639Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -558,6 +558,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-agy-reply-spacing",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "appearance"
       ],
@@ -932,7 +933,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 57,
+      "downloads": 58,
       "categories": [
         "appearance",
         "interface"
@@ -2175,7 +2176,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 20,
+      "downloads": 21,
       "categories": [
         "tools",
         "integrations"
@@ -2405,7 +2406,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 9,
-      "downloads": 542,
+      "downloads": 543,
       "categories": [
         "integrations",
         "tools",
@@ -3448,7 +3449,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 27,
-      "downloads": 10242,
+      "downloads": 10243,
       "categories": [
         "interface",
         "workflow"
@@ -3602,7 +3603,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 20,
-      "downloads": 388,
+      "downloads": 389,
       "categories": [
         "tools",
         "workflow"
