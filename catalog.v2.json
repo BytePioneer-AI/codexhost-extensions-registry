@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T10:11:28.583Z",
+  "generatedAt": "2026-12-12T10:16:31.670Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2639,7 +2639,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "interface"
       ],
@@ -2930,7 +2930,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 5,
-      "downloads": 317,
+      "downloads": 318,
       "categories": [
         "tools",
         "workflow"
@@ -3416,7 +3416,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9603,
+      "downloads": 9604,
       "categories": [
         "interface",
         "workflow"
