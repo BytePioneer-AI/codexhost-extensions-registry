@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T05:56:30.593Z",
+  "generatedAt": "2026-12-12T06:01:46.323Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1286,7 +1286,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 2,
-      "downloads": 47,
+      "downloads": 48,
       "categories": [
         "interface",
         "workflow"
@@ -2062,7 +2062,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 16,
+      "downloads": 17,
       "categories": [
         "tools",
         "integrations"
@@ -3416,7 +3416,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 6,
-      "downloads": 9259,
+      "downloads": 9271,
       "categories": [
         "interface",
         "workflow"
