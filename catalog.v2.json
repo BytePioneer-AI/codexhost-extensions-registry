@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T15:11:48.558Z",
+  "generatedAt": "2026-12-12T15:13:43.390Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -793,7 +793,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 2,
-      "downloads": 26,
+      "downloads": 25,
       "categories": [
         "interface",
         "appearance"
@@ -2233,14 +2233,14 @@
     },
     {
       "id": "mcp-gateway",
-      "version": "0.7.2",
+      "version": "0.8.0",
       "name": {
         "en": "MCP Unified Gateway",
         "zh-CN": "MCP 聚合网关"
       },
       "description": {
-        "en": "Aggregate any MCP servers, HTTP APIs, RSS/Atom/Reddit feeds, and Agent Skills (with a built-in multi-source Skills Marketplace) into one local MCP endpoint — exposing fixed 3-tool Skills Hub + native MCP Prompts, Mode A RSS aggregation, strict /mcp/c/<slug> category isolation, live Official MCP Registry search, per-tool token toggles, local scan consolidation, and 22+ AI targets sync.",
-        "zh-CN": "将任意 MCP、HTTP API、RSS/Atom/Reddit 订阅源与 Agent Skills（内置多源 Skills 聚合市场）自由分类聚合为本地唯一 MCP 网关，支持固定 3 工具 + 原生 MCP Prompts 统一输出 Skills、模式 A RSS 聚合、分类作用域硬隔离、本机 Skills 与 MCP 扫描收拢、官方 MCP Registry 检索、单工具开关与 22+ AI 客户端同步。"
+        "en": "Group MCP servers, HTTP APIs, local CLI commands, RSS/Atom/Reddit feeds and Agent Skills behind one local MCP endpoint. Supports CLI argument templates, a multi-source Skills Marketplace, native MCP Prompts, category isolation, live Official MCP Registry search, per-tool toggles and sync to 22+ AI clients.",
+        "zh-CN": "将 MCP、HTTP API、本地 CLI、RSS/Atom/Reddit 订阅源与 Agent Skills 聚合到一个本地 MCP 网关。支持 CLI 参数模板、多源 Skills 市场、原生 MCP Prompts、RSS 聚合、分类隔离、本机扫描、官方 MCP Registry 检索、单工具开关与 22+ AI 客户端同步。"
       },
       "details": {
         "en": "## Overview\n\n**MCP Unified Gateway** aggregates any upstream MCP servers (`stdio`, `Streamable HTTP`, `SSE`), arbitrary HTTP APIs (form, cURL paste, or OpenAPI 3 import), RSS/Atom/JSON/Reddit feeds, and **Agent Skills** (curated presets, `skills.sh`, GitHub repos, custom JSON indexes, and local AI clients) under your own custom categories, exposing **one unified local Streamable HTTP MCP endpoint** — available in both CodexHost Web primary sidebar and Codex Desktop plugin pages.\n\n### Highlights\n\n- **Skills Marketplace & Unified MCP Output**: Browse and install Agent Skills across Built-in Curated presets, `skills.sh`, official GitHub repos (`anthropics/skills`, `openai/skills`, `vercel-labs/agent-skills`), custom GitHub/JSON index sources, or paste any repo/URL directly — plus one-click local scan & consolidation from `~/.claude/skills`, `~/.codex/skills`, `~/.cursor/skills`, etc. Regardless of how many Skills are installed, the gateway exposes only **3 fixed read-only MCP tools** (`skills_list`, `skills_get`, `skills_read_file` with strict path/symlink sandbox) alongside **native MCP Prompts (`skill_<slug>`)** and strict `/mcp/c/<slug>` category isolation.\n- **Mode A RSS Aggregation with Strict Category Isolation**: Manage dozens of RSS 2.0 / Atom / JSON Feed / Reddit feeds without inflating context — only 3 fixed tools (`rss_list_feeds`, `rss_fetch_feeds`, `rss_fetch_item`) with TTL caching, Reddit `.json` enrichment, SSRF protection, and OPML import/export.\n- **Search & Add MCP in Seconds**: Built-in 22 curated presets + live Official MCP Registry search (`version=latest`, official-first ranking) + smart resolver for pasted remote URLs, `@scope/pkg`, npm/PyPI links, and GitHub `owner/repo`.\n- **Per-Tool Instant Switch & Token Savings**: Toggle any tool inline or inside the slide-out drawer with live context token estimates and per-turn token savings across progressive discovery mode.\n- **One-Click Local Consolidation & 22+ AI Clients Sync**: Pull existing MCPs and Skills from installed AI clients and write the single unified gateway to 22+ clients with master-detail management, inline path editing, native config preview, and backup snapshot preview.\n- **Security & Diagnostics**: Instant missing `${ENV_VAR}` badges on cards, secret-redacted config export by default, zero-config CodexHost session doc parsing, live OAuth 2.1 browser sign-in, and keyboard shortcuts (`/`, `N`, `R`, `Esc`).",
@@ -2256,18 +2256,18 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/f3b6211396e8b9f0c354addb924be4120b2327ff/assets/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.8.0/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/f3b6211396e8b9f0c354addb924be4120b2327ff/assets/preview-catalog.png",
-        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/f3b6211396e8b9f0c354addb924be4120b2327ff/assets/preview-targets.png",
-        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/f3b6211396e8b9f0c354addb924be4120b2327ff/assets/preview-smart-import.png",
-        "https://raw.githubusercontent.com/lonehsigle/codexhost-mcp-gateway/f3b6211396e8b9f0c354addb924be4120b2327ff/assets/preview-dark-drawer.png"
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.8.0/preview-catalog.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.8.0/preview-targets.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.8.0/preview-smart-import.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.8.0/preview-dark-drawer.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.7.2/mcp-gateway-0.7.2.zip",
-      "sha256": "70691389f21285490891a49e38c263c01e9b0a3f3c1d272b656ec6bf3e114fa6",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.8.0/mcp-gateway-0.8.0.zip",
+      "sha256": "3dacd7f4d492337ded21f43aad843ae987ba63a05feb2b350dbe991954516aff",
       "slots": [],
       "publishedAt": "2026-12-05T06:12:53Z",
-      "updatedAt": "2026-12-10T08:40:12Z",
+      "updatedAt": "2026-12-12T15:12:06Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2279,6 +2279,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.8.0",
+          "publishedAt": "2026-12-12T15:12:06Z",
+          "notes": "## 本地 CLI 接入\n\n在「分类与工具」中选择「添加 CLI」，即可把非交互式命令接入 MCP 网关。参数模板支持 `{text}` 和 `--name={text}`，自动生成 MCP 输入声明。CLI 工具支持分类直连、渐进式发现、全量直出、别名和调试台试跑。\n\n## 启用与运行\n\n- 新建和导入的 CLI 默认停用。命令在 CodexHost 后端所在的机器上以宿主账户权限运行，请核对程序、参数、工作目录和环境变量后再启用。\n- 默认超时 20 秒，最多同时运行 8 个 CLI 进程，单次调用的标准输出和错误输出合计上限为 512 KiB。审计日志省略参数值和命令输出。\n- 当 CLI 名称与已有的 RSS 或 Skills 工具重名时，保留原有工具名，并为 CLI 分配唯一名称。\n\n## 快速试用\n\n在 macOS 或 Linux 中把可执行文件设为 `printf`，参数设为 `[\"%s\", \"{text}\"]`。保存并启用后，在调试台输入 `{\"text\":\"hello world\"}` 即可看到 `hello world`。",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.8.0"
+        },
         {
           "version": "0.7.2",
           "publishedAt": "2026-12-10T08:40:12Z",
@@ -2302,12 +2308,6 @@
           "publishedAt": "2026-12-07T09:55:47Z",
           "notes": "## v0.6.1 — 全仓安全与协议深度审查加固\n\n本版本基于全仓高信噪比静态代码审查，集中修复 21 项安全、协议、数据完整性与交互边界问题，并新增端到端自动化回归测试：\n\n### 1. RSS 引擎 SSRF 防护、私有认证头隔离与分类作用域加固\n- 完整 128 位 IPv6 展开校验，拦截 WHATWG URL 十六进制规范化后的 IPv4-mapped IPv6（如 `[::ffff:7f00:1]`、`[::ffff:a9fe:a9fe]`）、NAT64（`64:ff9b::/96`）、6to4、Teredo、ULA 与链路本地地址，并以 DNS 结果固定连接（`performPinnedRequest`）消除 DNS rebinding TOCTOU 窗口，原生支持 `gzip`/`deflate`/`br` 有界解压。\n- `fetchSingleFeed` 全面接入安全重定向校验（`fetchWithSafeRedirects`），阻断公网 RSS 源 30x 跳转至内网/本机服务，且跨源重定向自动剥离 `Authorization`、`Cookie`、`Proxy-Authorization` 及自定义请求头。\n- 本地白名单与私有 `feed.headers` 附带严格收敛至完整 `origin`（含协议与端口），阻断外链泄露私有订阅源凭据及本机任意端口扫描；`knownItems` 升级为 `Set<feedId>` 多归属索引并移除反向父域匹配，封堵同主机跨分类绕过 `/mcp/c/<slug>` 隔离的风险；内存缓存增加上限与过期驱逐并修正 `cacheTtlSec` 非数字 `NaN` 边界。\n\n### 2. OAuth 2.1 协议校验与回调状态机加固\n- 前后端统一校验 OAuth 端点协议（仅允许 `https:` 与回环 `http://127.0.0.1` / `localhost` / `[::1]`），拦截恶意上游注入 `javascript:` 或本地 URI Scheme。\n- 回调处理增加 `exchanging` 原子状态锁防并发重入，错误 `state` 或缺少 `code` 的探测请求仅返回 400 而不再摧毁等待中的登录会话；`getValidAccessToken` 在强制刷新失败或令牌已过期无法刷新时返回 `null`。\n\n### 3. 上游 MCP 并发稳定、Legacy SSE 完整实现与 JSON-RPC 2.0 合规\n- 区分 `UpstreamRpcError`（业务/参数错误）与传输故障，避免单个工具参数错误误杀并发 `stdio` 子进程；`HttpMcpConnection.ensureReady` 补充 `initPromise` 并发去重锁。\n- 完整实现 Legacy MCP `sse` 客户端（`GET /sse` 发现 `event: endpoint` + 持续事件流收包 + 405 自动回退），并为 Streamable HTTP `text/event-stream` 支持匹配 `id` 后立即取消流提前返回。\n- 按 JSON-RPC 2.0 规范区分无 `id` 通知（所有方法返回 HTTP 202 空体）与显式 `id: null` 请求；修复 `/mcp/c/uncategorized` 初始化提示。\n\n### 4. 数据安全、配置脱敏与前端交互修复\n- 修复 `patchCodexToml` 漏匹配 `[[...]]` 数组表头导致误删后续配置；AI 客户端配置同步（含 Bearer Token）与备份恢复保持/收紧为 `0600` 文件权限。\n- `redactExportBundle` 补全 `upstreams[].args` 及 URL 内联密码/敏感查询参数脱敏；`saveToolOverride` 拦截原型污染键与非法前缀；`importBundle({ replace: true })` 同步清理孤儿 OAuth 令牌。\n- 修复同步页修改「写入后的 MCP 名称」被陈旧闭包忽略、工具配置弹窗冻结 RSS 动态默认描述的问题；串行化日志落盘写入、补全会话解析 Prompt 的 `feeds` Schema，并统一复用有界流读取器。",
           "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.6.1"
-        },
-        {
-          "version": "0.6.0",
-          "publishedAt": "2026-12-07T04:24:55Z",
-          "notes": "## 核心更新\n\n- **模式 A 零依赖 RSS / Atom / JSON Feed / Reddit 聚合引擎**（`backend/upstream-rss.mjs`）：纯 Node 22 ESM 零外部依赖，支持 RSS 2.0、Atom 1.0、JSON Feed 1.1 与 Reddit 公开 `.json`（带点赞/评论/Flair，失败自动回退 `.rss`），支持按需拉取 + 短期内存 TTL 缓存（零本地文章数据库）、`${ENV_VAR}` 私有请求头展开与 2 MiB 有界读取。\n- **恒定 3 个对外聚合工具**：无论管理多少条 RSS 源，对外固定仅暴露 `rss_list_feeds`、`rss_fetch_feeds`、`rss_fetch_item`，完整支持单工具开关、别名覆写、Token 估算、调试台试跑与审计日志；`rss_fetch_item` 内置 SSRF 防护与重定向安全校验。\n- **严格 `/mcp/c/<slug>` 分类作用域硬隔离**：无 RSS 源的分类零工具污染；有 RSS 源的分类强制锁定在当前分类内，拒绝跨分类参数与跨分类 `feedIds` 越权。\n- **纯治理工作台 + OPML 导入导出 + 智能导入识别**：新增「添加 RSS 源」右侧抽屉（12 款含 Reddit/HN/GitHub/AI 精选预设 + 手动表单 + OPML 批量导入/导出）、右侧「连通性诊断」抽屉（仅展示格式状态与最多 5 条验活样本，无信息流阅读 UI）以及 Smart Import 对 OPML、RSS 与 Reddit 板块链接的自动识别。",
-          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.6.0"
         }
       ]
     },
