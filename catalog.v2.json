@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T00:31:44.477Z",
+  "generatedAt": "2026-12-12T00:36:48.795Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -296,6 +296,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "interface",
         "workflow"
@@ -349,6 +350,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-text-generator",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "tools",
         "workflow"
@@ -556,7 +558,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 2,
-      "downloads": 10,
+      "downloads": 11,
       "categories": [
         "tools",
         "workflow"
@@ -2048,7 +2050,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "tools",
         "integrations"
@@ -2625,7 +2627,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "interface"
       ],
@@ -3067,7 +3069,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-extension-script-runner",
       "stars": 2,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "tools",
         "workflow"
@@ -3315,7 +3317,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 24,
-      "downloads": 10208,
+      "downloads": 10209,
       "categories": [
         "interface",
         "workflow"
@@ -3469,7 +3471,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 17,
-      "downloads": 363,
+      "downloads": 364,
       "categories": [
         "tools",
         "workflow"
