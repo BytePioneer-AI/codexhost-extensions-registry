@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T08:46:50.980Z",
+  "generatedAt": "2026-12-12T08:51:38.314Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -134,7 +134,7 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
-      "stars": 6,
+      "stars": 7,
       "downloads": 367,
       "categories": [
         "workflow",
@@ -483,7 +483,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 10,
+      "stars": 11,
       "downloads": 844,
       "categories": [
         "analytics",
@@ -1148,7 +1148,7 @@
       },
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
-      "stars": 3,
+      "stars": 4,
       "downloads": 107,
       "categories": [
         "tools",
@@ -1334,7 +1334,7 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
-      "stars": 5,
+      "stars": 6,
       "downloads": 240,
       "categories": [
         "tools"
@@ -1781,8 +1781,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 18,
-      "downloads": 491,
+      "stars": 19,
+      "downloads": 492,
       "categories": [
         "workflow",
         "tools",
@@ -2214,7 +2214,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
-      "stars": 8,
+      "stars": 9,
       "downloads": 270,
       "categories": [
         "integrations",
@@ -2291,8 +2291,8 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 8,
-      "downloads": 526,
+      "stars": 9,
+      "downloads": 527,
       "categories": [
         "integrations",
         "tools",
@@ -2707,8 +2707,8 @@
       },
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
-      "stars": 5,
-      "downloads": 289,
+      "stars": 6,
+      "downloads": 290,
       "categories": [
         "appearance",
         "interface",
@@ -2793,7 +2793,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 8,
+      "stars": 9,
       "downloads": 318,
       "categories": [
         "workflow",
@@ -2929,7 +2929,7 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
-      "stars": 4,
+      "stars": 5,
       "downloads": 317,
       "categories": [
         "tools",
@@ -3156,7 +3156,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
-      "stars": 8,
+      "stars": 9,
       "downloads": 550,
       "categories": [
         "workflow",
@@ -3334,7 +3334,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 25,
+      "stars": 26,
       "downloads": 10230,
       "categories": [
         "interface",
@@ -3415,8 +3415,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 8,
-      "downloads": 9487,
+      "stars": 9,
+      "downloads": 9502,
       "categories": [
         "interface",
         "workflow"
@@ -3488,8 +3488,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 19,
-      "downloads": 378,
+      "stars": 20,
+      "downloads": 379,
       "categories": [
         "tools",
         "workflow"
@@ -3545,8 +3545,8 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 14,
-      "downloads": 1011,
+      "stars": 15,
+      "downloads": 1013,
       "categories": [
         "workflow",
         "tools"
