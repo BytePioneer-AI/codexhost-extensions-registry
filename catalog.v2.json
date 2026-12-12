@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T10:16:31.670Z",
+  "generatedAt": "2026-12-12T10:21:38.094Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -558,7 +558,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 2,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "tools",
         "workflow"
@@ -806,7 +806,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 8,
-      "downloads": 392,
+      "downloads": 393,
       "categories": [
         "appearance",
         "interface"
@@ -2062,7 +2062,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "tools",
         "integrations"
