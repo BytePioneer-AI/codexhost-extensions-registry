@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T01:56:54.713Z",
+  "generatedAt": "2026-12-12T02:01:55.362Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -3316,6 +3316,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
+      "stars": 24,
       "downloads": 10211,
       "categories": [
         "interface",
@@ -3397,7 +3398,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 6,
-      "downloads": 8930,
+      "downloads": 8936,
       "categories": [
         "interface",
         "workflow"
@@ -3602,6 +3603,7 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
+      "stars": 1,
       "downloads": 11,
       "categories": [
         "workflow",
