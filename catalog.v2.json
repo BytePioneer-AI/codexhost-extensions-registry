@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T14:43:06.382Z",
+  "generatedAt": "2026-12-12T14:47:25.939Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1977,7 +1977,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 139,
+      "downloads": 140,
       "categories": [
         "appearance",
         "interface",
@@ -3530,7 +3530,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9820,
+      "downloads": 9844,
       "categories": [
         "interface",
         "workflow"
