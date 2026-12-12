@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T07:46:42.771Z",
+  "generatedAt": "2026-12-12T07:51:36.458Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1334,7 +1334,7 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
-      "stars": 4,
+      "stars": 5,
       "downloads": 240,
       "categories": [
         "tools"
@@ -2478,7 +2478,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 9,
+      "stars": 10,
       "downloads": 512,
       "categories": [
         "interface"
@@ -2929,7 +2929,7 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
-      "stars": 3,
+      "stars": 4,
       "downloads": 317,
       "categories": [
         "tools",
@@ -3236,7 +3236,7 @@
       },
       "author": "lpmasser",
       "repository": "https://github.com/lpmasser/codexhost-sidebar-delegation-badges",
-      "stars": 2,
+      "stars": 3,
       "downloads": 357,
       "categories": [
         "interface",
@@ -3415,8 +3415,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 7,
-      "downloads": 9342,
+      "stars": 8,
+      "downloads": 9343,
       "categories": [
         "interface",
         "workflow"
@@ -3488,7 +3488,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 18,
+      "stars": 19,
       "downloads": 376,
       "categories": [
         "tools",
