@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T14:16:30.647Z",
+  "generatedAt": "2026-12-12T14:21:38.955Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -663,7 +663,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 10,
-      "downloads": 547,
+      "downloads": 548,
       "categories": [
         "interface",
         "workflow"
@@ -793,7 +793,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 2,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "interface",
         "appearance"
@@ -2329,7 +2329,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 9,
-      "downloads": 271,
+      "downloads": 272,
       "categories": [
         "integrations",
         "tools"
@@ -3271,7 +3271,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 9,
-      "downloads": 554,
+      "downloads": 555,
       "categories": [
         "workflow",
         "interface"
@@ -3530,7 +3530,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9763,
+      "downloads": 9772,
       "categories": [
         "interface",
         "workflow"
@@ -3660,7 +3660,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1030,
+      "downloads": 1032,
       "categories": [
         "workflow",
         "tools"
