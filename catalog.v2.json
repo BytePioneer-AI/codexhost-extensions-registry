@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T20:56:42.231Z",
+  "generatedAt": "2026-12-12T21:22:05.449Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -3956,7 +3956,7 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
-      "stars": 2,
+      "stars": 3,
       "downloads": 80,
       "categories": [
         "tools",
