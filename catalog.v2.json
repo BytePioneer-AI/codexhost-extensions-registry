@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T05:52:06.726Z",
+  "generatedAt": "2026-12-12T05:56:30.593Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -135,7 +135,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 6,
-      "downloads": 364,
+      "downloads": 365,
       "categories": [
         "workflow",
         "tools"
@@ -2708,7 +2708,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 4,
-      "downloads": 284,
+      "downloads": 285,
       "categories": [
         "appearance",
         "interface",
@@ -3416,7 +3416,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 6,
-      "downloads": 9242,
+      "downloads": 9259,
       "categories": [
         "interface",
         "workflow"
@@ -3489,7 +3489,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 18,
-      "downloads": 370,
+      "downloads": 371,
       "categories": [
         "tools",
         "workflow"
