@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T00:26:47.714Z",
+  "generatedAt": "2026-12-12T00:31:44.477Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2278,7 +2278,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 8,
-      "downloads": 502,
+      "downloads": 504,
       "categories": [
         "integrations",
         "tools",
@@ -2625,7 +2625,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 6,
+      "downloads": 7,
       "categories": [
         "interface"
       ],
