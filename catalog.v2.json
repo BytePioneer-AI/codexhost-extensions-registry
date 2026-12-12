@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T14:11:53.232Z",
+  "generatedAt": "2026-12-12T14:16:30.647Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -663,7 +663,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 10,
-      "downloads": 546,
+      "downloads": 547,
       "categories": [
         "interface",
         "workflow"
@@ -1896,7 +1896,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 19,
-      "downloads": 513,
+      "downloads": 514,
       "categories": [
         "workflow",
         "tools",
@@ -2406,7 +2406,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 9,
-      "downloads": 543,
+      "downloads": 544,
       "categories": [
         "integrations",
         "tools",
