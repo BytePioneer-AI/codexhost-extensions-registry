@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T14:01:52.297Z",
+  "generatedAt": "2026-12-12T14:06:22.887Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -295,8 +295,8 @@
       },
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
-      "stars": 0,
-      "downloads": 2,
+      "stars": 1,
+      "downloads": 3,
       "categories": [
         "interface",
         "workflow"
@@ -3530,7 +3530,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9748,
+      "downloads": 9753,
       "categories": [
         "interface",
         "workflow"
