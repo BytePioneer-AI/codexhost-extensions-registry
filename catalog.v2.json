@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T12:36:37.685Z",
+  "generatedAt": "2026-12-12T12:41:56.538Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -484,7 +484,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 11,
-      "downloads": 847,
+      "downloads": 848,
       "categories": [
         "analytics",
         "interface"
@@ -2298,7 +2298,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 9,
-      "downloads": 539,
+      "downloads": 540,
       "categories": [
         "integrations",
         "tools",
@@ -3552,7 +3552,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1025,
+      "downloads": 1026,
       "categories": [
         "workflow",
         "tools"
