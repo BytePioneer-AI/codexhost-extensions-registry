@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T07:51:36.458Z",
+  "generatedAt": "2026-12-12T07:56:29.046Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -748,7 +748,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 1,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "interface",
         "appearance"
@@ -805,7 +805,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 7,
+      "stars": 8,
       "downloads": 392,
       "categories": [
         "appearance",
@@ -882,7 +882,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 56,
+      "downloads": 57,
       "categories": [
         "appearance",
         "interface"
@@ -1782,7 +1782,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 18,
-      "downloads": 487,
+      "downloads": 488,
       "categories": [
         "workflow",
         "tools",
@@ -3416,7 +3416,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 8,
-      "downloads": 9343,
+      "downloads": 9344,
       "categories": [
         "interface",
         "workflow"
@@ -3546,7 +3546,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 14,
-      "downloads": 1007,
+      "downloads": 1008,
       "categories": [
         "workflow",
         "tools"
