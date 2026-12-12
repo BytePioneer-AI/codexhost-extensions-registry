@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T10:36:43.653Z",
+  "generatedAt": "2026-12-12T10:41:26.819Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2639,7 +2639,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 10,
+      "downloads": 11,
       "categories": [
         "interface"
       ],
@@ -3546,7 +3546,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1017,
+      "downloads": 1018,
       "categories": [
         "workflow",
         "tools"
