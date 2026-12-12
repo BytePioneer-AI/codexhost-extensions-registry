@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T09:51:28.136Z",
+  "generatedAt": "2026-12-12T09:56:39.184Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -484,7 +484,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 11,
-      "downloads": 845,
+      "downloads": 846,
       "categories": [
         "analytics",
         "interface"
@@ -747,8 +747,8 @@
       },
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
-      "stars": 1,
-      "downloads": 23,
+      "stars": 2,
+      "downloads": 24,
       "categories": [
         "interface",
         "appearance"
@@ -1782,7 +1782,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 19,
-      "downloads": 495,
+      "downloads": 496,
       "categories": [
         "workflow",
         "tools",
@@ -3334,8 +3334,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 26,
-      "downloads": 10231,
+      "stars": 27,
+      "downloads": 10232,
       "categories": [
         "interface",
         "workflow"
@@ -3416,7 +3416,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9583,
+      "downloads": 9588,
       "categories": [
         "interface",
         "workflow"
@@ -3687,7 +3687,7 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
-      "stars": 1,
+      "stars": 2,
       "downloads": 28,
       "categories": [
         "workflow",
@@ -3769,7 +3769,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 4,
-      "downloads": 207,
+      "downloads": 208,
       "categories": [
         "appearance",
         "interface"
