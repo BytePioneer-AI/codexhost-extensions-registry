@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T10:56:44.266Z",
+  "generatedAt": "2026-12-12T11:02:05.206Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1788,7 +1788,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 19,
-      "downloads": 499,
+      "downloads": 500,
       "categories": [
         "workflow",
         "tools",
@@ -2629,7 +2629,7 @@
     },
     {
       "id": "phone-tweaks",
-      "version": "1.10.1",
+      "version": "1.11.0",
       "name": {
         "en": "Phone Tweaks",
         "zh-CN": "手机版优化"
@@ -2650,12 +2650,12 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/4ab381ada3c42a8496c766dd34887afc7d1d7d41/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v1.10.1/phone-tweaks-1.10.1.zip",
-      "sha256": "c8262c3a39d4137969ccf778fa182c31c852f8ac8ffda0053121b6cda1c761cf",
+      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/ab3865b68e5c6f0752e044cf3ecf31d63fed99b2/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v1.11.0/phone-tweaks-1.11.0.zip",
+      "sha256": "d90c12cb0eaa44ac16eaab06dd51451bafbc567491cf08d832375e1a5470332e",
       "slots": [],
       "publishedAt": "2026-12-09T19:47:52Z",
-      "updatedAt": "2026-12-12T04:16:28Z",
+      "updatedAt": "2026-12-12T10:57:53Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2664,6 +2664,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.11.0",
+          "publishedAt": "2026-12-12T10:57:53Z",
+          "notes": "变更：移除「插件入口抽屉打开」功能（`pluginsDrawer`），插件入口恢复应用原生行为。其余五个开关不变：返回键接管 / 抽屉 logo 行 icon 控件 / 侧边栏紧凑列表（均默认开）、会话列表自动展开（默认关）、隐藏上下文用量胶囊（默认开）。",
+          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v1.11.0"
+        },
         {
           "version": "1.10.1",
           "publishedAt": "2026-12-12T04:16:28Z",
@@ -2687,12 +2693,6 @@
           "publishedAt": "2026-12-09T19:47:52Z",
           "notes": "## phone-tweaks（手机版优化）v1.8.1\n\n四个可独立开关的手机端功能：\n\n1. **接管返回键**（默认开）：系统返回键逐层关闭弹层 + 离开确认卡片，避免误触退出；顶栏标题长按打开当前会话菜单。\n2. **抽屉 logo 行 icon 控件**（默认开）：logo 行精简为纯 icon——去掉新会话钮、设置只留齿轮 icon，隐藏新会话行和底部设置行。\n3. **会话列表自动展开**（默认关）：自动点掉「展开显示」折叠钮，已加载会话全部直接渲染。\n4. **插件入口新窗口打开**（默认开）：点「插件」入口在新浏览器窗口/标签打开插件中心，不再替换当前对话窗。\n\n另含：侧边栏紧凑列表（compactSidebar，默认开）。\n\n安装：插件中心「导入插件」上传 zip，或在目录中直接安装。",
           "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v1.8.1"
-        },
-        {
-          "version": "1.3.2",
-          "publishedAt": "2026-12-08T18:16:41Z",
-          "notes": "补充 manifest author 元数据字段（市场校验要求）。功能与 v1.3.1 相同。",
-          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v1.3.2"
         }
       ]
     },
@@ -3341,7 +3341,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 27,
-      "downloads": 10236,
+      "downloads": 10237,
       "categories": [
         "interface",
         "workflow"
@@ -3552,7 +3552,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1018,
+      "downloads": 1019,
       "categories": [
         "workflow",
         "tools"
