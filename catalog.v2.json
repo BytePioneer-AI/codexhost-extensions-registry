@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T09:47:51.071Z",
+  "generatedAt": "2026-12-12T09:51:28.136Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2853,7 +2853,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 5,
-      "downloads": 200,
+      "downloads": 201,
       "categories": [
         "workflow",
         "tools"
@@ -3416,7 +3416,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9554,
+      "downloads": 9583,
       "categories": [
         "interface",
         "workflow"
