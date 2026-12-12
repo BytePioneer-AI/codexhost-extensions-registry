@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T04:31:48.422Z",
+  "generatedAt": "2026-12-12T04:41:53.773Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -1692,7 +1692,7 @@
     },
     {
       "id": "gitlab-connect",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": {
         "en": "GitLab Connect",
         "zh-CN": "GitLab 连接"
@@ -1715,17 +1715,17 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/a1c2f3c1a3a060fb7699cbd30bbbae89161a11b3/assets/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.2/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/a1c2f3c1a3a060fb7699cbd30bbbae89161a11b3/assets/screenshots/gitlab-light.webp",
-        "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/a1c2f3c1a3a060fb7699cbd30bbbae89161a11b3/assets/screenshots/gitlab-dark.webp",
-        "https://raw.githubusercontent.com/mythezone/codexhost-ext-gitlab-connect/a1c2f3c1a3a060fb7699cbd30bbbae89161a11b3/assets/screenshots/gitlab-sidebar.webp"
+        "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.2/gitlab-light.webp",
+        "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.2/gitlab-dark.webp",
+        "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.2/gitlab-sidebar.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.1/gitlab-connect.zip",
-      "sha256": "3a84c809909f55a7e5bb7e0ec77cd54e83a317374c36920dfe26d607f541daf9",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/download/v1.0.2/gitlab-connect.zip",
+      "sha256": "913a948ffcf12f0491509d2fa465af50ba127db5739b4454071073da18c202d2",
       "slots": [],
       "publishedAt": "2026-12-05T05:33:09Z",
-      "updatedAt": "2026-12-05T08:39:44Z",
+      "updatedAt": "2026-12-12T04:38:24Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1738,6 +1738,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.2",
+          "publishedAt": "2026-12-12T04:38:24Z",
+          "notes": "从 Codex Desktop 导航栏或侧栏打开 GitLab 工作台，切换对话即可返回。按 Esc 会先关闭工作台内的弹窗。修复了空闲时界面反复刷新、关闭按钮超出窗口和退出后仍拦截 Esc 的问题。\n\n按文件查看差异、暂存、取消暂存和撤销时，GitLab Connect 会按原文件名操作。选择 `[id].ts` 时，其他文件如 `i.ts` 的未提交修改会保留。\n\n---\n\nOpen GitLab Connect from the Codex Desktop navigation rail or sidebar. Switching conversations closes the workspace. Escape dismisses the active dialog first. This release fixes repeated idle updates, off-screen controls and stale Escape handlers.\n\nPer-file diffs, staging, unstaging and discard now use literal filenames. Selecting `[id].ts` leaves edits to `i.ts` untouched.\n\n## 安装 / Install\n\n在 CodexHost 插件中心导入 `gitlab-connect.zip` 并启用。\n\nImport `gitlab-connect.zip` in the CodexHost extension manager and enable it.\n\nSHA-256  `913a948ffcf12f0491509d2fa465af50ba127db5739b4454071073da18c202d2`",
+          "url": "https://github.com/mythezone/codexhost-ext-gitlab-connect/releases/tag/v1.0.2"
+        },
         {
           "version": "1.0.1",
           "publishedAt": "2026-12-05T08:39:44Z",
@@ -3404,7 +3410,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 6,
-      "downloads": 9031,
+      "downloads": 9038,
       "categories": [
         "interface",
         "workflow"
@@ -3518,7 +3524,7 @@
     },
     {
       "id": "the-althing",
-      "version": "1.8.1",
+      "version": "1.8.2",
       "name": {
         "en": "The Althing",
         "zh-CN": "议事厅"
@@ -3540,18 +3546,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.1/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.2/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.1/hub.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.1/overview.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.1/discussion.webp",
-        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.1/report-reader.webp"
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.2/hub.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.2/overview.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.2/discussion.webp",
+        "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.2/report-reader.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.1/the-althing.zip",
-      "sha256": "9618029f9cd3e5f7efbc4cc1b438ebf5ce29ed3241386ba23d0b77f81ddbacdb",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-althing/releases/download/v1.8.2/the-althing.zip",
+      "sha256": "9cbd49601d3d67ce52e6def91a2c8872e74ca85f0cecb2c417be9a3db4973ea7",
       "slots": [],
       "publishedAt": "2026-11-23T04:21:59Z",
-      "updatedAt": "2026-12-07T03:44:45Z",
+      "updatedAt": "2026-12-12T04:37:21Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3564,6 +3570,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.8.2",
+          "publishedAt": "2026-12-12T04:37:21Z",
+          "notes": "长会议生成结论或总报告时，议事厅会先检查发送给主持人的请求大小。接近 Host 的 2 MiB 限制时，先用摘要替代派发提示词，再按需使用专家发言摘要和要点。主持人仍能看到引用 ID 和议题结论，完整发言保留在本地。\n\n如果摘要仍超出限制，议事厅会在发送前提示缩小议题范围或缩短提示词。\n\n---\n\nLong meetings now check the size of the moderator request before sending it. When needed, The Althing condenses dispatch prompts first, then uses response summaries and key points while keeping response IDs and agenda conclusions. The full text remains available locally.\n\nIf the summaries still exceed the Host request budget, the run stops with guidance to shorten the prompt or narrow the agenda.\n\n## 安装 / Install\n\n在 CodexHost 插件中心导入 `the-althing.zip` 并启用。\n\nImport `the-althing.zip` in the CodexHost extension manager and enable it.\n\nSHA-256  `9cbd49601d3d67ce52e6def91a2c8872e74ca85f0cecb2c417be9a3db4973ea7`",
+          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.8.2"
+        },
         {
           "version": "1.8.1",
           "publishedAt": "2026-12-07T03:44:45Z",
@@ -3587,18 +3599,12 @@
           "publishedAt": "2026-12-02T09:12:08Z",
           "notes": "### Highlights in v1.7.1\n\n- **Inline Final Report & Clean Expert Roster**:\n  - Removed raw delegated run logs (`<Runs>`) from **Final reports** and **Expert roster**, and removed the duplicate Reports card from Expert roster.\n  - **Final reports** now fetches and renders the primary report inline via CSP-safe `<Markdown />` (CJK bold, scrollable tables, Mermaid SVG diagrams, `#anchor` jumps) while keeping the full-screen `ReportReader` dialog button.\n  - Upgraded `<Runs>` into a collapsible drawer that formats localized phases and renders Markdown summaries instead of dumping raw truncated JSON / Markdown source.\n- **Collapsible Historical Failure Trace**:\n  - Historical or already-recovered failures (when the council/sub-agenda has continued to a later round, switched seats, completed, or synthesized) no longer show a prominent top red alert banner; instead they collapse cleanly into an expandable audit drawer at the bottom of Overview.\n- **Eliminate Sub-Agent Thread Proliferation (1 Main + N Expert Threads)**:\n  - Reuses each expert seat's persistent child thread across **all rounds and all sub-agendas**, and reuses the single main `council_thread_id` for all moderator turns (`plan`, `synthesis`, `agenda_conclusion`, `report`) — cutting a full multi-agenda council from 50–92 threads down to 1 + N seats, with automatic fallback if a reused thread is deleted (`404`) or hits context limits.\n- **Unnamed `codex` Sub-Agent Recovery & Default-Read State**:\n  - Added batched `codexhost/thread-titles` RPC (`thread/read`) + pure CSS fallback naming (`data-althing-fallback-title`) with zero mutation to Host React DOM children, restoring readable titles for unnamed native `codex` child threads and enriching new `taskName`s.\n  - Continuation sends use `watch: false`, and Desktop marks all council child thread rows read by default (`data-althing-council-subthread=\"true\"` + optional host `markRead`).",
           "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.7.1"
-        },
-        {
-          "version": "1.7.0",
-          "publishedAt": "2026-12-02T08:00:42Z",
-          "notes": "### Fixes & Enhancements (v1.7.0)\n\n- **P0-1 Full-Council Auto-Advance Engine**: Upgraded `auto_dispatch` to `auto_mode: \"full_council\" | \"opening_only\" | \"off\"` (configurable via `autoCouncilMode`, default `full_council`) with an idempotent `advanceCouncil()` state machine driving `plan -> parallel roots -> opening -> critique / rebuttal -> synthesis -> agenda_conclusion -> final report -> completed`.\n- **P0-2 `thinkingOptionsScope: \"activeModel\"` & HTTP 400 Fallback**: Fixed `agent-directory.ts` and `shared/agents.ts` so `newThread` thinking preferences never cross-pollute a different `delegation` model, returning `\"\"` / `[]` when `thinkingOptionsScope === \"activeModel\"` does not match `catalogDefaultModel`; added automatic HTTP 400 `thought_level` / `thinkingOptionId` Auto-downgrade retry in `Orchestrator.advance()`.\n- **P0-3 Live Config Retry & Failure Waiver**: Fixed `retry()` to reload the latest `panelist_threads`, `moderator_config`, and `panelists` attribution (plus optional `overrideConfig`); added `allowFailedSlots` on `council/synthesize-sub-agenda` and `council/waive-run` RPC + UI buttons so a failed seat never permanently deadlocks synthesis.\n- **P1-4 Transient Empty-Response Retry & Same-Harness Stagger**: Automatically retries cold-start empty completions (`totalTurns: 0` / `turn: null`) up to 2 times with backoff and fresh `requestId`, and spaces same-harness launches slightly to prevent CLI contention.\n- **P1-5 Harness Health Demotion & Overview Failure Alert**: Added persistent local `HarnessHealthTracker` cooldown on `nativeFailure` / billing / auth / 400 failures, `excludedHarnesses` setting, smart-panel demotion, and a persistent Overview failure alert bar with direct **Retry**, **Skip seat & continue**, and **Swap / configure experts** actions.\n- **P2-6 Large Multi-Round Topic Scaling**: Raised `storage.ts` `load()` and archive native JSON parse threshold to 16 MiB, avoided redundant dispatch-contribution copies in `topicSummary()` / print fetches, and verified 5+ MiB topics end-to-end.",
-          "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.7.0"
         }
       ]
     },
     {
       "id": "the-folio",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "name": {
         "en": "The Kibisis",
         "zh-CN": "神囊"
@@ -3616,16 +3622,16 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/download/v0.3.0/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/download/v0.3.1/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/download/v0.3.0/kibisis-light.webp",
-        "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/download/v0.3.0/kibisis-dark.webp"
+        "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/download/v0.3.1/kibisis-light.webp",
+        "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/download/v0.3.1/kibisis-dark.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/download/v0.3.0/the-folio.zip",
-      "sha256": "b0d395d1f1c6d3fa841ca9b44e58faf8905f47e14adc1e36a04a4321fd60e6f3",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/download/v0.3.1/the-folio.zip",
+      "sha256": "fcb61a4e53da792419a5152df4ac9d00af0c18e2b5884e9a559f35f16f37f172",
       "slots": [],
       "publishedAt": "2026-12-04T18:37:50Z",
-      "updatedAt": "2026-12-07T03:44:41Z",
+      "updatedAt": "2026-12-12T04:37:21Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3638,6 +3644,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.3.1",
+          "publishedAt": "2026-12-12T04:37:21Z",
+          "notes": "如果条目索引 `items.json` 缺失但文件快照还在，神囊会停止加载并保留快照。请先禁用扩展并备份整个数据目录，再从匹配的备份恢复索引，最后重新启用扩展。\n\n扩展 ID 仍为 `the-folio`，沿用原有数据目录和 Folio 协议。\n\n---\n\nIf the item index is missing while snapshots remain, The Kibisis stops loading and preserves the snapshots. Disable the extension, back up the entire data directory, restore the matching `items.json` from backup, then re-enable the extension.\n\nThe extension ID, storage location and Folio API remain unchanged.\n\n## 安装 / Install\n\n在 CodexHost 插件中心导入 `the-folio.zip` 并启用。\n\nImport `the-folio.zip` in the CodexHost extension manager and enable it.\n\nSHA-256  `fcb61a4e53da792419a5152df4ac9d00af0c18e2b5884e9a559f35f16f37f172`",
+          "url": "https://github.com/mythezone/codexhost-ext-the-kibisis/releases/tag/v0.3.1"
+        },
         {
           "version": "0.3.0",
           "publishedAt": "2026-12-07T03:44:41Z",
@@ -3654,7 +3666,7 @@
     },
     {
       "id": "the-museion",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "name": {
         "en": "The Museion",
         "zh-CN": "缪斯殿"
@@ -3676,18 +3688,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.4/icon.png",
+      "icon": "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.5/icon.png",
       "screenshots": [
-        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.4/hub-light.webp",
-        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.4/hub-dark.webp",
-        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.4/workspace.webp",
-        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.4/report-reader.webp"
+        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.5/hub-light.webp",
+        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.5/hub-dark.webp",
+        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.5/workspace.webp",
+        "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.5/report-reader.webp"
       ],
-      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.4/the-museion.zip",
-      "sha256": "2ee082d52aa7fc23d42d033067e13f4e6873b87476a4795d1065b3947e4683c6",
+      "downloadUrl": "https://github.com/mythezone/codexhost-ext-the-museion/releases/download/v0.1.5/the-museion.zip",
+      "sha256": "fe9bf7d46f915da17eb6cd455b2ec8ed99fb228ec0c761f9ac556a2b41a15a0b",
       "slots": [],
       "publishedAt": "2026-12-01T15:01:02Z",
-      "updatedAt": "2026-12-07T03:44:49Z",
+      "updatedAt": "2026-12-12T04:37:20Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3701,6 +3713,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.1.5",
+          "publishedAt": "2026-12-12T04:37:20Z",
+          "notes": "连续开会或在同一场会议中切换采集源时，新一轮截图、转写和可选录音会单独保存，避免复用编号导致写入失败或旧记录被覆盖。切换采集源后仍沿用本场会议的时间轴。\n\n仅删除录音会清理这场会议各次采集的音频，保留截图和转写。本次更新无需重装 macOS Helper，无法恢复此前已被覆盖的文件。\n\n---\n\nStarting another meeting or switching capture sources now keeps each capture’s slides, transcripts and optional recordings separate. The meeting timeline continues across source switches.\n\nDeleting audio removes recordings from all captures in that meeting and keeps slides and transcripts. The existing macOS helper remains compatible. Previously overwritten files cannot be recovered by this update.\n\n## 安装 / Install\n\n在 CodexHost 插件中心导入 `the-museion.zip` 并启用。\n\nImport `the-museion.zip` in the CodexHost extension manager and enable it.\n\nSHA-256  `fe9bf7d46f915da17eb6cd455b2ec8ed99fb228ec0c761f9ac556a2b41a15a0b`",
+          "url": "https://github.com/mythezone/codexhost-ext-the-museion/releases/tag/v0.1.5"
+        },
         {
           "version": "0.1.4",
           "publishedAt": "2026-12-07T03:44:49Z",
@@ -3724,12 +3742,6 @@
           "publishedAt": "2026-12-01T14:26:07Z",
           "notes": "## The Museion · 缪斯殿 v0.1.1\n\n### Fixes & Improvements / 修复与改进\n- **修复「开始旁听」与设置保存边界报错（`invalid_union`）**：新增 `sanitizeJsonValue`，在前端 `RpcClient.call` 与后端 `activate` IPC 出入口递归过滤 `undefined` 可选属性与非有限数值，确保通过 CodexHost Desktop/Web 的严格 Zod `jsonValueSchema` 与 IPC 校验；同时显式展示原生采集助手缺失或未授权时的温和提示，不阻断进入会议工作台。\n- **补充市场与仓库预览截图**：新增 4 张脱敏 WebP 预览图（浅色编辑纸页、深色黑曜之夜、三栏会议工作台、可回跳 `[P01]` 锚点总报告阅读器），并写入 `manifest.json` 的 `screenshots` 与中英文 README。\n- **自动校验**：扩展 8/8 单元测试（含严格 `jsonValueSchema` 回归测试）与原生 Helper 5/5 Swift 测试全部通过；隔离环境中「开始旁听」真实点击无报错进入工作台。\n\n### Checksums (SHA-256)\n- `the-museion.zip`: `bbc9a2712773e813b1c7eb5121d6e740141e0411c2f7ee74f60137c7383ef408`\n- `icon.png`: `7d2566808f37ea755720a4277ae741f41000d32d09336cf28760ab95bd1ed2b0`",
           "url": "https://github.com/mythezone/codexhost-ext-the-museion/releases/tag/v0.1.1"
-        },
-        {
-          "version": "0.1.0",
-          "publishedAt": "2026-12-01T14:06:37Z",
-          "notes": "## The Museion · 缪斯殿 v0.1.0\n\n为 **CodexHost**（Desktop & Web）打造的「议事厅」同源无感会议与听课助手扩展。\n\n### 核心特性 / Highlights\n- **无感旁路采集**：人不交出会议客户端操作权，原生 Helper（macOS 26+）仅采集授权窗口画面与音轨，离线导入也可独立运行。\n- **零大模型换页与回访合并**：4 Hz 分块差分 + pHash 防抖 + ROI 遮罩，Q&A 回翻自动合并至原页新访问时段（`PageVisit`），内置冻结（`⌥⇧F`）、手截（`⌥⇧S`）、分章（`⌥⇧C`）、标星（`⌥⇧Q`）、撤销自动页（`⌥⇧Z`）快捷控制。\n- **端侧语音转写 + OCR 术语对齐**：Apple `SpeechAnalyzer` + `Vision` OCR 同音纠偏高亮。\n- **四大会议预设**：`lab-meeting`（组会）、`academic-talk`（学术报告）、`lecture`（听课）、`training-notice`（培训/通知），支持快速与深度推理席位分层调度、带 `[P01]` 溯源锚点的即时追问与总报告导出（Markdown / 可打印 HTML）。\n\n### 通过 GitHub 仓库直接安装 / Install via GitHub Repository URL\n在 CodexHost Desktop（「设置 → 插件 → 导入插件」）或 Web（「插件中心 → 导入插件」）填入：\n```text\nhttps://github.com/mythezone/codexhost-ext-the-museion\n```\n\n### 校验和 / Checksums (SHA-256)\n- `the-museion.zip`: `67693eb953006b45537fecab986ef8444708dc3f822deb308baab5edc2496949`\n- `icon.png`: `7d2566808f37ea755720a4277ae741f41000d32d09336cf28760ab95bd1ed2b0`",
-          "url": "https://github.com/mythezone/codexhost-ext-the-museion/releases/tag/v0.1.0"
         }
       ]
     },
