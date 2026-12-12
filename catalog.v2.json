@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T16:06:37.422Z",
+  "generatedAt": "2026-12-12T16:11:47.955Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -933,7 +933,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 59,
+      "downloads": 60,
       "categories": [
         "appearance",
         "interface"
@@ -1278,7 +1278,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 1,
-      "downloads": 79,
+      "downloads": 80,
       "categories": [
         "workflow",
         "tools"
@@ -2406,7 +2406,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 9,
-      "downloads": 546,
+      "downloads": 548,
       "categories": [
         "integrations",
         "tools",
@@ -2593,7 +2593,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 10,
-      "downloads": 518,
+      "downloads": 519,
       "categories": [
         "interface"
       ],
@@ -2753,7 +2753,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 14,
+      "downloads": 15,
       "categories": [
         "interface"
       ],
@@ -2822,7 +2822,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 6,
-      "downloads": 296,
+      "downloads": 297,
       "categories": [
         "appearance",
         "interface",
@@ -3530,7 +3530,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 9942,
+      "downloads": 9948,
       "categories": [
         "interface",
         "workflow"
