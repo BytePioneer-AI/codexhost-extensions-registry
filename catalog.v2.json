@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T04:56:19.119Z",
+  "generatedAt": "2026-12-12T05:01:29.647Z",
   "extensions": [
     {
       "id": "api-relay-audit",
@@ -2708,7 +2708,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 4,
-      "downloads": 282,
+      "downloads": 283,
       "categories": [
         "appearance",
         "interface",
@@ -3416,7 +3416,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 6,
-      "downloads": 9041,
+      "downloads": 9053,
       "categories": [
         "interface",
         "workflow"
