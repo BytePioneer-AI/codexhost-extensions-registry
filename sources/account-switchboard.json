@@ -1,0 +1,6 @@
+{
+  "id": "account-switchboard",
+  "repository": "https://github.com/jolchmo/codexhost-ext-switchboard",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
