@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T17:36:45.705Z",
+  "generatedAt": "2026-12-13T17:51:55.880Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2073,7 +2073,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 3,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "workflow",
         "tools"
@@ -3946,7 +3946,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1075,
+      "downloads": 1076,
       "categories": [
         "workflow",
         "tools"
