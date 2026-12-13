@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T10:01:40.988Z",
+  "generatedAt": "2026-12-13T10:06:52.389Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -19,8 +19,8 @@
       },
       "author": "jolchmo",
       "repository": "https://github.com/jolchmo/codexhost-ext-switchboard",
-      "stars": 0,
-      "downloads": 1,
+      "stars": 1,
+      "downloads": 2,
       "categories": [
         "workflow",
         "tools"
@@ -364,7 +364,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 3,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "interface",
         "workflow"
@@ -925,7 +925,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 8,
-      "downloads": 402,
+      "downloads": 403,
       "categories": [
         "appearance",
         "interface"
@@ -1912,8 +1912,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
-      "stars": 1,
-      "downloads": 6,
+      "stars": 2,
+      "downloads": 7,
       "categories": [
         "analytics",
         "interface"
@@ -1963,8 +1963,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
-      "stars": 1,
-      "downloads": 4,
+      "stars": 2,
+      "downloads": 5,
       "categories": [
         "workflow",
         "tools"
@@ -2799,7 +2799,8 @@
       },
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/openconnector",
-      "stars": 0,
+      "stars": 1,
+      "downloads": 1,
       "categories": [
         "tools",
         "integrations"
@@ -3377,7 +3378,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-extension-script-runner",
       "stars": 3,
-      "downloads": 8,
+      "downloads": 9,
       "categories": [
         "tools",
         "workflow"
@@ -3706,7 +3707,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10520,
+      "downloads": 10527,
       "categories": [
         "interface",
         "workflow"
@@ -3912,7 +3913,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
       "stars": 1,
-      "downloads": 14,
+      "downloads": 15,
       "categories": [
         "workflow",
         "tools"
