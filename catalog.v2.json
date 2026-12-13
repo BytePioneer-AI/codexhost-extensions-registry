@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T19:12:14.548Z",
+  "generatedAt": "2026-12-13T19:21:54.056Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -362,7 +362,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 3,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "interface",
         "workflow"
@@ -1636,7 +1636,7 @@
       },
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-freehand",
-      "stars": 0,
+      "stars": 1,
       "downloads": 1,
       "categories": [
         "integrations"
@@ -2022,7 +2022,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "analytics",
         "interface"
