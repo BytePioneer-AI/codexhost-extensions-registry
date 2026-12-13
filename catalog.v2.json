@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T12:56:53.990Z",
+  "generatedAt": "2026-12-13T12:59:03.406Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2004,14 +2004,14 @@
     },
     {
       "id": "group-memory",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "name": {
         "en": "Memory Library",
         "zh-CN": "增强记忆库"
       },
       "description": {
-        "en": "Distill lessons from chats, search memories across projects, and publish confirmed notes to group chat.",
-        "zh-CN": "从会话中提炼经验，跨项目检索记忆，将确认过的内容同步到群聊。"
+        "en": "Review recurring corrections, trace local memories to their sources and publish confirmed notes to group chat.",
+        "zh-CN": "复核重复纠错，追溯本机记忆的来源，跨项目检索并按需发布到群聊。"
       },
       "details": {
         "en": "A local, versioned memory library for CodexHost Desktop and Web.\n\n## Features\n\n- **Libraries**: global, project, agent and per-group libraries, up to 500 entries each, with keyword search across all of them.\n- **Six memory types**: rule, decision, correction, error, pattern and state. Helpful/Incorrect feedback and time decay rank entries; rules never decay.\n- **Review on demand**: extract lines labeled `Decision:`, `Pattern:`, `Rule:` and so on from recent public group messages or a local thread (last 10 turns). Nothing is saved until you check it; use Select all for long lists.\n- **Filter and export**: filter a library by type or keyword, then copy the visible entries as Markdown.\n- **History**: the last 50 local versions; restoring creates a new version.\n- **Group publishing**: preview the full shared-memory document first. The plugin maintains only its own marked section and keeps your notes.\n\n## Boundaries\n\nData stays in this Host's extension data directory. Regular chats are never scanned or modified, and nothing is sent to third-party memory services. Asking a member to reflect posts a public request and can use model credits. Thread review and Desktop group access use the local `codexhost` CLI.",
@@ -2026,18 +2026,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.1.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.2.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.1.0/screenshot-library.png",
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.1.0/screenshot-review.png",
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.1.0/screenshot-publish.png",
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.1.0/screenshot-dark-en.png"
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.2.0/screenshot-library.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.2.0/screenshot-review.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.2.0/screenshot-publish.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.2.0/screenshot-dark-en.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.1.0/group-memory.zip",
-      "sha256": "45dd59068d7c5dd136f61d968c1b3f701d967a17618e2a5e58821efac4d76f57",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.2.0/group-memory.zip",
+      "sha256": "c1e8f29d254ab3db9cc20ef013e7668a62cf31c7db4c278455e13fa3b4637526",
       "slots": [],
       "publishedAt": "2026-12-12T15:09:13Z",
-      "updatedAt": "2026-12-13T07:15:11Z",
+      "updatedAt": "2026-12-13T12:56:21Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2048,6 +2048,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-12-13T12:56:21Z",
+          "notes": "## 更新内容\n\n- **学习记录**。在每个库里手动记录纠错、错误、改进建议和经验，也可以粘贴 self-improvement 条目预览，或按需从会话中勾选带标签的内容。插件不会自动读取 `.learnings/` 目录。\n- **分组复核**。同类记录按关联键或摘要归组，重复导入同一来源不重复计数。复核后可忽略整组待处理项，或将确认的结论保存为新记忆、更新关联记忆。新来源需要重新复核。\n- **查看依据**。从记忆追溯来源、处理备注、时间和版本。待复核记录不进入记忆搜索、Markdown 导出或群发布预览。群聊共享仍需另行预览并确认，来源和备注不会自动发布。\n- **升级与保留**。兼容 v1.1.0 的本机记忆和历史快照。学习记录与处理历史单独保存在本机数据库中。删除记忆、恢复快照或旧版本过期都会保留这些记录。卸载时选择删除扩展数据会将它们一并删除。\n\n## What's new\n\n- **Learning inbox**. Log corrections, errors, suggestions and lessons in each library. Preview pasted self-improvement entries or pick labeled lines from a chat on demand. The plugin never scans `.learnings/`.\n- **Review recurring findings**. Group findings by category and pattern key or summary. Each source counts once. Ignore pending findings, create a local memory or update the linked one. New sources require another review.\n- **View sources**. Trace a memory to its sources, review notes, timestamps and versions. Pending entries stay out of search, Markdown exports and group previews. Group sharing still requires a separate preview and confirmation. Sources and notes stay local.\n- **Upgrade and retention**. Existing v1.1.0 memories and snapshots remain usable. The local database keeps findings and review history separately, even after a memory is deleted, a snapshot is restored or an old version expires. Removing extension data during uninstall also clears those records.\n\n在 CodexHost 插件中心刷新后更新，或下载 `group-memory.zip`，选择「插件 → 导入插件」。  \nRefresh the CodexHost Plugin Center to update, or import `group-memory.zip` from Plugins.  \n`LGPL-3.0-only` · SHA-256 `c1e8f29d254ab3db9cc20ef013e7668a62cf31c7db4c278455e13fa3b4637526`",
+          "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.2.0"
+        },
         {
           "version": "1.1.0",
           "publishedAt": "2026-12-13T07:15:11Z",
