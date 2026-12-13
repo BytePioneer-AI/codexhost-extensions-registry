@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T04:16:46.042Z",
+  "generatedAt": "2026-12-13T04:22:06.946Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -87,7 +87,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
-      "stars": 3,
+      "stars": 4,
       "downloads": 22,
       "categories": [
         "tools",
@@ -138,7 +138,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
-      "stars": 1,
+      "stars": 2,
       "downloads": 36,
       "categories": [
         "workflow",
@@ -202,7 +202,7 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
-      "stars": 7,
+      "stars": 8,
       "downloads": 373,
       "categories": [
         "workflow",
@@ -551,7 +551,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 11,
+      "stars": 12,
       "downloads": 850,
       "categories": [
         "analytics",
@@ -1628,7 +1628,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
-      "stars": 6,
+      "stars": 7,
       "downloads": 161,
       "categories": [
         "tools",
@@ -2010,7 +2010,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 19,
+      "stars": 20,
       "downloads": 533,
       "categories": [
         "workflow",
@@ -2443,7 +2443,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
-      "stars": 9,
+      "stars": 10,
       "downloads": 273,
       "categories": [
         "integrations",
@@ -2520,8 +2520,8 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 9,
-      "downloads": 554,
+      "stars": 10,
+      "downloads": 556,
       "categories": [
         "integrations",
         "tools",
@@ -2707,7 +2707,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 10,
+      "stars": 11,
       "downloads": 521,
       "categories": [
         "interface"
@@ -3433,7 +3433,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
-      "stars": 10,
+      "stars": 11,
       "downloads": 560,
       "categories": [
         "workflow",
@@ -3611,7 +3611,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 28,
+      "stars": 29,
       "downloads": 10261,
       "categories": [
         "interface",
