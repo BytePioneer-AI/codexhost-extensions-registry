@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T05:36:29.965Z",
+  "generatedAt": "2026-12-13T05:41:56.758Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2011,7 +2011,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 20,
-      "downloads": 534,
+      "downloads": 535,
       "categories": [
         "workflow",
         "tools",
@@ -3693,7 +3693,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10418,
+      "downloads": 10421,
       "categories": [
         "interface",
         "workflow"
