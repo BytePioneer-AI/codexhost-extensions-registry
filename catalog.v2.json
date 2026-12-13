@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T13:16:32.202Z",
+  "generatedAt": "2026-12-13T13:21:43.190Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2368,7 +2368,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "tools",
         "integrations"
