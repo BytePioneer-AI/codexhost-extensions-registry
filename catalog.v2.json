@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T11:46:40.978Z",
+  "generatedAt": "2026-12-13T11:49:32.097Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -261,9 +261,7 @@
           "notes": "## What is New in v1.1.0\n\n- **Updated Default Rules**: Default retention is **3 days**, scan interval **1440 minutes (24h)**, age reference **last activity**, skip pinned **on**, and floating widget **on**.\n- **Post-Scan Archive Delay (graceMinutes, default 30 min)**: When an automated scan detects expired sessions, they enter a persistent countdown queue (pending-archives.json) and wait **30 minutes** before archiving (set to 0 for immediate archiving).\n- **Cancel Anytime During Grace Window**: Marking a session as Keep from Auto-Archive (from the More menu or management page) or reactivating it automatically removes it from the pending countdown queue.\n- **Live Countdown UI**: Both the management page and floating widget show remaining minutes until auto-archive, plus quick presets (3d retention and 0/15/30/60/120m grace delay).",
           "url": "https://github.com/biground/codexhost-plugin-auto-archive/releases/tag/v1.1.0"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 5
+      ]
     },
     {
       "id": "background-shells",
@@ -532,7 +530,9 @@
           "notes": "# Crew 1.2.0\n\nEach subfeature now has its own coordinator. It opens the role chats for its selected stages and reports questions and results to the main coordinator. The Large feature preset includes a separate Architecture review after Code review.\n\nSelect **Run subfeatures in parallel when possible** under **Split into subfeatures** to have the main architect check dependencies and shared resources. Independent subfeatures can run in separate workspaces. Dependent groups wait for earlier results. Splits run sequentially by default.\n\nThe Crew panel shows each subfeature's group, status, active stage, and pending questions. You can follow several subfeatures at once in the main thread.",
           "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.2.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 2
     },
     {
       "id": "ch-context",
@@ -711,7 +711,9 @@
           "notes": "## Chat Quick Open / 会话文件直开 v1.0.3\n\nMake inline file paths, folders, `~/` paths, relative paths, bare filenames, and links directly clickable across **Codex Desktop** and **CH Web**.\n\n在 **Codex Desktop** 与 **CH Web** 会话中直接点击行内文件路径、文件夹、相对文件名与链接，支持对话内大图灯箱预览、悬停缩略图、macOS Quick Look 与 Finder 定位。\n\n### Highlights / 更新要点\n- **Context-aware path resolution**: Resolves absolute paths, `~/` paths, relative paths, and bare filenames via conversation path anchors, parent directories, overlapping path segments, and active thread `cwd` with local `fs.stat` validation.\n- **In-window image lightbox & clean hover preview**: Click images to browse the turn gallery (`←` / `→`), with automatic suppression of duplicate host tooltips and zero stuck-hover state on detach / `pointercancel` / `focusin`.\n- **Live Codex Desktop & CH Web support**: Supports zero-rect composer portals, live active sidebar row detection, streaming unmark/recovery, nested candidate unwrapping, `path:10:2-12:4` line/column ranges, keyboard `Enter` open, and client-side URL opening for non-loopback CH Web browsers.\n- **Security & resilience**: Zero external network calls, zero credential reads, fail-closed remote session guard, `realpath` relative-probe containment, hung-mount circuit breaker, 1s settings timeout cap, and LaunchServices / Mach-O / ELF / PE / bundle executable guards.\n\n### Release Assets\n- `chat-quick-open-1.0.3.zip` — SHA-256: `157a916b642d073b4c608ceae1a643f9eeb89680371a2b1a7daffbb3f4a57549`\n- `icon.png` — SHA-256: `61308eff228d891fef6ab6aa8bf1a9fb76538392585ac641b1f21f0f202e91f8`",
           "url": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open/releases/tag/v1.0.3"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 5
     },
     {
       "id": "chatgpt-codex-tabs",
@@ -789,7 +791,9 @@
           "notes": "## What's new\n\n- **Thread options… in CodexHost.** Right-click a tab and hover **Thread options…**: CodexHost's own thread menu opens beside the tab menu. Pin, move to a section, rename, fork, copy the link, archive or delete a thread without going to the sidebar. Esc closes one menu at a time.\n- **New chat gets a tab right away.** The **+** on the bar opens a **New chat** tab at once. When you send the first message, the new thread takes over that tab. Leave the draft unsent and the tab goes away.\n\n## Fixes\n\n- Agent logos were missing on threads that aren't in a project. CodexHost lists those under Recent, and the bar now reads that list too.\n- The orange dot never showed for a thread waiting on you (an approval, a question or a plan review). It does now.\n- A blue dot could stay on a tab after its thread had finished, when the thread's row wasn't in the sidebar. A tab with no current status now shows no dot.\n\n## Install\n\n- CodexHost plugin market: **Codex Tabs** updates itself.\n- Or import `chatgpt-codex-tabs.zip` below in CodexHost.\n- Without CodexHost: `chatgpt-codex-tabs-standalone.tar.gz`, see the README.",
           "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.3.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 0
     },
     {
       "id": "claude-brand",
@@ -981,7 +985,9 @@
           "notes": "## v1.9.7\n- **整合 PR #2（感谢 @HanMo-max）**：优先精准匹配 CodexHost 官方品牌标记 `[data-codexhost-mark], [data-codexhost-wordmark]` 并立即短路返回，同时额外排除 `[data-row-key]`、`[data-group-room-id]`、`[role=\"option\"]`、`[role=\"menuitem\"]` 等列表行节点。",
           "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.7"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 1
     },
     {
       "id": "claude-style-plus-plus",
@@ -2054,7 +2060,9 @@
           "notes": "首次发布。提供本机记忆库、关键词搜索、按需提炼、反馈排序与版本回滚。群共享记忆只在预览并确认后更新；不会自动扫描或注入普通会话。\n\n下载 `group-memory.zip`，在 CodexHost 的「插件 → 导入插件」安装。许可证：`LGPL-3.0-only`。\n\nInitial release: local memory libraries, keyword search, on-demand review, feedback ranking, and history. Group publishing requires explicit confirmation. Regular sessions are not scanned or injected automatically.",
           "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.0.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 3
     },
     {
       "id": "group-task-board",
@@ -2133,9 +2141,7 @@
           "notes": "## v1.1.1 更新日志\n\n### 体验优化：多行前置依赖编辑器\n- **右侧 `+` 图标逐条新增**：新建任务「选项」与任务详情页的前置依赖升级为多行独立输入列表，第 1 行右侧提供固定 `+` 按钮（连续点击位置不漂移并自动聚焦新行，上限 10 条），在非空依赖行内按 `Enter` 也可直接新增下一行。\n- **支持混合前置依赖（`#任务号` + 文字条件）**：输入 `#任务号` 时实时回显对应任务标题与状态，底部提供当前群聊未完成任务的「快速关联」虚线胶囊；同时支持直接输入多条自定义文字前置条件，每条均提供独立移除/清空按钮。\n- **卡片多行清晰展示**：存在多条前置依赖或文字条件时，任务卡片改用独立柔和琥珀色竖向列表分行呈现，点击 `#任务号` 依赖项可直接跳转详情，告别单行挤占难阅读的问题。\n- **窄栏文案精简**：优化领队模式下新建输入框占位提示，避免在 320px 窄侧边栏内被截断。\n\n### 稳定性修复：彻底解决插件反复重启问题\n- **斩断设置同步无限死循环**：修复原先 `storage.onChange → settings.apply → ctx.writeSettings → extensions-changed` 闭环导致的 `settingsRevision` 持续递增、本地 MCP 服务反复重启与跨群页反复重建问题；新增只读热同步 `settings.sync` 与配置差异校验，仅当 MCP 端口/启停/令牌真实变更时才重启 MCP 服务。\n- **加固「发群公告」与宿主 10s 超时红线**：移除发群公告中的冗余 `enrichRoom` 阻塞等待并增加按钮防连点锁，将本机群聊 API 超时收紧至 `6.5s`（严格低于宿主 `10s` 强杀超时），为 `ctx.activity.read()` / `ctx.harnesses.describe()` 增设 `2.5s` 保护超时与并发请求合并去重。\n- **大群内存与异常兜底**：优化大型 `.messages.jsonl` 读取为尾部 `512 KiB` 定界读取并增加 `(mtimeMs, size)` 查询缓存；为后端 MCP HTTP 入口与心跳写入补齐异常捕获，防止 `--unhandled-rejections=strict` 退出；为前端 2 秒轮询增加防重叠互斥锁，并修复跨群页刷新覆盖 Toast 提示的小问题。\n\n### 校验信息\n- 资产文件：`group-task-board-v1.1.1.zip`\n- SHA-256：`d722e91aa8fc9837af211fea5f3a269818df8c5a51b70626f6963933e5481999`",
           "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.1.1"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 0
+      ]
     },
     {
       "id": "hdd-fairy",
@@ -2270,7 +2276,9 @@
           "notes": "## History Search / 全平台历史搜索 v1.3.0\n\nUnified CodexHost (manifestVersion: 2) extension for full-text local conversation search across **Codex**, **Antigravity**, **CodeBuddy**, and **Claude Code** on Desktop and Web.\n\n### Highlights / 核心特性\n- **Four local sources (read-only)**: Indexes Codex (JSONL & SQLite), Antigravity (.gemini/antigravity-cli, legacy dirs & sidecars with <USER_REQUEST> wrapper cleanup), CodeBuddy, and Claude Code.\n- **Draggable floating widget (widget)**: One-click edge tuck (›/‹), edge-snap drag, and Alt+Shift+K (⌥⇧K) popover search on Desktop & Web.\n- **Full-width page (page) & Web right-sidebar tab (web)**: Follow host --cx-page-* light/dark theme and zh-CN/\u001bn locale.\n- **In-place thread jump (web + desktop)**: Jump directly inside your current Desktop or Web window via native \u0007pi.navigate.openThread(threadId) — works over remote Web too.\n- **Zero-dependency incremental backend (\backend)**: Built-in \node:sqlite FTS5 trigram + worker_threads background SHA-256 fingerprint sync + automatic WAL compaction. No child_process.",
           "url": "https://github.com/shaunsheepzzz/codexhost-ext-history-search/releases/tag/v1.3.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 4
     },
     {
       "id": "intelligence-picker",
@@ -2584,7 +2592,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 10,
-      "downloads": 566,
+      "downloads": 567,
       "categories": [
         "integrations",
         "tools",
@@ -2641,9 +2649,7 @@
           "notes": "### ⚡ 启动性能与后台稳定性修复\n- **非阻塞插件激活**：修复 `activate()` 在宿主启动阶段同步等待 `initAutoSync()` 扫描磁盘与设置读取导致的 `Backend activate timed out`（5 秒超时）问题；所有 RPC 处理器现改为立即注册，`initAutoSync()` 延后异步初始化，并补充 `disposed` 生命周期守卫、并发串行化与启动瞬态异常自动重试。\n\n### ✨ 视觉体系、图标与顶部排版精修\n- **全新钴蓝轨道同步环品牌图标**：重绘 `brandIcon()` 矢量图标并重新导出 `256×256` 透明圆角真抗锯齿 `assets/icon.png`，使宿主标签栏、插件标题栏与页头品牌标识高度统一；同步统一全站线性图标描边粗细（`1.8`）。\n- **视觉令牌与双模质感升级**：统一 Slate + Cobalt Blue 语义变量（阴影、焦环、开关轨道、遮罩层与边框），优化深色抽屉/弹窗对比度并移除抽屉程序聚焦误显的左边框，为数字计数/时间/协议标签补齐 `tabular-nums` 与等宽排版。\n- **顶部栏像素精修**：优化页头主次按钮尺寸（`13px` / `14px` 图标 / `10px` 间距）、Logo 与双行标题行高对齐、导航栏未选中 Tab 字重层级与压底指示线，并将右侧「● 自动同步」状态胶囊升级为可点击直达「自动同步」页。\n- **Toast 防遮挡定位**：将 Toast 浮层由右下角调整为顶部居中轻柔滑入，彻底解决遮挡右侧抽屉底部操作按钮及 AI 配置页底部按钮的问题。\n\n### 🧭 布局与组件交互优化\n- **AI 配置 MCP 卡片增强**：受管 MCP 卡片支持整卡点击快速切换（未托管卡片保持只读），开启态采用浅钴蓝高亮、关闭态标题降权，开关状态一目了然。\n- **行内键盘快捷操作与自动聚焦**：AI 配置文件路径编辑器点击「修改路径」自动聚焦末尾并支持 `Enter` 保存 / `Escape` 取消；「项目与备份」目录输入框支持 `Enter` 直接触发扫描。\n- **表单防误关与内联报错**：原生配置编辑器存在未保存修改时忽略遮罩层误点关闭；「编辑 MCP」抽屉补充 `role=\"alert\"` 内联错误横幅，失败时保留已填内容并在修改后自动清除。\n- **可访问性与多端细节**：补充 Toast `aria-live` 实时区域与弹窗关闭后焦点自动回退；多账号展开列表末行树状线精准收口（`└─`）；「自动同步 · 同步范围」改用真实 DOM 标题栏；优化移动端（`<= 768px`）右上角开关与 `···` 触控热区，实测横向溢出 `0px`。\n- **自动化测试**：补充激活非阻塞与全套前端交互/可访问性回归测试，共 **93 项自动化测试**全部通过。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.1...v2.7.2",
           "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.2"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 4
+      ]
     },
     {
       "id": "mobile-back",
@@ -2828,9 +2834,7 @@
           "notes": "## 思考换挡 0.2.1\n\n- 修复新对话中切换档位时面板闪动。宿主在选档期间会把 Harness 图标换成加载圈，插件不再因此重建滑杆，滑块不会跳回旧档位，说明文字和面板高度保持不变。\n- 输入框信号格不再显示灰色。还没展开过菜单的模型（例如 Antigravity 的 Gemini 4 Carbon）按同一 Harness 其他模型的档位或通用强度顺序估计格数；展开一次后改用实际刻度。\n- 已记住的档位只增不清。刷新模型目录、查看其他模型都不再清空记录。使用常见档位名称的提供方（如 DeepSeek）也会显示档位说明。\n\n## ThinkShift 0.2.1\n\n- Fixed the panel flickering when changing tiers in a new conversation. The host shows a spinner instead of the Harness icon while a selection is pending; the picker no longer rebuilds its slider, snaps the thumb back or drops the description.\n- The composer signal is no longer gray. Models whose menu has not been opened yet, such as Gemini 4 Carbon in Antigravity, are ranked from the same Harness's other models or the usual strength order until their own stops are read.\n- Remembered tiers only grow or get corrected. A model directory reload or reading another model no longer clears them. Providers that use the usual tier names, such as DeepSeek, also show tier descriptions.",
           "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.1"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 2
+      ]
     },
     {
       "id": "openconnector",
@@ -3113,9 +3117,7 @@
           "notes": "**Full Changelog**: https://github.com/SgAlice/codexhost-prism-facets/compare/v1.2.4...v1.2.5",
           "url": "https://github.com/SgAlice/codexhost-prism-facets/releases/tag/v1.2.5"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 3
+      ]
     },
     {
       "id": "prompt-enhancement",
@@ -3676,7 +3678,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 30,
-      "downloads": 10283,
+      "downloads": 10284,
       "categories": [
         "interface",
         "workflow"
@@ -3757,7 +3759,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10663,
+      "downloads": 10664,
       "categories": [
         "interface",
         "workflow"
@@ -3865,9 +3867,7 @@
           "notes": "First release.\n\n- One table of every skill against every harness on this computer. A lit cell means the harness can load the skill, including from shared folders such as `~/.agents/skills`.\n- Click a grey cell to add a skill; it goes to the folder the most harnesses read. **Codex only** on the notice, or ⌥-click, keeps it to one harness.\n- Click a lit cell to remove it. The confirm box lists who else loses it. Removed skills sit in a 30-day trash, with Undo on the notice.\n- Per-harness view with \"Install N missing\", version-mismatch detection with unify and undo, and a Locations row.\n- 18 harnesses: Codex, Claude Code, Grok, OpenCode, Pi, Antigravity, WorkBuddy, CodeBuddy, Cursor, Copilot, Qwen Code, Kiro, Qoder, Kimi Code, ZCode, Hermes, OMP, DeepSeek Harness.\n\nInstall: search **Skill Duck** (技能鸭) in CodexHost's plugin center once it is listed, or download `skill-duck.zip` below and choose **Import plugin**. Tested on CodexHost 0.34 and macOS 27.\n\n---\n\n首个版本。一张表看清每个 Harness 能用哪些 Skill，点灰格子添加（默认放进读的 Harness 最多的目录），点亮格子移除（先列出会一起失效的 Harness，移除的进回收站，30 天内可撤销）。还有单个 Harness 一键补齐、版本不一致检测和统一。支持 18 个 Harness。下载 `skill-duck.zip` 后在 CodexHost 插件中心选「导入插件」即可安装。",
           "url": "https://github.com/yuanruoyu515/skill-duck/releases/tag/v0.1.0"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 1
+      ]
     },
     {
       "id": "the-althing",
