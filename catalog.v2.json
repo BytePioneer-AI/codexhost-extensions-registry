@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T16:11:41.571Z",
+  "generatedAt": "2026-12-13T16:16:54.455Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1352,6 +1352,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-auto-compact",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "tools",
         "workflow"
@@ -3111,7 +3112,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 7,
-      "downloads": 306,
+      "downloads": 307,
       "categories": [
         "appearance",
         "interface",
