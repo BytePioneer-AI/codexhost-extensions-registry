@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T03:06:43.916Z",
+  "generatedAt": "2026-12-13T03:11:48.119Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1912,8 +1912,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
-      "stars": 0,
-      "downloads": 4,
+      "stars": 1,
+      "downloads": 5,
       "categories": [
         "analytics",
         "interface"
@@ -1963,8 +1963,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
-      "stars": 0,
-      "downloads": 1,
+      "stars": 1,
+      "downloads": 2,
       "categories": [
         "workflow",
         "tools"
@@ -3364,7 +3364,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-extension-script-runner",
       "stars": 3,
-      "downloads": 6,
+      "downloads": 7,
       "categories": [
         "tools",
         "workflow"
@@ -3693,7 +3693,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10271,
+      "downloads": 10279,
       "categories": [
         "interface",
         "workflow"
