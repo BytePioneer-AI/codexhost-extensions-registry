@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T10:21:48.327Z",
+  "generatedAt": "2026-12-13T10:25:33.939Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1561,6 +1561,55 @@
       ]
     },
     {
+      "id": "freehand",
+      "version": "0.4.2",
+      "name": {
+        "en": "FreeHand",
+        "zh-CN": "FreeHand"
+      },
+      "description": {
+        "en": "Use Microsoft Research’s FreeHand coding agent in CodexHost chats and Crew. Connect OpenAI through ChatGPT Plus or Pro, use a provider API, or run a local model.",
+        "zh-CN": "Use Microsoft Research’s FreeHand coding agent in CodexHost chats and Crew. Connect OpenAI through ChatGPT Plus or Pro, use a provider API, or run a local model."
+      },
+      "details": {
+        "en": "FreeHand gives a model a Bash shell and lets it manage its own context. Ask it to investigate a bug, edit project files, or run tests from a CodexHost chat. Crew roles can use the same models.\n\n**Model access.** For OpenAI models, sign in to FreeHand with ChatGPT Plus or Pro, or use an OpenAI API key. Connect other hosted models through their provider API or a compatible gateway. For local models, enter the server’s OpenAI-compatible API address. A key is optional when the server allows it.\n\n**Speed.** In Microsoft Research’s controlled timing comparison with frontier models, the other agent harnesses took 17–62% longer than FreeHand. Performance depends on the task and model. [Benchmark results](https://microsoft.github.io/FreeHand/)\n\n**Setup.** Install the FreeHand CLI and the companion CodexHost chat adapter separately. On Windows, the CLI runs in WSL2. Then open **Plugins → FreeHand** to manage connections and select **FreeHand** in a new chat. [Installation guide](https://github.com/merfmerfeg/codexhost-freehand/blob/main/docs/setup.md)",
+        "zh-CN": "FreeHand gives a model a Bash shell and lets it manage its own context. Ask it to investigate a bug, edit project files, or run tests from a CodexHost chat. Crew roles can use the same models.\n\n**Model access.** For OpenAI models, sign in to FreeHand with ChatGPT Plus or Pro, or use an OpenAI API key. Connect other hosted models through their provider API or a compatible gateway. For local models, enter the server’s OpenAI-compatible API address. A key is optional when the server allows it.\n\n**Speed.** In Microsoft Research’s controlled timing comparison with frontier models, the other agent harnesses took 17–62% longer than FreeHand. Performance depends on the task and model. [Benchmark results](https://microsoft.github.io/FreeHand/)\n\n**Setup.** Install the FreeHand CLI and the companion CodexHost chat adapter separately. On Windows, the CLI runs in WSL2. Then open **Plugins → FreeHand** to manage connections and select **FreeHand** in a new chat. [Installation guide](https://github.com/merfmerfeg/codexhost-freehand/blob/main/docs/setup.md)"
+      },
+      "author": "merfmerfeg",
+      "repository": "https://github.com/merfmerfeg/codexhost-freehand",
+      "stars": 0,
+      "categories": [
+        "integrations"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/merfmerfeg/codexhost-freehand/releases/download/v0.4.2/icon.png",
+      "screenshots": [
+        "https://github.com/merfmerfeg/codexhost-freehand/releases/download/v0.4.2/connections.png"
+      ],
+      "downloadUrl": "https://github.com/merfmerfeg/codexhost-freehand/releases/download/v0.4.2/freehand-settings.zip",
+      "sha256": "6d342289e7572e8abd61f8195e9daade723d637762692dc439d975acf577e8ec",
+      "slots": [],
+      "publishedAt": "2026-12-13T06:12:24Z",
+      "updatedAt": "2026-12-13T06:12:24Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.4.2",
+          "publishedAt": "2026-12-13T06:12:24Z",
+          "notes": "Run Microsoft Research’s FreeHand coding agent in a standalone CodexHost chat or a Crew role. FreeHand lets the model use Bash to work in your project and manage its own context as it goes.\n\nSign in to OpenAI through ChatGPT Plus or Pro, use a cloud provider API, or connect a local OpenAI-compatible model server. In Microsoft Research’s controlled timing comparison with frontier models, the other harnesses needed 17–62% more time than FreeHand. [Research results](https://microsoft.github.io/FreeHand/)\n\n**Installation**\n\n1. Install FreeHand CLI separately and configure its primary provider. Windows uses WSL2.\n2. Download **freehand-harness.tar.gz** for the CodexHost chat adapter (0.4.0). Extract it into the user plugin directory and enable FreeHand following the [installation guide](https://github.com/merfmerfeg/codexhost-freehand/blob/v0.4.2/docs/setup.md).\n3. Import **freehand-settings.zip** (0.4.2) from the Plugins screen, or install **FreeHand** through Marketplace once listed. Then open **Plugins → FreeHand** to manage model connections.",
+          "url": "https://github.com/merfmerfeg/codexhost-freehand/releases/tag/v0.4.2"
+        }
+      ]
+    },
+    {
       "id": "genui",
       "version": "0.1.2",
       "name": {
@@ -2024,7 +2073,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 21,
-      "downloads": 543,
+      "downloads": 544,
       "categories": [
         "workflow",
         "tools",
@@ -2721,7 +2770,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 11,
-      "downloads": 523,
+      "downloads": 524,
       "categories": [
         "interface"
       ],
@@ -2999,7 +3048,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 7,
-      "downloads": 303,
+      "downloads": 304,
       "categories": [
         "appearance",
         "interface",
@@ -3626,7 +3675,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 30,
-      "downloads": 10277,
+      "downloads": 10278,
       "categories": [
         "interface",
         "workflow"
@@ -3707,7 +3756,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10533,
+      "downloads": 10544,
       "categories": [
         "interface",
         "workflow"
@@ -3837,7 +3886,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1060,
+      "downloads": 1061,
       "categories": [
         "workflow",
         "tools"
