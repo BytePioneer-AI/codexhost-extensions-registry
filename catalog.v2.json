@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T12:09:47.594Z",
+  "generatedAt": "2026-12-13T12:18:01.265Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1079,7 +1079,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 41,
+      "downloads": 42,
       "categories": [
         "appearance",
         "interface"
@@ -2019,7 +2019,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
-      "stars": 2,
+      "stars": 3,
       "downloads": 8,
       "categories": [
         "workflow",
@@ -3759,7 +3759,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10684,
+      "downloads": 10702,
       "categories": [
         "interface",
         "workflow"
