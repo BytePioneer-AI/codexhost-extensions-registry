@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T11:41:33.853Z",
+  "generatedAt": "2026-12-13T11:46:40.978Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2771,7 +2771,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 11,
-      "downloads": 525,
+      "downloads": 526,
       "categories": [
         "interface"
       ],
@@ -3498,7 +3498,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 11,
-      "downloads": 564,
+      "downloads": 565,
       "categories": [
         "workflow",
         "interface"
@@ -3676,7 +3676,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 30,
-      "downloads": 10281,
+      "downloads": 10283,
       "categories": [
         "interface",
         "workflow"
@@ -3887,7 +3887,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1064,
+      "downloads": 1065,
       "categories": [
         "workflow",
         "tools"
