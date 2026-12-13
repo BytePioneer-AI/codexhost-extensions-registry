@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T07:11:27.506Z",
+  "generatedAt": "2026-12-13T07:16:44.906Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1948,18 +1948,18 @@
     },
     {
       "id": "group-memory",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "Memory Library",
         "zh-CN": "增强记忆库"
       },
       "description": {
-        "en": "Review lessons from conversations and publish selected memories to group chat.",
+        "en": "Distill lessons from chats, search memories across projects, and publish confirmed notes to group chat.",
         "zh-CN": "从会话中提炼经验，跨项目检索记忆，将确认过的内容同步到群聊。"
       },
       "details": {
-        "en": "Stores versioned memories on this Host. Group reviews use public messages only. Asking a member to reflect posts a public request and can use model credits. Regular chats are never modified.",
-        "zh-CN": "记忆和历史版本保存在当前 Host。群聊提炼只使用公开消息。邀请成员复盘会发送公开消息，可能消耗模型额度。不会改写普通会话。"
+        "en": "A local, versioned memory library for CodexHost Desktop and Web.\n\n## Features\n\n- **Libraries**: global, project, agent and per-group libraries, up to 500 entries each, with keyword search across all of them.\n- **Six memory types**: rule, decision, correction, error, pattern and state. Helpful/Incorrect feedback and time decay rank entries; rules never decay.\n- **Review on demand**: extract lines labeled `Decision:`, `Pattern:`, `Rule:` and so on from recent public group messages or a local thread (last 10 turns). Nothing is saved until you check it; use Select all for long lists.\n- **Filter and export**: filter a library by type or keyword, then copy the visible entries as Markdown.\n- **History**: the last 50 local versions; restoring creates a new version.\n- **Group publishing**: preview the full shared-memory document first. The plugin maintains only its own marked section and keeps your notes.\n\n## Boundaries\n\nData stays in this Host's extension data directory. Regular chats are never scanned or modified, and nothing is sent to third-party memory services. Asking a member to reflect posts a public request and can use model credits. Thread review and Desktop group access use the local `codexhost` CLI.",
+        "zh-CN": "运行在 CodexHost Desktop 与 Web 的本机记忆库，带版本历史。\n\n## 功能\n\n- **多个记忆库**：全局、项目、Agent 与群聊库，每库最多 500 条，支持跨库关键词搜索。\n- **六类记忆**：规则、决策、纠错、错误、经验、状态。「有用」「有误」反馈与时间衰减决定排序，规则不随时间衰减。\n- **按需提炼**：从最近的群公开消息或本机会话（最近 10 轮）中提取带 `决策：`、`经验：`、`规则：` 等标签的行，勾选后才保存，候选较多时可「全选」。\n- **筛选与导出**：按类型或关键词筛选当前库，一键把可见条目复制为 Markdown。\n- **版本历史**：保留最近 50 个本地版本，恢复会生成新版本。\n- **群聊发布**：先预览完整的群共享记忆文档，插件只维护自己标记的段落，保留原有笔记。\n\n## 边界\n\n数据保存在当前 Host 的扩展数据目录。不扫描、不改写普通会话，不向第三方记忆服务发送内容。邀请成员复盘会发送公开消息，可能消耗模型额度。会话提炼与 Desktop 群聊读写依赖本机 `codexhost` CLI。"
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
@@ -1970,11 +1970,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.0.0/group-memory.zip",
-      "sha256": "51ccbc0e9052877520d19ebf3d7facf6dc89757796a3ab945f0fc2139d3b3495",
+      "icon": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.1.0/icon.png",
+      "screenshots": [
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.1.0/screenshot-library.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.1.0/screenshot-review.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.1.0/screenshot-publish.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.1.0/screenshot-dark-en.png"
+      ],
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.1.0/group-memory.zip",
+      "sha256": "45dd59068d7c5dd136f61d968c1b3f701d967a17618e2a5e58821efac4d76f57",
       "slots": [],
       "publishedAt": "2026-12-12T15:09:13Z",
-      "updatedAt": "2026-12-12T15:09:13Z",
+      "updatedAt": "2026-12-13T07:15:11Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1985,6 +1992,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-13T07:15:11Z",
+          "notes": "## 更新内容\n\n- **库内筛选**：记忆超过 5 条时，可按类型或关键词筛选当前库。\n- **复制为 Markdown**：一键复制当前可见的记忆条目。\n- **候选全选**：提炼出的候选记忆支持全选，保存按钮显示已选数量。\n- **编辑体验**：自动聚焦、字数计数，`⌘/Ctrl + Enter` 保存、`Esc` 取消；新建记忆库可直接回车。\n- **更稳的界面**：切换语言不再清空正在编辑的内容；全局搜索词在刷新后保留。\n- 新增插件图标与界面截图；补充单元测试与打包校验脚本。数据格式不变，可直接升级。\n\n## What's new\n\n- Filter a library by type or keyword once it has more than five entries.\n- Copy the visible entries as Markdown.\n- Select all review candidates; the save button shows the selection count.\n- Editor autofocus, character count, `⌘/Ctrl + Enter` to save and `Esc` to cancel.\n- Switching language no longer clears an open form; the search query is kept.\n- New icon and screenshots, unit tests and a pack script. Storage format is unchanged.\n\n下载 `group-memory.zip`，在 CodexHost「插件 → 导入插件」安装，或在插件中心直接更新。许可证：`LGPL-3.0-only`。",
+          "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.1.0"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-12T15:09:13Z",
