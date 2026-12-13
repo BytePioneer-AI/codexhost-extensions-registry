@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T12:26:45.876Z",
+  "generatedAt": "2026-12-13T12:31:38.450Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -929,7 +929,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 8,
-      "downloads": 406,
+      "downloads": 407,
       "categories": [
         "appearance",
         "interface"
@@ -1007,7 +1007,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 64,
+      "downloads": 65,
       "categories": [
         "appearance",
         "interface"
@@ -2592,7 +2592,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 10,
-      "downloads": 567,
+      "downloads": 568,
       "categories": [
         "integrations",
         "tools",
@@ -2720,7 +2720,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 5,
-      "downloads": 80,
+      "downloads": 81,
       "categories": [
         "interface"
       ],
@@ -3619,7 +3619,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 4,
-      "downloads": 31,
+      "downloads": 32,
       "categories": [
         "interface"
       ],
@@ -3759,7 +3759,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10756,
+      "downloads": 10818,
       "categories": [
         "interface",
         "workflow"
@@ -3832,7 +3832,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 21,
-      "downloads": 400,
+      "downloads": 401,
       "categories": [
         "tools",
         "workflow"
