@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T11:01:45.783Z",
+  "generatedAt": "2026-12-13T11:06:43.456Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -925,7 +925,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 8,
-      "downloads": 405,
+      "downloads": 406,
       "categories": [
         "appearance",
         "interface"
@@ -1963,7 +1963,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 10,
+      "downloads": 11,
       "categories": [
         "analytics",
         "interface"
@@ -3676,7 +3676,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 30,
-      "downloads": 10278,
+      "downloads": 10279,
       "categories": [
         "interface",
         "workflow"
@@ -3757,7 +3757,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10653,
+      "downloads": 10659,
       "categories": [
         "interface",
         "workflow"
