@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T04:01:55.024Z",
+  "generatedAt": "2026-12-13T04:11:28.975Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1001,7 +1001,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 62,
+      "downloads": 63,
       "categories": [
         "appearance",
         "interface"
@@ -2011,7 +2011,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 19,
-      "downloads": 531,
+      "downloads": 532,
       "categories": [
         "workflow",
         "tools",
