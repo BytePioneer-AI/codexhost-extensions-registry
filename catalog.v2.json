@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T06:21:29.028Z",
+  "generatedAt": "2026-12-13T06:26:39.948Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3823,7 +3823,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 15,
-      "downloads": 1052,
+      "downloads": 1053,
       "categories": [
         "workflow",
         "tools"
@@ -3899,7 +3899,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
       "stars": 1,
-      "downloads": 13,
+      "downloads": 14,
       "categories": [
         "workflow",
         "tools"
@@ -3965,7 +3965,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 2,
-      "downloads": 30,
+      "downloads": 31,
       "categories": [
         "workflow",
         "tools"
