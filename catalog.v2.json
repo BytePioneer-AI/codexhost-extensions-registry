@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T11:31:31.817Z",
+  "generatedAt": "2026-12-13T11:41:33.853Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2155,7 +2155,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 142,
+      "downloads": 143,
       "categories": [
         "appearance",
         "interface",
@@ -2714,7 +2714,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 4,
-      "downloads": 79,
+      "downloads": 80,
       "categories": [
         "interface"
       ],
@@ -2771,7 +2771,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 11,
-      "downloads": 524,
+      "downloads": 525,
       "categories": [
         "interface"
       ],
@@ -3135,7 +3135,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 10,
-      "downloads": 327,
+      "downloads": 328,
       "categories": [
         "workflow",
         "tools"
@@ -3676,7 +3676,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 30,
-      "downloads": 10280,
+      "downloads": 10281,
       "categories": [
         "interface",
         "workflow"
@@ -3757,7 +3757,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10662,
+      "downloads": 10663,
       "categories": [
         "interface",
         "workflow"
@@ -3887,7 +3887,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1063,
+      "downloads": 1064,
       "categories": [
         "workflow",
         "tools"
