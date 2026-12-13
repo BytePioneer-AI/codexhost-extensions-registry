@@ -1,0 +1,6 @@
+{
+  "id": "openconnector",
+  "repository": "https://github.com/mrytsr/openconnector",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
