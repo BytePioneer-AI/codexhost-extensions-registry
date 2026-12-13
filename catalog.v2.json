@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T19:21:54.056Z",
+  "generatedAt": "2026-12-13T19:57:00.567Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -88,7 +88,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 4,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "tools",
         "analytics"
@@ -3946,7 +3946,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1076,
+      "downloads": 1077,
       "categories": [
         "workflow",
         "tools"
