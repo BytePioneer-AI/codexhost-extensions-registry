@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T10:47:22.490Z",
+  "generatedAt": "2026-12-13T10:56:48.973Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1417,7 +1417,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 3,
-      "downloads": 49,
+      "downloads": 50,
       "categories": [
         "interface",
         "workflow"
@@ -1578,6 +1578,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-freehand",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "integrations"
       ],
@@ -1962,7 +1963,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "analytics",
         "interface"
@@ -2073,7 +2074,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 21,
-      "downloads": 546,
+      "downloads": 547,
       "categories": [
         "workflow",
         "tools",
@@ -3756,7 +3757,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10621,
+      "downloads": 10644,
       "categories": [
         "interface",
         "workflow"
@@ -3886,7 +3887,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1061,
+      "downloads": 1062,
       "categories": [
         "workflow",
         "tools"
