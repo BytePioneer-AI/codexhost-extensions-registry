@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T19:57:00.567Z",
+  "generatedAt": "2026-12-13T20:01:45.676Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -203,7 +203,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 376,
+      "downloads": 377,
       "categories": [
         "workflow",
         "tools"
@@ -2651,7 +2651,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 10,
-      "downloads": 575,
+      "downloads": 576,
       "categories": [
         "integrations",
         "tools",
@@ -4088,7 +4088,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 2,
-      "downloads": 33,
+      "downloads": 34,
       "categories": [
         "workflow",
         "tools"
