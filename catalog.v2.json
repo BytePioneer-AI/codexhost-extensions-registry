@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T07:46:29.394Z",
+  "generatedAt": "2026-12-13T07:56:55.177Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1700,7 +1700,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 8,
-      "downloads": 68,
+      "downloads": 69,
       "categories": [
         "tools",
         "workflow"
@@ -2457,7 +2457,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 10,
-      "downloads": 273,
+      "downloads": 274,
       "categories": [
         "integrations",
         "tools"
@@ -2534,7 +2534,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 10,
-      "downloads": 559,
+      "downloads": 560,
       "categories": [
         "integrations",
         "tools",
@@ -3084,7 +3084,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 10,
-      "downloads": 324,
+      "downloads": 325,
       "categories": [
         "workflow",
         "tools"
@@ -3143,7 +3143,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 5,
-      "downloads": 202,
+      "downloads": 203,
       "categories": [
         "workflow",
         "tools"
