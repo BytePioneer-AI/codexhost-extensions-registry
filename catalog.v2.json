@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T13:21:43.190Z",
+  "generatedAt": "2026-12-13T13:26:29.324Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -202,7 +202,7 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
-      "stars": 8,
+      "stars": 9,
       "downloads": 375,
       "categories": [
         "workflow",
@@ -3893,7 +3893,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1065,
+      "downloads": 1066,
       "categories": [
         "workflow",
         "tools"
