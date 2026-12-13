@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T06:46:56.350Z",
+  "generatedAt": "2026-12-13T06:51:29.524Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -203,7 +203,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 8,
-      "downloads": 373,
+      "downloads": 374,
       "categories": [
         "workflow",
         "tools"
@@ -2521,7 +2521,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 10,
-      "downloads": 556,
+      "downloads": 557,
       "categories": [
         "integrations",
         "tools",
@@ -3612,7 +3612,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 29,
-      "downloads": 10266,
+      "downloads": 10267,
       "categories": [
         "interface",
         "workflow"
@@ -3693,7 +3693,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10463,
+      "downloads": 10468,
       "categories": [
         "interface",
         "workflow"
