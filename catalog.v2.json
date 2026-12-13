@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T19:06:47.277Z",
+  "generatedAt": "2026-12-13T19:12:14.548Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -626,7 +626,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-agy-reply-spacing",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "appearance"
       ],
@@ -733,7 +733,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 13,
-      "downloads": 563,
+      "downloads": 564,
       "categories": [
         "interface",
         "workflow"
@@ -813,7 +813,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 94,
+      "downloads": 95,
       "categories": [
         "appearance",
         "interface"
@@ -865,7 +865,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 2,
-      "downloads": 31,
+      "downloads": 32,
       "categories": [
         "interface",
         "appearance"
@@ -929,7 +929,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 8,
-      "downloads": 413,
+      "downloads": 414,
       "categories": [
         "appearance",
         "interface"
@@ -1007,7 +1007,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 65,
+      "downloads": 66,
       "categories": [
         "appearance",
         "interface"
@@ -2220,7 +2220,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 144,
+      "downloads": 145,
       "categories": [
         "appearance",
         "interface",
@@ -2779,7 +2779,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 5,
-      "downloads": 84,
+      "downloads": 85,
       "categories": [
         "interface"
       ],
@@ -2962,7 +2962,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 4,
-      "downloads": 107,
+      "downloads": 108,
       "categories": [
         "appearance",
         "workflow",
@@ -3737,7 +3737,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 30,
-      "downloads": 10291,
+      "downloads": 10292,
       "categories": [
         "interface",
         "workflow"
@@ -4169,7 +4169,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 4,
-      "downloads": 212,
+      "downloads": 213,
       "categories": [
         "appearance",
         "interface"
