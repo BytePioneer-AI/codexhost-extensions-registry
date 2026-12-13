@@ -1,12 +1,16 @@
 import {
+  buildReleaseDownloadUrl,
   clearDashboardSessionCookie,
   computeDailySponsorVisitorHash,
   createDashboardSessionCookie,
+  isAutomatedDownloadRequest,
   isAutomatedSponsorRequest,
   isDashboardAuthenticated,
   normalizeSponsorCountry,
   normalizeSponsorSource,
+  parseDownloadPingPayload,
   parseHeartbeatPayload,
+  parseReleaseDownloadPath,
   queryDashboardOverview,
   readBoundedJson,
   readExtensionLikesD1,
@@ -16,6 +20,7 @@ import {
   recordExtensionInstallD1,
   recordExtensionLikeD1,
   recordHeartbeat,
+  recordReleaseDownloadD1,
   recordRoleLikeD1,
   recordSponsorClickD1,
   resolveSponsorTarget,
@@ -38,6 +43,11 @@ const statsSnapshotHeartbeatMs = 60 * 60 * 1000;
 const syncCooldownMs = 60 * 1000;
 const syncCooldownCachePath = "/__internal/sync-cooldown";
 const syncCooldownCacheControl = "public, max-age=60";
+const cnbProbeCachePrefix = "/__internal/cnb-asset-probe/";
+const cnbProbePositiveTtlSeconds = 15 * 60;
+const cnbProbeNegativeTtlSeconds = 5 * 60;
+const cnbProbeTimeoutMs = 1500;
+const cnbProbeMaxMemEntries = 256;
 const graphqlEndpoint = "https://api.github.com/graphql";
 const graphqlRepoBatchSize = 40;
 const statsCacheControl = "public, max-age=300, s-maxage=300";
@@ -89,6 +99,7 @@ let lastPersistedOk;
 let lastSyncTriggeredAtMs = 0;
 let lastStatsSnapshotAtMs = 0;
 let inFlightSyncPromise = null;
+const cnbProbeMemCache = new Map();
 
 class SyncCheckError extends Error {
   constructor(safeMessage) {
@@ -359,6 +370,7 @@ export function resetSyncState() {
   lastSyncTriggeredAtMs = 0;
   lastStatsSnapshotAtMs = 0;
   inFlightSyncPromise = null;
+  cnbProbeMemCache.clear();
 }
 
 export function checkAndDispatchSync(env = {}) {
@@ -699,6 +711,96 @@ function syncResultStatus(summary) {
   return 200;
 }
 
+function normalizeCnbDownloadMode(rawMode) {
+  if (typeof rawMode !== "string") return "probe";
+  const normalized = rawMode.trim().toLowerCase();
+  if (normalized === "off" || normalized === "false" || normalized === "0") return "off";
+  if (normalized === "on" || normalized === "true" || normalized === "1") return "on";
+  return "probe";
+}
+
+function writeCnbProbeMemCache(key, available, nowMs) {
+  if (cnbProbeMemCache.size >= cnbProbeMaxMemEntries) {
+    const oldestKey = cnbProbeMemCache.keys().next().value;
+    if (oldestKey !== undefined) cnbProbeMemCache.delete(oldestKey);
+  }
+  const ttlMs = (available ? cnbProbePositiveTtlSeconds : cnbProbeNegativeTtlSeconds) * 1000;
+  cnbProbeMemCache.set(key, { available, expiresAtMs: nowMs + ttlMs });
+}
+
+async function probeCnbAssetLive(cnbUrl) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), cnbProbeTimeoutMs);
+  try {
+    const response = await fetch(cnbUrl, {
+      method: "GET",
+      headers: {
+        Range: "bytes=0-0",
+        "User-Agent": "codexhost-download-router",
+      },
+      redirect: "follow",
+      signal: controller.signal,
+    });
+    const contentType = (response.headers.get("content-type") || "").toLowerCase();
+    const isErrorPage =
+      contentType.includes("text/html") || contentType.includes("application/json");
+    const available = (response.status === 200 || response.status === 206) && !isErrorPage;
+    await response.body?.cancel?.().catch(() => {});
+    return available;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function isCnbAssetAvailable(cnbUrl, tag, asset, origin, ctx) {
+  const nowMs = Date.now();
+  const memKey = `${tag}/${asset}`;
+  const memHit = cnbProbeMemCache.get(memKey);
+  if (memHit && memHit.expiresAtMs > nowMs) {
+    return memHit.available;
+  }
+
+  const cache = getDefaultCache();
+  const cacheKey = new Request(
+    `${origin}${cnbProbeCachePrefix}${encodeURIComponent(tag)}/${encodeURIComponent(asset)}`,
+    { method: "GET" },
+  );
+  if (cache) {
+    try {
+      const cached = await cache.match(cacheKey);
+      if (cached) {
+        const payload = await cached.json().catch(() => null);
+        if (typeof payload?.available === "boolean") {
+          writeCnbProbeMemCache(memKey, payload.available, nowMs);
+          return payload.available;
+        }
+      }
+    } catch {
+      // Fall through to live probe if Edge Cache is unavailable.
+    }
+  }
+
+  const available = await probeCnbAssetLive(cnbUrl);
+  writeCnbProbeMemCache(memKey, available, nowMs);
+
+  if (cache) {
+    const ttlSeconds = available ? cnbProbePositiveTtlSeconds : cnbProbeNegativeTtlSeconds;
+    const marker = Response.json(
+      { available },
+      { status: 200, headers: { "Cache-Control": `public, max-age=${ttlSeconds}` } },
+    );
+    const putPromise = Promise.resolve(cache.put(cacheKey, marker)).catch(() => {});
+    if (ctx?.waitUntil) {
+      ctx.waitUntil(putPromise);
+    } else {
+      await putPromise;
+    }
+  }
+  return available;
+}
+
 export default {
   async scheduled(_event, env, ctx) {
     const tasks = [checkAndDispatchSync(env)];
@@ -771,6 +873,94 @@ export default {
           "X-Robots-Tag": "noindex, nofollow",
         },
       });
+    }
+
+    if (pathname === "/dl" || pathname.startsWith("/dl/")) {
+      if (method !== "GET" && method !== "HEAD") {
+        return json({ error: "Method not allowed" }, 405, {
+          Allow: "GET, HEAD, OPTIONS",
+          "Cache-Control": "no-store",
+        });
+      }
+      const parsedPath = parseReleaseDownloadPath(pathname);
+      if (!parsedPath.ok) {
+        return json({ error: parsedPath.error }, 400, { "Cache-Control": "no-store" });
+      }
+      const rawSource = (url.searchParams.get("source") ?? "").trim().toLowerCase();
+      if (rawSource && rawSource !== "auto" && rawSource !== "github" && rawSource !== "cnb") {
+        return json({ error: "Invalid source parameter" }, 400, { "Cache-Control": "no-store" });
+      }
+      const requestedSource = rawSource || "auto";
+      const country = normalizeSponsorCountry(request.cf?.country);
+
+      let effectiveSource = "github";
+      if (requestedSource === "cnb") {
+        effectiveSource = "cnb";
+      } else if (requestedSource === "auto" && country === "CN") {
+        const cnbMode = normalizeCnbDownloadMode(env.CNB_DOWNLOAD_MODE);
+        if (cnbMode === "on") {
+          effectiveSource = "cnb";
+        } else if (cnbMode === "probe") {
+          const cnbUrl = buildReleaseDownloadUrl("cnb", parsedPath.tag, parsedPath.asset);
+          if (
+            await isCnbAssetAvailable(cnbUrl, parsedPath.tag, parsedPath.asset, url.origin, ctx)
+          ) {
+            effectiveSource = "cnb";
+          }
+        }
+      }
+
+      const location = buildReleaseDownloadUrl(effectiveSource, parsedPath.tag, parsedPath.asset);
+      if (db && !isAutomatedDownloadRequest(request)) {
+        const trackPromise = recordReleaseDownloadD1(db, {
+          version: parsedPath.version,
+          asset: parsedPath.asset,
+          platform: parsedPath.platform,
+          source: effectiveSource,
+          channel: "web",
+          country: country ?? "",
+        }).catch(() => {
+          // Never let analytics write failures affect the 302 redirect.
+        });
+        if (ctx?.waitUntil) {
+          ctx.waitUntil(trackPromise);
+        }
+      }
+
+      return new Response(null, {
+        status: 302,
+        headers: {
+          Location: location,
+          "Cache-Control": "no-store",
+          "Referrer-Policy": "no-referrer",
+          "X-Robots-Tag": "noindex, nofollow",
+          Vary: "CF-IPCountry",
+          "X-Download-Source": effectiveSource,
+        },
+      });
+    }
+
+    if (pathname === "/v1/downloads/ping") {
+      if (method !== "POST") {
+        return json({ error: "Method not allowed" }, 405, {
+          Allow: "POST, OPTIONS",
+          "Cache-Control": "no-store",
+        });
+      }
+      if (!db) return json({ error: "Download stats unavailable" }, 503);
+      const parsedBody = await readBoundedJson(request, 2048);
+      if (!parsedBody.ok) return json({ error: parsedBody.error }, parsedBody.status);
+      const validated = parseDownloadPingPayload(parsedBody.body, request.cf?.country);
+      if (!validated.ok) return json({ error: validated.error }, 400);
+      try {
+        await recordReleaseDownloadD1(db, validated.data);
+        return new Response(null, {
+          status: 204,
+          headers: { ...cors, "Cache-Control": "no-store" },
+        });
+      } catch {
+        return json({ error: "Download stats storage error" }, 503);
+      }
     }
 
     if (method === "POST" && pathname === "/v1/telemetry/heartbeat") {

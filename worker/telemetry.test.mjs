@@ -1262,3 +1262,428 @@ test("starPromptEvents: aggregates shown, clicked, notClicked, click methods, an
     assert.ok(html.includes("看到但未点击人数"));
   });
 });
+
+function makeRequestWithCf(url, init = {}, cf = undefined) {
+  const req = new Request(url, init);
+  if (cf) {
+    Object.defineProperty(req, "cf", { value: cf, configurable: true });
+  }
+  return req;
+}
+
+test("POST /v1/downloads/ping enforces zero-ID allowlist and aggregates into D1", async () => {
+  const db = createSqliteD1();
+  const env = { STATS_DB: db };
+
+  await withFakeNow(Date.parse("2026-12-13T10:00:00Z"), async () => {
+    // Reject forbidden identifier fields (camelCase and snake_case)
+    for (const badBody of [
+      { version: "0.45.0", platform: "macos-arm64", source: "cnb", installId: "abc" },
+      { version: "0.45.0", platform: "macos-arm64", source: "cnb", device_id: "xyz" },
+      { version: "0.45.0", platform: "macos-arm64", source: "cnb", userId: "u1" },
+      { version: "0.45.0", platform: "macos-arm64", source: "cnb", ip: "1.2.3.4" },
+    ]) {
+      const res = await worker.fetch(
+        new Request("https://ext-stats.chost.dev/v1/downloads/ping", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(badBody),
+        }),
+        env,
+        makeCtx(),
+      );
+      assert.equal(res.status, 400);
+      const data = await res.json();
+      assert.match(data.error, /identifiers/i);
+    }
+
+    // Reject unknown fields, bad source, bad platform, bad asset, missing platform+asset
+    for (const badBody of [
+      { version: "0.45.0", platform: "macos-arm64", source: "cnb", extraField: 1 },
+      { version: "0.45.0", platform: "macos-arm64", source: "evil" },
+      { version: "0.45.0", platform: "bsd-sparc", source: "github" },
+      { version: "0.45.0", asset: "../etc/passwd", source: "github" },
+      { version: "0.45.0", source: "github" },
+      { version: "0.45.0", platform: "macos-arm64", source: "github", channel: "email" },
+    ]) {
+      const res = await worker.fetch(
+        new Request("https://ext-stats.chost.dev/v1/downloads/ping", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(badBody),
+        }),
+        env,
+        makeCtx(),
+      );
+      assert.equal(res.status, 400);
+    }
+
+    // Wrong HTTP method -> 405
+    const getRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/v1/downloads/ping", { method: "GET" }),
+      env,
+      makeCtx(),
+    );
+    assert.equal(getRes.status, 405);
+
+    // Valid ping with platform only (strips optional leading v, defaults channel to "app")
+    const ok1 = await worker.fetch(
+      makeRequestWithCf(
+        "https://ext-stats.chost.dev/v1/downloads/ping",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            version: "v0.45.0",
+            platform: "macos-arm64",
+            source: "cnb",
+          }),
+        },
+        { country: "CN" },
+      ),
+      env,
+      makeCtx(),
+    );
+    assert.equal(ok1.status, 204);
+
+    // Valid ping with asset only (infers platform automatically)
+    const ok2 = await worker.fetch(
+      makeRequestWithCf(
+        "https://ext-stats.chost.dev/v1/downloads/ping",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            version: "0.45.0",
+            asset: "codexhost-0.45.0-windows-x64.exe",
+            source: "github",
+          }),
+        },
+        { country: "US" },
+      ),
+      env,
+      makeCtx(),
+    );
+    assert.equal(ok2.status, 204);
+
+    const rows = db.sqlite
+      .prepare(
+        `SELECT day, version, asset, platform, source, channel, country, downloads
+         FROM release_downloads_daily ORDER BY source ASC`,
+      )
+      .all()
+      .map((r) => ({ ...r }));
+    assert.equal(rows.length, 2);
+    assert.deepEqual(rows[0], {
+      day: "2026-12-13",
+      version: "0.45.0",
+      asset: "",
+      platform: "macos-arm64",
+      source: "cnb",
+      channel: "app",
+      country: "CN",
+      downloads: 1,
+    });
+    assert.deepEqual(rows[1], {
+      day: "2026-12-13",
+      version: "0.45.0",
+      asset: "codexhost-0.45.0-windows-x64.exe",
+      platform: "windows-x64",
+      source: "github",
+      channel: "app",
+      country: "US",
+      downloads: 1,
+    });
+  });
+});
+
+test("GET /dl/:tag/:asset strictly validates path/query and safely probes CNB for CN visitors", async () => {
+  const db = createSqliteD1();
+  const env = { STATS_DB: db };
+  const originalFetch = globalThis.fetch;
+
+  try {
+    await withFakeNow(Date.parse("2026-12-13T11:00:00Z"), async () => {
+      // Reject invalid paths, open-redirect attempts, traversal, and invalid ?source=
+      for (const badUrl of [
+        "https://ext-stats.chost.dev/dl",
+        "https://ext-stats.chost.dev/dl/v0.45.0",
+        "https://ext-stats.chost.dev/dl/v0.45.0/a/b",
+        "https://ext-stats.chost.dev/dl/..%2Fv0.45.0/codexhost-0.45.0-macos-arm64.dmg",
+        "https://ext-stats.chost.dev/dl/v0.45.0/..%2Fsecret.dmg",
+        "https://ext-stats.chost.dev/dl/v0.45.0/evil.dmg",
+        "https://ext-stats.chost.dev/dl/evil-tag/codexhost-0.45.0-macos-arm64.dmg",
+        "https://ext-stats.chost.dev/dl/v0.45.0/codexhost-0.45.0-macos-arm64.dmg?source=evil",
+      ]) {
+        const res = await worker.fetch(new Request(badUrl), env, makeCtx());
+        assert.equal(res.status, 400, `Expected 400 for ${badUrl}`);
+      }
+
+      // Overseas visitor with source=auto goes straight to GitHub without probing CNB
+      let probeCalls = 0;
+      globalThis.fetch = async () => {
+        probeCalls += 1;
+        return new Response("not found", { status: 404 });
+      };
+
+      const ctxUs = makeCtx();
+      const usRes = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/v0.45.0/codexhost-0.45.0-macos-arm64.dmg",
+          { headers: { "User-Agent": "Mozilla/5.0" } },
+          { country: "US" },
+        ),
+        env,
+        ctxUs,
+      );
+      await ctxUs.flush();
+      assert.equal(usRes.status, 302);
+      assert.equal(
+        usRes.headers.get("location"),
+        "https://github.com/BytePioneer-AI/codex-host/releases/download/v0.45.0/codexhost-0.45.0-macos-arm64.dmg",
+      );
+      assert.equal(usRes.headers.get("x-download-source"), "github");
+      assert.equal(probeCalls, 0);
+
+      // China visitor with source=auto when CNB returns 404 -> falls back to GitHub and caches negative result
+      const ctxCnMiss1 = makeCtx();
+      const cnMiss1 = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/v0.45.0/codexhost-0.45.0-macos-arm64.dmg",
+          { headers: { "User-Agent": "Mozilla/5.0" } },
+          { country: "CN" },
+        ),
+        env,
+        ctxCnMiss1,
+      );
+      await ctxCnMiss1.flush();
+      assert.equal(cnMiss1.status, 302);
+      assert.equal(cnMiss1.headers.get("x-download-source"), "github");
+      assert.equal(probeCalls, 1);
+
+      // Second CN request within 5 min hits negative cache (still 1 probe call)
+      const ctxCnMiss2 = makeCtx();
+      const cnMiss2 = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/v0.45.0/codexhost-0.45.0-macos-arm64.dmg",
+          { headers: { "User-Agent": "curl/8.7.1" } },
+          { country: "CN" },
+        ),
+        env,
+        ctxCnMiss2,
+      );
+      await ctxCnMiss2.flush();
+      assert.equal(cnMiss2.status, 302);
+      assert.equal(cnMiss2.headers.get("x-download-source"), "github");
+      assert.equal(probeCalls, 1);
+
+      // Explicit ?source=cnb redirects to CNB directly without probing
+      const ctxExplicitCnb = makeCtx();
+      const explicitCnb = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/latest/codexhost-0.45.0-android.apk?source=cnb",
+          { headers: { "User-Agent": "Mozilla/5.0" } },
+          { country: "CN" },
+        ),
+        env,
+        ctxExplicitCnb,
+      );
+      await ctxExplicitCnb.flush();
+      assert.equal(explicitCnb.status, 302);
+      assert.equal(
+        explicitCnb.headers.get("location"),
+        "https://cnb.cool/BytePioneer-AI/codex-host/-/releases/latest/download/codexhost-0.45.0-android.apk",
+      );
+      assert.equal(explicitCnb.headers.get("x-download-source"), "cnb");
+      assert.equal(probeCalls, 1);
+
+      // HEAD and bot/prefetch requests still 302 but do NOT increment D1
+      const ctxHead = makeCtx();
+      const headRes = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/v0.45.0/codexhost-0.45.0-macos-arm64.dmg?source=github",
+          { method: "HEAD" },
+          { country: "US" },
+        ),
+        env,
+        ctxHead,
+      );
+      await ctxHead.flush();
+      assert.equal(headRes.status, 302);
+
+      const ctxBot = makeCtx();
+      const botRes = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/v0.45.0/codexhost-0.45.0-macos-arm64.dmg?source=github",
+          { headers: { "User-Agent": "Googlebot/2.1" } },
+          { country: "US" },
+        ),
+        env,
+        ctxBot,
+      );
+      await ctxBot.flush();
+      assert.equal(botRes.status, 302);
+
+      // Now simulate CNB populated for v0.46.0 (206 Partial Content) -> CN visitor auto-routes to CNB
+      globalThis.fetch = async (targetUrl, init) => {
+        probeCalls += 1;
+        assert.match(String(targetUrl), /^https:\/\/cnb\.cool\/BytePioneer-AI\/codex-host\/-\/releases\/download\/v0\.46\.0\//);
+        assert.equal(init?.headers?.Range, "bytes=0-0");
+        return new Response("x", {
+          status: 206,
+          headers: { "Content-Type": "application/octet-stream" },
+        });
+      };
+
+      const ctxCnHit = makeCtx();
+      const cnHit = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/v0.46.0/codexhost-0.46.0-windows-x64.exe",
+          { headers: { "User-Agent": "Mozilla/5.0" } },
+          { country: "CN" },
+        ),
+        env,
+        ctxCnHit,
+      );
+      await ctxCnHit.flush();
+      assert.equal(cnHit.status, 302);
+      assert.equal(
+        cnHit.headers.get("location"),
+        "https://cnb.cool/BytePioneer-AI/codex-host/-/releases/download/v0.46.0/codexhost-0.46.0-windows-x64.exe",
+      );
+      assert.equal(cnHit.headers.get("x-download-source"), "cnb");
+      assert.equal(probeCalls, 2);
+
+      // CNB_DOWNLOAD_MODE="off" forces GitHub without probing
+      const ctxOff = makeCtx();
+      const offRes = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/v0.47.0/codexhost-0.47.0-linux-x64.tar.gz",
+          { headers: { "User-Agent": "Mozilla/5.0" } },
+          { country: "CN" },
+        ),
+        { ...env, CNB_DOWNLOAD_MODE: "off" },
+        ctxOff,
+      );
+      await ctxOff.flush();
+      assert.equal(offRes.status, 302);
+      assert.equal(offRes.headers.get("x-download-source"), "github");
+      assert.equal(probeCalls, 2);
+
+      // Verify exact D1 counts (HEAD and Googlebot excluded; curl included)
+      const totalRow = db.sqlite
+        .prepare(`SELECT SUM(downloads) AS total FROM release_downloads_daily`)
+        .get();
+      assert.equal(totalRow.total, 6);
+    });
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test("GET /v1/dashboard/overview and /dashboard expose release download summaries and breakdowns", async () => {
+  const db = createSqliteD1();
+  const env = { STATS_DB: db, DASHBOARD_TOKEN: "dl-dash-secret", CNB_DOWNLOAD_MODE: "on" };
+
+  await withFakeNow(Date.parse("2026-12-12T10:00:00Z"), async () => {
+    const ctx = makeCtx();
+    const res = await worker.fetch(
+      makeRequestWithCf(
+        "https://ext-stats.chost.dev/dl/v0.45.0/codexhost-0.45.0-macos-arm64.dmg",
+        { headers: { "User-Agent": "Mozilla/5.0" } },
+        { country: "CN" },
+      ),
+      env,
+      ctx,
+    );
+    await ctx.flush();
+    assert.equal(res.status, 302);
+    assert.equal(res.headers.get("x-download-source"), "cnb");
+  });
+
+  await withFakeNow(Date.parse("2026-12-13T10:00:00Z"), async () => {
+    const ctxWeb = makeCtx();
+    await worker.fetch(
+      makeRequestWithCf(
+        "https://ext-stats.chost.dev/dl/v0.45.0/codexhost-0.45.0-windows-x64.exe?source=github",
+        { headers: { "User-Agent": "Mozilla/5.0" } },
+        { country: "US" },
+      ),
+      env,
+      ctxWeb,
+    );
+    await ctxWeb.flush();
+
+    const pingRes = await worker.fetch(
+      makeRequestWithCf(
+        "https://ext-stats.chost.dev/v1/downloads/ping",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            version: "0.45.0",
+            platform: "macos-arm64",
+            asset: "codexhost-0.45.0-macos-arm64.dmg",
+            source: "cnb",
+          }),
+        },
+        { country: "CN" },
+      ),
+      env,
+      makeCtx(),
+    );
+    assert.equal(pingRes.status, 204);
+
+    const overviewRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/v1/dashboard/overview?days=7", {
+        headers: { Authorization: "Bearer dl-dash-secret" },
+      }),
+      env,
+      makeCtx(),
+    );
+    assert.equal(overviewRes.status, 200);
+    const overview = await overviewRes.json();
+
+    assert.deepEqual(overview.downloads.summary, {
+      totalDownloads: 3,
+      rangeDownloads: 3,
+      todayDownloads: 2,
+      githubTotal: 1,
+      cnbTotal: 2,
+      webTotal: 2,
+      appTotal: 1,
+      githubRange: 1,
+      cnbRange: 2,
+      webRange: 2,
+      appRange: 1,
+    });
+    assert.deepEqual(overview.downloads.breakdowns.versions.range, [
+      { dim: "0.45.0", count: 3 },
+    ]);
+    assert.deepEqual(overview.downloads.breakdowns.sources.range, [
+      { dim: "cnb", count: 2 },
+      { dim: "github", count: 1 },
+    ]);
+    assert.deepEqual(overview.downloads.breakdowns.channels.range, [
+      { dim: "web", count: 2 },
+      { dim: "app", count: 1 },
+    ]);
+    assert.deepEqual(overview.downloads.breakdowns.platforms.range, [
+      { dim: "macos-arm64", count: 2 },
+      { dim: "windows-x64", count: 1 },
+    ]);
+    assert.deepEqual(overview.downloads.breakdowns.countries.range, [
+      { dim: "CN", count: 2 },
+      { dim: "US", count: 1 },
+    ]);
+
+    const htmlRes = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/dashboard"),
+      env,
+      makeCtx(),
+    );
+    const html = await htmlRes.text();
+    assert.ok(html.includes('id="sec-downloads"'));
+    assert.ok(html.includes("Release Downloads / 安装包下载"));
+  });
+});

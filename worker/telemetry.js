@@ -106,6 +106,43 @@ export const SPONSOR_MAP = new Map(SPONSOR_LIST.map((item) => [item.slug, item])
 export const SPONSOR_FALLBACK_URL = "https://chost.dev";
 export const ALLOWED_SPONSOR_SOURCES = new Set(["en", "zh", "ko", "web"]);
 
+export const RELEASE_REPO_OWNER = "BytePioneer-AI";
+export const RELEASE_REPO_NAME = "codex-host";
+export const RELEASE_TAG_PATTERN = /^v\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?$/u;
+export const RELEASE_ASSET_PATTERN =
+  /^codexhost-[0-9A-Za-z._-]{1,100}(?:\.(?:dmg|exe|msi|apk|zip|tar\.gz|tgz|AppImage|deb|rpm|sha256)|-linux-(?:amd64|arm64))$/u;
+export const ALLOWED_DOWNLOAD_SOURCES = new Set(["github", "cnb"]);
+export const ALLOWED_DOWNLOAD_CHANNELS = new Set(["web", "app"]);
+export const ALLOWED_DOWNLOAD_PLATFORMS = new Set([
+  "macos-arm64",
+  "macos-x64",
+  "windows-x64",
+  "windows-arm64",
+  "linux-x64",
+  "linux-arm64",
+  "android",
+  "macos",
+  "windows",
+  "linux",
+  "relay-linux-amd64",
+  "relay-linux-arm64",
+  "other",
+]);
+const ALLOWED_DOWNLOAD_PING_KEYS = new Set(["version", "platform", "asset", "source", "channel"]);
+const FORBIDDEN_IDENTIFIER_KEYS = new Set([
+  "installid",
+  "deviceid",
+  "userid",
+  "clientid",
+  "machineid",
+  "fingerprint",
+  "uuid",
+  "ip",
+  "ipaddress",
+]);
+const DOWNLOAD_CRAWLER_UA_PATTERN =
+  /(?:googlebot|bingbot|bingpreview|slurp|duckduckbot|baiduspider|yandex|sogou|exabot|ia_archiver|bytespider|applebot|facebookexternalhit|facebot|twitterbot|slackbot|discordbot|telegrambot|whatsapp|linkedinbot|embedly|quora link preview|pinterest|skypeuripreview|vkshare|w3c_validator|redditbot|gptbot|chatgpt-user|claudebot|anthropic-ai|ccbot|petalbot|semrush|ahrefs|mj12bot|dotbot|rogerbot|screaming frog|headless|phantomjs|lighthouse|pagespeed|gtmetrix|pingdom|uptimerobot|statuscake|datadog|newrelic|github-camo|github-hookshot)/iu;
+
 const SPONSOR_BOT_UA_PATTERN =
   /(?:bot|crawl|spider|slurp|mediapartners|bingpreview|facebookexternalhit|facebot|twitterbot|slackbot|discordbot|telegrambot|whatsapp|linkedinbot|embedly|quora link preview|pinterest|skypeuripreview|vkshare|w3c_validator|redditbot|applebot|yandex|baiduspider|duckduckbot|sogou|exabot|ia_archiver|bytespider|gptbot|chatgpt-user|claudebot|anthropic-ai|ccbot|petalbot|semrush|ahrefs|mj12bot|dotbot|rogerbot|screaming frog|headless|phantomjs|puppeteer|playwright|selenium|lighthouse|pagespeed|gtmetrix|pingdom|uptimerobot|statuscake|datadog|newrelic|github-camo|github-hookshot|curl\/|wget\/|python-requests|python-urllib|httpx|aiohttp|go-http-client|java\/|okhttp|axios\/|node-fetch|undici|libwww-perl|scrapy|postman|insomnia|httpie)/iu;
 
@@ -1042,7 +1079,7 @@ export async function queryDashboardOverview(db, requestedDays = 30, nowMs = Dat
 
   const dayList = buildDaySeries(startDay, days);
 
-  const [dailyMetricsRes, periodRes, extTotalRes, extDailyRes, syncMeta, sponsors] =
+  const [dailyMetricsRes, periodRes, extTotalRes, extDailyRes, syncMeta, sponsors, downloads] =
     await Promise.all([
       db
         .prepare(`SELECT day, metric, dim, count FROM daily_metrics WHERE day >= ? AND day <= ?`)
@@ -1070,6 +1107,7 @@ export async function queryDashboardOverview(db, requestedDays = 30, nowMs = Dat
         .all(),
       readWorkerMetaD1(db, "last-sync-check"),
       querySponsorOverviewD1(db, startDay, today, dayList),
+      queryReleaseDownloadsOverviewD1(db, startDay, today, dayList),
     ]);
 
   const dayIndex = new Map(dayList.map((d, idx) => [d, idx]));
@@ -1279,9 +1317,472 @@ export async function queryDashboardOverview(db, requestedDays = 30, nowMs = Dat
     },
     extensions,
     sponsors,
+    downloads,
     starPrompt,
     sync: syncMeta ?? null,
   };
+}
+
+// --- Release download gateway validation & zero-ID aggregate counters ---
+
+function isSafeReleaseAssetName(asset) {
+  return (
+    typeof asset === "string" &&
+    asset.length > 0 &&
+    asset.length <= 128 &&
+    !asset.includes("..") &&
+    !asset.includes("/") &&
+    !asset.includes("\\") &&
+    RELEASE_ASSET_PATTERN.test(asset)
+  );
+}
+
+export function inferDownloadPlatformFromAsset(asset) {
+  if (typeof asset !== "string" || !asset) return "other";
+  const lower = asset.toLowerCase();
+  if (lower.includes("macos-arm64")) return "macos-arm64";
+  if (lower.includes("macos-x64")) return "macos-x64";
+  if (lower.includes("windows-arm64")) return "windows-arm64";
+  if (lower.includes("windows-x64")) return "windows-x64";
+  if (lower.includes("relay-v2-linux-amd64")) return "relay-linux-amd64";
+  if (lower.includes("relay-v2-linux-arm64")) return "relay-linux-arm64";
+  if (lower.includes("linux-arm64")) return "linux-arm64";
+  if (lower.includes("linux-x64")) return "linux-x64";
+  if (lower.endsWith("android.apk") || lower.includes("-android.")) return "android";
+  if (lower.endsWith(".dmg")) return "macos";
+  if (lower.endsWith(".exe") || lower.endsWith(".msi")) return "windows";
+  if (
+    lower.endsWith(".tar.gz") ||
+    lower.endsWith(".tgz") ||
+    lower.endsWith(".appimage") ||
+    lower.endsWith(".deb") ||
+    lower.endsWith(".rpm")
+  ) {
+    return "linux";
+  }
+  return "other";
+}
+
+export function inferDownloadVersion(tag, asset) {
+  if (typeof tag === "string" && tag !== "latest" && RELEASE_TAG_PATTERN.test(tag)) {
+    return tag.replace(/^v/u, "");
+  }
+  if (typeof asset === "string") {
+    const match = /^codexhost-(\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?)-/u.exec(asset);
+    if (match && match[1].length <= 40) return match[1];
+  }
+  return "latest";
+}
+
+export function parseReleaseDownloadPath(pathname) {
+  if (typeof pathname !== "string" || !pathname.startsWith("/dl/")) {
+    return { ok: false, error: "Invalid download path" };
+  }
+  const rest = pathname.slice("/dl/".length);
+  const parts = rest.split("/");
+  if (parts.length !== 2 || !parts[0] || !parts[1]) {
+    return { ok: false, error: "Expected /dl/<tag|latest>/<asset>" };
+  }
+  let tag;
+  let asset;
+  try {
+    tag = decodeURIComponent(parts[0]);
+    asset = decodeURIComponent(parts[1]);
+  } catch {
+    return { ok: false, error: "Invalid URL encoding" };
+  }
+  if (
+    tag.includes("/") ||
+    tag.includes("\\") ||
+    tag.includes("..") ||
+    (tag !== "latest" && (tag.length > 40 || !RELEASE_TAG_PATTERN.test(tag)))
+  ) {
+    return { ok: false, error: "Invalid release tag" };
+  }
+  if (!isSafeReleaseAssetName(asset)) {
+    return { ok: false, error: "Invalid release asset" };
+  }
+  return {
+    ok: true,
+    tag,
+    asset,
+    version: inferDownloadVersion(tag, asset),
+    platform: inferDownloadPlatformFromAsset(asset),
+  };
+}
+
+export function buildReleaseDownloadUrl(source, tag, asset) {
+  if (!ALLOWED_DOWNLOAD_SOURCES.has(source)) {
+    throw new Error("Invalid download source");
+  }
+  if (tag !== "latest" && !RELEASE_TAG_PATTERN.test(tag)) {
+    throw new Error("Invalid release tag");
+  }
+  if (!isSafeReleaseAssetName(asset)) {
+    throw new Error("Invalid release asset");
+  }
+  if (source === "cnb") {
+    return tag === "latest"
+      ? `https://cnb.cool/${RELEASE_REPO_OWNER}/${RELEASE_REPO_NAME}/-/releases/latest/download/${asset}`
+      : `https://cnb.cool/${RELEASE_REPO_OWNER}/${RELEASE_REPO_NAME}/-/releases/download/${tag}/${asset}`;
+  }
+  return tag === "latest"
+    ? `https://github.com/${RELEASE_REPO_OWNER}/${RELEASE_REPO_NAME}/releases/latest/download/${asset}`
+    : `https://github.com/${RELEASE_REPO_OWNER}/${RELEASE_REPO_NAME}/releases/download/${tag}/${asset}`;
+}
+
+export function isAutomatedDownloadRequest(request) {
+  if (!request || request.method !== "GET") return true;
+  const headers = request.headers;
+  for (const name of ["sec-purpose", "purpose", "x-purpose", "x-moz"]) {
+    const val = headers.get(name);
+    if (val && PREFETCH_HEADER_PATTERN.test(val)) return true;
+  }
+  const ua = headers.get("user-agent") || "";
+  if (ua && DOWNLOAD_CRAWLER_UA_PATTERN.test(ua)) return true;
+  return false;
+}
+
+export function parseDownloadPingPayload(body, cfCountry) {
+  if (!body || typeof body !== "object" || Array.isArray(body)) {
+    return { ok: false, error: "Invalid JSON object" };
+  }
+  for (const key of Object.keys(body)) {
+    const normalizedKey = key.toLowerCase().replaceAll("_", "").replaceAll("-", "");
+    if (FORBIDDEN_IDENTIFIER_KEYS.has(normalizedKey)) {
+      return { ok: false, error: "Client identifiers are not accepted" };
+    }
+    if (!ALLOWED_DOWNLOAD_PING_KEYS.has(key)) {
+      return { ok: false, error: "Unsupported fields in download ping payload" };
+    }
+  }
+
+  const rawVersion = sanitizeString(body.version, VERSION_PATTERN, 40);
+  if (!rawVersion) {
+    return { ok: false, error: "Invalid version" };
+  }
+  const version = rawVersion.replace(/^v(?=\d)/u, "");
+
+  if (typeof body.source !== "string" || !ALLOWED_DOWNLOAD_SOURCES.has(body.source)) {
+    return { ok: false, error: "Invalid source" };
+  }
+  const source = body.source;
+
+  let channel = "app";
+  if (body.channel !== undefined) {
+    if (typeof body.channel !== "string" || !ALLOWED_DOWNLOAD_CHANNELS.has(body.channel)) {
+      return { ok: false, error: "Invalid channel" };
+    }
+    channel = body.channel;
+  }
+
+  let asset = "";
+  if (body.asset !== undefined) {
+    if (typeof body.asset !== "string") {
+      return { ok: false, error: "Invalid asset" };
+    }
+    const trimmedAsset = body.asset.trim();
+    if (trimmedAsset) {
+      if (!isSafeReleaseAssetName(trimmedAsset)) {
+        return { ok: false, error: "Invalid asset" };
+      }
+      asset = trimmedAsset;
+    }
+  }
+
+  let platform = "";
+  if (body.platform !== undefined) {
+    if (typeof body.platform !== "string" || !ALLOWED_DOWNLOAD_PLATFORMS.has(body.platform)) {
+      return { ok: false, error: "Invalid platform" };
+    }
+    platform = body.platform;
+  } else if (asset) {
+    platform = inferDownloadPlatformFromAsset(asset);
+  } else {
+    return { ok: false, error: "Either platform or asset is required" };
+  }
+
+  const country = normalizeSponsorCountry(cfCountry) ?? "";
+
+  return {
+    ok: true,
+    data: {
+      version,
+      asset,
+      platform,
+      source,
+      channel,
+      country,
+    },
+  };
+}
+
+const releaseDownloadsTableReady = new WeakSet();
+
+export async function ensureReleaseDownloadsTableD1(db) {
+  if (releaseDownloadsTableReady.has(db)) return;
+  await db.batch([
+    db.prepare(
+      `CREATE TABLE IF NOT EXISTS release_downloads_daily (
+        day TEXT NOT NULL,
+        version TEXT NOT NULL,
+        asset TEXT NOT NULL,
+        platform TEXT NOT NULL,
+        source TEXT NOT NULL,
+        channel TEXT NOT NULL,
+        country TEXT NOT NULL DEFAULT '',
+        downloads INTEGER NOT NULL DEFAULT 0,
+        PRIMARY KEY (day, version, asset, platform, source, channel, country)
+      )`,
+    ),
+    db.prepare(
+      `CREATE INDEX IF NOT EXISTS idx_release_downloads_daily_day
+        ON release_downloads_daily(day)`,
+    ),
+  ]);
+  releaseDownloadsTableReady.add(db);
+}
+
+export async function recordReleaseDownloadD1(
+  db,
+  { version, asset = "", platform, source, channel, country = "", nowMs = Date.now() },
+) {
+  await ensureReleaseDownloadsTableD1(db);
+  const day = utcDayString(nowMs);
+  const normalizedCountry = normalizeSponsorCountry(country) ?? "";
+  await db
+    .prepare(
+      `INSERT INTO release_downloads_daily (day, version, asset, platform, source, channel, country, downloads)
+       VALUES (?, ?, ?, ?, ?, ?, ?, 1)
+       ON CONFLICT(day, version, asset, platform, source, channel, country)
+       DO UPDATE SET downloads = downloads + 1`,
+    )
+    .bind(day, version, asset, platform, source, channel, normalizedCountry)
+    .run();
+  return {
+    ok: true,
+    day,
+    version,
+    asset,
+    platform,
+    source,
+    channel,
+    country: normalizedCountry || null,
+  };
+}
+
+function buildEmptyReleaseDownloadsOverview(dayList) {
+  return {
+    summary: {
+      totalDownloads: 0,
+      rangeDownloads: 0,
+      todayDownloads: 0,
+      githubTotal: 0,
+      cnbTotal: 0,
+      webTotal: 0,
+      appTotal: 0,
+      githubRange: 0,
+      cnbRange: 0,
+      webRange: 0,
+      appRange: 0,
+    },
+    series: dayList.map((day) => ({
+      day,
+      total: 0,
+      github: 0,
+      cnb: 0,
+      web: 0,
+      app: 0,
+    })),
+    breakdowns: {
+      versions: { today: [], range: [], total: [] },
+      platforms: { today: [], range: [], total: [] },
+      assets: { today: [], range: [] },
+      sources: { today: [], range: [], total: [] },
+      channels: { today: [], range: [], total: [] },
+      countries: { today: [], range: [] },
+    },
+  };
+}
+
+async function queryReleaseDownloadsOverviewD1(db, startDay, today, dayList) {
+  try {
+    await ensureReleaseDownloadsTableD1(db);
+    const [lifetimeSourceChannelRes, lifetimeVersionPlatformRes, rangeRes] = await Promise.all([
+      db
+        .prepare(
+          `SELECT source, channel, SUM(downloads) AS downloads
+           FROM release_downloads_daily
+           GROUP BY source, channel`,
+        )
+        .all(),
+      db
+        .prepare(
+          `SELECT version, platform, SUM(downloads) AS downloads
+           FROM release_downloads_daily
+           GROUP BY version, platform`,
+        )
+        .all(),
+      db
+        .prepare(
+          `SELECT day, version, asset, platform, source, channel, country, downloads
+           FROM release_downloads_daily
+           WHERE day >= ? AND day <= ?`,
+        )
+        .bind(startDay, today)
+        .all(),
+    ]);
+
+    const incMap = (map, key, delta) => {
+      if (!key || delta <= 0) return;
+      map.set(key, (map.get(key) ?? 0) + delta);
+    };
+
+    let totalDownloads = 0;
+    let githubTotal = 0;
+    let cnbTotal = 0;
+    let webTotal = 0;
+    let appTotal = 0;
+    const sourcesTotal = new Map();
+    const channelsTotal = new Map();
+
+    for (const row of lifetimeSourceChannelRes?.results ?? []) {
+      const count = Number(row?.downloads) || 0;
+      if (count <= 0) continue;
+      totalDownloads += count;
+      if (row.source === "github") githubTotal += count;
+      else if (row.source === "cnb") cnbTotal += count;
+      if (row.channel === "web") webTotal += count;
+      else if (row.channel === "app") appTotal += count;
+      incMap(sourcesTotal, row.source, count);
+      incMap(channelsTotal, row.channel, count);
+    }
+
+    const versionsTotal = new Map();
+    const platformsTotal = new Map();
+    for (const row of lifetimeVersionPlatformRes?.results ?? []) {
+      const count = Number(row?.downloads) || 0;
+      if (count <= 0) continue;
+      incMap(versionsTotal, row.version, count);
+      incMap(platformsTotal, row.platform, count);
+    }
+
+    const dayIndex = new Map(dayList.map((d, idx) => [d, idx]));
+    const series = dayList.map((day) => ({
+      day,
+      total: 0,
+      github: 0,
+      cnb: 0,
+      web: 0,
+      app: 0,
+    }));
+
+    let rangeDownloads = 0;
+    let todayDownloads = 0;
+    let githubRange = 0;
+    let cnbRange = 0;
+    let webRange = 0;
+    let appRange = 0;
+
+    const versionsRange = new Map();
+    const versionsToday = new Map();
+    const platformsRange = new Map();
+    const platformsToday = new Map();
+    const assetsRange = new Map();
+    const assetsToday = new Map();
+    const sourcesRange = new Map();
+    const sourcesToday = new Map();
+    const channelsRange = new Map();
+    const channelsToday = new Map();
+    const countriesRange = new Map();
+    const countriesToday = new Map();
+
+    for (const row of rangeRes?.results ?? []) {
+      const count = Number(row?.downloads) || 0;
+      if (count <= 0) continue;
+      rangeDownloads += count;
+      if (row.source === "github") githubRange += count;
+      else if (row.source === "cnb") cnbRange += count;
+      if (row.channel === "web") webRange += count;
+      else if (row.channel === "app") appRange += count;
+
+      const idx = dayIndex.get(row.day);
+      if (idx !== undefined) {
+        const pt = series[idx];
+        pt.total += count;
+        if (row.source === "github") pt.github += count;
+        else if (row.source === "cnb") pt.cnb += count;
+        if (row.channel === "web") pt.web += count;
+        else if (row.channel === "app") pt.app += count;
+      }
+
+      incMap(versionsRange, row.version, count);
+      incMap(platformsRange, row.platform, count);
+      incMap(assetsRange, row.asset, count);
+      incMap(sourcesRange, row.source, count);
+      incMap(channelsRange, row.channel, count);
+      incMap(countriesRange, row.country, count);
+
+      if (row.day === today) {
+        todayDownloads += count;
+        incMap(versionsToday, row.version, count);
+        incMap(platformsToday, row.platform, count);
+        incMap(assetsToday, row.asset, count);
+        incMap(sourcesToday, row.source, count);
+        incMap(channelsToday, row.channel, count);
+        incMap(countriesToday, row.country, count);
+      }
+    }
+
+    return {
+      summary: {
+        totalDownloads,
+        rangeDownloads,
+        todayDownloads,
+        githubTotal,
+        cnbTotal,
+        webTotal,
+        appTotal,
+        githubRange,
+        cnbRange,
+        webRange,
+        appRange,
+      },
+      series,
+      breakdowns: {
+        versions: {
+          today: sortBreakdown(versionsToday),
+          range: sortBreakdown(versionsRange),
+          total: sortBreakdown(versionsTotal),
+        },
+        platforms: {
+          today: sortBreakdown(platformsToday),
+          range: sortBreakdown(platformsRange),
+          total: sortBreakdown(platformsTotal),
+        },
+        assets: {
+          today: sortBreakdown(assetsToday),
+          range: sortBreakdown(assetsRange),
+        },
+        sources: {
+          today: sortBreakdown(sourcesToday),
+          range: sortBreakdown(sourcesRange),
+          total: sortBreakdown(sourcesTotal),
+        },
+        channels: {
+          today: sortBreakdown(channelsToday),
+          range: sortBreakdown(channelsRange),
+          total: sortBreakdown(channelsTotal),
+        },
+        countries: {
+          today: sortBreakdown(countriesToday),
+          range: sortBreakdown(countriesRange),
+        },
+      },
+    };
+  } catch {
+    return buildEmptyReleaseDownloadsOverview(dayList);
+  }
 }
 
 // --- Dashboard authentication (HMAC-SHA256 signed session cookie + Bearer token) ---

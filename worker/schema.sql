@@ -99,3 +99,20 @@ CREATE TABLE IF NOT EXISTS sponsor_click_dedup (
 
 CREATE INDEX IF NOT EXISTS idx_sponsor_click_dedup_day
   ON sponsor_click_dedup(day);
+
+-- Zero-ID aggregate release download counters (website 302 gateway + in-app updater pings).
+-- Stores ONLY UTC day + allowlisted coarse dimensions (version, asset, platform, source, channel, CF country).
+CREATE TABLE IF NOT EXISTS release_downloads_daily (
+  day TEXT NOT NULL,
+  version TEXT NOT NULL,
+  asset TEXT NOT NULL,
+  platform TEXT NOT NULL,
+  source TEXT NOT NULL,
+  channel TEXT NOT NULL,
+  country TEXT NOT NULL DEFAULT '',
+  downloads INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, version, asset, platform, source, channel, country)
+);
+
+CREATE INDEX IF NOT EXISTS idx_release_downloads_daily_day
+  ON release_downloads_daily(day);

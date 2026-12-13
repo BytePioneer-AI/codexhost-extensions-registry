@@ -396,6 +396,14 @@ export function renderDashboardHtml({ authenticated, configured }) {
       "direct": "直接访问 / 未标来源",
       "other": "其他来源",
     };
+    const DOWNLOAD_SOURCE_LABELS = {
+      "github": "GitHub Releases",
+      "cnb": "腾讯 CNB 镜像 (cnb.cool)",
+    };
+    const DOWNLOAD_CHANNEL_LABELS = {
+      "web": "官网 / 302 入口 (web)",
+      "app": "程序内更新 (app)",
+    };
     const PALETTE = [
       "var(--accent)",
       "var(--green)",
@@ -967,6 +975,100 @@ export function renderDashboardHtml({ authenticated, configured }) {
         </section>\`;
     }
 
+    function renderDownloadsSection(d, mode) {
+      const dl = d?.downloads;
+      if (!dl) return "";
+      const ds = dl.summary || {
+        totalDownloads: 0, rangeDownloads: 0, todayDownloads: 0,
+        githubTotal: 0, cnbTotal: 0, webTotal: 0, appTotal: 0,
+        githubRange: 0, cnbRange: 0, webRange: 0, appRange: 0,
+      };
+      const series = Array.isArray(dl.series) ? dl.series : [];
+      const pick = (b) => (b ? b[mode] : []);
+      const modeLabel = mode === "today" ? "今日" : "近" + d.days + "天累计";
+      const yestDl = series.length >= 2 ? series[series.length - 2] : null;
+      const cnbShare = pct(ds.cnbTotal, ds.totalDownloads);
+      const webShare = pct(ds.webTotal, ds.totalDownloads);
+
+      return \`
+        <section id="sec-downloads">
+          <div class="section-head">
+            <h2>Release Downloads / 安装包下载</h2>
+            <span class="pill">官网 /dl/:tag/:asset + 程序内 /v1/downloads/ping · 零设备 ID · 不存 IP</span>
+          </div>
+
+          <div class="grid-kpi">
+            <div class="card kpi-card">
+              <div class="kpi-top"><span class="kpi-label">累计总下载量</span></div>
+              <div class="kpi-value">\${fmt(ds.totalDownloads)}</div>
+              <div class="kpi-sub">官网 \${fmt(ds.webTotal)} (\${webShare}) · 程序内 \${fmt(ds.appTotal)}</div>
+            </div>
+            <div class="card kpi-card">
+              <div class="kpi-top"><span class="kpi-label">近 \${d.days} 天下载</span></div>
+              <div class="kpi-value">\${fmt(ds.rangeDownloads)}</div>
+              <div class="kpi-sub">GitHub \${fmt(ds.githubRange)} · CNB \${fmt(ds.cnbRange)}</div>
+            </div>
+            <div class="card kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-label">今日下载</span>
+                \${yestDl ? renderDeltaBadge(ds.todayDownloads, yestDl.total) : ""}
+              </div>
+              <div class="kpi-value">\${fmt(ds.todayDownloads)}</div>
+              <div class="kpi-sub">昨日 \${fmt(yestDl?.total)} · UTC 实时聚合</div>
+            </div>
+            <div class="card kpi-card">
+              <div class="kpi-top"><span class="kpi-label">CNB 国内镜像分流</span></div>
+              <div class="kpi-value" style="color:var(--green)">\${cnbShare}</div>
+              <div class="kpi-sub">累计 CNB \${fmt(ds.cnbTotal)} · GitHub \${fmt(ds.githubTotal)}</div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-title">下载来源趋势 <span class="card-sub">近 \${d.days} 天 (UTC) · GitHub vs CNB</span></div>
+              \${renderInteractiveChart("dl-by-source", series, [
+                { key: "total", label: "总下载", color: "var(--accent)" },
+                { key: "github", label: "GitHub", color: "var(--purple)" },
+                { key: "cnb", label: "CNB 镜像", color: "var(--green)" },
+              ])}
+            </div>
+            <div class="card">
+              <div class="card-title">下载渠道趋势 <span class="card-sub">近 \${d.days} 天 (UTC) · 官网 302 vs 程序内更新</span></div>
+              \${renderInteractiveChart("dl-by-channel", series, [
+                { key: "web", label: "官网 (web)", color: "var(--cyan)" },
+                { key: "app", label: "程序内 (app)", color: "var(--amber)" },
+              ])}
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-title">下载版本分布 <span class="card-sub">\${modeLabel}</span></div>
+              \${renderBars(pick(dl.breakdowns?.versions), {}, "", 12, "暂无安装包下载数据")}
+            </div>
+            <div class="card">
+              <div class="card-title">下载平台分布 <span class="card-sub">\${modeLabel}</span></div>
+              \${renderBars(pick(dl.breakdowns?.platforms), {}, "purple", 12, "暂无安装包平台数据")}
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <div class="card">
+              <div class="card-title">来源分布 <span class="card-sub">\${modeLabel}</span></div>
+              \${renderDonut(pick(dl.breakdowns?.sources), DOWNLOAD_SOURCE_LABELS, "下载次数", "暂无来源数据")}
+            </div>
+            <div class="card">
+              <div class="card-title">入口渠道 <span class="card-sub">\${modeLabel}</span></div>
+              \${renderDonut(pick(dl.breakdowns?.channels), DOWNLOAD_CHANNEL_LABELS, "下载次数", "暂无渠道数据")}
+            </div>
+            <div class="card">
+              <div class="card-title">下载地区分布 <span class="card-sub">\${modeLabel} · CF 边缘国家码，不存 IP</span></div>
+              \${renderBars(pick(dl.breakdowns?.countries), {}, "green", 10, "暂无地区数据")}
+            </div>
+          </div>
+        </section>\`;
+    }
+
     function bindChartInteractions() {
       document.querySelectorAll(".chart-box[data-chart-id]").forEach((box) => {
         const id = box.dataset.chartId;
@@ -1179,6 +1281,7 @@ export function renderDashboardHtml({ authenticated, configured }) {
                   <a href="#sec-growth">周/月活与留存</a>
                   <a href="#sec-remote">远程访问</a>
                   <a href="#sec-distro">生态与分布</a>
+                  <a href="#sec-downloads">安装包下载</a>
                   <a href="#sec-star">Star 漏斗</a>
                   <a href="#sec-sponsors">赞助商</a>
                 </nav>
@@ -1388,6 +1491,8 @@ export function renderDashboardHtml({ authenticated, configured }) {
                 </table></div>
               </details>
             </section>
+
+            \${renderDownloadsSection(d, mode)}
 
             \${renderStarPromptSection(d)}
 
