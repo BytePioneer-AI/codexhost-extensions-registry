@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T03:01:44.087Z",
+  "generatedAt": "2026-12-13T03:06:43.916Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -363,8 +363,8 @@
       },
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
-      "stars": 1,
-      "downloads": 3,
+      "stars": 2,
+      "downloads": 4,
       "categories": [
         "interface",
         "workflow"
@@ -670,8 +670,8 @@
       },
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
-      "stars": 2,
-      "downloads": 12,
+      "stars": 3,
+      "downloads": 13,
       "categories": [
         "tools",
         "workflow"
@@ -2171,8 +2171,8 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
-      "stars": 3,
-      "downloads": 28,
+      "stars": 4,
+      "downloads": 29,
       "categories": [
         "tools",
         "workflow"
@@ -3363,7 +3363,7 @@
       },
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-extension-script-runner",
-      "stars": 2,
+      "stars": 3,
       "downloads": 6,
       "categories": [
         "tools",
@@ -3552,8 +3552,8 @@
       },
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
-      "stars": 2,
-      "downloads": 29,
+      "stars": 3,
+      "downloads": 30,
       "categories": [
         "interface"
       ],
@@ -3612,7 +3612,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 28,
-      "downloads": 10260,
+      "downloads": 10261,
       "categories": [
         "interface",
         "workflow"
@@ -3693,7 +3693,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10260,
+      "downloads": 10271,
       "categories": [
         "interface",
         "workflow"
