@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T14:16:44.159Z",
+  "generatedAt": "2026-12-13T14:22:04.354Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2521,7 +2521,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 10,
-      "downloads": 275,
+      "downloads": 276,
       "categories": [
         "integrations",
         "tools"
@@ -3765,7 +3765,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 10,
-      "downloads": 10942,
+      "downloads": 10952,
       "categories": [
         "interface",
         "workflow"
@@ -3838,7 +3838,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 21,
-      "downloads": 401,
+      "downloads": 402,
       "categories": [
         "tools",
         "workflow"
@@ -3893,7 +3893,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1070,
+      "downloads": 1071,
       "categories": [
         "workflow",
         "tools"
