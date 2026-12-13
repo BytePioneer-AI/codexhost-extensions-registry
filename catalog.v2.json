@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T13:11:46.238Z",
+  "generatedAt": "2026-12-13T13:16:32.202Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -552,7 +552,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 12,
-      "downloads": 856,
+      "downloads": 857,
       "categories": [
         "analytics",
         "interface"
@@ -3143,7 +3143,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 10,
-      "downloads": 328,
+      "downloads": 329,
       "categories": [
         "workflow",
         "tools"
@@ -4239,7 +4239,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "appearance",
         "interface"
