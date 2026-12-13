@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T15:11:44.002Z",
+  "generatedAt": "2026-12-13T15:16:47.217Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -732,8 +732,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
-      "stars": 11,
-      "downloads": 559,
+      "stars": 12,
+      "downloads": 560,
       "categories": [
         "interface",
         "workflow"
@@ -1331,6 +1331,51 @@
           "publishedAt": "2026-11-27T19:21:00Z",
           "notes": "## Prompt 增强 v1.3.1\n\n- 在 CodexHost 聊天框原位改写草稿，支持撤销和查看改写前后。\n- 可选择是否带上当前会话的近期消息，以及本轮使用的模板。\n- 设置页提供模型测试、模板编辑、单条试跑、回答对照和可停止的批量试跑。\n- 这是独立源码仓库的首次发布。保留插件 ID 和同 Host 的配置升级路径。\n\n### 安装\n\n下载附带的 ZIP，在 CodexHost 的「设置 → 插件 → 导入插件」导入并启用。使用 Web 时从左侧「插件」进入插件中心。打开设置页，填写自己的 Chat Completions 兼容地址和模型。\n\nSHA-256: `ab94bcad0a99784de16e6080350cd21d3a73573db1d8479a1a1c9c8bcdd36e69`",
           "url": "https://github.com/ai-dachui/codexhost-prompt-enhancer/releases/tag/v1.3.1"
+        }
+      ]
+    },
+    {
+      "id": "context-check",
+      "version": "1.0.0",
+      "name": {
+        "en": "Codex Auto-Compaction Setup",
+        "zh-CN": "Codex 自动压缩配置助手"
+      },
+      "description": {
+        "en": "Generate two TOML lines. Back up and merge them manually, then restart to let a compatible native Codex engine manage compaction using a fixed token threshold.",
+        "zh-CN": "生成两行 TOML。手动备份、合并并重启后，由兼容的原生 Codex 引擎按固定 token 阈值管理上下文压缩。"
+      },
+      "details": {
+        "en": "Use the Chinese-language page to convert a window size and percentage or enter a token count directly. The default 80% is for conversion only. Actual trigger timing varies. The page generates settings without accessing conversations, files or the network.\n\nCheck that native Codex supports both keys. Back up the engine's `config.toml`, merge the lines manually once and restart the Host and engine. Offline checks covered config loading only. No live conversations were tested. If you tried a prototype with this ID, uninstall it before installing this release.\n\nLicense LGPL-3.0-only",
+        "zh-CN": "按窗口大小和比例换算，或直接输入 token 数。默认 80% 只用于换算，无法保证实际触发比例。插件只生成配置，不访问会话、文件或网络。\n\n请确认原生 Codex 支持两个键。手动备份引擎的 `config.toml`，合并两行一次，再重启 Host 和引擎。仅离线验证了配置读取，未测试真实对话。曾试装同 ID 原型的用户请先卸载原型再安装正式版。\n\n许可证 LGPL-3.0-only"
+      },
+      "author": "lonehsigle",
+      "repository": "https://github.com/lonehsigle/codexhost-auto-compact",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-auto-compact/releases/download/v1.0.0/context-check-1.0.0.zip",
+      "sha256": "a63c112c38b1325be57858fb43ebfe0fdef191f3865509ec8374939499977509",
+      "slots": [],
+      "publishedAt": "2026-12-13T15:14:00Z",
+      "updatedAt": "2026-12-13T15:14:00Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-13T15:14:00Z",
+          "notes": "## Codex 自动压缩配置助手 v1.0.0\n\n首次正式发布。下载 **context-check-1.0.0.zip**，从 Codex Desktop 或 CH Web 的插件工作区导入，启用后打开页面。试装过同 ID `context-check` 原型的用户请先卸载原型，再安装这个包。\n\n输入实际可用窗口和比例，或直接输入 token 数。页面只生成 `model_auto_compact_token_limit` 和 `model_auto_compact_token_limit_scope = \"total\"` 两行 TOML。请在运行引擎的机器上备份 `config.toml`，手动合并这两行一次，再重启 Host 和原生 Codex 引擎。需要引擎支持这两个键。\n\n原生引擎按固定 token 阈值管理压缩。默认 80% 只用于换算，实际触发比例可能不同。插件不会改写配置或读取对话。已离线验证配置加载、覆盖和回滚，未测试真实对话压缩。\n\n## Codex Auto-Compaction Setup v1.0.0\n\nFirst public release. Import **context-check-1.0.0.zip** in Codex Desktop or CH Web, enable the extension and open the page. If you tested a prototype with the same ID (`context-check`), uninstall it before installing this package.\n\nUse the Chinese-language page to convert a usable window size and percentage or enter a token limit directly. It generates two TOML lines for `model_auto_compact_token_limit` and `model_auto_compact_token_limit_scope = \"total\"`. On the engine machine, back up `config.toml`, merge the two top-level keys manually once and restart the Host and native Codex. Both keys require engine support.\n\nNative Codex manages compaction using a fixed token threshold. The default 80% is only a conversion factor and actual trigger timing varies. The page never writes configuration or reads conversations. Offline checks covered loading, overrides and rollback. No live conversation was tested.\n\n[使用说明 / Setup](https://github.com/lonehsigle/codexhost-auto-compact/blob/v1.0.0/README.md) · [对应源码 / Corresponding source](https://github.com/lonehsigle/codexhost-auto-compact/tree/v1.0.0) · [LGPL-3.0-only](https://github.com/lonehsigle/codexhost-auto-compact/blob/v1.0.0/LICENSE)\n\nSHA-256 `a63c112c38b1325be57858fb43ebfe0fdef191f3865509ec8374939499977509`",
+          "url": "https://github.com/lonehsigle/codexhost-auto-compact/releases/tag/v1.0.0"
         }
       ]
     },
@@ -3765,7 +3810,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 10,
-      "downloads": 10993,
+      "downloads": 11013,
       "categories": [
         "interface",
         "workflow"
