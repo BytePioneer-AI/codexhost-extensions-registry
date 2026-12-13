@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T14:11:52.135Z",
+  "generatedAt": "2026-12-13T14:16:44.159Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -929,7 +929,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 8,
-      "downloads": 409,
+      "downloads": 410,
       "categories": [
         "appearance",
         "interface"
@@ -2598,7 +2598,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 10,
-      "downloads": 568,
+      "downloads": 570,
       "categories": [
         "integrations",
         "tools",
@@ -2909,7 +2909,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 4,
-      "downloads": 106,
+      "downloads": 107,
       "categories": [
         "appearance",
         "workflow",
@@ -3765,7 +3765,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 10,
-      "downloads": 10941,
+      "downloads": 10942,
       "categories": [
         "interface",
         "workflow"
@@ -3893,7 +3893,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1068,
+      "downloads": 1070,
       "categories": [
         "workflow",
         "tools"
@@ -4035,7 +4035,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 2,
-      "downloads": 32,
+      "downloads": 33,
       "categories": [
         "workflow",
         "tools"
