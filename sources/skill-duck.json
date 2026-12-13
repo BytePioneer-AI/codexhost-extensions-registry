@@ -1,7 +1,5 @@
 {
   "id": "skill-duck",
   "repository": "https://github.com/yuanruoyu515/skill-duck",
-  "trustTier": "community",
-  "featured": true,
-  "featuredOrder": 1
+  "trustTier": "community"
 }

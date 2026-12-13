@@ -2,5 +2,7 @@
   "id": "chatgpt-codex-tabs",
   "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
   "trustTier": "community",
-  "allowChildProcess": true
+  "allowChildProcess": true,
+  "featured": true,
+  "featuredOrder": 0
 }
