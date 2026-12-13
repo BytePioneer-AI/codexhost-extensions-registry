@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T07:16:44.906Z",
+  "generatedAt": "2026-12-13T07:21:45.295Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1280,7 +1280,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 4,
-      "downloads": 111,
+      "downloads": 112,
       "categories": [
         "tools",
         "workflow"
@@ -2721,7 +2721,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 11,
-      "downloads": 521,
+      "downloads": 522,
       "categories": [
         "interface"
       ],
@@ -3625,7 +3625,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 29,
-      "downloads": 10268,
+      "downloads": 10269,
       "categories": [
         "interface",
         "workflow"
@@ -3706,7 +3706,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10476,
+      "downloads": 10496,
       "categories": [
         "interface",
         "workflow"
@@ -3779,7 +3779,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 21,
-      "downloads": 397,
+      "downloads": 398,
       "categories": [
         "tools",
         "workflow"
