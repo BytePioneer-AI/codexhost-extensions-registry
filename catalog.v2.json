@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T17:01:45.651Z",
+  "generatedAt": "2026-12-13T17:06:39.661Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2073,7 +2073,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 3,
-      "downloads": 13,
+      "downloads": 14,
       "categories": [
         "workflow",
         "tools"
@@ -2494,7 +2494,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 47,
+      "downloads": 48,
       "categories": [
         "integrations",
         "tools",
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 11,
-      "downloads": 11145,
+      "downloads": 11149,
       "categories": [
         "interface",
         "workflow"
