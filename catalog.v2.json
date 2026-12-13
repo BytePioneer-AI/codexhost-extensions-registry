@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T17:16:35.630Z",
+  "generatedAt": "2026-12-13T17:22:00.383Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -362,7 +362,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 3,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "interface",
         "workflow"
@@ -671,7 +671,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 4,
-      "downloads": 16,
+      "downloads": 17,
       "categories": [
         "tools",
         "workflow"
@@ -2073,7 +2073,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 3,
-      "downloads": 14,
+      "downloads": 15,
       "categories": [
         "workflow",
         "tools"
@@ -2141,7 +2141,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 21,
-      "downloads": 553,
+      "downloads": 554,
       "categories": [
         "workflow",
         "tools",
@@ -2300,7 +2300,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 5,
-      "downloads": 35,
+      "downloads": 36,
       "categories": [
         "tools",
         "workflow"
@@ -2779,7 +2779,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 5,
-      "downloads": 82,
+      "downloads": 83,
       "categories": [
         "interface"
       ],
@@ -3112,7 +3112,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 7,
-      "downloads": 307,
+      "downloads": 308,
       "categories": [
         "appearance",
         "interface",
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 11,
-      "downloads": 11165,
+      "downloads": 11166,
       "categories": [
         "interface",
         "workflow"
@@ -3891,7 +3891,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 21,
-      "downloads": 403,
+      "downloads": 404,
       "categories": [
         "tools",
         "workflow"
