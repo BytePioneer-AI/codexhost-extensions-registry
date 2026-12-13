@@ -1,0 +1,6 @@
+{
+  "id": "freehand",
+  "repository": "https://github.com/merfmerfeg/codexhost-freehand",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
