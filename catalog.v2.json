@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T08:46:28.661Z",
+  "generatedAt": "2026-12-13T08:51:54.653Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -552,7 +552,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 12,
-      "downloads": 853,
+      "downloads": 854,
       "categories": [
         "analytics",
         "interface"
@@ -925,7 +925,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 8,
-      "downloads": 399,
+      "downloads": 400,
       "categories": [
         "appearance",
         "interface"
@@ -1913,7 +1913,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 1,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "analytics",
         "interface"
