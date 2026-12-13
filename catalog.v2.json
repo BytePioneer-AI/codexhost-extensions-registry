@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T10:16:41.043Z",
+  "generatedAt": "2026-12-13T10:21:48.327Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2023,7 +2023,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 20,
+      "stars": 21,
       "downloads": 543,
       "categories": [
         "workflow",
@@ -2998,7 +2998,7 @@
       },
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
-      "stars": 6,
+      "stars": 7,
       "downloads": 303,
       "categories": [
         "appearance",
@@ -3625,7 +3625,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 29,
+      "stars": 30,
       "downloads": 10277,
       "categories": [
         "interface",
@@ -3836,7 +3836,7 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 15,
+      "stars": 16,
       "downloads": 1060,
       "categories": [
         "workflow",
