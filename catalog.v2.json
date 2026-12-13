@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T07:56:55.177Z",
+  "generatedAt": "2026-12-13T08:11:48.570Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2848,7 +2848,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 4,
-      "downloads": 104,
+      "downloads": 105,
       "categories": [
         "appearance",
         "workflow",
@@ -3706,7 +3706,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 9,
-      "downloads": 10514,
+      "downloads": 10515,
       "categories": [
         "interface",
         "workflow"
