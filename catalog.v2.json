@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T20:11:46.490Z",
+  "generatedAt": "2026-12-14T20:17:08.371Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2079,7 +2079,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 4,
-      "downloads": 30,
+      "downloads": 31,
       "categories": [
         "workflow",
         "tools"
@@ -2147,7 +2147,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 24,
-      "downloads": 578,
+      "downloads": 579,
       "categories": [
         "workflow",
         "tools",
@@ -2306,7 +2306,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 8,
-      "downloads": 52,
+      "downloads": 53,
       "categories": [
         "tools",
         "workflow"
@@ -2657,7 +2657,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 599,
+      "downloads": 600,
       "categories": [
         "integrations",
         "tools",
@@ -3495,7 +3495,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-extension-script-runner",
       "stars": 3,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "tools",
         "workflow"
@@ -3743,7 +3743,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 36,
-      "downloads": 10352,
+      "downloads": 10353,
       "categories": [
         "interface",
         "workflow"
@@ -3952,7 +3952,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1101,
+      "downloads": 1102,
       "categories": [
         "workflow",
         "tools"
