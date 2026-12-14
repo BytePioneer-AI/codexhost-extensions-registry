@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T08:46:40.832Z",
+  "generatedAt": "2026-12-14T08:52:20.312Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -671,7 +671,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 5,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "tools",
         "workflow"
@@ -1476,7 +1476,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 4,
-      "downloads": 50,
+      "downloads": 51,
       "categories": [
         "interface",
         "workflow"
@@ -2357,7 +2357,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 1,
-      "downloads": 27,
+      "downloads": 28,
       "categories": [
         "interface"
       ],
@@ -2651,7 +2651,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 590,
+      "downloads": 591,
       "categories": [
         "integrations",
         "tools",
@@ -3112,7 +3112,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 7,
-      "downloads": 312,
+      "downloads": 313,
       "categories": [
         "appearance",
         "interface",
@@ -3737,7 +3737,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 33,
-      "downloads": 10330,
+      "downloads": 10331,
       "categories": [
         "interface",
         "workflow"
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 13,
-      "downloads": 11721,
+      "downloads": 11727,
       "categories": [
         "interface",
         "workflow"
