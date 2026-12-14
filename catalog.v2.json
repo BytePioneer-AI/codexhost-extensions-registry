@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T02:51:53.170Z",
+  "generatedAt": "2026-12-14T02:56:52.397Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1948,7 +1948,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "integrations",
         "workflow",
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 11,
-      "downloads": 11307,
+      "downloads": 11332,
       "categories": [
         "interface",
         "workflow"
