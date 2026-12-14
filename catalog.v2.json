@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T01:52:21.211Z",
+  "generatedAt": "2026-12-14T01:56:57.608Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -552,7 +552,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 12,
-      "downloads": 858,
+      "downloads": 859,
       "categories": [
         "analytics",
         "interface"
@@ -671,7 +671,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 5,
-      "downloads": 21,
+      "downloads": 22,
       "categories": [
         "tools",
         "workflow"
@@ -733,7 +733,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 13,
-      "downloads": 564,
+      "downloads": 566,
       "categories": [
         "interface",
         "workflow"
@@ -929,7 +929,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 8,
-      "downloads": 420,
+      "downloads": 421,
       "categories": [
         "appearance",
         "interface"
@@ -2073,7 +2073,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 3,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "workflow",
         "tools"
@@ -2300,7 +2300,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 6,
-      "downloads": 38,
+      "downloads": 39,
       "categories": [
         "tools",
         "workflow"
@@ -3737,7 +3737,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 31,
-      "downloads": 10296,
+      "downloads": 10297,
       "categories": [
         "interface",
         "workflow"
