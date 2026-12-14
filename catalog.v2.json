@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T13:52:12.873Z",
+  "generatedAt": "2026-12-14T14:03:15.987Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2141,7 +2141,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 24,
-      "downloads": 572,
+      "downloads": 573,
       "categories": [
         "workflow",
         "tools",
@@ -2651,7 +2651,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 594,
+      "downloads": 595,
       "categories": [
         "integrations",
         "tools",
@@ -3196,7 +3196,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 11,
-      "downloads": 334,
+      "downloads": 335,
       "categories": [
         "workflow",
         "tools"
@@ -3737,7 +3737,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 35,
-      "downloads": 10342,
+      "downloads": 10343,
       "categories": [
         "interface",
         "workflow"
@@ -4088,7 +4088,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 2,
-      "downloads": 34,
+      "downloads": 35,
       "categories": [
         "workflow",
         "tools"
