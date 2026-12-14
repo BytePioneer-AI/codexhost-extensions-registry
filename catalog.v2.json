@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T00:52:01.756Z",
+  "generatedAt": "2026-12-14T00:56:53.928Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1286,7 +1286,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 4,
-      "downloads": 113,
+      "downloads": 114,
       "categories": [
         "tools",
         "workflow"
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 11,
-      "downloads": 11215,
+      "downloads": 11216,
       "categories": [
         "interface",
         "workflow"
@@ -3946,7 +3946,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1078,
+      "downloads": 1079,
       "categories": [
         "workflow",
         "tools"
