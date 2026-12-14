@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T00:21:45.896Z",
+  "generatedAt": "2026-12-14T00:36:40.234Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1947,7 +1947,7 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
-      "stars": 2,
+      "stars": 3,
       "downloads": 18,
       "categories": [
         "integrations",
@@ -2299,7 +2299,7 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
-      "stars": 5,
+      "stars": 6,
       "downloads": 37,
       "categories": [
         "tools",
@@ -2650,7 +2650,7 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 10,
+      "stars": 11,
       "downloads": 576,
       "categories": [
         "integrations",
@@ -3195,7 +3195,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 10,
+      "stars": 11,
       "downloads": 330,
       "categories": [
         "workflow",
@@ -3736,7 +3736,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 30,
+      "stars": 31,
       "downloads": 10292,
       "categories": [
         "interface",
