@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T20:17:08.371Z",
+  "generatedAt": "2026-12-14T20:46:42.620Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2657,7 +2657,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 600,
+      "downloads": 601,
       "categories": [
         "integrations",
         "tools",
@@ -3952,7 +3952,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1102,
+      "downloads": 1103,
       "categories": [
         "workflow",
         "tools"
