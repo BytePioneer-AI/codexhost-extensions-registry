@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T13:32:08.975Z",
+  "generatedAt": "2026-12-14T13:37:00.400Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -671,7 +671,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 6,
-      "downloads": 34,
+      "downloads": 35,
       "categories": [
         "tools",
         "workflow"
@@ -2300,7 +2300,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 8,
-      "downloads": 49,
+      "downloads": 51,
       "categories": [
         "tools",
         "workflow"
