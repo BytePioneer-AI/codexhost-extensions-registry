@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T17:17:13.530Z",
+  "generatedAt": "2026-12-14T17:22:24.795Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -671,7 +671,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 6,
-      "downloads": 35,
+      "downloads": 36,
       "categories": [
         "tools",
         "workflow"
@@ -2079,7 +2079,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 4,
-      "downloads": 29,
+      "downloads": 30,
       "categories": [
         "workflow",
         "tools"
@@ -2427,7 +2427,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 27,
+      "downloads": 28,
       "categories": [
         "tools",
         "integrations"
@@ -3824,7 +3824,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 13,
-      "downloads": 12449,
+      "downloads": 12466,
       "categories": [
         "interface",
         "workflow"
