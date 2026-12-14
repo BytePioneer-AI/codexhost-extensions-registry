@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T14:17:16.880Z",
+  "generatedAt": "2026-12-14T14:24:00.360Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -361,7 +361,6 @@
       },
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
-      "stars": 3,
       "downloads": 11,
       "categories": [
         "interface",
@@ -865,7 +864,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 2,
-      "downloads": 36,
+      "downloads": 37,
       "categories": [
         "interface",
         "appearance"
@@ -1140,7 +1139,6 @@
       },
       "author": "vv-get-ti",
       "repository": "https://github.com/vv-get-ti/claude-vps-bridge",
-      "stars": 6,
       "downloads": 6,
       "categories": [
         "workflow",
@@ -1404,7 +1402,6 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
-      "stars": 2,
       "downloads": 82,
       "categories": [
         "workflow",
@@ -3818,7 +3815,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 13,
-      "downloads": 12087,
+      "downloads": 12089,
       "categories": [
         "interface",
         "workflow"
