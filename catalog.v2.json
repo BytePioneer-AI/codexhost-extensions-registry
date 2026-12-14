@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T02:41:59.456Z",
+  "generatedAt": "2026-12-14T02:46:55.713Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -671,7 +671,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 5,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "tools",
         "workflow"
@@ -2574,7 +2574,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 10,
-      "downloads": 276,
+      "downloads": 277,
       "categories": [
         "integrations",
         "tools"
@@ -3736,8 +3736,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 31,
-      "downloads": 10303,
+      "stars": 32,
+      "downloads": 10305,
       "categories": [
         "interface",
         "workflow"
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 11,
-      "downloads": 11284,
+      "downloads": 11294,
       "categories": [
         "interface",
         "workflow"
