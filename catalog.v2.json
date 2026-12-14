@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T04:31:48.166Z",
+  "generatedAt": "2026-12-14T04:36:45.247Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -865,7 +865,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 2,
-      "downloads": 33,
+      "downloads": 34,
       "categories": [
         "interface",
         "appearance"
@@ -2836,7 +2836,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 11,
-      "downloads": 529,
+      "downloads": 530,
       "categories": [
         "interface"
       ],
