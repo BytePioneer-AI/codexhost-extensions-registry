@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T15:03:34.912Z",
+  "generatedAt": "2026-12-14T15:07:41.561Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2657,7 +2657,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 595,
+      "downloads": 596,
       "categories": [
         "integrations",
         "tools",
@@ -3565,7 +3565,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 12,
-      "downloads": 577,
+      "downloads": 578,
       "categories": [
         "workflow",
         "interface"
@@ -3743,7 +3743,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 35,
-      "downloads": 10344,
+      "downloads": 10346,
       "categories": [
         "interface",
         "workflow"
