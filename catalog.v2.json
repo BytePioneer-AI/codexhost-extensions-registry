@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T02:22:14.482Z",
+  "generatedAt": "2026-12-14T02:26:36.977Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2220,7 +2220,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 145,
+      "downloads": 146,
       "categories": [
         "appearance",
         "interface",
@@ -3737,7 +3737,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 31,
-      "downloads": 10300,
+      "downloads": 10301,
       "categories": [
         "interface",
         "workflow"
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 11,
-      "downloads": 11251,
+      "downloads": 11260,
       "categories": [
         "interface",
         "workflow"
