@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T09:31:48.203Z",
+  "generatedAt": "2026-12-14T09:36:55.323Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -732,8 +732,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
-      "stars": 14,
-      "downloads": 575,
+      "stars": 15,
+      "downloads": 576,
       "categories": [
         "interface",
         "workflow"
@@ -1351,8 +1351,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-auto-compact",
-      "stars": 0,
-      "downloads": 2,
+      "stars": 1,
+      "downloads": 3,
       "categories": [
         "tools",
         "workflow"
@@ -1636,8 +1636,8 @@
       },
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-freehand",
-      "stars": 1,
-      "downloads": 2,
+      "stars": 2,
+      "downloads": 3,
       "categories": [
         "integrations"
       ],
@@ -2141,7 +2141,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 24,
-      "downloads": 568,
+      "downloads": 569,
       "categories": [
         "workflow",
         "tools",
@@ -2300,7 +2300,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 6,
-      "downloads": 41,
+      "downloads": 42,
       "categories": [
         "tools",
         "workflow"
