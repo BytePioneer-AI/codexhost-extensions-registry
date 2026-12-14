@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T10:26:47.892Z",
+  "generatedAt": "2026-12-14T10:32:14.617Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -671,7 +671,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 6,
-      "downloads": 30,
+      "downloads": 31,
       "categories": [
         "tools",
         "workflow"
@@ -3048,7 +3048,6 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/6f97053b459c67cf2a1f4dc77add02fff22a1db9/assets/icon.png",
       "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v2.0.0/phone-tweaks-2.0.0.zip",
       "sha256": "070b59e34b59fd20a603db67a7187ff95f7b14994afcd0abbf4268ee44b00115",
       "slots": [],
@@ -3737,7 +3736,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 34,
-      "downloads": 10335,
+      "downloads": 10336,
       "categories": [
         "interface",
         "workflow"
@@ -3818,7 +3817,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 13,
-      "downloads": 11875,
+      "downloads": 11892,
       "categories": [
         "interface",
         "workflow"
