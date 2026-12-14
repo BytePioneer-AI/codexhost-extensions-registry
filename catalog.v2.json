@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T14:24:00.360Z",
+  "generatedAt": "2026-12-14T14:27:03.953Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -361,6 +361,7 @@
       },
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
+      "stars": 3,
       "downloads": 11,
       "categories": [
         "interface",
@@ -1139,6 +1140,7 @@
       },
       "author": "vv-get-ti",
       "repository": "https://github.com/vv-get-ti/claude-vps-bridge",
+      "stars": 6,
       "downloads": 6,
       "categories": [
         "workflow",
@@ -1402,6 +1404,7 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
+      "stars": 2,
       "downloads": 82,
       "categories": [
         "workflow",
