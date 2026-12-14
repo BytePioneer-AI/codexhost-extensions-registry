@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T09:01:55.521Z",
+  "generatedAt": "2026-12-14T09:06:53.406Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -929,7 +929,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 9,
-      "downloads": 436,
+      "downloads": 437,
       "categories": [
         "appearance",
         "interface"
@@ -1948,7 +1948,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 19,
+      "downloads": 20,
       "categories": [
         "integrations",
         "workflow",
@@ -2405,7 +2405,7 @@
     },
     {
       "id": "magpie-manager",
-      "version": "1.7.14",
+      "version": "1.7.15",
       "name": {
         "en": "Magpie Manager",
         "zh-CN": "Magpie 管家"
@@ -2427,12 +2427,12 @@
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/magpie-manager/270cc04d818f9377259070b9ed7b1bda26bdc03c/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/magpie-manager/releases/download/v1.7.14/magpie-manager-1.7.14.zip",
-      "sha256": "0ecc7aa8930d5da8deda7f8f0421d74e389591befd5dc85e9e76facf88444174",
+      "icon": "https://raw.githubusercontent.com/mrytsr/magpie-manager/41614c908386a66ac65cd4df0fdb7425328b0323/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/magpie-manager/releases/download/v1.7.15/magpie-manager-1.7.15.zip",
+      "sha256": "867e6add5455ca4f182ae027fa6679c603e827d6d68dcfbd2928680a5b34a19f",
       "slots": [],
       "publishedAt": "2026-12-10T07:36:27Z",
-      "updatedAt": "2026-12-11T22:10:42Z",
+      "updatedAt": "2026-12-14T09:01:23Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2444,6 +2444,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.7.15",
+          "publishedAt": "2026-12-14T09:01:23Z",
+          "notes": "Web 首页胶囊位置调整：推到输入框快捷操作区最右侧（margin-left: auto）",
+          "url": "https://github.com/mrytsr/magpie-manager/releases/tag/v1.7.15"
+        },
         {
           "version": "1.7.14",
           "publishedAt": "2026-12-11T22:10:42Z",
@@ -2467,12 +2473,6 @@
           "publishedAt": "2026-12-10T08:15:30Z",
           "notes": "稳定版，已提交插件市场审核",
           "url": "https://github.com/mrytsr/magpie-manager/releases/tag/v1.6.3"
-        },
-        {
-          "version": "1.6.2",
-          "publishedAt": "2026-12-10T08:11:33Z",
-          "notes": "维护者审核修复版：\n1. 修正 manifest.json repository 地址 → mrytsr/magpie-manager\n2. 清理 Release zip 中的未入库冗余文件（console/bundle.json、page/kernel.mjs 等），从 git archive 打包\n3. 更新 manifest.json details 为实际支持的管理功能",
-          "url": "https://github.com/mrytsr/magpie-manager/releases/tag/v1.6.2"
         }
       ]
     },
@@ -3559,7 +3559,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 12,
-      "downloads": 573,
+      "downloads": 574,
       "categories": [
         "workflow",
         "interface"
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 13,
-      "downloads": 11735,
+      "downloads": 11740,
       "categories": [
         "interface",
         "workflow"
