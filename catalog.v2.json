@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T13:46:55.460Z",
+  "generatedAt": "2026-12-14T13:52:12.873Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2421,7 +2421,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 26,
+      "downloads": 27,
       "categories": [
         "tools",
         "integrations"
@@ -3043,7 +3043,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "interface"
       ],
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 13,
-      "downloads": 12083,
+      "downloads": 12084,
       "categories": [
         "interface",
         "workflow"
