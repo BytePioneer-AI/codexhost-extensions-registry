@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T16:12:38.010Z",
+  "generatedAt": "2026-12-14T16:17:30.091Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -361,7 +361,7 @@
       },
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
-      "stars": 3,
+      "stars": 4,
       "downloads": 11,
       "categories": [
         "interface",
@@ -3743,7 +3743,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 36,
-      "downloads": 10348,
+      "downloads": 10349,
       "categories": [
         "interface",
         "workflow"
