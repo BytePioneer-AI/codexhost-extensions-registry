@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T00:41:48.819Z",
+  "generatedAt": "2026-12-14T00:52:01.756Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -865,7 +865,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 2,
-      "downloads": 32,
+      "downloads": 33,
       "categories": [
         "interface",
         "appearance"
