@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T02:01:58.792Z",
+  "generatedAt": "2026-12-14T02:12:19.908Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -929,7 +929,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 8,
-      "downloads": 421,
+      "downloads": 422,
       "categories": [
         "appearance",
         "interface"
@@ -1404,8 +1404,8 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
-      "stars": 1,
-      "downloads": 81,
+      "stars": 2,
+      "downloads": 82,
       "categories": [
         "workflow",
         "tools"
@@ -2421,7 +2421,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "tools",
         "integrations"
@@ -3737,7 +3737,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 31,
-      "downloads": 10297,
+      "downloads": 10300,
       "categories": [
         "interface",
         "workflow"
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 11,
-      "downloads": 11220,
+      "downloads": 11231,
       "categories": [
         "interface",
         "workflow"
