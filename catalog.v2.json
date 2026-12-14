@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T01:36:46.102Z",
+  "generatedAt": "2026-12-14T01:41:42.991Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -203,7 +203,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 377,
+      "downloads": 378,
       "categories": [
         "workflow",
         "tools"
@@ -2141,7 +2141,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 22,
-      "downloads": 556,
+      "downloads": 557,
       "categories": [
         "workflow",
         "tools",
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 11,
-      "downloads": 11217,
+      "downloads": 11219,
       "categories": [
         "interface",
         "workflow"
