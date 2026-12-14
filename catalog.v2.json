@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T16:22:56.192Z",
+  "generatedAt": "2026-12-14T16:29:21.161Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1642,7 +1642,6 @@
       },
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-freehand",
-      "stars": 2,
       "downloads": 3,
       "categories": [
         "integrations"
