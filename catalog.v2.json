@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T07:26:42.481Z",
+  "generatedAt": "2026-12-14T07:31:50.348Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -362,7 +362,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 3,
-      "downloads": 10,
+      "downloads": 11,
       "categories": [
         "interface",
         "workflow"
@@ -733,7 +733,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 14,
-      "downloads": 573,
+      "downloads": 574,
       "categories": [
         "interface",
         "workflow"
