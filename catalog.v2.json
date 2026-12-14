@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T11:02:13.774Z",
+  "generatedAt": "2026-12-14T11:06:43.750Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3332,7 +3332,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 5,
-      "downloads": 323,
+      "downloads": 324,
       "categories": [
         "tools",
         "workflow"
@@ -4243,7 +4243,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 3,
-      "downloads": 81,
+      "downloads": 82,
       "categories": [
         "tools",
         "workflow"
