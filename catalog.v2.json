@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T07:21:50.113Z",
+  "generatedAt": "2026-12-14T07:26:42.481Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2073,7 +2073,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 3,
-      "downloads": 20,
+      "downloads": 21,
       "categories": [
         "workflow",
         "tools"
@@ -2220,7 +2220,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 147,
+      "downloads": 148,
       "categories": [
         "appearance",
         "interface",
@@ -2651,7 +2651,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 11,
-      "downloads": 589,
+      "downloads": 590,
       "categories": [
         "integrations",
         "tools",
@@ -3559,7 +3559,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 12,
-      "downloads": 571,
+      "downloads": 572,
       "categories": [
         "workflow",
         "interface"
@@ -3737,7 +3737,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 32,
-      "downloads": 10323,
+      "downloads": 10324,
       "categories": [
         "interface",
         "workflow"
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 11,
-      "downloads": 11710,
+      "downloads": 11711,
       "categories": [
         "interface",
         "workflow"
