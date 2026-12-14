@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T15:27:52.035Z",
+  "generatedAt": "2026-12-14T15:33:19.137Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3033,7 +3033,7 @@
     },
     {
       "id": "phone-tweaks",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "name": {
         "en": "Phone Tweaks",
         "zh-CN": "手机版优化"
@@ -3054,12 +3054,12 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/1d82bb54b3e58119f74a48b94338846def17cc1a/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v2.1.0/phone-tweaks-2.1.0.zip",
-      "sha256": "b8321d501c1d612f41b9306de33d9a07f79612608912d0eb7d033823a24ea6e2",
+      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/b77e8a69f8be6eb058374ad8483efc04aa26a4fd/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v2.1.1/phone-tweaks-2.1.1.zip",
+      "sha256": "5ce0b45d46c75b087fb6ac3647496de00594cead468982d73ad1a0d9d9012363",
       "slots": [],
       "publishedAt": "2026-12-09T19:47:52Z",
-      "updatedAt": "2026-12-14T15:17:03Z",
+      "updatedAt": "2026-12-14T15:28:08Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -3068,6 +3068,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.1.1",
+          "publishedAt": "2026-12-14T15:28:08Z",
+          "notes": "修复：贯通模式下输入框卡片的 10px 圆角未压平（部署 CSS 与 github-primer-themes 主题均以 !important 设置圆角，inline 打不过）。改为注入更高特异性的覆盖规则，卡片及内部行圆角全部清零。",
+          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.1.1"
+        },
         {
           "version": "2.1.0",
           "publishedAt": "2026-12-14T15:17:03Z",
@@ -3091,12 +3097,6 @@
           "publishedAt": "2026-12-12T04:16:28Z",
           "notes": "修复：插件抽屉打开时主窗口与抽屉同时显示插件页（React 重渲染在 main 重建了副本）。改为不搬移节点——原地以 fixed CSS 提升为底部面板，永远只有一份。",
           "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v1.10.1"
-        },
-        {
-          "version": "1.10.0",
-          "publishedAt": "2026-12-12T02:21:25Z",
-          "notes": "## phone-tweaks（手机版优化）v1.10.0\n\n变更：**插件入口改为底部抽屉打开**（`pluginsDrawer`，默认开，替代旧「新窗口打开」）——点抽屉里的「插件」入口，插件页像设置面板一样从底部滑出（遮罩 + 上滑动画）；点遮罩 / ✕ / 返回键关闭并回到对话窗。\n\n全部开关：返回键接管（开）/ 抽屉 logo 行 icon 控件（开）/ 侧边栏紧凑列表（开）/ 会话列表自动展开（关）/ 隐藏上下文用量胶囊（开）/ 插件入口抽屉打开（开）。",
-          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v1.10.0"
         }
       ]
     },
@@ -3824,7 +3824,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 13,
-      "downloads": 12208,
+      "downloads": 12218,
       "categories": [
         "interface",
         "workflow"
