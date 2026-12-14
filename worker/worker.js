@@ -24,6 +24,7 @@ import {
   recordRoleLikeD1,
   recordSponsorClickD1,
   resolveSponsorTarget,
+  selectLatestRelease,
   SPONSOR_FALLBACK_URL,
   utcDayString,
   verifyDashboardToken,
@@ -48,6 +49,16 @@ const cnbProbePositiveTtlSeconds = 15 * 60;
 const cnbProbeNegativeTtlSeconds = 5 * 60;
 const cnbProbeTimeoutMs = 1500;
 const cnbProbeMaxMemEntries = 256;
+const latestReleaseCacheControl = "public, max-age=300, s-maxage=300";
+const installScriptCacheControl = "public, max-age=300, s-maxage=300";
+const releaseUpstreamTimeoutMs = 4500;
+const githubLatestReleaseUrl =
+  "https://api.github.com/repos/BytePioneer-AI/codex-host/releases/latest";
+const githubRepoUrl = "https://api.github.com/repos/BytePioneer-AI/codex-host";
+const cnbLatestManifestUrl =
+  "https://cnb.cool/BytePioneer-AI/codex-host/-/releases/latest/download/release-manifest.json";
+const installScriptUpstreamUrl =
+  "https://raw.githubusercontent.com/BytePioneer-AI/codex-host/main/scripts/install-macos.sh";
 const graphqlEndpoint = "https://api.github.com/graphql";
 const graphqlRepoBatchSize = 40;
 const statsCacheControl = "public, max-age=300, s-maxage=300";
@@ -801,6 +812,94 @@ async function isCnbAssetAvailable(cnbUrl, tag, asset, origin, ctx) {
   return available;
 }
 
+async function fetchWithTimeout(targetUrl, init = {}, timeoutMs = releaseUpstreamTimeoutMs) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(targetUrl, { ...init, signal: controller.signal });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function fetchGitHubPublicJson(targetUrl, token) {
+  const baseHeaders = {
+    Accept: "application/vnd.github+json",
+    "User-Agent": "codexhost-extensions-registry-worker",
+    "X-GitHub-Api-Version": "2022-11-28",
+  };
+  const trimmedToken = typeof token === "string" ? token.trim() : "";
+  try {
+    let response = await fetchWithTimeout(
+      targetUrl,
+      {
+        headers: trimmedToken
+          ? { ...baseHeaders, Authorization: `Bearer ${trimmedToken}` }
+          : baseHeaders,
+      },
+      releaseUpstreamTimeoutMs,
+    );
+    if (trimmedToken && (response.status === 401 || response.status === 403)) {
+      await response.body?.cancel?.().catch(() => {});
+      response = await fetchWithTimeout(targetUrl, { headers: baseHeaders }, releaseUpstreamTimeoutMs);
+    }
+    if (!response.ok) {
+      await response.body?.cancel?.().catch(() => {});
+      return null;
+    }
+    return await response.json();
+  } catch {
+    return null;
+  }
+}
+
+async function fetchCnbManifestJson() {
+  try {
+    const response = await fetchWithTimeout(
+      cnbLatestManifestUrl,
+      {
+        headers: {
+          Accept: "application/json",
+          "User-Agent": "codexhost-extensions-registry-worker",
+        },
+        redirect: "follow",
+      },
+      releaseUpstreamTimeoutMs,
+    );
+    if (!response.ok) {
+      await response.body?.cancel?.().catch(() => {});
+      return null;
+    }
+    return await response.json();
+  } catch {
+    return null;
+  }
+}
+
+async function fetchInstallScriptText() {
+  try {
+    const response = await fetchWithTimeout(
+      installScriptUpstreamUrl,
+      {
+        headers: {
+          "User-Agent": "codexhost-extensions-registry-worker",
+        },
+        redirect: "follow",
+      },
+      releaseUpstreamTimeoutMs,
+    );
+    if (!response.ok) {
+      await response.body?.cancel?.().catch(() => {});
+      return null;
+    }
+    const text = await response.text();
+    if (!text || !text.startsWith("#!")) return null;
+    return text;
+  } catch {
+    return null;
+  }
+}
+
 export default {
   async scheduled(_event, env, ctx) {
     const tasks = [checkAndDispatchSync(env)];
@@ -938,6 +1037,115 @@ export default {
           "X-Download-Source": effectiveSource,
         },
       });
+    }
+
+    if (pathname === "/release/latest.json") {
+      if (method !== "GET" && method !== "HEAD") {
+        return json({ error: "Method not allowed" }, 405, {
+          Allow: "GET, HEAD, OPTIONS",
+          "Cache-Control": "no-store",
+        });
+      }
+      const cache = getDefaultCache();
+      const cacheKey = new Request(`${url.origin}/release/latest.json`, { method: "GET" });
+      if (cache) {
+        try {
+          const cached = await cache.match(cacheKey);
+          if (cached) {
+            return method === "HEAD"
+              ? new Response(null, { status: cached.status, headers: cached.headers })
+              : cached;
+          }
+        } catch {
+          // Fall through to upstream fetch if Edge Cache is unavailable.
+        }
+      }
+
+      const token = env.GITHUB_TOKEN?.trim();
+      const [githubRelease, cnbManifest, repoInfo] = await Promise.all([
+        fetchGitHubPublicJson(githubLatestReleaseUrl, token),
+        fetchCnbManifestJson(),
+        fetchGitHubPublicJson(githubRepoUrl, token),
+      ]);
+      const starsCount =
+        typeof repoInfo?.stargazers_count === "number" &&
+        Number.isSafeInteger(repoInfo.stargazers_count) &&
+        repoInfo.stargazers_count > 0
+          ? repoInfo.stargazers_count
+          : undefined;
+
+      const payload = selectLatestRelease({ githubRelease, cnbManifest, starsCount });
+      if (!payload) {
+        return json({ error: "Latest release metadata unavailable" }, 503, {
+          "Cache-Control": "no-store",
+        });
+      }
+
+      const response = json(payload, 200, {
+        "Cache-Control": latestReleaseCacheControl,
+      });
+      if (cache) {
+        const putPromise = Promise.resolve(cache.put(cacheKey, response.clone())).catch(() => {});
+        if (ctx?.waitUntil) {
+          ctx.waitUntil(putPromise);
+        } else {
+          await putPromise;
+        }
+      }
+      return method === "HEAD"
+        ? new Response(null, { status: response.status, headers: response.headers })
+        : response;
+    }
+
+    if (pathname === "/install.sh") {
+      if (method !== "GET" && method !== "HEAD") {
+        return json({ error: "Method not allowed" }, 405, {
+          Allow: "GET, HEAD, OPTIONS",
+          "Cache-Control": "no-store",
+        });
+      }
+      const cache = getDefaultCache();
+      const cacheKey = new Request(`${url.origin}/install.sh`, { method: "GET" });
+      if (cache) {
+        try {
+          const cached = await cache.match(cacheKey);
+          if (cached) {
+            return method === "HEAD"
+              ? new Response(null, { status: cached.status, headers: cached.headers })
+              : cached;
+          }
+        } catch {
+          // Fall through to upstream fetch if Edge Cache is unavailable.
+        }
+      }
+
+      const scriptText = await fetchInstallScriptText();
+      if (!scriptText) {
+        return json({ error: "Install script unavailable" }, 503, {
+          "Cache-Control": "no-store",
+        });
+      }
+
+      const response = new Response(scriptText, {
+        status: 200,
+        headers: {
+          ...cors,
+          "Content-Type": "text/x-shellscript; charset=utf-8",
+          "Cache-Control": installScriptCacheControl,
+          "X-Content-Type-Options": "nosniff",
+        },
+      });
+      if (cache) {
+        const putPromise = Promise.resolve(cache.put(cacheKey, response.clone())).catch(() => {});
+        if (ctx?.waitUntil) {
+          ctx.waitUntil(putPromise);
+        } else {
+          await putPromise;
+        }
+      }
+      return method === "HEAD"
+        ? new Response(null, { status: response.status, headers: response.headers })
+        : response;
     }
 
     if (pathname === "/v1/downloads/ping") {

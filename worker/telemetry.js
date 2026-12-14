@@ -1325,7 +1325,11 @@ export async function queryDashboardOverview(db, requestedDays = 30, nowMs = Dat
 
 // --- Release download gateway validation & zero-ID aggregate counters ---
 
-function isSafeReleaseAssetName(asset) {
+const SHA256_HEX_PATTERN = /^[a-f0-9]{64}$/iu;
+const SEMVER_PATTERN =
+  /^v?(\d+)\.(\d+)\.(\d+)(?:-([0-9A-Za-z.-]+))?(?:\+[0-9A-Za-z.-]+)?$/u;
+
+export function isSafeReleaseAssetName(asset) {
   return (
     typeof asset === "string" &&
     asset.length > 0 &&
@@ -1335,6 +1339,150 @@ function isSafeReleaseAssetName(asset) {
     !asset.includes("\\") &&
     RELEASE_ASSET_PATTERN.test(asset)
   );
+}
+
+export function compareSemver(a, b) {
+  const ma = typeof a === "string" ? SEMVER_PATTERN.exec(a.trim()) : null;
+  const mb = typeof b === "string" ? SEMVER_PATTERN.exec(b.trim()) : null;
+  if (!ma && !mb) return 0;
+  if (!ma) return -1;
+  if (!mb) return 1;
+
+  for (let i = 1; i <= 3; i += 1) {
+    const diff = Number(ma[i]) - Number(mb[i]);
+    if (diff !== 0) return diff > 0 ? 1 : -1;
+  }
+
+  const preA = ma[4];
+  const preB = mb[4];
+  if (!preA && !preB) return 0;
+  if (!preA) return 1;
+  if (!preB) return -1;
+
+  const partsA = preA.split(".");
+  const partsB = preB.split(".");
+  const len = Math.max(partsA.length, partsB.length);
+  for (let i = 0; i < len; i += 1) {
+    const idA = partsA[i];
+    const idB = partsB[i];
+    if (idA === undefined) return -1;
+    if (idB === undefined) return 1;
+    const numA = /^\d+$/u.test(idA);
+    const numB = /^\d+$/u.test(idB);
+    if (numA && numB) {
+      const diff = Number(idA) - Number(idB);
+      if (diff !== 0) return diff > 0 ? 1 : -1;
+    } else if (numA !== numB) {
+      return numA ? -1 : 1;
+    } else if (idA !== idB) {
+      return idA < idB ? -1 : 1;
+    }
+  }
+  return 0;
+}
+
+function sanitizeReleaseAssets(rawAssets) {
+  if (!Array.isArray(rawAssets)) return [];
+  const out = [];
+  const seen = new Set();
+  for (const item of rawAssets) {
+    const name = typeof item?.name === "string" ? item.name.trim() : "";
+    if (!isSafeReleaseAssetName(name) || seen.has(name)) continue;
+    const size = Number(item?.size);
+    if (!Number.isSafeInteger(size) || size <= 0) continue;
+    seen.add(name);
+    const entry = { name, size };
+    if (typeof item?.sha256 === "string" && SHA256_HEX_PATTERN.test(item.sha256.trim())) {
+      entry.sha256 = item.sha256.trim().toLowerCase();
+    }
+    out.push(entry);
+  }
+  return out;
+}
+
+function normalizeGitHubReleaseCandidate(raw) {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
+  if (raw.draft === true || raw.prerelease === true) return null;
+  const tagName = typeof raw.tag_name === "string" ? raw.tag_name.trim() : "";
+  if (!tagName || tagName.length > 40 || !RELEASE_TAG_PATTERN.test(tagName)) return null;
+  const assets = sanitizeReleaseAssets(raw.assets);
+  if (assets.length === 0) return null;
+  const defaultReleaseUrl = `https://github.com/${RELEASE_REPO_OWNER}/${RELEASE_REPO_NAME}/releases/tag/${tagName}`;
+  const releaseUrl =
+    typeof raw.html_url === "string" &&
+    raw.html_url.startsWith(`https://github.com/${RELEASE_REPO_OWNER}/${RELEASE_REPO_NAME}/releases/`)
+      ? raw.html_url
+      : defaultReleaseUrl;
+  return {
+    source: "github",
+    tagName,
+    version: tagName.replace(/^v/u, ""),
+    publishedAt: typeof raw.published_at === "string" ? raw.published_at : "",
+    releaseUrl,
+    assets,
+  };
+}
+
+function normalizeCnbManifestCandidate(raw) {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
+  if (raw.schemaVersion !== 1 || raw.prerelease === true) return null;
+  const tagName = typeof raw.tagName === "string" ? raw.tagName.trim() : "";
+  if (!tagName || tagName.length > 40 || !RELEASE_TAG_PATTERN.test(tagName)) return null;
+  const assets = sanitizeReleaseAssets(raw.assets);
+  if (assets.length === 0) return null;
+  return {
+    source: "cnb",
+    tagName,
+    version: tagName.replace(/^v/u, ""),
+    publishedAt: typeof raw.publishedAt === "string" ? raw.publishedAt : "",
+    releaseUrl: `https://github.com/${RELEASE_REPO_OWNER}/${RELEASE_REPO_NAME}/releases/tag/${tagName}`,
+    assets,
+  };
+}
+
+export function selectLatestRelease({ githubRelease = null, cnbManifest = null, starsCount } = {}) {
+  const gh = normalizeGitHubReleaseCandidate(githubRelease);
+  const cnb = normalizeCnbManifestCandidate(cnbManifest);
+  if (!gh && !cnb) return null;
+
+  let winner;
+  if (gh && cnb) {
+    const cmp = compareSemver(gh.version, cnb.version);
+    if (cmp < 0) {
+      winner = cnb;
+    } else if (cmp > 0) {
+      winner = gh;
+    } else {
+      // Same SemVer on both sources: keep GitHub as primary source and enrich sha256 from CNB manifest.
+      const cnbShaByName = new Map(
+        cnb.assets.filter((a) => a.sha256).map((a) => [a.name, a.sha256]),
+      );
+      winner = {
+        ...gh,
+        publishedAt: gh.publishedAt || cnb.publishedAt,
+        assets: gh.assets.map((asset) => {
+          const sha256 = asset.sha256 || cnbShaByName.get(asset.name);
+          return sha256 ? { ...asset, sha256 } : asset;
+        }),
+      };
+    }
+  } else {
+    winner = gh || cnb;
+  }
+
+  const payload = {
+    schemaVersion: 1,
+    tagName: winner.tagName,
+    version: winner.version,
+    publishedAt: winner.publishedAt,
+    releaseUrl: winner.releaseUrl,
+    source: winner.source,
+    assets: winner.assets,
+  };
+  if (typeof starsCount === "number" && Number.isSafeInteger(starsCount) && starsCount > 0) {
+    payload.starsCount = starsCount;
+  }
+  return payload;
 }
 
 export function inferDownloadPlatformFromAsset(asset) {

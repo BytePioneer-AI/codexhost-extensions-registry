@@ -1687,3 +1687,223 @@ test("GET /v1/dashboard/overview and /dashboard expose release download summarie
     assert.ok(html.includes("Release Downloads / 安装包下载"));
   });
 });
+
+test("GET /release/latest.json merges GitHub and CNB by highest SemVer, strips Origin upstream, and caches 5m", async () => {
+  const originalFetch = globalThis.fetch;
+  const originalCaches = globalThis.caches;
+  const sha = "a".repeat(64);
+  const sha2 = "b".repeat(64);
+
+  const cacheStore = new Map();
+  globalThis.caches = {
+    default: {
+      async match(req) {
+        const hit = cacheStore.get(req.url);
+        return hit ? hit.clone() : undefined;
+      },
+      async put(req, res) {
+        cacheStore.set(req.url, res.clone());
+      },
+    },
+  };
+
+  try {
+    // 1. Both sources at v0.46.0 -> GitHub wins tie, enriched with CNB sha256 + starsCount; Edge Cache serves repeat calls
+    let fetchCount = 0;
+    globalThis.fetch = async (targetUrl, init = {}) => {
+      fetchCount += 1;
+      const urlStr = String(targetUrl);
+      assert.equal(init.headers?.Origin, undefined);
+      assert.equal(init.headers?.origin, undefined);
+      if (urlStr.endsWith("/releases/latest")) {
+        return Response.json({
+          tag_name: "v0.46.0",
+          html_url: "https://github.com/BytePioneer-AI/codex-host/releases/tag/v0.46.0",
+          published_at: "2026-12-14T01:00:00Z",
+          draft: false,
+          prerelease: false,
+          assets: [
+            { name: "codexhost-0.46.0-macos-arm64.dmg", size: 73000000 },
+            { name: "release-manifest.json", size: 1024 },
+          ],
+        });
+      }
+      if (urlStr.endsWith("/repos/BytePioneer-AI/codex-host")) {
+        return Response.json({ stargazers_count: 4200 });
+      }
+      if (urlStr.includes("cnb.cool")) {
+        return Response.json({
+          schemaVersion: 1,
+          tagName: "v0.46.0",
+          version: "0.46.0",
+          publishedAt: "2026-12-14T01:02:00Z",
+          prerelease: false,
+          assets: [{ name: "codexhost-0.46.0-macos-arm64.dmg", size: 73000000, sha256: sha }],
+        });
+      }
+      return new Response("not found", { status: 404 });
+    };
+
+    const ctx1 = makeCtx();
+    const res1 = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/release/latest.json", {
+        headers: { Origin: "https://chost.dev" },
+      }),
+      {},
+      ctx1,
+    );
+    await ctx1.flush();
+    assert.equal(res1.status, 200);
+    assert.equal(res1.headers.get("access-control-allow-origin"), "*");
+    assert.equal(res1.headers.get("cache-control"), "public, max-age=300, s-maxage=300");
+    const body1 = await res1.json();
+    assert.deepEqual(body1, {
+      schemaVersion: 1,
+      tagName: "v0.46.0",
+      version: "0.46.0",
+      publishedAt: "2026-12-14T01:00:00Z",
+      releaseUrl: "https://github.com/BytePioneer-AI/codex-host/releases/tag/v0.46.0",
+      starsCount: 4200,
+      source: "github",
+      assets: [{ name: "codexhost-0.46.0-macos-arm64.dmg", size: 73000000, sha256: sha }],
+    });
+    assert.equal(fetchCount, 3);
+
+    // Cached repeat call triggers 0 upstream fetches
+    const resCached = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/release/latest.json"),
+      {},
+      makeCtx(),
+    );
+    assert.equal(resCached.status, 200);
+    assert.equal(fetchCount, 3);
+
+    // 2. GitHub fails + CNB has v0.46.1 -> falls back cleanly to CNB without starsCount
+    cacheStore.clear();
+    globalThis.fetch = async (targetUrl) => {
+      const urlStr = String(targetUrl);
+      if (urlStr.includes("cnb.cool")) {
+        return Response.json({
+          schemaVersion: 1,
+          tagName: "v0.46.1",
+          version: "0.46.1",
+          publishedAt: "2026-12-14T03:00:00Z",
+          prerelease: false,
+          assets: [{ name: "codexhost-0.46.1-windows-x64.exe", size: 50600000, sha256: sha2 }],
+        });
+      }
+      return new Response("rate limited", { status: 403 });
+    };
+
+    const ctx2 = makeCtx();
+    const res2 = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/release/latest.json"),
+      {},
+      ctx2,
+    );
+    await ctx2.flush();
+    assert.equal(res2.status, 200);
+    const body2 = await res2.json();
+    assert.equal(body2.tagName, "v0.46.1");
+    assert.equal(body2.source, "cnb");
+    assert.equal("starsCount" in body2, false);
+    assert.deepEqual(body2.assets, [
+      { name: "codexhost-0.46.1-windows-x64.exe", size: 50600000, sha256: sha2 },
+    ]);
+
+    // 3. Both upstream sources fail -> 503 with no-store
+    cacheStore.clear();
+    globalThis.fetch = async () => new Response("err", { status: 502 });
+    const res3 = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/release/latest.json"),
+      {},
+      makeCtx(),
+    );
+    assert.equal(res3.status, 503);
+    assert.equal(res3.headers.get("cache-control"), "no-store");
+
+    // 4. POST not allowed -> 405
+    const res4 = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/release/latest.json", { method: "POST" }),
+      {},
+      makeCtx(),
+    );
+    assert.equal(res4.status, 405);
+  } finally {
+    globalThis.fetch = originalFetch;
+    globalThis.caches = originalCaches;
+  }
+});
+
+test("GET /install.sh proxies macOS installer script with 5m Edge Cache and rejects invalid upstream body", async () => {
+  const originalFetch = globalThis.fetch;
+  const originalCaches = globalThis.caches;
+  const cacheStore = new Map();
+  globalThis.caches = {
+    default: {
+      async match(req) {
+        const hit = cacheStore.get(req.url);
+        return hit ? hit.clone() : undefined;
+      },
+      async put(req, res) {
+        cacheStore.set(req.url, res.clone());
+      },
+    },
+  };
+
+  try {
+    let calls = 0;
+    globalThis.fetch = async (targetUrl) => {
+      calls += 1;
+      assert.equal(
+        String(targetUrl),
+        "https://raw.githubusercontent.com/BytePioneer-AI/codex-host/main/scripts/install-macos.sh",
+      );
+      return new Response("#!/usr/bin/env bash\necho ok\n", { status: 200 });
+    };
+
+    const ctx = makeCtx();
+    const res1 = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/install.sh"),
+      {},
+      ctx,
+    );
+    await ctx.flush();
+    assert.equal(res1.status, 200);
+    assert.equal(res1.headers.get("content-type"), "text/x-shellscript; charset=utf-8");
+    assert.equal(res1.headers.get("cache-control"), "public, max-age=300, s-maxage=300");
+    assert.equal(await res1.text(), "#!/usr/bin/env bash\necho ok\n");
+    assert.equal(calls, 1);
+
+    // Repeat served from Edge Cache
+    const res2 = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/install.sh"),
+      {},
+      makeCtx(),
+    );
+    assert.equal(res2.status, 200);
+    assert.equal(calls, 1);
+
+    // Reject non-shebang error HTML from upstream
+    cacheStore.clear();
+    globalThis.fetch = async () => new Response("<html>error</html>", { status: 200 });
+    const res3 = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/install.sh"),
+      {},
+      makeCtx(),
+    );
+    assert.equal(res3.status, 503);
+    assert.equal(res3.headers.get("cache-control"), "no-store");
+
+    // POST not allowed -> 405
+    const res4 = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/install.sh", { method: "POST" }),
+      {},
+      makeCtx(),
+    );
+    assert.equal(res4.status, 405);
+  } finally {
+    globalThis.fetch = originalFetch;
+    globalThis.caches = originalCaches;
+  }
+});
