@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T14:52:07.019Z",
+  "generatedAt": "2026-12-14T14:57:16.547Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -849,7 +849,7 @@
     },
     {
       "id": "claude-effort-slider",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "name": {
         "en": "claude-effort-slider",
         "zh-CN": "claude-effort-slider"
@@ -871,16 +871,16 @@
         "appearance"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.1/icon.png",
+      "icon": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.2/icon.png",
       "screenshots": [
-        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.1/preview-light.png",
-        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.1/preview-dark.png"
+        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.2/preview-light.png",
+        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.2/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.1/claude-effort-slider-v1.2.1.zip",
-      "sha256": "329cf424314207f29d704e97caa4be9f964e0ce4ba775bc76c8d74cc485e2e60",
+      "downloadUrl": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.2/claude-effort-slider-v1.2.2.zip",
+      "sha256": "2ff8ba2e9dd59f718829ce2e2e374a1a8d54faf9b103ecb4feb384681d713b12",
       "slots": [],
       "publishedAt": "2026-12-07T13:02:09Z",
-      "updatedAt": "2026-12-12T10:51:24Z",
+      "updatedAt": "2026-12-14T14:51:42Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -891,6 +891,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.2.2",
+          "publishedAt": "2026-12-14T14:51:42Z",
+          "notes": "### Fixed\n- Preserve host theme colors on the composer model selector button in dark (and light) mode when paired with `claude-style` v1.9.11 or other extensions that inject `!important` button overrides.\n- Restore native transparent resting surface, `28px` height, `border-radius`, theme-matched hover/open washes, `2px` focus-visible ring, and `--dsw-alias-label-dimmed` disabled color while preserving per-tier label, dot, and Fast/Ultrafast bolt colors.\n\n### Verified\n- Headless Playwright matrix (dark/light × `claude-style`/native × `dot`/`minimal` × 5 states): all passed.\n- Live CodexHost v0.46.0 Web (including prepended stylesheet order & `390×844` narrow viewport): dark rest `rgba(0, 0, 0, 0)`, hover/open `rgba(255, 255, 255, 0.08)`, height `28px`.",
+          "url": "https://github.com/HanMo-max/claude-effort-slider/releases/tag/v1.2.2"
+        },
         {
           "version": "1.2.1",
           "publishedAt": "2026-12-12T10:51:24Z",
