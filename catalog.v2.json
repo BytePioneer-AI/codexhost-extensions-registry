@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T04:32:02.257Z",
+  "generatedAt": "2026-12-15T04:36:53.352Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -935,7 +935,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 11,
-      "downloads": 455,
+      "downloads": 456,
       "categories": [
         "appearance",
         "interface"
@@ -2147,7 +2147,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 25,
-      "downloads": 586,
+      "downloads": 587,
       "categories": [
         "workflow",
         "tools",
@@ -2657,7 +2657,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 609,
+      "downloads": 610,
       "categories": [
         "integrations",
         "tools",
