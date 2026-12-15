@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T20:12:05.480Z",
+  "generatedAt": "2026-12-15T20:16:51.494Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3858,7 +3858,7 @@
     },
     {
       "id": "skill-duck",
-      "version": "0.1.0",
+      "version": "0.3.0",
       "name": {
         "en": "Skill Duck",
         "zh-CN": "技能鸭"
@@ -3868,8 +3868,8 @@
         "zh-CN": "一张表看清这台电脑上每个 Harness 能用哪些 Skill。点一下就能加上或拿掉，都能撤销。"
       },
       "details": {
-        "en": "Every harness reads skills from its own folder, and many also read shared ones: Codex and Pi read ~/.agents/skills, Grok reads Claude's and Cursor's folders too. Skill Duck scans all of them and draws one table, a row per skill and a column per harness. A lit cell means that harness can load the skill, whichever folder it comes from. A small dot means it also has its own copy.\n\nClick a grey cell to add the skill. By default it goes into the folder the most harnesses read, so adding to Codex puts it in ~/.agents/skills and Grok, OpenCode and Pi get it too. The notice offers \"Codex only\", and ⌥-click goes straight to Codex's own folder. Settings switch the default and choose between a copy and a symlink.\n\nClick a lit cell to take the skill away. If the harness reads it through a shared folder, the confirm box first lists every harness that will lose it and every one that keeps it. Removed skills go to the plugin's trash for 30 days, and Undo sits right on the notice.\n\nClick a harness tab to see \"Grok · Available 87 / 89\" and install the missing ones in one go. When copies of a skill differ, an orange dot marks them, and the detail panel shows who uses which version and can make them one.\n\nSupports Codex, Claude Code, Grok, OpenCode, Pi, Antigravity, WorkBuddy, CodeBuddy, Cursor, Copilot, Qwen Code, Kiro, Qoder, Kimi Code, ZCode, Hermes, OMP and DeepSeek Harness, with icons from CodexHost. Built-in folders such as Grok's bundled skills are shown read-only.",
-        "zh-CN": "每个 Harness 都从自己的目录读 Skill，很多还会读共享目录：Codex 和 Pi 读 ~/.agents/skills，Grok 连 Claude 和 Cursor 的目录也读。技能鸭把这些目录都扫一遍，画成一张表，每行一个 Skill，每列一个 Harness。格子亮着就是这个 Harness 能用，不管从哪个目录读到；右下角的小点表示它自己的目录里也有一份。\n\n点灰格子添加。默认放进读的 Harness 最多的目录，比如给 Codex 加，会放进 ~/.agents/skills，Grok、OpenCode、Pi 也跟着能用。通知条上可以改成「仅安装到 Codex」，按住 ⌥ 点击则直接放进 Codex 自己的目录。设置里能改默认位置，也能选复制还是符号链接。\n\n点亮着的格子移除。如果这个 Harness 是从共享目录读到的，确认框会先列出哪些 Harness 跟着用不了、哪些还能从别处读到。移除的 Skill 进插件自己的回收站，保留 30 天，通知条上就能撤销。\n\n点 Harness 标签，能看到「Grok · 可用 87 / 89」，缺的一键补齐。同名 Skill 各处内容不同时会标出橙点，详情里能看到谁用哪个版本，并统一成一个。\n\n支持 Codex、Claude Code、Grok、OpenCode、Pi、Antigravity、WorkBuddy、CodeBuddy、Cursor、Copilot、Qwen Code、Kiro、Qoder、Kimi Code、ZCode、Hermes、OMP 和 DeepSeek Harness，图标取自 CodexHost。Grok 内置等目录只显示，不改动。"
+        "en": "Every harness reads skills from its own folder, and many also read shared ones: Codex and Pi read ~/.agents/skills, Grok reads Claude's and Cursor's folders too. Skill Duck scans all of them and draws one table, a row per skill and a column per harness. A lit cell means that harness can load the skill, whichever folder it comes from. A small dot means it also has its own copy.\n\nClick a grey cell to add the skill. By default it goes into the folder the most harnesses read, so adding to Codex puts it in ~/.agents/skills and Grok, OpenCode and Pi get it too. The notice offers \"Codex only\", and ⌥-click goes straight to Codex's own folder. Settings switch the default and choose between a copy and a symlink.\n\nClick a lit cell to take the skill away. If the harness reads it through a shared folder, the confirm box first lists every harness that will lose it and every one that keeps it. Removed skills go to the plugin's trash for 30 days, and Undo sits right on the notice.\n\nClick a harness tab to see \"Grok · Available 87 / 89\" and install the missing ones in one go. When copies of a skill differ, an orange dot marks them, and the detail panel shows who uses which version and can make them one.\n\nSupports Codex, Claude Code, Grok, OpenCode, Pi, Antigravity, WorkBuddy, CodeBuddy, Cursor, Copilot, Qwen Code, Kiro, Qoder, Kimi Code, ZCode, Hermes, OMP and DeepSeek Harness, with icons from CodexHost. Built-in folders such as Grok's bundled skills are shown read-only.\n\nTo quiet a difference you made on purpose, ignore it in the detail panel. To move to another computer, export everything to one file and import it there; you see what will change first, and Undo takes it back. Optionally, Skill Duck checks once a day whether skills traced to GitHub have newer versions, shows what each update brings, and installs them with Update or Update All, verified file by file and undoable.",
+        "zh-CN": "每个 Harness 都从自己的目录读 Skill，很多还会读共享目录：Codex 和 Pi 读 ~/.agents/skills，Grok 连 Claude 和 Cursor 的目录也读。技能鸭把这些目录都扫一遍，画成一张表，每行一个 Skill，每列一个 Harness。格子亮着就是这个 Harness 能用，不管从哪个目录读到；右下角的小点表示它自己的目录里也有一份。\n\n点灰格子添加。默认放进读的 Harness 最多的目录，比如给 Codex 加，会放进 ~/.agents/skills，Grok、OpenCode、Pi 也跟着能用。通知条上可以改成「仅安装到 Codex」，按住 ⌥ 点击则直接放进 Codex 自己的目录。设置里能改默认位置，也能选复制还是符号链接。\n\n点亮着的格子移除。如果这个 Harness 是从共享目录读到的，确认框会先列出哪些 Harness 跟着用不了、哪些还能从别处读到。移除的 Skill 进插件自己的回收站，保留 30 天，通知条上就能撤销。\n\n点 Harness 标签，能看到「Grok · 可用 87 / 89」，缺的一键补齐。同名 Skill 各处内容不同时会标出橙点，详情里能看到谁用哪个版本，并统一成一个。\n\n支持 Codex、Claude Code、Grok、OpenCode、Pi、Antigravity、WorkBuddy、CodeBuddy、Cursor、Copilot、Qwen Code、Kiro、Qoder、Kimi Code、ZCode、Hermes、OMP 和 DeepSeek Harness，图标取自 CodexHost。Grok 内置等目录只显示，不改动。\n\n故意保留的差异可以在详情里忽略，不再提示。换电脑时把所有 Skill 导出成一个文件，在新电脑上导入，写入前先看会改什么，也能撤销。还可以打开每天一次的 GitHub 更新检查，看能对上来源的 Skill 有没有新版本、更新了什么，再用「更新」或「全部更新」装上，逐个文件核对，可以撤销。"
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
@@ -3880,18 +3880,18 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.1.0/icon.png",
+      "icon": "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.3.0/icon.png",
       "screenshots": [
-        "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.1.0/screenshot-1.jpg",
-        "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.1.0/screenshot-2.jpg",
-        "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.1.0/screenshot-3.jpg",
-        "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.1.0/screenshot-4.jpg"
+        "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.3.0/screenshot-1.jpg",
+        "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.3.0/screenshot-2.jpg",
+        "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.3.0/screenshot-3.jpg",
+        "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.3.0/screenshot-4.jpg"
       ],
-      "downloadUrl": "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.1.0/skill-duck.zip",
-      "sha256": "0ecdc64137b1aa0670e3d8f5b6a5ccbb4b6b85ad48d73d92695caddcbc4237eb",
+      "downloadUrl": "https://github.com/yuanruoyu515/skill-duck/releases/download/v0.3.0/skill-duck.zip",
+      "sha256": "c98facc870fcb6224ee239fccac87a57845fa63c86923dd1ff87a6e673e2219a",
       "slots": [],
       "publishedAt": "2026-12-05T05:31:45Z",
-      "updatedAt": "2026-12-05T05:31:45Z",
+      "updatedAt": "2026-12-15T20:16:17Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3903,6 +3903,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.3.0",
+          "publishedAt": "2026-12-15T20:16:17Z",
+          "notes": "- **Update skills from GitHub.** Turn on update checks in Settings and Skill Duck looks once a day for skills that have fallen behind their GitHub repo. Sources are matched by file content, not guessed by AI. A normal check reads about a dozen small refs and makes no GitHub API calls.\n- **Update or Update All, App Store style.** Before anything is written you see the commits since your copy. Each file is downloaded and checked against its git hash, files you added yourself stay, and Undo puts the old copy back.\n- **Ignore notices you don't need.** A version mismatch you keep on purpose, or a skill you never want in one harness, can be ignored and stops being flagged.\n- **Move to another computer.** Export every skill, which harnesses have it, and your settings to one `.skillduck` file, then import it on the new machine. You see what will change before anything is written, and the import can be undone. Files that look like secrets are left out.\n- **What's New.** After each update, a short illustrated sheet shows what changed. It's also in Settings.\n\nInstall: search **Skill Duck** (技能鸭) in CodexHost's plugin center, or download `skill-duck.zip` below and choose **Import plugin**.\n\n---\n\n- **从 GitHub 更新 Skill**：在设置里打开更新检查，技能鸭每天看一次哪些 Skill 落后于它的 GitHub 仓库。来源按文件内容对上，不靠 AI 猜。平时一次检查只读十来个很小的 refs，不用 GitHub API。\n- **「更新」和「全部更新」**：按钮仿 App Store。写入前先列出你这份之后的提交。每个文件下载后都核对 git 哈希，你自己加的文件会保留，不满意可以撤销。\n- **忽略不需要的提示**：故意保留两个版本，或者不想给某个 Harness 装某个 Skill，点「忽略」就不再标出来。\n- **换电脑**：把所有 Skill、各自装在哪些 Harness、以及设置导出成一个 `.skillduck` 文件，到新电脑上导入。写入前先告诉你会改什么，导入后也能撤销。看起来像密钥的文件不会打包。\n- **新功能介绍**：每次更新后弹一次图文说明，设置里也能再打开。\n\n安装：在 CodexHost 插件中心搜索「技能鸭」，或下载下面的 `skill-duck.zip`，选「导入插件」。",
+          "url": "https://github.com/yuanruoyu515/skill-duck/releases/tag/v0.3.0"
+        },
         {
           "version": "0.1.0",
           "publishedAt": "2026-12-05T05:31:45Z",
