@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T13:46:53.068Z",
+  "generatedAt": "2026-12-15T13:52:00.074Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3795,7 +3795,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 13688,
+      "downloads": 13700,
       "categories": [
         "interface",
         "workflow"
@@ -3902,6 +3902,61 @@
           "publishedAt": "2026-12-05T05:31:45Z",
           "notes": "First release.\n\n- One table of every skill against every harness on this computer. A lit cell means the harness can load the skill, including from shared folders such as `~/.agents/skills`.\n- Click a grey cell to add a skill; it goes to the folder the most harnesses read. **Codex only** on the notice, or ⌥-click, keeps it to one harness.\n- Click a lit cell to remove it. The confirm box lists who else loses it. Removed skills sit in a 30-day trash, with Undo on the notice.\n- Per-harness view with \"Install N missing\", version-mismatch detection with unify and undo, and a Locations row.\n- 18 harnesses: Codex, Claude Code, Grok, OpenCode, Pi, Antigravity, WorkBuddy, CodeBuddy, Cursor, Copilot, Qwen Code, Kiro, Qoder, Kimi Code, ZCode, Hermes, OMP, DeepSeek Harness.\n\nInstall: search **Skill Duck** (技能鸭) in CodexHost's plugin center once it is listed, or download `skill-duck.zip` below and choose **Import plugin**. Tested on CodexHost 0.34 and macOS 27.\n\n---\n\n首个版本。一张表看清每个 Harness 能用哪些 Skill，点灰格子添加（默认放进读的 Harness 最多的目录），点亮格子移除（先列出会一起失效的 Harness，移除的进回收站，30 天内可撤销）。还有单个 Harness 一键补齐、版本不一致检测和统一。支持 18 个 Harness。下载 `skill-duck.zip` 后在 CodexHost 插件中心选「导入插件」即可安装。",
           "url": "https://github.com/yuanruoyu515/skill-duck/releases/tag/v0.1.0"
+        }
+      ]
+    },
+    {
+      "id": "task-chimes",
+      "version": "0.3.0",
+      "name": {
+        "en": "Task Chimes",
+        "zh-CN": "任务提示音"
+      },
+      "description": {
+        "en": "Hear a chime on your Windows host when a turn finishes, fails or needs your approval or answer. Works with Pet Companion or on its own.",
+        "zh-CN": "任务完成、失败、等待审批或提问时，在运行 CodexHost 的 Windows 电脑上播放提示音。可与宠物伙伴一起使用。"
+      },
+      "details": {
+        "en": "## Step away from the screen\nGet a distinct sound for each of four events, even with the main window minimized. Check the last five alert batches to see which chat needed you. Previews never replace these records. Choose Clear or Soft, adjust volume and preview or mute individual alerts. Custom WAV clips and quiet hours are supported. Smart mode skips successful turns from known child threads.\n\n## Windows hosts only\nSound plays on the host computer, including when settings are opened remotely. Playback uses a fixed Windows PowerShell command and .NET SoundPlayer. No network service or external audio package is needed. Chat titles stay in memory and are hidden on remote pages. The plugin never reads conversation content or changes your pet or system settings.",
+        "zh-CN": "## 离开屏幕也能听到提醒\n主窗口最小化后，插件仍在 CodexHost 后台检查任务状态。打开插件就能查看最近 5 批提醒，试听不会覆盖记录。默认使用清透音效，也可切换到柔和。四类提醒可以分别试听、关闭或使用自定义 WAV。智能模式下，已识别的子会话成功结束时保持安静。支持音量调节和跨夜勿扰。\n\n## 适用于 Windows 主机\n声音从运行 CodexHost 的电脑播放。在其他设备打开设置，试听也会在这台电脑响起。插件通过固定的 Windows PowerShell 命令调用系统播放器，无需联网。会话标题只留在内存中，远程页面自动隐藏。插件不读取对话正文，不改动宠物或系统通知设置。"
+      },
+      "author": "Paiven",
+      "repository": "https://github.com/paiwoo/codexhost-task-chimes",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.3.0/icon.png",
+      "downloadUrl": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.3.0/task-chimes-0.3.0.zip",
+      "sha256": "753eb75217ff20955d8589ed3e901ffd27a634570bf1ef6b429141577332f5a2",
+      "slots": [],
+      "publishedAt": "2026-12-14T20:14:47Z",
+      "updatedAt": "2026-12-14T20:14:47Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "desktop": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.3.0",
+          "publishedAt": "2026-12-14T20:14:47Z",
+          "notes": "安装包 `task-chimes-0.3.0.zip` 可直接导入 CodexHost，无需解压。\n\nSHA-256  `753eb75217ff20955d8589ed3e901ffd27a634570bf1ef6b429141577332f5a2`",
+          "url": "https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.3.0"
+        },
+        {
+          "version": "0.2.0",
+          "publishedAt": "2026-12-14T19:13:09Z",
+          "notes": "CodexHost 跑任务时，你可以把窗口最小化。听到两声快速上行，表示这一轮已经完成。两声同音表示需要审批，三声上行表示等你回答，两声下行表示运行失败。\n\n下载 `task-chimes-0.2.0.zip`，在 CodexHost 的「插件」页面导入。打开「任务提示音」，先调低音量，再点「试听」。声音从运行 CodexHost 的 Windows 电脑播放。\n\n- 默认使用「清透」，戴耳机时可以试试「柔和」。每套都有四种提示音。切换风格时，已关闭或使用自定义声音的提醒保持原样。\n- 每种提醒都能单独试听或关闭。导入一段 3 秒以内的 PCM WAV 后，可以指定哪些提醒使用它。\n- 智能模式会跳过已识别的子会话完成音，保留失败、审批和提问提醒。支持合并同批提醒和定时勿扰。\n- 可与宠物伙伴一起用。隐藏宠物后，声音提醒仍可工作。\n\n从 0.1.0 更新后，旧版内置音效改用「清透」，保留音量、勿扰设置、已关闭的提醒和自定义音频。\n\n本版面向 Windows 主机，需支持 `ctx.activity.read()`。后台通过系统自带的 Windows PowerShell 和 .NET SoundPlayer 播放音频。首次启动跳过已有通知，未获取会话树时也可能听到子会话完成音。\n\n## English\n\nTask Chimes plays a different sound for completions, approval requests, questions and failures, even when CodexHost is minimized. Import `task-chimes-0.2.0.zip` from Plugins, open Task Chimes and preview a sound at low volume. Audio plays on the Windows host. Pet Companion is optional.\n\nChoose Clear or Soft. Each style includes four sounds. You can mute individual events or assign a short PCM WAV. Switching styles preserves muted and custom alerts. On upgrade, legacy built-in sounds switch to Clear. Smart mode skips completions from known child threads. Quiet hours and grouped alerts are available.\n\nThe host must support `ctx.activity.read()`. Playback uses Windows PowerShell and .NET SoundPlayer. Startup skips historical alerts. If the thread tree is unavailable, child completions may still play.\n\n## SHA-256\n\n`a7c6741f64ee120bce23c104f4d90d74f19af259ac2c2d13a8af7520b3f46578`  `task-chimes-0.2.0.zip`",
+          "url": "https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.2.0"
         }
       ]
     },
