@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T07:23:18.097Z",
+  "generatedAt": "2026-12-15T07:26:55.017Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1749,7 +1749,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
-      "stars": 7,
+      "stars": 8,
       "downloads": 164,
       "categories": [
         "tools",
@@ -3754,7 +3754,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 37,
+      "stars": 38,
       "downloads": 10379,
       "categories": [
         "interface",
