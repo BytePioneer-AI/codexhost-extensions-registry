@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T08:46:50.190Z",
+  "generatedAt": "2026-12-15T08:51:57.738Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -739,7 +739,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 19,
-      "downloads": 659,
+      "downloads": 660,
       "categories": [
         "interface",
         "workflow"
@@ -2097,7 +2097,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 5,
-      "downloads": 43,
+      "downloads": 44,
       "categories": [
         "workflow",
         "tools"
@@ -2171,7 +2171,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 25,
-      "downloads": 609,
+      "downloads": 610,
       "categories": [
         "workflow",
         "tools",
@@ -2681,7 +2681,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 628,
+      "downloads": 629,
       "categories": [
         "integrations",
         "tools",
@@ -3141,8 +3141,8 @@
       },
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
-      "stars": 9,
-      "downloads": 318,
+      "stars": 10,
+      "downloads": 319,
       "categories": [
         "appearance",
         "interface",
@@ -3589,7 +3589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 12,
-      "downloads": 602,
+      "downloads": 603,
       "categories": [
         "workflow",
         "interface"
