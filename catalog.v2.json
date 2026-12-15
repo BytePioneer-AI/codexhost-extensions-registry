@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T16:59:45.686Z",
+  "generatedAt": "2026-12-15T17:12:10.217Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2118,7 +2118,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 25,
-      "downloads": 637,
+      "downloads": 638,
       "categories": [
         "workflow",
         "tools",
@@ -3004,7 +3004,7 @@
     },
     {
       "id": "phone-tweaks",
-      "version": "2.1.4",
+      "version": "2.1.5",
       "name": {
         "en": "Phone Tweaks",
         "zh-CN": "手机版优化"
@@ -3025,12 +3025,12 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/2a0423ef7f3beefddfb76512c5309ab213979c56/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v2.1.4/phone-tweaks-2.1.4.zip",
-      "sha256": "1d58f3549534a132daf03386f7fa788e51e9e13b0b7427a8a9695954c3a19c8c",
+      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/bf43b8dd5075f1281d2fe786c660911a653e8ef9/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v2.1.5/phone-tweaks-2.1.5.zip",
+      "sha256": "7c77d354450589ad074bcc4499a2599aad13a438e70671ff899624ef56ff9d40",
       "slots": [],
       "publishedAt": "2026-12-09T19:47:52Z",
-      "updatedAt": "2026-12-15T16:40:12Z",
+      "updatedAt": "2026-12-15T16:56:03Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -3039,6 +3039,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.1.5",
+          "publishedAt": "2026-12-15T16:56:03Z",
+          "notes": "## 修复\n\n- 修复部分桌面触屏环境被 `pointer: coarse + hover: none` 误判为移动端的问题。\n- 现在插件激活要求明确的移动端 UA 标识，桌面触屏不会再触发贯通样式。",
+          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.1.5"
+        },
         {
           "version": "2.1.4",
           "publishedAt": "2026-12-15T16:40:12Z",
@@ -3062,12 +3068,6 @@
           "publishedAt": "2026-12-14T15:28:08Z",
           "notes": "修复：贯通模式下输入框卡片的 10px 圆角未压平（部署 CSS 与 github-primer-themes 主题均以 !important 设置圆角，inline 打不过）。改为注入更高特异性的覆盖规则，卡片及内部行圆角全部清零。",
           "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.1.1"
-        },
-        {
-          "version": "2.1.0",
-          "publishedAt": "2026-12-14T15:17:03Z",
-          "notes": "## phone-tweaks（手机版优化）v2.1.0\n\n新增：**输入框左右贯通**（`composerFullBleed`，默认开）——手机端输入框卡片拉伸到屏幕左右边缘（运行时测量容器留白、负 margin 精确抵消，重渲染/转屏自动重新校准）。\n\n全部开关：抽屉 logo 行 icon 控件（开）/ 侧边栏紧凑列表（开）/ 输入框左右贯通（开）/ 隐藏上下文用量胶囊（开）/ 会话列表自动展开（关）。手势：长按顶栏标题打开会话菜单。",
-          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.1.0"
         }
       ]
     },
@@ -3720,7 +3720,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 39,
-      "downloads": 10398,
+      "downloads": 10400,
       "categories": [
         "interface",
         "workflow"
@@ -3801,7 +3801,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 13952,
+      "downloads": 13973,
       "categories": [
         "interface",
         "workflow"
