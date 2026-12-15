@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T02:16:50.658Z",
+  "generatedAt": "2026-12-15T02:21:40.953Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -139,7 +139,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 2,
-      "downloads": 37,
+      "downloads": 38,
       "categories": [
         "workflow",
         "tools",
@@ -733,7 +733,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 17,
-      "downloads": 612,
+      "downloads": 613,
       "categories": [
         "interface",
         "workflow"
@@ -1013,7 +1013,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 66,
+      "downloads": 67,
       "categories": [
         "appearance",
         "interface"
