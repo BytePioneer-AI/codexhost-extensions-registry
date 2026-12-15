@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T06:07:22.584Z",
+  "generatedAt": "2026-12-15T06:12:19.072Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -733,7 +733,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 18,
-      "downloads": 636,
+      "downloads": 640,
       "categories": [
         "interface",
         "workflow"
@@ -935,7 +935,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 11,
-      "downloads": 460,
+      "downloads": 461,
       "categories": [
         "appearance",
         "interface"
@@ -2663,7 +2663,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 611,
+      "downloads": 612,
       "categories": [
         "integrations",
         "tools",
@@ -3571,7 +3571,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 12,
-      "downloads": 587,
+      "downloads": 588,
       "categories": [
         "workflow",
         "interface"
@@ -3748,8 +3748,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 36,
-      "downloads": 10373,
+      "stars": 37,
+      "downloads": 10374,
       "categories": [
         "interface",
         "workflow"
@@ -3830,7 +3830,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 12772,
+      "downloads": 12838,
       "categories": [
         "interface",
         "workflow"
@@ -3902,7 +3902,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 23,
+      "stars": 24,
       "downloads": 413,
       "categories": [
         "tools",
