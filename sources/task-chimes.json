@@ -1,0 +1,6 @@
+{
+  "id": "task-chimes",
+  "repository": "https://github.com/paiwoo/codexhost-task-chimes",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
