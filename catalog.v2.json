@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T04:56:41.826Z",
+  "generatedAt": "2026-12-15T05:02:23.567Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -19,7 +19,6 @@
       },
       "author": "jolchmo",
       "repository": "https://github.com/jolchmo/codexhost-ext-switchboard",
-      "stars": 1,
       "downloads": 4,
       "categories": [
         "workflow",
@@ -87,7 +86,6 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
-      "stars": 4,
       "downloads": 24,
       "categories": [
         "tools",
@@ -138,7 +136,6 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
-      "stars": 2,
       "downloads": 39,
       "categories": [
         "workflow",
@@ -202,7 +199,6 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
-      "stars": 9,
       "downloads": 379,
       "categories": [
         "workflow",
@@ -361,7 +357,6 @@
       },
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
-      "stars": 4,
       "downloads": 12,
       "categories": [
         "interface",
@@ -415,7 +410,6 @@
       },
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-text-generator",
-      "stars": 0,
       "downloads": 3,
       "categories": [
         "tools",
@@ -3743,7 +3737,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 36,
-      "downloads": 10370,
+      "downloads": 10371,
       "categories": [
         "interface",
         "workflow"
@@ -3824,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 12715,
+      "downloads": 12716,
       "categories": [
         "interface",
         "workflow"
