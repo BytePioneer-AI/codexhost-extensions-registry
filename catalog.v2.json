@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T13:06:49.744Z",
+  "generatedAt": "2026-12-15T13:12:21.962Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3004,7 +3004,7 @@
     },
     {
       "id": "phone-tweaks",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "name": {
         "en": "Phone Tweaks",
         "zh-CN": "手机版优化"
@@ -3025,12 +3025,12 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/07913cf5ed893cb4258f1913fbf113296635023e/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v2.1.2/phone-tweaks-2.1.2-release.zip",
-      "sha256": "9573d6857c01628c2610f8f4a4ae903485192b6c492b75543ef56468abaf5e9f",
+      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/8e123e5876195a0eb8eb826b08aa9e6e38af748b/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v2.1.3/phone-tweaks-2.1.3.zip",
+      "sha256": "bb97c0bc590e59feecb5578166c1f5ddf4b2e7cd76a0964a771a775e235f284d",
       "slots": [],
       "publishedAt": "2026-12-09T19:47:52Z",
-      "updatedAt": "2026-12-15T12:51:06Z",
+      "updatedAt": "2026-12-15T13:09:04Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -3039,6 +3039,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.1.3",
+          "publishedAt": "2026-12-15T13:09:04Z",
+          "notes": "## 修复\n\n- `hideContextPill`（隐藏上下文用量胶囊）现在完整接入插件设置。\n- `composerFullBleed`（输入框左右贯通）现在完整接入插件设置。\n- 关闭开关时立即移除对应样式和运行时校准监听；重新开启时恢复。\n- 保持整个插件仅移动端生效。",
+          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.1.3"
+        },
         {
           "version": "2.1.2",
           "publishedAt": "2026-12-15T12:51:06Z",
@@ -3062,12 +3068,6 @@
           "publishedAt": "2026-12-12T11:08:10Z",
           "notes": "## phone-tweaks（手机版优化）v2.0.0\n\n变更：**移除「接管返回键」**（`backGuard`）——历史哨兵、逐层关闭、离开确认卡片全部移除，返回键恢复浏览器原生行为。\n\n保留的开关（四个）：\n\n- 抽屉 logo 行 icon 控件（默认开）\n- 侧边栏紧凑列表（默认开）\n- 会话列表自动展开（默认关）\n- 隐藏上下文用量胶囊（默认开）\n\n另有独立手势：长按对话窗顶栏标题打开当前会话菜单。",
           "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.0.0"
-        },
-        {
-          "version": "1.11.0",
-          "publishedAt": "2026-12-12T10:57:53Z",
-          "notes": "变更：移除「插件入口抽屉打开」功能（`pluginsDrawer`），插件入口恢复应用原生行为。其余五个开关不变：返回键接管 / 抽屉 logo 行 icon 控件 / 侧边栏紧凑列表（均默认开）、会话列表自动展开（默认关）、隐藏上下文用量胶囊（默认开）。",
-          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v1.11.0"
         }
       ]
     },
@@ -3714,7 +3714,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 38,
-      "downloads": 10395,
+      "downloads": 10396,
       "categories": [
         "interface",
         "workflow"
@@ -3795,7 +3795,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 13587,
+      "downloads": 13593,
       "categories": [
         "interface",
         "workflow"
