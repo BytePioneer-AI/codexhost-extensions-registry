@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T09:42:42.092Z",
+  "generatedAt": "2026-12-15T09:48:14.721Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -552,7 +552,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 12,
-      "downloads": 870,
+      "downloads": 872,
       "categories": [
         "analytics",
         "interface"
@@ -819,7 +819,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 99,
+      "downloads": 100,
       "categories": [
         "appearance",
         "interface"
@@ -941,7 +941,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 11,
-      "downloads": 464,
+      "downloads": 465,
       "categories": [
         "appearance",
         "interface"
@@ -3767,7 +3767,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 38,
-      "downloads": 10387,
+      "downloads": 10389,
       "categories": [
         "interface",
         "workflow"
@@ -3848,7 +3848,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 13283,
+      "downloads": 13295,
       "categories": [
         "interface",
         "workflow"
@@ -3976,7 +3976,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1116,
+      "downloads": 1117,
       "categories": [
         "workflow",
         "tools"
@@ -4199,7 +4199,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 4,
-      "downloads": 218,
+      "downloads": 219,
       "categories": [
         "appearance",
         "interface"
