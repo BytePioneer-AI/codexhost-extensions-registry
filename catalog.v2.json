@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T06:31:40.757Z",
+  "generatedAt": "2026-12-15T06:37:16.647Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -671,7 +671,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 6,
-      "downloads": 43,
+      "downloads": 44,
       "categories": [
         "tools",
         "workflow"
@@ -733,7 +733,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 18,
-      "downloads": 643,
+      "downloads": 645,
       "categories": [
         "interface",
         "workflow"
@@ -2079,7 +2079,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 5,
-      "downloads": 39,
+      "downloads": 40,
       "categories": [
         "workflow",
         "tools"
@@ -2153,7 +2153,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 25,
-      "downloads": 598,
+      "downloads": 599,
       "categories": [
         "workflow",
         "tools",
@@ -2663,7 +2663,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 616,
+      "downloads": 618,
       "categories": [
         "integrations",
         "tools",
@@ -3571,7 +3571,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 12,
-      "downloads": 591,
+      "downloads": 592,
       "categories": [
         "workflow",
         "interface"
@@ -3830,7 +3830,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 12875,
+      "downloads": 12891,
       "categories": [
         "interface",
         "workflow"
