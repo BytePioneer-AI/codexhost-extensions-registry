@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T02:11:41.269Z",
+  "generatedAt": "2026-12-15T02:16:50.658Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -733,7 +733,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 17,
-      "downloads": 609,
+      "downloads": 612,
       "categories": [
         "interface",
         "workflow"
@@ -935,7 +935,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 11,
-      "downloads": 450,
+      "downloads": 451,
       "categories": [
         "appearance",
         "interface"
@@ -1954,7 +1954,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "integrations",
         "workflow",
@@ -2028,7 +2028,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 14,
+      "downloads": 15,
       "categories": [
         "analytics",
         "interface"
@@ -2427,7 +2427,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 30,
+      "downloads": 31,
       "categories": [
         "tools",
         "integrations"
@@ -3202,7 +3202,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 12,
-      "downloads": 338,
+      "downloads": 339,
       "categories": [
         "workflow",
         "tools"
@@ -3549,7 +3549,7 @@
     },
     {
       "id": "second-brain",
-      "version": "0.11.1",
+      "version": "0.11.2",
       "name": {
         "en": "Second Brain",
         "zh-CN": "第二大脑"
@@ -3571,18 +3571,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.1/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.2/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.1/hover-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.1/accents-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.1/overview-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.1/how-it-works-zh.png"
+        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.2/hover-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.2/accents-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.2/overview-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.2/how-it-works-zh.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.1/second-brain.zip",
-      "sha256": "7f8b1dacdcf5be362ea0b45b68f01a4488104de29f8b2e184148ee0b5f3691c5",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.2/second-brain.zip",
+      "sha256": "c276ea3602d3f9a773405716c63d8688d3e3308b32f766395d1c083f1ee2fb19",
       "slots": [],
       "publishedAt": "2026-11-24T12:55:19Z",
-      "updatedAt": "2026-12-05T06:30:36Z",
+      "updatedAt": "2026-12-15T02:15:55Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3595,6 +3595,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.11.2",
+          "publishedAt": "2026-12-15T02:15:55Z",
+          "notes": "## 中文\n\n- **Windows 上能找到 OpenAI 独立安装的 Codex 了。** 用 OpenAI 的 Windows 独立安装脚本装的 Codex CLI，`codex.exe` 在 `%LOCALAPPDATA%\\Programs\\OpenAI\\Codex\\bin`，以前插件只查 `~/.local/bin` 和 npm 的位置，凝练 Codex 对话时会说找不到 codex。现在也查这个目录（排在 npm 版之前，`LOCALAPPDATA` 为空或缺失时按主目录下的 `AppData\\Local` 查）；常见位置都没有时，再到 PATH 上的各个文件夹里找，所以装在自定义目录里的 Codex 和 Claude Code 也能找到。\n- 感谢 @paiwoo 报告这个问题并提交修复和更严格的测试（#1、#2）。\n\n完整的更新记录见 [CHANGELOG](https://github.com/sduhantao-maker/codexhost-second-brain/blob/main/CHANGELOG.md)。可以在插件市场里更新，也可以下载 `second-brain.zip`，在 codexhost 的「插件 → 导入插件 → 本地 .zip」选择它。\n\n## English\n\n- **Codex from OpenAI's standalone Windows installer is found now.** With that installer, `codex.exe` is in `%LOCALAPPDATA%\\Programs\\OpenAI\\Codex\\bin`, but the extension looked only in `~/.local/bin` and npm's folder, so summarizing a Codex conversation said codex was not found. Now it looks there too (before the npm one, and under `AppData\\Local` in the home folder when `LOCALAPPDATA` is empty or missing); when none of the usual places has it, it looks in each folder on PATH, so Codex and Claude Code installed in a folder of their own are found as well.\n- Thanks to @paiwoo for reporting this and contributing a fix and a stricter test (#1, #2).\n\nThe full list is in the [CHANGELOG](https://github.com/sduhantao-maker/codexhost-second-brain/blob/main/CHANGELOG.md). Update it from the marketplace, or download `second-brain.zip` and choose it under Plugins → Import plugin → Local .zip in codexhost.",
+          "url": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/tag/v0.11.2"
+        },
         {
           "version": "0.11.1",
           "publishedAt": "2026-12-05T06:30:36Z",
@@ -3618,12 +3624,6 @@
           "publishedAt": "2026-11-26T12:10:21Z",
           "notes": "## 中文\n\n第二大脑换上了新的黑白图标。两条思路线在脑形轮廓内汇合，右上方多一条独立的弧线。缩到插件列表的大小，也能看清两层轮廓。\n\n如果你从 0.10.3 升级，这个安装包也包含 0.10.4 的修复。远程主机上的对话可以凝练主线。在 Web 和 Codex Desktop 上，打开第二大脑卡片时，原生会话预览会暂时隐藏。\n\n市场目录同步后可在插件中心更新，也可直接从本页下载 `second-brain.zip`。[完整更新记录](https://github.com/sduhantao-maker/codexhost-second-brain/blob/v0.10.5/CHANGELOG.md#0105)\n\n## English\n\nSecond Brain has a new black-and-ivory icon. Two lines meet inside a brain silhouette, with a separate arc that stays visible at small sizes.\n\nUpgrading from 0.10.3 also includes the fixes from 0.10.4. Conversations on remote hosts can now be summarized, and the native conversation preview is hidden while the Second Brain card is open in Web or Codex Desktop.\n\nDownload `second-brain.zip` below, or update in the plugin center once the catalog syncs. [Full changelog](https://github.com/sduhantao-maker/codexhost-second-brain/blob/v0.10.5/CHANGELOG.md#0105)",
           "url": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/tag/v0.10.5"
-        },
-        {
-          "version": "0.10.4",
-          "publishedAt": "2026-11-26T11:30:58Z",
-          "notes": "## 中文\n\n- **远程对话也有主线了。** 在 codexhost Web 侧栏悬停已连接主机上的对话，可以看到主机名、连接状态、主线和里程碑。远程对话有新回复时可自动凝练，也可以点「立即凝练」。从卡片新开的子对话会在同一台远程主机上运行。\n- **悬停时只显示一张卡片。** 第二大脑卡片打开时，Web 的黑色预览和 Codex Desktop 的原生预览会暂时隐藏。按 Esc 收起卡片，指针仍停在对话行上时，就能看到原生预览。\n- 修复了读取未发送草稿时产生的错误。远程主机重新连接后，插件也会补扫之前遗漏的对话。\n\n可在插件中心更新，或从本页下载 `second-brain.zip`。[完整更新记录](https://github.com/sduhantao-maker/codexhost-second-brain/blob/v0.10.4/CHANGELOG.md#0104)\n\n## English\n\n- **Mainlines for remote conversations.** Hover over a conversation on a connected host in the codexhost Web sidebar to see its host, connection status, mainline and milestones. New replies can trigger a summary automatically. You can also select **Summarize now**. Child conversations opened from the card run on the same remote host.\n- **One preview at a time.** The Second Brain card hides the native conversation preview in codexhost Web and Codex Desktop while it is open. Press Esc with the pointer still on the row to return to the native preview.\n- Fixed errors from trying to read unsent drafts. When a remote host reconnects, the plugin also scans for conversations it may have missed.\n\nUpdate in the plugin center or download `second-brain.zip` below. [Full changelog](https://github.com/sduhantao-maker/codexhost-second-brain/blob/v0.10.4/CHANGELOG.md#0104)",
-          "url": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/tag/v0.10.4"
         }
       ]
     },
@@ -3743,7 +3743,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 36,
-      "downloads": 10360,
+      "downloads": 10361,
       "categories": [
         "interface",
         "workflow"
@@ -3824,7 +3824,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 14,
-      "downloads": 12650,
+      "downloads": 12651,
       "categories": [
         "interface",
         "workflow"
