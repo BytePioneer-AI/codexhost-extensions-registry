@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T17:47:06.515Z",
+  "generatedAt": "2026-12-15T18:07:10.599Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1240,7 +1240,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 177,
+      "downloads": 178,
       "categories": [
         "appearance",
         "interface"
@@ -3536,7 +3536,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 12,
-      "downloads": 617,
+      "downloads": 618,
       "categories": [
         "workflow",
         "interface"
@@ -3720,7 +3720,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 39,
-      "downloads": 10409,
+      "downloads": 10410,
       "categories": [
         "interface",
         "workflow"
