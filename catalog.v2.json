@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T17:32:05.748Z",
+  "generatedAt": "2026-12-15T17:37:09.732Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -677,7 +677,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 7,
-      "downloads": 51,
+      "downloads": 52,
       "categories": [
         "tools",
         "workflow"
@@ -3536,7 +3536,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 12,
-      "downloads": 616,
+      "downloads": 617,
       "categories": [
         "workflow",
         "interface"
@@ -3655,7 +3655,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 4,
-      "downloads": 34,
+      "downloads": 35,
       "categories": [
         "interface"
       ],
@@ -3720,7 +3720,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 39,
-      "downloads": 10404,
+      "downloads": 10406,
       "categories": [
         "interface",
         "workflow"
