@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T11:39:17.875Z",
+  "generatedAt": "2026-12-15T11:47:17.319Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -362,7 +362,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 4,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "interface",
         "workflow"
@@ -739,7 +739,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 19,
-      "downloads": 670,
+      "downloads": 671,
       "categories": [
         "interface",
         "workflow"
@@ -1658,7 +1658,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 1,
-      "downloads": 81,
+      "downloads": 82,
       "categories": [
         "interface",
         "tools"
@@ -2277,7 +2277,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 9,
-      "downloads": 62,
+      "downloads": 63,
       "categories": [
         "tools",
         "workflow"
@@ -2756,7 +2756,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 5,
-      "downloads": 96,
+      "downloads": 97,
       "categories": [
         "interface"
       ],
@@ -3655,7 +3655,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 4,
-      "downloads": 32,
+      "downloads": 33,
       "categories": [
         "interface"
       ],
@@ -3714,7 +3714,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 38,
-      "downloads": 10393,
+      "downloads": 10394,
       "categories": [
         "interface",
         "workflow"
@@ -3923,7 +3923,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1118,
+      "downloads": 1119,
       "categories": [
         "workflow",
         "tools"
