@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T08:22:05.913Z",
+  "generatedAt": "2026-12-15T08:27:00.778Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -739,7 +739,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 19,
-      "downloads": 656,
+      "downloads": 658,
       "categories": [
         "interface",
         "workflow"
@@ -871,7 +871,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 3,
-      "downloads": 45,
+      "downloads": 46,
       "categories": [
         "interface",
         "appearance"
@@ -2171,7 +2171,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 25,
-      "downloads": 606,
+      "downloads": 608,
       "categories": [
         "workflow",
         "tools",
@@ -3589,7 +3589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 12,
-      "downloads": 601,
+      "downloads": 602,
       "categories": [
         "workflow",
         "interface"
@@ -3767,7 +3767,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 38,
-      "downloads": 10382,
+      "downloads": 10383,
       "categories": [
         "interface",
         "workflow"
@@ -3921,7 +3921,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 414,
+      "downloads": 415,
       "categories": [
         "tools",
         "workflow"
@@ -3976,7 +3976,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1113,
+      "downloads": 1114,
       "categories": [
         "workflow",
         "tools"
