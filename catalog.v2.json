@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T09:13:08.699Z",
+  "generatedAt": "2026-12-15T09:17:14.718Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1240,7 +1240,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 174,
+      "downloads": 175,
       "categories": [
         "appearance",
         "interface"
@@ -3848,7 +3848,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 13217,
+      "downloads": 13229,
       "categories": [
         "interface",
         "workflow"
