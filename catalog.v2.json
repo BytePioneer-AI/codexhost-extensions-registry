@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T02:41:52.565Z",
+  "generatedAt": "2026-12-15T02:47:00.821Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -671,7 +671,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 6,
-      "downloads": 39,
+      "downloads": 40,
       "categories": [
         "tools",
         "workflow"
@@ -733,7 +733,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 17,
-      "downloads": 615,
+      "downloads": 617,
       "categories": [
         "interface",
         "workflow"
@@ -935,7 +935,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 11,
-      "downloads": 451,
+      "downloads": 452,
       "categories": [
         "appearance",
         "interface"
@@ -2079,7 +2079,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 5,
-      "downloads": 34,
+      "downloads": 35,
       "categories": [
         "workflow",
         "tools"
@@ -3565,7 +3565,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 12,
-      "downloads": 579,
+      "downloads": 581,
       "categories": [
         "workflow",
         "interface"
@@ -3598,7 +3598,7 @@
         {
           "version": "0.11.2",
           "publishedAt": "2026-12-15T02:15:55Z",
-          "notes": "## 中文\n\n- **Windows 上能找到 OpenAI 独立安装的 Codex 了。** 用 OpenAI 的 Windows 独立安装脚本装的 Codex CLI，`codex.exe` 在 `%LOCALAPPDATA%\\Programs\\OpenAI\\Codex\\bin`，以前插件只查 `~/.local/bin` 和 npm 的位置，凝练 Codex 对话时会说找不到 codex。现在也查这个目录（排在 npm 版之前，`LOCALAPPDATA` 为空或缺失时按主目录下的 `AppData\\Local` 查）；常见位置都没有时，再到 PATH 上的各个文件夹里找，所以装在自定义目录里的 Codex 和 Claude Code 也能找到。\n- 感谢 @paiwoo 报告这个问题并提交修复和更严格的测试（#1、#2）。\n\n完整的更新记录见 [CHANGELOG](https://github.com/sduhantao-maker/codexhost-second-brain/blob/main/CHANGELOG.md)。可以在插件市场里更新，也可以下载 `second-brain.zip`，在 codexhost 的「插件 → 导入插件 → 本地 .zip」选择它。\n\n## English\n\n- **Codex from OpenAI's standalone Windows installer is found now.** With that installer, `codex.exe` is in `%LOCALAPPDATA%\\Programs\\OpenAI\\Codex\\bin`, but the extension looked only in `~/.local/bin` and npm's folder, so summarizing a Codex conversation said codex was not found. Now it looks there too (before the npm one, and under `AppData\\Local` in the home folder when `LOCALAPPDATA` is empty or missing); when none of the usual places has it, it looks in each folder on PATH, so Codex and Claude Code installed in a folder of their own are found as well.\n- Thanks to @paiwoo for reporting this and contributing a fix and a stricter test (#1, #2).\n\nThe full list is in the [CHANGELOG](https://github.com/sduhantao-maker/codexhost-second-brain/blob/main/CHANGELOG.md). Update it from the marketplace, or download `second-brain.zip` and choose it under Plugins → Import plugin → Local .zip in codexhost.",
+          "notes": "## 中文\n\n- **Windows 上能找到 OpenAI 独立安装的 Codex 了。** 用 OpenAI 的 Windows 独立安装脚本装的 Codex CLI，`codex.exe` 在 `%LOCALAPPDATA%\\Programs\\OpenAI\\Codex\\bin`，以前插件只查 `~/.local/bin` 和 npm 的位置，凝练 Codex 对话时会说找不到 codex。现在也查这个目录（排在 npm 版之前，`LOCALAPPDATA` 为空或缺失时按主目录下的 `AppData\\Local` 查）；常见位置都没有时，再到 PATH 上的各个文件夹里找，所以装在自定义目录里的 Codex 和 Claude Code 也能找到。\n- 感谢 [@paiwoo](https://github.com/paiwoo) 报告这个问题（[issue #1：Windows 下已安装独立版 Codex CLI，第二大脑仍提示找不到 codex](https://github.com/sduhantao-maker/codexhost-second-brain/issues/1)），并提交修复和更严格的测试（[PR #2](https://github.com/sduhantao-maker/codexhost-second-brain/pull/2)）。\n\n完整的更新记录见 [CHANGELOG](https://github.com/sduhantao-maker/codexhost-second-brain/blob/main/CHANGELOG.md)。可以在插件市场里更新，也可以下载 `second-brain.zip`，在 codexhost 的「插件 → 导入插件 → 本地 .zip」选择它。\n\n## English\n\n- **Codex from OpenAI's standalone Windows installer is found now.** With that installer, `codex.exe` is in `%LOCALAPPDATA%\\Programs\\OpenAI\\Codex\\bin`, but the extension looked only in `~/.local/bin` and npm's folder, so summarizing a Codex conversation said codex was not found. Now it looks there too (before the npm one, and under `AppData\\Local` in the home folder when `LOCALAPPDATA` is empty or missing); when none of the usual places has it, it looks in each folder on PATH, so Codex and Claude Code installed in a folder of their own are found as well.\n- Thanks to [@paiwoo](https://github.com/paiwoo) for reporting this ([issue #1: Second Brain could not find the standalone Codex CLI on Windows](https://github.com/sduhantao-maker/codexhost-second-brain/issues/1)) and contributing a fix and a stricter test ([PR #2](https://github.com/sduhantao-maker/codexhost-second-brain/pull/2)).\n\nThe full list is in the [CHANGELOG](https://github.com/sduhantao-maker/codexhost-second-brain/blob/main/CHANGELOG.md). Update it from the marketplace, or download `second-brain.zip` and choose it under Plugins → Import plugin → Local .zip in codexhost.",
           "url": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/tag/v0.11.2"
         },
         {
@@ -3743,7 +3743,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 36,
-      "downloads": 10362,
+      "downloads": 10364,
       "categories": [
         "interface",
         "workflow"
@@ -3824,7 +3824,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 14,
-      "downloads": 12653,
+      "downloads": 12654,
       "categories": [
         "interface",
         "workflow"
