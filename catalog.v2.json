@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T07:31:52.938Z",
+  "generatedAt": "2026-12-15T07:40:43.959Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -610,7 +610,7 @@
     },
     {
       "id": "chat-line-spacing",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "name": {
         "en": "AGY Reply Spacing",
         "zh-CN": "AGY 回复排版"
@@ -631,12 +631,12 @@
         "appearance"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.2.1/icon.png",
-      "downloadUrl": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.2.1/chat-line-spacing-1.2.1.zip",
-      "sha256": "20ff8b52575bd2d75f8c52751954238ce6bf633d4417ff803b2acae144ae2104",
+      "icon": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.2.2/icon.png",
+      "downloadUrl": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.2.2/chat-line-spacing-1.2.2.zip",
+      "sha256": "d58ab8aa13f374724d409b67897a8f46ba49ac899dca0200aed232021fac23ec",
       "slots": [],
       "publishedAt": "2026-12-12T13:33:02Z",
-      "updatedAt": "2026-12-12T13:33:02Z",
+      "updatedAt": "2026-12-15T07:37:45Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -645,6 +645,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.2.2",
+          "publishedAt": "2026-12-15T07:37:45Z",
+          "notes": "仅在检测到 Antigravity CLI 模型选择器时加载回复排版样式，减少其他会话的样式计算。切换模型或关闭 AGY 窗格时自动更新，保留分屏隔离和现有排版设置。",
+          "url": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/tag/v1.2.2"
+        },
         {
           "version": "1.2.1",
           "publishedAt": "2026-12-12T13:33:02Z",
@@ -997,7 +1003,7 @@
     },
     {
       "id": "claude-style-plus-plus",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "name": {
         "en": "Claude Style --",
         "zh-CN": "Claude Style --"
@@ -1019,18 +1025,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.10/icon.png",
+      "icon": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.11/icon.png",
       "screenshots": [
-        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.10/preview-light.png",
-        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.10/preview-dark.png"
+        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.11/preview-light.png",
+        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.11/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.10/claude-style-plus-plus-1.0.10.zip",
-      "sha256": "f788bff0789fdfe19cc6824bb39bf1db8f9c8a83d5bcef13e67106656aa5786d",
+      "downloadUrl": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.11/claude-style-plus-plus-1.0.11.zip",
+      "sha256": "92c99680fb4d8cca625446650b2865a0156cde574d869c2e8f5ea39653ba80eb",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-29T09:54:48Z",
-      "updatedAt": "2026-12-12T13:36:15Z",
+      "updatedAt": "2026-12-15T07:37:49Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1041,6 +1047,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.0.11",
+          "publishedAt": "2026-12-15T07:37:49Z",
+          "notes": "改善长对话中拖动左右侧栏和正文宽度时的响应。拖动结束后再同步大纲和小螃蟹位置，消息入场动画结束后释放变换。小螃蟹优先跟随宿主会话状态，取消固定轮询；关闭大纲后不再监听消息文本变化。",
+          "url": "https://github.com/hhucz/claude-style-plus-plus/releases/tag/v1.0.11"
+        },
         {
           "version": "1.0.10",
           "publishedAt": "2026-12-12T13:36:15Z",
@@ -3836,7 +3848,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 13018,
+      "downloads": 13044,
       "categories": [
         "interface",
         "workflow"
