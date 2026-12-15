@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T02:06:55.840Z",
+  "generatedAt": "2026-12-15T02:11:41.269Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3824,7 +3824,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 14,
-      "downloads": 12648,
+      "downloads": 12650,
       "categories": [
         "interface",
         "workflow"
@@ -3952,7 +3952,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1105,
+      "downloads": 1106,
       "categories": [
         "workflow",
         "tools"
