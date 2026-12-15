@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T13:57:17.252Z",
+  "generatedAt": "2026-12-15T14:01:58.435Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3795,7 +3795,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 13700,
+      "downloads": 13725,
       "categories": [
         "interface",
         "workflow"
