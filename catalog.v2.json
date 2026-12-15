@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T02:51:48.829Z",
+  "generatedAt": "2026-12-15T02:56:57.422Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -552,7 +552,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 12,
-      "downloads": 863,
+      "downloads": 864,
       "categories": [
         "analytics",
         "interface"
@@ -733,7 +733,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 17,
-      "downloads": 617,
+      "downloads": 620,
       "categories": [
         "interface",
         "workflow"
@@ -2641,7 +2641,7 @@
     },
     {
       "id": "mcp-sync-hub",
-      "version": "2.7.6",
+      "version": "2.7.7",
       "name": {
         "en": "MCP Sync Hub",
         "zh-CN": "MCP 统一中心"
@@ -2657,22 +2657,22 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 603,
+      "downloads": 604,
       "categories": [
         "integrations",
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.6/icon.png",
+      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.7/icon.png",
       "screenshots": [
-        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.6/preview.png"
+        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.7/preview.png"
       ],
-      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.6/mcp-sync-hub-2.7.6.zip",
-      "sha256": "2faf8a7462ca6de645a0a410d205d5d401a1a515a54413543ad5b2b587e90bd8",
+      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.7/mcp-sync-hub-2.7.7.zip",
+      "sha256": "ea6fcd748db5a8a2a7c49250c0fcc358fe0d644fc70b4350410d76ba22cc9b80",
       "slots": [],
       "publishedAt": "2026-11-26T07:44:25Z",
-      "updatedAt": "2026-12-11T16:38:10Z",
+      "updatedAt": "2026-12-15T02:53:13Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2684,6 +2684,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "2.7.7",
+          "publishedAt": "2026-12-15T02:53:13Z",
+          "notes": "### 🛡️ 审查修复与数据保护\n- 修复特殊 MCP 键名（如 `constructor`、`toString`、`__proto__`）在解析、同步、项目导出和归属记录中被漏写或误读的问题；TOML / YAML 与环境变量字典显式写入自有属性，防止配置解析修改共享原型。\n- 恢复历史备份前先保留当前文件，备份失败时中止覆盖；恢复后刷新备份列表，支持恢复到操作前的内容。所选历史内容在清理前先读取，避免保留配额清理导致恢复失败。\n- 高频备份使用单调递增时间排序并扩展随机标识，避免同一时钟刻度下最新备份被提前清理。\n- 切换项目目录时清除旧扫描和写入结果，避免显示另一项目的状态；中文输入法组合期间不替换目录输入框。\n- 修正文档中「仅发现配置」默认参与管理规则的过时描述，与现有实现和测试保持一致；保留显式关闭与路径确认保护。\n\n### ✨ 项目与备份对齐 Figma V2\n- 项目目录增加可见标签，「应用」改为「写入」并移至格式选择区；保留扫描、格式选择、写入错误和恢复确认逻辑。\n- 备份历史按 AI / 配置文件、备份时间、大小和操作分列，默认每页 8 条，支持按 AI 筛选、分页与完整路径悬浮 / 键盘聚焦提示。\n- 对齐 64px 标题区、48px 备份行和 16px 模块间距，补齐窄面板、深色和英文样式；短说明保留句内标点并省略末尾句号。\n- 备份配额改为每个配置文件独立保留最近 20 份，不同 AI 和不同项目互不挤占；规范化 Windows 路径避免大小写或分隔符差异重复计算。\n- 补齐英文操作列宽、备份行垂直居中、筛选箭头与选中态、分页配色和路径提示避让；更新 CI 与开发文档，不迁移现有 AI 配置。\n\n### 📖 文档与预览\n- 按最新 Figma 稿和源码重绘 7 张演示数据截图，补充四模块导航、项目写入、分页筛选与备份恢复说明，移除旧版界面描述。\n\n### 🛠️ 配置隔离与状态一致性修复\n- 自动同步不再仅凭同名复用另一账户的配置；未导入的不同配置独立为变体，更新及删除时保留其他 AI 中未托管的不同账户配置。\n- 自定义 AI 修改配置路径后，读取、编辑和监听切换至新文件，并解除旧文件归属，不自动迁移或覆盖两边内容；拒绝相对路径。\n- TOML 基本字符串和引号键拒绝非法转义及无效 Unicode 标量，支持合法 Unicode 转义与多行续行；非法编辑草稿在备份、写入前被拦截。\n- 统一持久化状态的版本通知入口，修复多个插件界面间新增、删除、启停等变更未刷新；保存失败不发布新版本号。\n- 相对同步时间随心跳局部更新，无需额外读取概览，不替换输入框或重绘页面。\n- 新增隔离回归测试，并加入提交 / PR 的 Windows、Linux × Node.js 22、24 测试矩阵；保留现有发版流程，纳入新增测试。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.6...v2.7.7",
+          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.7"
+        },
         {
           "version": "2.7.6",
           "publishedAt": "2026-12-11T16:38:10Z",
@@ -2707,12 +2713,6 @@
           "publishedAt": "2026-12-07T08:14:41Z",
           "notes": "### 🎨 品牌图标更新与全新构建发布\n- **钴蓝轨道同步环品牌图标**：更新 `brandIcon()` 矢量图标与 `256×256` 透明圆角抗锯齿 `assets/icon.png` 为钴蓝轨道同步环方案，并以独立版本号发布全新安装包（避免市场索引与 `v2.7.2` 校验值不一致）。\n- 包含 `v2.7.2` 的全部优化：非阻塞 `activate()` 启动、顶部居中 Toast 防遮挡、顶部栏精修、AI 配置整卡切换与全套布局/交互/可访问性升级（93 项自动化测试通过）。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.2...v2.7.3",
           "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.3"
-        },
-        {
-          "version": "2.7.2",
-          "publishedAt": "2026-12-07T07:52:48Z",
-          "notes": "### ⚡ 启动性能与后台稳定性修复\n- **非阻塞插件激活**：修复 `activate()` 在宿主启动阶段同步等待 `initAutoSync()` 扫描磁盘与设置读取导致的 `Backend activate timed out`（5 秒超时）问题；所有 RPC 处理器现改为立即注册，`initAutoSync()` 延后异步初始化，并补充 `disposed` 生命周期守卫、并发串行化与启动瞬态异常自动重试。\n\n### ✨ 视觉体系、图标与顶部排版精修\n- **全新钴蓝轨道同步环品牌图标**：重绘 `brandIcon()` 矢量图标并重新导出 `256×256` 透明圆角真抗锯齿 `assets/icon.png`，使宿主标签栏、插件标题栏与页头品牌标识高度统一；同步统一全站线性图标描边粗细（`1.8`）。\n- **视觉令牌与双模质感升级**：统一 Slate + Cobalt Blue 语义变量（阴影、焦环、开关轨道、遮罩层与边框），优化深色抽屉/弹窗对比度并移除抽屉程序聚焦误显的左边框，为数字计数/时间/协议标签补齐 `tabular-nums` 与等宽排版。\n- **顶部栏像素精修**：优化页头主次按钮尺寸（`13px` / `14px` 图标 / `10px` 间距）、Logo 与双行标题行高对齐、导航栏未选中 Tab 字重层级与压底指示线，并将右侧「● 自动同步」状态胶囊升级为可点击直达「自动同步」页。\n- **Toast 防遮挡定位**：将 Toast 浮层由右下角调整为顶部居中轻柔滑入，彻底解决遮挡右侧抽屉底部操作按钮及 AI 配置页底部按钮的问题。\n\n### 🧭 布局与组件交互优化\n- **AI 配置 MCP 卡片增强**：受管 MCP 卡片支持整卡点击快速切换（未托管卡片保持只读），开启态采用浅钴蓝高亮、关闭态标题降权，开关状态一目了然。\n- **行内键盘快捷操作与自动聚焦**：AI 配置文件路径编辑器点击「修改路径」自动聚焦末尾并支持 `Enter` 保存 / `Escape` 取消；「项目与备份」目录输入框支持 `Enter` 直接触发扫描。\n- **表单防误关与内联报错**：原生配置编辑器存在未保存修改时忽略遮罩层误点关闭；「编辑 MCP」抽屉补充 `role=\"alert\"` 内联错误横幅，失败时保留已填内容并在修改后自动清除。\n- **可访问性与多端细节**：补充 Toast `aria-live` 实时区域与弹窗关闭后焦点自动回退；多账号展开列表末行树状线精准收口（`└─`）；「自动同步 · 同步范围」改用真实 DOM 标题栏；优化移动端（`<= 768px`）右上角开关与 `···` 触控热区，实测横向溢出 `0px`。\n- **自动化测试**：补充激活非阻塞与全套前端交互/可访问性回归测试，共 **93 项自动化测试**全部通过。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.1...v2.7.2",
-          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.2"
         }
       ]
     },
@@ -3743,7 +3743,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 36,
-      "downloads": 10364,
+      "downloads": 10366,
       "categories": [
         "interface",
         "workflow"
@@ -3824,7 +3824,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 14,
-      "downloads": 12654,
+      "downloads": 12656,
       "categories": [
         "interface",
         "workflow"
@@ -3952,7 +3952,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 16,
-      "downloads": 1106,
+      "downloads": 1107,
       "categories": [
         "workflow",
         "tools"
