@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T02:02:05.613Z",
+  "generatedAt": "2026-12-15T02:06:55.840Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2427,7 +2427,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 29,
+      "downloads": 30,
       "categories": [
         "tools",
         "integrations"
@@ -2657,7 +2657,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 602,
+      "downloads": 603,
       "categories": [
         "integrations",
         "tools",
@@ -2785,7 +2785,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 5,
-      "downloads": 91,
+      "downloads": 92,
       "categories": [
         "interface"
       ],
@@ -3049,7 +3049,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "interface"
       ],
@@ -3743,7 +3743,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 36,
-      "downloads": 10359,
+      "downloads": 10360,
       "categories": [
         "interface",
         "workflow"
@@ -3824,7 +3824,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 14,
-      "downloads": 12641,
+      "downloads": 12648,
       "categories": [
         "interface",
         "workflow"
