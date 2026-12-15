@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T10:22:16.255Z",
+  "generatedAt": "2026-12-15T10:35:32.726Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1240,7 +1240,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 175,
+      "downloads": 176,
       "categories": [
         "appearance",
         "interface"
@@ -1355,59 +1355,6 @@
           "publishedAt": "2026-11-27T19:21:00Z",
           "notes": "## Prompt 增强 v1.3.1\n\n- 在 CodexHost 聊天框原位改写草稿，支持撤销和查看改写前后。\n- 可选择是否带上当前会话的近期消息，以及本轮使用的模板。\n- 设置页提供模型测试、模板编辑、单条试跑、回答对照和可停止的批量试跑。\n- 这是独立源码仓库的首次发布。保留插件 ID 和同 Host 的配置升级路径。\n\n### 安装\n\n下载附带的 ZIP，在 CodexHost 的「设置 → 插件 → 导入插件」导入并启用。使用 Web 时从左侧「插件」进入插件中心。打开设置页，填写自己的 Chat Completions 兼容地址和模型。\n\nSHA-256: `ab94bcad0a99784de16e6080350cd21d3a73573db1d8479a1a1c9c8bcdd36e69`",
           "url": "https://github.com/ai-dachui/codexhost-prompt-enhancer/releases/tag/v1.3.1"
-        }
-      ]
-    },
-    {
-      "id": "context-check",
-      "version": "1.1.0",
-      "name": {
-        "en": "Codex Auto-Compaction Setup",
-        "zh-CN": "Codex 自动压缩配置助手"
-      },
-      "description": {
-        "en": "Preview, apply or undo two auto-compaction settings in a confirmed Host directory. Requires a Node backend and a compatible native Codex restart.",
-        "zh-CN": "确认 Host 端目录后，预览、应用或撤销两个自动压缩配置项。需 Node 后台和兼容的原生 Codex，重启后生效。"
-      },
-      "details": {
-        "en": "Use the Chinese page to convert a window percentage or enter tokens. Adds a shared Host Node backend for explicit config operations and a two-key backup. Use trusted Hosts only. Confirm the engine directory and shared effects. Host 0.45.0 does not expose the engine path. Select custom directories on the Host first (README). Supports secure local directories on macOS and Linux. No conversation or network access. Uninstall any same-ID prototype first.\n\nLicense LGPL-3.0-only",
-        "zh-CN": "按窗口比例换算或直接指定 token 数。新增共享 Host 的 Node 文件后台，仅在明确操作时处理配置及两项备份。请只在信任的 Host 使用，先核对引擎目录和共用影响。0.45.0 不提供实际引擎路径，非默认目录需先在 Host 上选择，详见 README。支持 macOS 和 Linux 的安全本地目录，不访问会话或网络。试装过同名原型请先卸载。\n\n许可证 LGPL-3.0-only"
-      },
-      "author": "lonehsigle",
-      "repository": "https://github.com/lonehsigle/codexhost-auto-compact",
-      "stars": 1,
-      "downloads": 4,
-      "categories": [
-        "tools",
-        "workflow"
-      ],
-      "trustTier": "community",
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-auto-compact/releases/download/v1.1.0/context-check-1.1.0.zip",
-      "sha256": "903c320eafd715509654a8a3e188248b4e1fb91560dff7f5f6be2e00958ad4ce",
-      "slots": [],
-      "publishedAt": "2026-12-13T15:14:00Z",
-      "updatedAt": "2026-12-13T15:44:05Z",
-      "format": "codexhost",
-      "targets": [
-        "desktop",
-        "web"
-      ],
-      "apis": {
-        "page": 1,
-        "backend": 1
-      },
-      "changelog": [
-        {
-          "version": "1.1.0",
-          "publishedAt": "2026-12-13T15:44:05Z",
-          "notes": "修复 v1.0.0 的 `Unsupported extension package file: licenses/COPYING` 安装错误。保留两份完整授权文本。请下载 **context-check-1.1.0.zip**，或从插件市场更新 `context-check`。\n\n**权限变化** 新增 Host 端 Node 后台，以 Host 账户权限运行。请只在可信 Host 上启用。插件不访问会话或网络，不运行命令。打开页面、安装和输入期间均不会改动配置。核实引擎目录后，页面可读取两个现值，点击「应用配置」才备份并合并两个顶级键，支持撤销上次应用。待任务完成后请重启 Host 和原生引擎。与该配置共用的其他客户端也会受影响。\n\nHost 0.45.0 不提供实际引擎目录。默认路径需先确认，自定义路径请按 README 在 Host 端选一次。支持安全的 macOS 和 Linux 本地目录，未开放原生 Windows 写入。已在 macOS 隔离环境验证原包拒绝、新包安装、页面到后台的保存和撤销，以及 codex-cli 0.177.3 离线读取。未使用真实会话测试压缩时间。\n\n**Permission change** Adds a shared Node backend running as the Host user. Use trusted Hosts only. No network, conversation access or commands. Confirm the engine directory, preview a fixed limit and click Apply to back up and update two top-level settings. Undo restores the last pair. Restart the Host and native engine after tasks finish. Custom directories require a one-time Host-side selection. This release fixes the ZIP installation failure while retaining both license texts.\n\n[安装与恢复 / Setup and undo](https://github.com/lonehsigle/codexhost-auto-compact/tree/v1.1.0) · [验证 / Verification](https://github.com/lonehsigle/codexhost-auto-compact/blob/v1.1.0/API.md) · LGPL-3.0-only\n\nSHA-256 `903c320eafd715509654a8a3e188248b4e1fb91560dff7f5f6be2e00958ad4ce`",
-          "url": "https://github.com/lonehsigle/codexhost-auto-compact/releases/tag/v1.1.0"
-        },
-        {
-          "version": "1.0.0",
-          "publishedAt": "2026-12-13T15:14:00Z",
-          "notes": "## Codex 自动压缩配置助手 v1.0.0\n\n首次正式发布。下载 **context-check-1.0.0.zip**，从 Codex Desktop 或 CH Web 的插件工作区导入，启用后打开页面。试装过同 ID `context-check` 原型的用户请先卸载原型，再安装这个包。\n\n输入实际可用窗口和比例，或直接输入 token 数。页面只生成 `model_auto_compact_token_limit` 和 `model_auto_compact_token_limit_scope = \"total\"` 两行 TOML。请在运行引擎的机器上备份 `config.toml`，手动合并这两行一次，再重启 Host 和原生 Codex 引擎。需要引擎支持这两个键。\n\n原生引擎按固定 token 阈值管理压缩。默认 80% 只用于换算，实际触发比例可能不同。插件不会改写配置或读取对话。已离线验证配置加载、覆盖和回滚，未测试真实对话压缩。\n\n## Codex Auto-Compaction Setup v1.0.0\n\nFirst public release. Import **context-check-1.0.0.zip** in Codex Desktop or CH Web, enable the extension and open the page. If you tested a prototype with the same ID (`context-check`), uninstall it before installing this package.\n\nUse the Chinese-language page to convert a usable window size and percentage or enter a token limit directly. It generates two TOML lines for `model_auto_compact_token_limit` and `model_auto_compact_token_limit_scope = \"total\"`. On the engine machine, back up `config.toml`, merge the two top-level keys manually once and restart the Host and native Codex. Both keys require engine support.\n\nNative Codex manages compaction using a fixed token threshold. The default 80% is only a conversion factor and actual trigger timing varies. The page never writes configuration or reads conversations. Offline checks covered loading, overrides and rollback. No live conversation was tested.\n\n[使用说明 / Setup](https://github.com/lonehsigle/codexhost-auto-compact/blob/v1.0.0/README.md) · [对应源码 / Corresponding source](https://github.com/lonehsigle/codexhost-auto-compact/tree/v1.0.0) · [LGPL-3.0-only](https://github.com/lonehsigle/codexhost-auto-compact/blob/v1.0.0/LICENSE)\n\nSHA-256 `a63c112c38b1325be57858fb43ebfe0fdef191f3865509ec8374939499977509`",
-          "url": "https://github.com/lonehsigle/codexhost-auto-compact/releases/tag/v1.0.0"
         }
       ]
     },
@@ -2171,7 +2118,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 25,
-      "downloads": 615,
+      "downloads": 616,
       "categories": [
         "workflow",
         "tools",
@@ -2681,7 +2628,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 634,
+      "downloads": 636,
       "categories": [
         "integrations",
         "tools",
@@ -2943,7 +2890,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/openconnector",
       "stars": 1,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "tools",
         "integrations"
@@ -3589,7 +3536,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 12,
-      "downloads": 604,
+      "downloads": 605,
       "categories": [
         "workflow",
         "interface"
@@ -3767,7 +3714,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 38,
-      "downloads": 10390,
+      "downloads": 10391,
       "categories": [
         "interface",
         "workflow"
@@ -3848,7 +3795,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 13322,
+      "downloads": 13325,
       "categories": [
         "interface",
         "workflow"
