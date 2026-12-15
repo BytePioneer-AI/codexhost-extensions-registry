@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T14:26:56.027Z",
+  "generatedAt": "2026-12-15T14:34:51.347Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -739,7 +739,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 19,
-      "downloads": 679,
+      "downloads": 680,
       "categories": [
         "interface",
         "workflow"
@@ -819,7 +819,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 100,
+      "downloads": 101,
       "categories": [
         "appearance",
         "interface"
@@ -941,7 +941,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 11,
-      "downloads": 468,
+      "downloads": 469,
       "categories": [
         "appearance",
         "interface"
@@ -1019,7 +1019,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 68,
+      "downloads": 69,
       "categories": [
         "appearance",
         "interface"
@@ -2628,7 +2628,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 643,
+      "downloads": 644,
       "categories": [
         "integrations",
         "tools",
@@ -3639,7 +3639,7 @@
     },
     {
       "id": "sidebar-organizer",
-      "version": "0.5.5",
+      "version": "0.5.6",
       "name": {
         "en": "Sidebar Organizer",
         "zh-CN": "侧栏整理"
@@ -3661,13 +3661,13 @@
       ],
       "trustTier": "community",
       "screenshots": [
-        "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.5/preview.png"
+        "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.6/preview.png"
       ],
-      "downloadUrl": "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.5/sidebar-organizer-0.5.5.zip",
-      "sha256": "31e43024b0d45a8fa9a607d8a0ea1ffa97409bd593666c441bc07b4c3d920c44",
+      "downloadUrl": "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/download/v0.5.6/sidebar-organizer-0.5.6.zip",
+      "sha256": "4f423b7bfe86ba61f90838b43de628e1f54e979931b3cb3a8e93b479b81f7fdd",
       "slots": [],
       "publishedAt": "2026-12-04T16:52:11Z",
-      "updatedAt": "2026-12-06T06:41:07Z",
+      "updatedAt": "2026-12-15T14:32:44Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -3676,6 +3676,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.5.6",
+          "publishedAt": "2026-12-15T14:32:44Z",
+          "notes": "## 侧栏整理 0.5.6\n\n修复侧栏较晚加载或被重新创建后，可能需要手动开关插件才能去重的问题。插件会自动识别新侧栏，继续隐藏「最近」中的重复项目会话和群聊入口，保留普通对话。\n\n沿用原有去重规则和工作区订阅，没有新增轮询、网络连接或后台进程。\n\n在 CodexHost 0.47.1 的 Web 页面模拟了延迟加载、侧栏替换和会话行复用，并检查了停用后的清理行为。\n\nSidebar Organizer now reconnects to a late or recreated sidebar without requiring a manual toggle. Existing filtering rules stay intact. No additional background polling or connections.",
+          "url": "https://github.com/TimYuhong/codexhost-sidebar-organizer/releases/tag/v0.5.6"
+        },
         {
           "version": "0.5.5",
           "publishedAt": "2026-12-06T06:41:07Z",
@@ -3795,7 +3801,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 13780,
+      "downloads": 13791,
       "categories": [
         "interface",
         "workflow"
