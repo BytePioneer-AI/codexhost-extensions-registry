@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T06:37:16.647Z",
+  "generatedAt": "2026-12-15T06:42:09.150Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -733,7 +733,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 18,
-      "downloads": 645,
+      "downloads": 647,
       "categories": [
         "interface",
         "workflow"
@@ -1212,7 +1212,7 @@
     },
     {
       "id": "codexhost-chat-width",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "name": {
         "en": "Island for Codex",
         "zh-CN": "Island · Codex 界面优化"
@@ -1234,17 +1234,17 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.2/island-icon.png",
+      "icon": "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.3/island-icon.png",
       "screenshots": [
-        "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.2/island-cover.png",
-        "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.2/island-dark.png",
-        "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.2/island-light.png"
+        "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.3/island-cover.png",
+        "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.3/island-dark.png",
+        "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.3/island-light.png"
       ],
-      "downloadUrl": "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.2/codexhost-island-0.1.2.zip",
-      "sha256": "bad1a1d05f1c4e171573751e5e996c9ae35570902e7e355f4188383566890753",
+      "downloadUrl": "https://github.com/NIU-001-LIU/codexhost-island/releases/download/v0.1.3/codexhost-island-0.1.3.zip",
+      "sha256": "0fe23e44d73833fb1afd9b022467770ce98674181729f9920933d665c25cc174",
       "slots": [],
       "publishedAt": "2026-11-27T03:28:00Z",
-      "updatedAt": "2026-12-03T04:58:19Z",
+      "updatedAt": "2026-12-15T06:37:53Z",
       "format": "codexhost",
       "targets": [
         "desktop"
@@ -1254,6 +1254,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.1.3",
+          "publishedAt": "2026-12-15T06:37:53Z",
+          "notes": "## 更新内容\n\n- 适配新版 Codex Desktop 布局。标题岛与对话区对齐，左侧栏和标题岛顶边齐平，并修复标题栏右侧圆角被截断的问题。\n- 保留四区配色、浅色与深色主题、对话宽度拖拽，以及原生的右栏标签页和视图切换。Codex 改动布局时，Island 只为能识别的区域应用岛样式。\n- 合并对话宽度和调色板的拖动逻辑，简化外观设置和面板识别代码。\n\n## What's new\n\n- Updated Island for the new Codex Desktop layout, with aligned panel edges and both corners of the title bar visible.\n- Panel colors, light and dark modes, chat resizing, and native right-panel controls are still available. Island skips theme styling for unrecognized layout regions.\n- Shared drag handling between chat resizing and the color picker, and simplified the settings and panel detection code.",
+          "url": "https://github.com/NIU-001-LIU/codexhost-island/releases/tag/v0.1.3"
+        },
         {
           "version": "0.1.2",
           "publishedAt": "2026-12-03T04:58:19Z",
@@ -2232,7 +2238,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 149,
+      "downloads": 150,
       "categories": [
         "appearance",
         "interface",
@@ -2312,7 +2318,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 9,
-      "downloads": 60,
+      "downloads": 61,
       "categories": [
         "tools",
         "workflow"
@@ -3344,7 +3350,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 5,
-      "downloads": 324,
+      "downloads": 325,
       "categories": [
         "tools",
         "workflow"
@@ -3571,7 +3577,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 12,
-      "downloads": 592,
+      "downloads": 593,
       "categories": [
         "workflow",
         "interface"
@@ -3830,7 +3836,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 12891,
+      "downloads": 12911,
       "categories": [
         "interface",
         "workflow"
