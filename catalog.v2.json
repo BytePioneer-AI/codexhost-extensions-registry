@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T11:58:41.687Z",
+  "generatedAt": "2026-12-15T12:11:12.451Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -677,7 +677,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 6,
-      "downloads": 47,
+      "downloads": 48,
       "categories": [
         "tools",
         "workflow"
@@ -941,7 +941,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 11,
-      "downloads": 466,
+      "downloads": 468,
       "categories": [
         "appearance",
         "interface"
@@ -2118,7 +2118,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 25,
-      "downloads": 621,
+      "downloads": 622,
       "categories": [
         "workflow",
         "tools",
@@ -2939,7 +2939,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 4,
-      "downloads": 111,
+      "downloads": 112,
       "categories": [
         "appearance",
         "workflow",
@@ -3309,7 +3309,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 5,
-      "downloads": 325,
+      "downloads": 326,
       "categories": [
         "tools",
         "workflow"
@@ -3795,7 +3795,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 13395,
+      "downloads": 13411,
       "categories": [
         "interface",
         "workflow"
