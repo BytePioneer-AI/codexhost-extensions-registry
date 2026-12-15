@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T17:22:59.602Z",
+  "generatedAt": "2026-12-15T17:27:27.512Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1310,7 +1310,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 4,
-      "downloads": 115,
+      "downloads": 116,
       "categories": [
         "tools",
         "workflow"
@@ -3720,7 +3720,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 39,
-      "downloads": 10402,
+      "downloads": 10404,
       "categories": [
         "interface",
         "workflow"
