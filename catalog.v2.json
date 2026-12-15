@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T06:45:29.277Z",
+  "generatedAt": "2026-12-15T06:48:56.144Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2980,7 +2980,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 4,
-      "downloads": 109,
+      "downloads": 110,
       "categories": [
         "appearance",
         "workflow",
@@ -3836,7 +3836,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 12932,
+      "downloads": 12934,
       "categories": [
         "interface",
         "workflow"
@@ -4261,7 +4261,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 3,
-      "downloads": 83,
+      "downloads": 84,
       "categories": [
         "tools",
         "workflow"
