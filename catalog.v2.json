@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T00:56:45.734Z",
+  "generatedAt": "2026-12-15T01:01:47.453Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -733,7 +733,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 17,
-      "downloads": 598,
+      "downloads": 599,
       "categories": [
         "interface",
         "workflow"
@@ -2427,7 +2427,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 1,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "tools",
         "integrations"
