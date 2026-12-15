@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T18:11:51.963Z",
+  "generatedAt": "2026-12-15T18:22:19.052Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -362,7 +362,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 4,
-      "downloads": 13,
+      "downloads": 14,
       "categories": [
         "interface",
         "workflow"
@@ -626,7 +626,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-agy-reply-spacing",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "appearance"
       ],
@@ -1658,7 +1658,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 1,
-      "downloads": 82,
+      "downloads": 83,
       "categories": [
         "interface",
         "tools"
@@ -1993,7 +1993,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 17,
+      "downloads": 18,
       "categories": [
         "analytics",
         "interface"
@@ -3020,7 +3020,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 28,
+      "downloads": 30,
       "categories": [
         "interface"
       ],
