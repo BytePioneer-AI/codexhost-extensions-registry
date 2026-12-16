@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T10:56:55.723Z",
+  "generatedAt": "2026-12-16T10:59:04.990Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2694,7 +2694,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 666,
+      "downloads": 667,
       "categories": [
         "integrations",
         "tools",
@@ -3786,7 +3786,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 40,
-      "downloads": 10563,
+      "downloads": 10564,
       "categories": [
         "interface",
         "workflow"
@@ -3940,7 +3940,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 486,
+      "downloads": 487,
       "categories": [
         "tools",
         "workflow"
