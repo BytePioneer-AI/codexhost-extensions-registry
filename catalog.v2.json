@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T21:22:26.987Z",
+  "generatedAt": "2026-12-16T21:42:03.283Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1453,7 +1453,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 5,
-      "downloads": 56,
+      "downloads": 57,
       "categories": [
         "interface",
         "workflow"
