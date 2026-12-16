@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T09:04:47.840Z",
+  "generatedAt": "2026-12-16T09:16:32.936Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -739,7 +739,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 19,
-      "downloads": 709,
+      "downloads": 710,
       "categories": [
         "interface",
         "workflow"
@@ -1709,7 +1709,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 8,
-      "downloads": 165,
+      "downloads": 166,
       "categories": [
         "tools",
         "workflow"
@@ -3520,7 +3520,7 @@
     },
     {
       "id": "second-brain",
-      "version": "0.11.2",
+      "version": "0.11.3",
       "name": {
         "en": "Second Brain",
         "zh-CN": "第二大脑"
@@ -3536,24 +3536,24 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 633,
+      "downloads": 635,
       "categories": [
         "workflow",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.2/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.3/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.2/hover-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.2/accents-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.2/overview-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.2/how-it-works-zh.png"
+        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.3/hover-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.3/accents-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.3/overview-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.3/how-it-works-zh.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.2/second-brain.zip",
-      "sha256": "c276ea3602d3f9a773405716c63d8688d3e3308b32f766395d1c083f1ee2fb19",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.3/second-brain.zip",
+      "sha256": "3fb35588344cc49f4fa3be9a37670935e384f4eb0982c96b9daa1a306e8e6ab3",
       "slots": [],
       "publishedAt": "2026-11-24T12:55:19Z",
-      "updatedAt": "2026-12-15T02:15:55Z",
+      "updatedAt": "2026-12-16T09:10:37Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3566,6 +3566,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.11.3",
+          "publishedAt": "2026-12-16T09:10:37Z",
+          "notes": "## 中文\n\n- **侧栏里转接链上的对话也会出悬停卡片了。** 在 codexhost Web 和自带窗口的侧栏里，由「侧栏委派树」插件排在一起的转接链对话（转接前和转接后的那几行），现在鼠标停上去也会照常显示悬停卡片，PR 与 Issue 新动态的小方块也画在这些行上。\n- **点这些行上的置顶、归档按钮不会把新动态标成已读**，和其他对话行一样。\n\n完整的更新记录见 [CHANGELOG](https://github.com/sduhantao-maker/codexhost-second-brain/blob/main/CHANGELOG.md)。可以在插件市场里更新，也可以下载 `second-brain.zip`，在 codexhost 的「插件 → 导入插件 → 本地 .zip」选择它。\n\n## English\n\n- **Conversations in a handoff chain now show the hover card too.** In the sidebar of codexhost Web and its built-in window, resting the pointer on the rows before and after a handoff that the Sidebar Thread Tree extension groups together now opens the hover card as usual, and the small square for news on PRs and issues is drawn on those rows as well.\n- **Selecting Pin or Archive on those rows does not mark the news as read**, the same as on other conversation rows.\n\nThe full list is in the [CHANGELOG](https://github.com/sduhantao-maker/codexhost-second-brain/blob/main/CHANGELOG.md). Update it from the marketplace, or download `second-brain.zip` and choose it under Plugins → Import plugin → Local .zip in codexhost.",
+          "url": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/tag/v0.11.3"
+        },
         {
           "version": "0.11.2",
           "publishedAt": "2026-12-15T02:15:55Z",
@@ -3589,12 +3595,6 @@
           "publishedAt": "2026-11-27T04:03:28Z",
           "notes": "修复了侧栏悬停卡里新关联的 GitHub Issue 状态留白的问题。卡片会优先查询缺少状态的条目，一旦取得结果就显示「进行中」或「已关闭」。如果 GitHub 暂时没有返回状态，卡片会显示「状态待确认」，稍后自动更新。\n\nNewly linked GitHub issues could appear without a status in the sidebar hover card. The card now checks items with a missing status first and shows “Open” or “Closed” as soon as GitHub confirms it. While the status is unavailable, the card shows “Status unknown” and updates automatically when the lookup succeeds.",
           "url": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/tag/v0.10.6"
-        },
-        {
-          "version": "0.10.5",
-          "publishedAt": "2026-11-26T12:10:21Z",
-          "notes": "## 中文\n\n第二大脑换上了新的黑白图标。两条思路线在脑形轮廓内汇合，右上方多一条独立的弧线。缩到插件列表的大小，也能看清两层轮廓。\n\n如果你从 0.10.3 升级，这个安装包也包含 0.10.4 的修复。远程主机上的对话可以凝练主线。在 Web 和 Codex Desktop 上，打开第二大脑卡片时，原生会话预览会暂时隐藏。\n\n市场目录同步后可在插件中心更新，也可直接从本页下载 `second-brain.zip`。[完整更新记录](https://github.com/sduhantao-maker/codexhost-second-brain/blob/v0.10.5/CHANGELOG.md#0105)\n\n## English\n\nSecond Brain has a new black-and-ivory icon. Two lines meet inside a brain silhouette, with a separate arc that stays visible at small sizes.\n\nUpgrading from 0.10.3 also includes the fixes from 0.10.4. Conversations on remote hosts can now be summarized, and the native conversation preview is hidden while the Second Brain card is open in Web or Codex Desktop.\n\nDownload `second-brain.zip` below, or update in the plugin center once the catalog syncs. [Full changelog](https://github.com/sduhantao-maker/codexhost-second-brain/blob/v0.10.5/CHANGELOG.md#0105)",
-          "url": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/tag/v0.10.5"
         }
       ]
     },
@@ -3655,7 +3655,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 4,
-      "downloads": 42,
+      "downloads": 43,
       "categories": [
         "interface"
       ],
@@ -3720,7 +3720,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 40,
-      "downloads": 10534,
+      "downloads": 10536,
       "categories": [
         "interface",
         "workflow"
@@ -3801,7 +3801,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14340,
+      "downloads": 14352,
       "categories": [
         "interface",
         "workflow"
@@ -3874,7 +3874,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 478,
+      "downloads": 481,
       "categories": [
         "tools",
         "workflow"
