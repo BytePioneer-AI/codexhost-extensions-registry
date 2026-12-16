@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T19:47:05.459Z",
+  "generatedAt": "2026-12-16T20:12:27.819Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3608,7 +3608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 658,
+      "downloads": 659,
       "categories": [
         "workflow",
         "interface"
@@ -3792,7 +3792,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 41,
-      "downloads": 10619,
+      "downloads": 10620,
       "categories": [
         "interface",
         "workflow"
@@ -3946,7 +3946,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 507,
+      "downloads": 508,
       "categories": [
         "tools",
         "workflow"
