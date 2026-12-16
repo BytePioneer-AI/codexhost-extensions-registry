@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T06:52:31.849Z",
+  "generatedAt": "2026-12-16T06:56:35.305Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -739,7 +739,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 19,
-      "downloads": 704,
+      "downloads": 705,
       "categories": [
         "interface",
         "workflow"
@@ -3720,7 +3720,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 40,
-      "downloads": 10508,
+      "downloads": 10509,
       "categories": [
         "interface",
         "workflow"
@@ -3801,7 +3801,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14260,
+      "downloads": 14261,
       "categories": [
         "interface",
         "workflow"
@@ -3919,33 +3919,34 @@
     },
     {
       "id": "task-chimes",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "name": {
         "en": "Task Chimes",
         "zh-CN": "任务提示音"
       },
       "description": {
-        "en": "Hear a chime on your Windows host when a turn finishes, fails or needs your approval or answer. Works with Pet Companion or on its own.",
-        "zh-CN": "任务完成、失败、等待审批或提问时，在运行 CodexHost 的 Windows 电脑上播放提示音。可与宠物伙伴一起使用。"
+        "en": "Hear a chime on your Windows or macOS host when a turn finishes, fails or needs your approval or answer. Works with Pet Companion or on its own.",
+        "zh-CN": "任务完成、失败、等待审批或提问时，在运行 CodexHost 的 Windows 或 macOS 电脑上播放提示音。可与宠物伙伴一起使用。"
       },
       "details": {
-        "en": "## Step away from the screen\nGet a distinct sound for each of four events, even with the main window minimized. Check the last five alert batches to see which chat needed you. Previews never replace these records. Choose Clear or Soft, adjust volume and preview or mute individual alerts. Custom WAV clips and quiet hours are supported. Smart mode skips successful turns from known child threads.\n\n## Windows hosts only\nSound plays on the host computer, including when settings are opened remotely. Playback uses a fixed Windows PowerShell command and .NET SoundPlayer. No network service or external audio package is needed. Chat titles stay in memory and are hidden on remote pages. The plugin never reads conversation content or changes your pet or system settings.",
-        "zh-CN": "## 离开屏幕也能听到提醒\n主窗口最小化后，插件仍在 CodexHost 后台检查任务状态。打开插件就能查看最近 5 批提醒，试听不会覆盖记录。默认使用清透音效，也可切换到柔和。四类提醒可以分别试听、关闭或使用自定义 WAV。智能模式下，已识别的子会话成功结束时保持安静。支持音量调节和跨夜勿扰。\n\n## 适用于 Windows 主机\n声音从运行 CodexHost 的电脑播放。在其他设备打开设置，试听也会在这台电脑响起。插件通过固定的 Windows PowerShell 命令调用系统播放器，无需联网。会话标题只留在内存中，远程页面自动隐藏。插件不读取对话正文，不改动宠物或系统通知设置。"
+        "en": "## Step away from the screen\nGet a distinct sound for each of four events, even with the main window minimized. Check the last five alert batches to see which chat needed you. Previews never replace these records. Choose Clear or Soft, adjust volume and preview or mute individual alerts. Custom WAV clips and quiet hours are supported. Smart mode skips successful turns from known child threads.\n\n## Windows and macOS hosts\nSound plays on the host computer, including when settings are opened remotely. Windows uses a fixed PowerShell command and .NET SoundPlayer. On macOS, /usr/bin/afplay plays a WAV from a private temporary directory that the plugin removes after playback. No network service or external audio package is needed. Chat titles stay in memory and are hidden on remote pages. The plugin never reads conversation content or changes your pet or system settings.",
+        "zh-CN": "## 离开屏幕也能听到提醒\n主窗口最小化后，插件仍在 CodexHost 后台检查任务状态。打开插件就能查看最近 5 批提醒，试听不会覆盖记录。默认使用清透音效，也可切换到柔和。四类提醒可以分别试听、关闭或使用自定义 WAV。智能模式下，已识别的子会话成功结束时保持安静。支持音量调节和跨夜勿扰。\n\n## 适用于 Windows 和 macOS 主机\n声音从运行 CodexHost 的电脑播放。在其他设备打开设置，试听也会在这台电脑响起。Windows 通过固定的 PowerShell 命令调用系统播放器。macOS 使用 /usr/bin/afplay 播放私有临时目录中的 WAV，播放后删除该目录。两种方式均无需联网。会话标题只留在内存中，远程页面自动隐藏。插件不读取对话正文，不改动宠物或系统通知设置。"
       },
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "workflow",
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.3.0/icon.png",
-      "downloadUrl": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.3.0/task-chimes-0.3.0.zip",
-      "sha256": "753eb75217ff20955d8589ed3e901ffd27a634570bf1ef6b429141577332f5a2",
+      "icon": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.4.0/icon.png",
+      "downloadUrl": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.4.0/task-chimes-0.4.0.zip",
+      "sha256": "dc90efe1a75fccba668e65f5be26b3a253e06759520e1665d2972254e1fd3784",
       "slots": [],
       "publishedAt": "2026-12-14T20:14:47Z",
-      "updatedAt": "2026-12-14T20:14:47Z",
+      "updatedAt": "2026-12-16T06:54:18Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3958,6 +3959,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.4.0",
+          "publishedAt": "2026-12-16T06:54:18Z",
+          "notes": "## 任务提示音现已支持 macOS\n\n在 Mac 上运行 CodexHost 时，任务完成、失败、等待审批或需要你回答时，都能听到对应的提示音。插件使用 macOS 自带的 `afplay`，无需另装播放器。Windows 继续使用原有的播放方式。\n\n在 CodexHost 插件中心更新，或下载下方的 task-chimes-0.4.0.zip 导入。声音从运行 CodexHost 的电脑播放。\n\n## macOS support\n\nTask Chimes now uses the built-in afplay utility on macOS. Windows playback is unchanged. Update in the CodexHost plugin center or import task-chimes-0.4.0.zip on the host computer.",
+          "url": "https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.4.0"
+        },
         {
           "version": "0.3.0",
           "publishedAt": "2026-12-14T20:14:47Z",
