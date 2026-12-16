@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T09:59:49.494Z",
+  "generatedAt": "2026-12-16T10:16:41.986Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -739,7 +739,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 19,
-      "downloads": 714,
+      "downloads": 715,
       "categories": [
         "interface",
         "workflow"
@@ -2027,6 +2027,65 @@
       ]
     },
     {
+      "id": "group-knowledge-base",
+      "version": "1.1.0",
+      "name": {
+        "en": "External Brain Knowledge Base (MCP)",
+        "zh-CN": "外脑知识库 (MCP)"
+      },
+      "description": {
+        "en": "Mount external knowledge bases into CodexHost Group Chat via a local MCP server. Works zero-config in index-first mode (PDF/Markdown without heavy parsing) with FTS5 BM25, knowledge-gap radar, [[wikilinks]] graph, revision history, and CodexHost session-assisted indexing.",
+        "zh-CN": "以独立本地 MCP 服务为 CodexHost 群聊挂载外脑知识库：零解析导入 PDF/Markdown 建索引卡，内置 FTS5 BM25 检索、知识缺口雷达、[[wikilinks]] 双向图谱、修订历史回滚与 CodexHost 会话协助整理，配置向量模型后平滑升级混合语义检索。"
+      },
+      "details": {
+        "en": "An index-first External Brain knowledge base extension for CodexHost Desktop and CH Web, inspired by MaxKB, QMD, OpenViking, and Basic Memory while staying lightweight and zero-dependency (Node 22+ native SQLite + FTS5).\n\n- **Zero-Config External Brain Mode & FTS5 BM25**: Import local PDF, Markdown, TXT, directories, or drag-and-drop files without configuring any embedding model or heavy parser. Files are saved as structured Index Cards with readable `.index.md` mirrors and searched via real SQLite FTS5 `bm25()` + intent disambiguation + metadata filters + per-KB Agent Context.\n- **Knowledge Gap Radar & Closed Loop**: Low-score or zero-hit searches are automatically logged as Knowledge Gaps in both the Hit Test console and the Group Chat right sidebar, allowing one-click index card creation or CodexHost session-assisted filling that auto-resolves the gap.\n- **Bidirectional `[[wikilinks]]` Graph & Revision History**: Link cards with `[[Title]]` or `[[docId]]` to browse outgoing links, backlinks, and related cards; every edit records up to 20 version snapshots with one-click lossless rollback and duplicate-write guard.\n- **Optional Vector & Rerank Upgrade + Portable JSON Backup**: Configure OpenAI-compatible, Ollama, SiliconFlow, DashScope, or Jina models to unlock hybrid BM25 + vector RRF search; export/import portable secret-free JSON backups anytime.\n- **Local MCP Server (9 Annotated Tools) & Direct HTTP Query**: Non-blocking startup with `0600` local file permissions, Streamable HTTP (`/mcp`, `/mcp/room/<roomId>`, `/mcp/kb/<slug>`), Legacy SSE, stdio bridge, direct `POST /query` endpoint, and 9 MCP tools with standard `readOnlyHint`/`destructiveHint` annotations including `kb_batch_get` and `kb_get_gaps`.",
+        "zh-CN": "面向 CodexHost Desktop 与 CH Web 的轻量零依赖「外脑知识库」插件（Node 22+ 原生 SQLite + FTS5），融合 MaxKB、QMD、OpenViking 与 Basic Memory 等开源项目实践，坚持索引优先、按需读取。\n\n- **零配置外脑索引 + 真实 FTS5 BM25 检索**：无需配置向量模型或重型解析器，直接导入 PDF、Markdown、TXT、目录或拖拽上传文件；以结构化「外脑索引卡」保存并同步生成可读 `.index.md`，内置 SQLite FTS5 `bm25()` 排序、意图消歧（`intent`）、标签/扩展名过滤与知识库级 Agent 上下文（`agentContext`）。\n- **知识缺口雷达与自动闭环**：群聊与命中测试中的 0 命中/低分查询自动沉淀为「待补齐知识缺口」，在管理台和群聊右侧栏支持一键补建索引卡或发起 CodexHost 会话协助补齐，保存后自动闭环消除。\n- **双向 `[[wikilinks]]` 知识图谱与修订历史**：支持在摘要/备注中通过 `[[文档标题]]` 或 `[[docId]]` 建立互链，自动计算正向引用、反向链接与相关文档；每次修改保留最近 20 版快照，支持一键无损回滚与写入防重保护。\n- **可选向量/重排平滑升级 + 便携无密钥 JSON 备份**：配置 OpenAI 兼容 / Ollama / 硅基流动 / 通义千问 / Jina 模型即可升级为 BM25 + 向量 RRF 混合检索；支持一键导出与导入不含密钥的便携 JSON 备份。\n- **独立本地 MCP（9 工具权限标注）与轻量直调 `POST /query`**：非阻塞 `activate` 启动加固与 `0600` 权限保护，提供 Streamable HTTP（`/mcp`、`/mcp/room/<roomId>`、`/mcp/kb/<slug>`）、Legacy SSE、stdio 桥接与轻量 `POST /query` 直调接口，9 个 MCP 工具完整标注 `readOnlyHint`/`destructiveHint`（含批量读取 `kb_batch_get` 与缺口拉取 `kb_get_gaps`）。"
+      },
+      "author": "lonehsigle",
+      "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "tools",
+        "integrations"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.1.0/icon.png",
+      "screenshots": [
+        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.1.0/screenshot-main.png",
+        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.1.0/screenshot-hittest.png"
+      ],
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.1.0/group-knowledge-base-v1.1.0.zip",
+      "sha256": "a2e87d2bfdd7a5e15f8d870930f0c3c50b3dc47a0e3ea045524417ace76d1791",
+      "slots": [],
+      "publishedAt": "2026-12-16T09:21:59Z",
+      "updatedAt": "2026-12-16T09:21:59Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-16T09:21:59Z",
+          "notes": "## v1.1.0 — BM25, Knowledge Gaps, Wikilinks Graph, Revisions & Non-Blocking Startup\n\n结合 MaxKB、QMD、OpenViking、Basic Memory 与 mcp-memory-service 等社区开源项目实践，对 `group-knowledge-base` 进行了全面能力与稳定性升级（100% 向下兼容 `v1.0.0` 本地 SQLite 数据与接口，依旧零第三方依赖、LGPL-3.0-only）。\n\n### 核心新增与优化\n\n- **真实 SQLite FTS5 `bm25()` 排序 + 检索增强**\n  - 升级本地检索为 SQLite FTS5 真实 `bm25()` 融合排序（含小语料库低 IDF 防下溢校准），消除批量加载分段的 N+1 查询；\n  - 新增 `intent` 消歧意图加权、`tags` / `ext` / `parseMode` 元数据过滤、单知识库可调 `keywordWeight` / `defaultMinScore` 以及温和 `hitCount` 热点加权；\n  - 新增知识库级 **Agent Context (`agentContext`)** 协作指令，随每次检索结果与 Markdown 自动注入群聊 Agent。\n- **知识缺口雷达（Knowledge Gap Radar）与自动闭环**\n  - 0 命中或低分（`< 0.22`）检索自动去重记录至 `search_gaps` 并累计频次；\n  - 管理台「命中测试与缺口」页及 CH Web 群聊右侧栏均可直接查看并一键「补建索引卡」或「会话补齐」，保存新卡后自动闭环消除对应缺口。\n- **`[[wikilinks]]` 双向知识图谱与修订历史回滚**\n  - 支持在索引卡摘要/备注中使用 `[[文档标题]]` 或 `[[docId]]` 建立互链，自动计算正向引用、反向链接与相关文档并在详情抽屉无缝跨卡跳转；\n  - 每次更新自动留存快照（每卡保留最近 20 版），支持一键无损回滚与写入相似度防重保护（默认拦截并返回候选 `docId`，`force: true` 可强制新建）。\n- **MCP 9 工具权限标注 + 轻量直调 `POST /query`**\n  - 全部 9 个 MCP 工具补齐标准 `annotations`（`readOnlyHint` / `destructiveHint` / `idempotentHint` / `openWorldHint`）；\n  - 新增批量读卡 `kb_batch_get`、知识缺口拉取 `kb_get_gaps`、`kb_read_content` 行号片段（支持 `docId:start:max` 简写）及 `kb_feedback` 备注；\n  - 新增轻量直调端点 `POST /query`、`POST /query/room/<roomId>`、`POST /query/kb/<slug>`，方便脚本/Hook 无需 MCP 握手直接检索。\n- **便携 JSON 备份、非阻塞启动加固与体验打磨**\n  - 支持一键导出/导入不含任何 API 密钥的便携 JSON 知识库备份；\n  - `activate(ctx)` 改为同步非阻塞注册 + 后台异步初始化，彻底杜绝 Host 启动超时；本地 SQLite 与 `mcp-runtime.json` 强制收紧为 `0600` 权限；\n  - CH Web 群聊右侧栏新增 `--dsw-alias-*` 变量回退与 `MutationObserver` 自动同步深色主题/双语，管理台支持 `/` 聚焦搜索与 `Esc` 关闭抽屉。\n\n### 验证\n- 9/9 自动化单元与集成测试通过（零配置外脑、BM25+向量/重排、图谱/修订/备份、MCP 9 工具、非阻塞慢启动回归、0600 权限）；\n- 全套浏览器端到端交互实测通过（0 未捕获页面异常）；\n- 静态安全扫描与插件包校验通过（`group-knowledge-base-v1.1.0.zip`）。",
+          "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.1.0"
+        },
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-16T08:25:16Z",
+          "notes": "## 外脑知识库 (MCP) v1.0.0 — 首个正式版本\n\n面向 CodexHost Desktop 与 CH Web 群聊的独立外接知识库扩展（`manifestVersion: 2`，`LGPL-3.0-only` 开源）。\n\n### 核心能力\n- **零配置外脑索引模式（默认）**：无需配置向量模型即可导入 PDF、Markdown、TXT、本地目录与拖拽上传文件；对 PDF 不做重解析，以结构化「外脑索引卡」新建保存，并自动同步生成可读 `.index.md` / `INDEX.md` 与原文件健康检测。\n- **CodexHost 会话协助导入**：零第三方 API Key，自动桥接本机已就绪的 CodexHost 会话 Agent 辅助阅读 PDF/Markdown、起草索引卡、支持追加指令多轮微调并一键入库。\n- **可选向量与重排模型平滑升级**：支持配置 OpenAI 兼容 / Ollama / SiliconFlow / DashScope / Jina 等 Embedding 与 Rerank 模型，自动升级为 FTS5 + 向量 RRF 混合检索，支持 Markdown 智能分段与 MaxKB 风格命中测试。\n- **独立本地 MCP 服务与群聊按需挂载**：内置 `127.0.0.1:39745` 本地 MCP 服务（Streamable HTTP / Legacy SSE / stdio 桥接），支持 `/mcp`、`/mcp/room/<roomId>` 与 `/mcp/kb/<slug>` 三种接入粒度、7 个精炼外脑 MCP 工具与 CH Web 群聊右侧栏常驻面板。\n\n---\n\n### English Highlights\n- **Zero-Config External Brain Mode**: Import PDF/Markdown/TXT/directories without configuring an embedding model or heavy parser. Files are saved as structured Index Cards with `.index.md` mirrors and source health checks.\n- **Session-Assisted Indexing**: Reuse local CodexHost sessions (no extra LLM keys) to read files, draft index cards, iterate with follow-up prompts, and save atomically.\n- **Optional Vector & Rerank Upgrade**: Add any OpenAI-compatible, Ollama, SiliconFlow, DashScope, or Jina embedding/rerank model for hybrid FTS5 + vector RRF search and MaxKB-style Hit Test.\n- **Standalone Local MCP Server**: Exposes 7 external-brain tools over Streamable HTTP, Legacy SSE, and stdio bridge with per-group mounting and CH Web right-sidebar integration.\n- **License**: `LGPL-3.0-only` (includes `LICENSE` and `COPYING.GPL-3.0.txt`).",
+          "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
       "id": "group-memory",
       "version": "1.3.0",
       "name": {
@@ -2118,7 +2177,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 26,
-      "downloads": 673,
+      "downloads": 676,
       "categories": [
         "workflow",
         "tools",
@@ -3536,7 +3595,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 642,
+      "downloads": 644,
       "categories": [
         "workflow",
         "interface"
@@ -3720,7 +3779,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 40,
-      "downloads": 10551,
+      "downloads": 10554,
       "categories": [
         "interface",
         "workflow"
@@ -3801,7 +3860,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14355,
+      "downloads": 14372,
       "categories": [
         "interface",
         "workflow"
@@ -3874,7 +3933,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 484,
+      "downloads": 486,
       "categories": [
         "tools",
         "workflow"
