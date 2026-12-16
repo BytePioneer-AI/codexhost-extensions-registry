@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T02:32:22.113Z",
+  "generatedAt": "2026-12-16T02:42:29.737Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -203,7 +203,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 382,
+      "downloads": 383,
       "categories": [
         "workflow",
         "tools"
@@ -472,7 +472,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 5,
-      "downloads": 89,
+      "downloads": 91,
       "categories": [
         "workflow"
       ],
@@ -552,7 +552,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 13,
-      "downloads": 877,
+      "downloads": 878,
       "categories": [
         "analytics",
         "interface"
@@ -677,7 +677,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 8,
-      "downloads": 58,
+      "downloads": 59,
       "categories": [
         "tools",
         "workflow"
@@ -739,7 +739,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 19,
-      "downloads": 693,
+      "downloads": 695,
       "categories": [
         "interface",
         "workflow"
@@ -871,7 +871,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 4,
-      "downloads": 49,
+      "downloads": 50,
       "categories": [
         "interface",
         "appearance"
@@ -941,7 +941,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 13,
-      "downloads": 472,
+      "downloads": 473,
       "categories": [
         "appearance",
         "interface"
@@ -1019,7 +1019,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 70,
+      "downloads": 71,
       "categories": [
         "appearance",
         "interface"
@@ -2044,7 +2044,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 5,
-      "downloads": 55,
+      "downloads": 56,
       "categories": [
         "workflow",
         "tools"
@@ -2118,7 +2118,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 25,
-      "downloads": 650,
+      "downloads": 652,
       "categories": [
         "workflow",
         "tools",
@@ -2277,7 +2277,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 9,
-      "downloads": 65,
+      "downloads": 66,
       "categories": [
         "tools",
         "workflow"
@@ -2471,7 +2471,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 54,
+      "downloads": 56,
       "categories": [
         "integrations",
         "tools",
@@ -2628,7 +2628,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 653,
+      "downloads": 655,
       "categories": [
         "integrations",
         "tools",
@@ -2756,7 +2756,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 5,
-      "downloads": 100,
+      "downloads": 101,
       "categories": [
         "interface"
       ],
@@ -2813,7 +2813,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 11,
-      "downloads": 540,
+      "downloads": 541,
       "categories": [
         "interface"
       ],
@@ -2939,7 +2939,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 4,
-      "downloads": 113,
+      "downloads": 115,
       "categories": [
         "appearance",
         "workflow",
@@ -3089,7 +3089,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 10,
-      "downloads": 321,
+      "downloads": 322,
       "categories": [
         "appearance",
         "interface",
@@ -3173,7 +3173,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 12,
-      "downloads": 343,
+      "downloads": 344,
       "categories": [
         "workflow",
         "tools"
@@ -3536,7 +3536,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 625,
+      "downloads": 626,
       "categories": [
         "workflow",
         "interface"
@@ -3655,7 +3655,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 4,
-      "downloads": 37,
+      "downloads": 38,
       "categories": [
         "interface"
       ],
@@ -3720,7 +3720,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 40,
-      "downloads": 10462,
+      "downloads": 10472,
       "categories": [
         "interface",
         "workflow"
@@ -3801,7 +3801,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14071,
+      "downloads": 14072,
       "categories": [
         "interface",
         "workflow"
@@ -3874,7 +3874,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 446,
+      "downloads": 451,
       "categories": [
         "tools",
         "workflow"
@@ -3990,7 +3990,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 17,
-      "downloads": 1123,
+      "downloads": 1124,
       "categories": [
         "workflow",
         "tools"
@@ -4213,7 +4213,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 4,
-      "downloads": 219,
+      "downloads": 220,
       "categories": [
         "appearance",
         "interface"
