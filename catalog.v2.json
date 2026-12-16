@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T00:26:53.993Z",
+  "generatedAt": "2026-12-16T00:31:55.073Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -676,8 +676,8 @@
       },
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
-      "stars": 7,
-      "downloads": 55,
+      "stars": 8,
+      "downloads": 56,
       "categories": [
         "tools",
         "workflow"
@@ -870,8 +870,8 @@
       },
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
-      "stars": 3,
-      "downloads": 48,
+      "stars": 4,
+      "downloads": 49,
       "categories": [
         "interface",
         "appearance"
@@ -941,7 +941,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 12,
-      "downloads": 470,
+      "downloads": 471,
       "categories": [
         "appearance",
         "interface"
@@ -2118,7 +2118,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 25,
-      "downloads": 642,
+      "downloads": 643,
       "categories": [
         "workflow",
         "tools",
@@ -3720,7 +3720,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 39,
-      "downloads": 10416,
+      "downloads": 10418,
       "categories": [
         "interface",
         "workflow"
@@ -3801,7 +3801,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 16,
-      "downloads": 14038,
+      "downloads": 14043,
       "categories": [
         "interface",
         "workflow"
@@ -3874,7 +3874,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 424,
+      "downloads": 428,
       "categories": [
         "tools",
         "workflow"
