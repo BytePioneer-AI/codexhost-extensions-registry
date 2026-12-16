@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T16:10:15.153Z",
+  "generatedAt": "2026-12-16T16:14:11.479Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -280,7 +280,6 @@
       },
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
-      "stars": 2,
       "downloads": 44,
       "categories": [
         "workflow",
@@ -3873,7 +3872,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14465,
+      "downloads": 14466,
       "categories": [
         "interface",
         "workflow"
