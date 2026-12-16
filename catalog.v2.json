@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T18:57:35.820Z",
+  "generatedAt": "2026-12-16T19:41:50.813Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3244,7 +3244,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 12,
+      "stars": 13,
       "downloads": 348,
       "categories": [
         "workflow",
