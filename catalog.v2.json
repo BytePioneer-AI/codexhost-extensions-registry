@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T22:32:11.141Z",
+  "generatedAt": "2026-12-16T23:17:30.431Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -203,7 +203,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 383,
+      "downloads": 384,
       "categories": [
         "workflow",
         "tools"
@@ -362,7 +362,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 4,
-      "downloads": 14,
+      "downloads": 15,
       "categories": [
         "interface",
         "workflow"
@@ -1664,7 +1664,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 1,
-      "downloads": 83,
+      "downloads": 84,
       "categories": [
         "interface",
         "tools"
@@ -2190,7 +2190,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 27,
-      "downloads": 707,
+      "downloads": 708,
       "categories": [
         "workflow",
         "tools",
@@ -2470,7 +2470,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 2,
-      "downloads": 39,
+      "downloads": 40,
       "categories": [
         "tools",
         "integrations"
@@ -2543,7 +2543,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 57,
+      "downloads": 58,
       "categories": [
         "integrations",
         "tools",
@@ -2623,7 +2623,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 10,
-      "downloads": 281,
+      "downloads": 282,
       "categories": [
         "integrations",
         "tools"
@@ -3608,7 +3608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 659,
+      "downloads": 660,
       "categories": [
         "workflow",
         "interface"
@@ -3792,7 +3792,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 41,
-      "downloads": 10622,
+      "downloads": 10623,
       "categories": [
         "interface",
         "workflow"
