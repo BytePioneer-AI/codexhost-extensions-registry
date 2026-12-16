@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T17:08:18.804Z",
+  "generatedAt": "2026-12-16T17:11:45.659Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -552,7 +552,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 14,
-      "downloads": 884,
+      "downloads": 885,
       "categories": [
         "analytics",
         "interface"
@@ -2190,7 +2190,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 27,
-      "downloads": 704,
+      "downloads": 705,
       "categories": [
         "workflow",
         "tools",
@@ -3608,7 +3608,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 657,
+      "downloads": 658,
       "categories": [
         "workflow",
         "interface"
