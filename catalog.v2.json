@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T10:52:37.389Z",
+  "generatedAt": "2026-12-16T10:56:55.723Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2028,18 +2028,18 @@
     },
     {
       "id": "group-knowledge-base",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "name": {
         "en": "External Brain Knowledge Base (MCP)",
         "zh-CN": "外脑知识库 (MCP)"
       },
       "description": {
-        "en": "Mount external knowledge bases into CodexHost Group Chat via a local MCP server. Works zero-config in index-first mode (PDF/Markdown without heavy parsing) with FTS5 BM25, knowledge-gap radar, [[wikilinks]] graph, revision history, and CodexHost session-assisted indexing.",
-        "zh-CN": "以独立本地 MCP 服务为 CodexHost 群聊挂载外脑知识库：零解析导入 PDF/Markdown 建索引卡，内置 FTS5 BM25 检索、知识缺口雷达、[[wikilinks]] 双向图谱、修订历史回滚与 CodexHost 会话协助整理，配置向量模型后平滑升级混合语义检索。"
+        "en": "Standalone MCP External Brain for CodexHost Group Chat: mount local folders or drag-drop .zip/.tar.gz archives out of the box, collaborate seamlessly with Group Memory (conflict-free nav card sync, override alerts, one-click memory promotion), and enjoy zero-parse PDF/Markdown indexing with FTS5 BM25 & optional vectors.",
+        "zh-CN": "面向 CodexHost 群聊的独立 MCP 外脑知识库：支持本机文件夹挂载/增量同步与 .zip/.tar.gz 压缩包拖拽开箱即用，与群记忆（group-memory）深度三层脑联动（导航卡零冲突同步、纠错覆盖预警、高价值记忆一键沉淀），默认零配置零解析导入 PDF/Markdown 并可平滑升级向量检索。"
       },
       "details": {
-        "en": "An index-first External Brain knowledge base extension for CodexHost Desktop and CH Web, inspired by MaxKB, QMD, OpenViking, and Basic Memory while staying lightweight and zero-dependency (Node 22+ native SQLite + FTS5).\n\n- **Zero-Config External Brain Mode & FTS5 BM25**: Import local PDF, Markdown, TXT, directories, or drag-and-drop files without configuring any embedding model or heavy parser. Files are saved as structured Index Cards with readable `.index.md` mirrors and searched via real SQLite FTS5 `bm25()` + intent disambiguation + metadata filters + per-KB Agent Context.\n- **Knowledge Gap Radar & Closed Loop**: Low-score or zero-hit searches are automatically logged as Knowledge Gaps in both the Hit Test console and the Group Chat right sidebar, allowing one-click index card creation or CodexHost session-assisted filling that auto-resolves the gap.\n- **Bidirectional `[[wikilinks]]` Graph & Revision History**: Link cards with `[[Title]]` or `[[docId]]` to browse outgoing links, backlinks, and related cards; every edit records up to 20 version snapshots with one-click lossless rollback and duplicate-write guard.\n- **Optional Vector & Rerank Upgrade + Portable JSON Backup**: Configure OpenAI-compatible, Ollama, SiliconFlow, DashScope, or Jina models to unlock hybrid BM25 + vector RRF search; export/import portable secret-free JSON backups anytime.\n- **Local MCP Server (9 Annotated Tools) & Direct HTTP Query**: Non-blocking startup with `0600` local file permissions, Streamable HTTP (`/mcp`, `/mcp/room/<roomId>`, `/mcp/kb/<slug>`), Legacy SSE, stdio bridge, direct `POST /query` endpoint, and 9 MCP tools with standard `readOnlyHint`/`destructiveHint` annotations including `kb_batch_get` and `kb_get_gaps`.",
-        "zh-CN": "面向 CodexHost Desktop 与 CH Web 的轻量零依赖「外脑知识库」插件（Node 22+ 原生 SQLite + FTS5），融合 MaxKB、QMD、OpenViking 与 Basic Memory 等开源项目实践，坚持索引优先、按需读取。\n\n- **零配置外脑索引 + 真实 FTS5 BM25 检索**：无需配置向量模型或重型解析器，直接导入 PDF、Markdown、TXT、目录或拖拽上传文件；以结构化「外脑索引卡」保存并同步生成可读 `.index.md`，内置 SQLite FTS5 `bm25()` 排序、意图消歧（`intent`）、标签/扩展名过滤与知识库级 Agent 上下文（`agentContext`）。\n- **知识缺口雷达与自动闭环**：群聊与命中测试中的 0 命中/低分查询自动沉淀为「待补齐知识缺口」，在管理台和群聊右侧栏支持一键补建索引卡或发起 CodexHost 会话协助补齐，保存后自动闭环消除。\n- **双向 `[[wikilinks]]` 知识图谱与修订历史**：支持在摘要/备注中通过 `[[文档标题]]` 或 `[[docId]]` 建立互链，自动计算正向引用、反向链接与相关文档；每次修改保留最近 20 版快照，支持一键无损回滚与写入防重保护。\n- **可选向量/重排平滑升级 + 便携无密钥 JSON 备份**：配置 OpenAI 兼容 / Ollama / 硅基流动 / 通义千问 / Jina 模型即可升级为 BM25 + 向量 RRF 混合检索；支持一键导出与导入不含密钥的便携 JSON 备份。\n- **独立本地 MCP（9 工具权限标注）与轻量直调 `POST /query`**：非阻塞 `activate` 启动加固与 `0600` 权限保护，提供 Streamable HTTP（`/mcp`、`/mcp/room/<roomId>`、`/mcp/kb/<slug>`）、Legacy SSE、stdio 桥接与轻量 `POST /query` 直调接口，9 个 MCP 工具完整标注 `readOnlyHint`/`destructiveHint`（含批量读取 `kb_batch_get` 与缺口拉取 `kb_get_gaps`）。"
+        "en": "An index-first External Brain knowledge base extension for CodexHost Desktop and CH Web, built on pure Node 22+ native SQLite (FTS5 `bm25()`) and native `node:zlib` with zero third-party runtime dependencies.\n\n- **Out-of-the-Box Folder & Archive Import (`.zip` / `.tar.gz` / `.tgz` / `.tar`)**: Mount any local directory (zero file copying, incremental sync that preserves human notes/problems, and missing-file tracking), pick/drag-drop entire folders via browser, or unpack `.zip`/`.tar.gz` archives safely (pure native decompression with Zip Slip & Zip Bomb protection and automatic junk skipping). Automatically generates a Folder MOC overview card with bidirectional `[[wikilinks]]` to every file.\n- **Three-Tier Brain Collaboration with Group Memory (`group-memory`)**:\n  - *Conflict-Free Navigation Card Sync*: Projects a compact `<!-- group-kb:... -->` External Brain directory into CodexHost Group Shared Memory while preserving `<!-- group-memory:... -->` and manual notes byte-for-byte (with 4 KiB budget check & one-click removal).\n  - *Read-Only Unified Recall & Override Alerts*: Safely reads sibling `group-memory` SQLite (strictly read-only, room-isolated) during `kb_search` & Hit Test to surface latest `[correction]`/`[rule]`/`[decision]` overrides above older docs.\n  - *Bidirectional Warm ↔ Cold Flow*: Promote high-value, 4 KiB-overflow, or decaying group memories into permanent External Brain index cards, auto-resolve Knowledge Gaps using `group-memory` clues in one click, and distill any index card into a single-line rule directly captured by `group-memory`.\n- **Zero-Config External Brain Mode & FTS5 BM25**: Import PDF/Markdown/TXT without configuring any embedding model or heavy PDF parser, with readable `.index.md` mirrors, `[[wikilinks]]` graph, 20-version revision rollback, Knowledge Gap Radar, CodexHost session-assisted indexing, optional Embedding/Rerank hybrid RRF upgrade, and portable secret-free JSON backup.\n- **Local MCP Server (9 Annotated Tools) & Direct `POST /query`**: Non-blocking startup, `0600` local file permissions, Streamable HTTP (`/mcp`, `/mcp/room/<roomId>`, `/mcp/kb/<slug>`), Legacy SSE, stdio bridge, and direct HTTP `/query`.",
+        "zh-CN": "面向 CodexHost Desktop 与 CH Web 的轻量零依赖「外脑知识库」插件（纯 Node 22+ 原生 SQLite FTS5 与 `node:zlib`），默认零配置零解析即可使用，并与群记忆深度协同构建「即时共享记忆 → 增强记忆库 → 外脑知识库」三层脑架构。\n\n- **文件夹目录与压缩包开箱即用（`.zip` / `.tar.gz` / `.tgz` / `.tar`）**：支持一键挂载本机文件夹（零复制原文件、一键增量同步且保留人工备注/关联问题）、浏览器直接选择或拖拽整个文件夹、以及纯原生零依赖解包 `.zip`/`.tar.gz`（防 Zip Slip 路径穿越与 Zip Bomb，自动过滤 `.DS_Store`/`__MACOSX`/`.git`）；入库后自动生成含全部子文件 `[[wikilinks]]` 双向互链的目录总览图谱卡（Folder MOC），含 PDF 时支持一键转交 CodexHost 会话补全摘要与页码。\n- **与群记忆（`group-memory`）深度三层脑联动**：\n  - *外脑导航卡零冲突同步*：采用独立标记段 `<!-- group-kb:... -->` 将本群已挂载外脑目录安全写入群共享记忆，逐字节保留人工笔记与 `<!-- group-memory:... -->` 段落，内置 4 KiB 字节预算可视化与一键撤回。\n  - *只读联合召回与纠错覆盖预警*：`kb_search`、命中测试与群聊右侧栏自动只读联查同机 `group-memory`（严格按群隔离），命中最新「纠错/规则/决策」时在顶部醒目预警，避免群聊 Agent 照搬过期 PDF/文档。\n  - *温记忆 ↔ 冷外脑双向流转*：提供「从群记忆沉淀」抽屉，自动识别高赞、置顶、4 KiB 溢出与衰减条目一键升格归档；知识缺口雷达自动反查群记忆线索并支持一键补齐闭环；外脑卡片支持一键「提炼红线」复制单行规则供 `group-memory` 自动收录。\n- **零配置外脑索引 + FTS5 BM25 + 会话协助与可选向量升级**：PDF 零解析按页码大纲直读，支持 `.index.md` 同步镜像、`[[wikilinks]]` 双向知识图谱、20 版修订历史回滚、CodexHost 原生会话多轮协助建卡、便携无密钥 JSON 备份，配置 Embedding/Rerank 模型后平滑升级为 BM25 + 向量 RRF 混合检索。\n- **独立本地 MCP（9 工具权限标注）与轻量直调 `POST /query`**：非阻塞启动与 `0600` 权限保护，提供 Streamable HTTP（`/mcp`、`/mcp/room/<roomId>`、`/mcp/kb/<slug>`）、Legacy SSE、stdio 桥接与轻量 `POST /query` 直调接口。"
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
@@ -2051,16 +2051,16 @@
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.1.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.2.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.1.0/screenshot-main.png",
-        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.1.0/screenshot-hittest.png"
+        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.2.0/screenshot-main.png",
+        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.2.0/screenshot-hittest.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.1.0/group-knowledge-base-v1.1.0.zip",
-      "sha256": "a2e87d2bfdd7a5e15f8d870930f0c3c50b3dc47a0e3ea045524417ace76d1791",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.2.0/group-knowledge-base-v1.2.0.zip",
+      "sha256": "efaad52629a6f92bb8953953491ccfa9d34fba9c36ee2ec8ca1ea6f71aa3d038",
       "slots": [],
       "publishedAt": "2026-12-16T09:21:59Z",
-      "updatedAt": "2026-12-16T09:21:59Z",
+      "updatedAt": "2026-12-16T10:52:02Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2072,6 +2072,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-12-16T10:52:02Z",
+          "notes": "## v1.2.0 — 文件夹/压缩包开箱即用 & 群记忆三层脑深度联动\n\n在保持 **纯 Node 22.5+ 零第三方依赖**、**100% 向下兼容 `v1.0.0`/`v1.1.0` 本地数据与接口** 与 **LGPL-3.0-only** 协议的前提下，`v1.2.0` 重点围绕**群聊长期记忆协同**与**目录/压缩包零门槛批量接入**两大场景完成核心能力升级。\n\n### 核心新增与优化\n\n#### 1. 与群记忆（`group-memory` / 群共享记忆）的三层脑协作联动\n- **群共享记忆零冲突自动同步外脑导航卡**\n  - 新增独立标记区块 `<!-- group-kb:v1:<gap>:<sha256> --> ... <!-- group-kb:end -->`，将知识库总览、高频目录与 MCP 检索指令一键同步或撤回至 CodexHost 群共享记忆；\n  - 完整保留原生 `<!-- group-memory:... -->` 块与所有人工笔记，内置 4 KiB 共享记忆预算实时检测，避免互相覆盖或超限。\n- **同机只读桥接 `group-memory` SQLite：联合召回与红线纠错预警**\n  - 新增纯只读桥接层（严格 `readOnly: true` 短句柄，严禁写库，严格按 `roomId` 跨群隔离）；\n  - 外脑检索（管理台命中测试、群聊右侧栏与 MCP `kb_search` / `POST /query`）自动联合查询同群近期 `[correction]` / `[rule]` / `[decision]` 条目，命中冲突或纠错时在顶部弹出醒目预警，提醒 Agent 以最新群规覆盖旧版文档。\n- **温记忆 → 冷外脑双向沉淀闭环**\n  - 新增「从群记忆沉淀」抽屉：自动识别高赞、置顶、4 KiB 溢出或触发衰减预警的群记忆条目，支持一键升格为永久外脑索引卡；\n  - 知识缺口雷达自动反查同群 `group-memory` 线索，支持一键带线索补齐外脑索引卡并关闭缺口。\n- **冷外脑 → 温记忆红线提炼**\n  - 索引卡详情与列表新增「提炼红线」按钮，一键生成并复制严格匹配 `group-memory` `extract()` 正则的单行群规，粘贴到群聊即可被群记忆自动捕获。\n\n#### 2. 文件夹目录 & 压缩包开箱即用批量导入与托管\n- **本机文件夹零复制挂载 + 一键增量同步**\n  - 直接填写或选择本机文件夹路径，递归扫描支持格式（Markdown / TXT / JSON / YAML / CSV / 代码 / PDF 等）生成索引卡，不复制原文件；\n  - 随时一键「增量同步」：新增文件自动建卡、变更文件刷新大纲与原文摘要同时保留人工备注与关联问题、已移除文件标记 `missing` 保留历史可追溯。\n- **浏览器文件夹选择与拖放递归读取**\n  - 导入抽屉支持浏览器直接选择整个文件夹（`<input webkitdirectory>`）或直接将本地文件夹拖入上传区（`webkitGetAsEntry()` 递归解析目录树），零额外配置即可成批导入。\n- **零依赖原生压缩包解包（`.zip` / `.tar.gz` / `.tgz` / `.tar`）**\n  - 基于 Node 22 原生 `Buffer` + `node:zlib` 纯内置实现，支持 Store/Deflate ZIP 与 POSIX/USTAR/PAX/GNU TAR；\n  - 内置 Zip Slip 路径穿越防护、Zip Bomb 解压倍率/体积上限保护，自动过滤 `.DS_Store`、`__MACOSX`、`.git`、`node_modules` 等噪声文件。\n- **自动生成目录图谱总览卡（Folder MOC）**\n  - 每个导入的文件夹或压缩包自动生成一张汇总目录结构与全部子文件 `[[wikilinks]]` 互链的 Folder MOC 索引卡；\n  - MCP `kb_get_doc_index` 读取 MOC 卡时自动附带有效子文件清单 `folderChildren`（自动过滤 `missing` 项）；含未解析 PDF 时自动提供一键转交 CodexHost 会话补全摘要与页码定位。\n\n### 验证\n- **13/13** 自动化单元与集成测试全部通过（覆盖零配置外脑、BM25+向量/重排、图谱/修订/备份、MCP 9 工具、本机目录挂载与增量同步、`.zip`/`.tar.gz` 原生解包与安全防护、群记忆只读桥接/跨群隔离/纠错预警/导航卡零冲突同步与撤回）；\n- 全套真实浏览器端到端交互实测通过（7 组核心业务路径全绿、0 未捕获页面异常，已更新高清界面截图）；\n- 静态安全扫描与插件包校验通过（`group-knowledge-base-v1.2.0.zip`，无任何违禁 API 与外部依赖）。",
+          "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.2.0"
+        },
         {
           "version": "1.1.0",
           "publishedAt": "2026-12-16T09:21:59Z",
@@ -3780,7 +3786,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 40,
-      "downloads": 10562,
+      "downloads": 10563,
       "categories": [
         "interface",
         "workflow"
