@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T01:11:46.929Z",
+  "generatedAt": "2026-12-16T01:16:43.133Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -551,7 +551,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 12,
+      "stars": 13,
       "downloads": 877,
       "categories": [
         "analytics",
@@ -677,7 +677,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 8,
-      "downloads": 57,
+      "downloads": 58,
       "categories": [
         "tools",
         "workflow"
@@ -739,7 +739,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 19,
-      "downloads": 688,
+      "downloads": 689,
       "categories": [
         "interface",
         "workflow"
@@ -940,8 +940,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 12,
-      "downloads": 471,
+      "stars": 13,
+      "downloads": 472,
       "categories": [
         "appearance",
         "interface"
@@ -1993,7 +1993,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "analytics",
         "interface"
@@ -3535,7 +3535,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
-      "stars": 12,
+      "stars": 13,
       "downloads": 621,
       "categories": [
         "workflow",
@@ -3719,7 +3719,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 39,
+      "stars": 40,
       "downloads": 10431,
       "categories": [
         "interface",
@@ -3800,7 +3800,7 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 16,
+      "stars": 17,
       "downloads": 14045,
       "categories": [
         "interface",
@@ -3989,7 +3989,7 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 16,
+      "stars": 17,
       "downloads": 1122,
       "categories": [
         "workflow",
