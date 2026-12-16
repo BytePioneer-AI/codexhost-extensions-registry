@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T14:32:22.455Z",
+  "generatedAt": "2026-12-16T14:51:46.161Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1025,7 +1025,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 71,
+      "downloads": 72,
       "categories": [
         "appearance",
         "interface"
@@ -1502,7 +1502,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
       "stars": 6,
-      "downloads": 241,
+      "downloads": 242,
       "categories": [
         "tools"
       ],
@@ -1925,7 +1925,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "integrations",
         "workflow",
@@ -2406,7 +2406,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 1,
-      "downloads": 30,
+      "downloads": 31,
       "categories": [
         "interface"
       ],
@@ -3245,7 +3245,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 12,
-      "downloads": 346,
+      "downloads": 347,
       "categories": [
         "workflow",
         "tools"
@@ -3792,7 +3792,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 40,
-      "downloads": 10597,
+      "downloads": 10600,
       "categories": [
         "interface",
         "workflow"
@@ -3872,7 +3872,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "downloads": 14446,
+      "stars": 17,
+      "downloads": 14450,
       "categories": [
         "interface",
         "workflow"
@@ -3945,7 +3946,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 499,
+      "downloads": 500,
       "categories": [
         "tools",
         "workflow"
