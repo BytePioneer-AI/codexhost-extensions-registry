@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T07:06:37.220Z",
+  "generatedAt": "2026-12-17T07:11:54.937Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -877,7 +877,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 4,
-      "downloads": 54,
+      "downloads": 55,
       "categories": [
         "interface",
         "appearance"
@@ -3948,7 +3948,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14871,
+      "downloads": 14872,
       "categories": [
         "interface",
         "workflow"
