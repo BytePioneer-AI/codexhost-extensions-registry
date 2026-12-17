@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T22:01:57.910Z",
+  "generatedAt": "2026-12-17T22:12:24.860Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -472,7 +472,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 7,
-      "downloads": 111,
+      "downloads": 112,
       "categories": [
         "workflow"
       ],
@@ -626,7 +626,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 11,
-      "downloads": 84,
+      "downloads": 85,
       "categories": [
         "tools",
         "workflow"
@@ -890,7 +890,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 14,
-      "downloads": 501,
+      "downloads": 502,
       "categories": [
         "appearance",
         "interface"
@@ -2024,7 +2024,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 7,
-      "downloads": 98,
+      "downloads": 99,
       "categories": [
         "workflow",
         "tools"
@@ -2104,7 +2104,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 28,
-      "downloads": 752,
+      "downloads": 753,
       "categories": [
         "workflow",
         "tools",
@@ -2263,7 +2263,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 9,
-      "downloads": 78,
+      "downloads": 79,
       "categories": [
         "tools",
         "workflow"
@@ -3674,7 +3674,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10777,
+      "downloads": 10778,
       "categories": [
         "interface",
         "workflow"
