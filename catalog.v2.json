@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T03:06:53.663Z",
+  "generatedAt": "2026-12-17T03:12:01.967Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2050,7 +2050,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "workflow",
         "tools",
@@ -2533,41 +2533,41 @@
     },
     {
       "id": "mcp-gateway",
-      "version": "0.8.2",
+      "version": "0.9.0",
       "name": {
         "en": "MCP Unified Gateway",
         "zh-CN": "MCP 聚合网关"
       },
       "description": {
-        "en": "Group MCP servers, HTTP APIs, local CLI commands, RSS/Atom/Reddit feeds and Agent Skills behind one local MCP endpoint. Supports CLI argument templates, a multi-source Skills Marketplace, native MCP Prompts, category isolation, live Official MCP Registry search, per-tool toggles and sync to 23+ AI clients.",
-        "zh-CN": "将 MCP、HTTP API、本地 CLI、RSS/Atom/Reddit 订阅源与 Agent Skills 聚合到一个本地 MCP 网关。支持 CLI 参数模板、多源 Skills 市场、原生 MCP Prompts、RSS 聚合、分类隔离、本机扫描、官方 MCP Registry 检索、单工具开关与 23+ AI 客户端同步。"
+        "en": "Group MCP servers, HTTP APIs, local CLI commands, RSS/Atom/Reddit feeds and Agent Skills behind one local MCP endpoint. Features MCP Tool Annotations, global/header read-only safety mode, smart output compression, stdio idle sleep, /mcp/u/<slug> direct upstream routing, project-level MCP config sync, and 25+ AI clients.",
+        "zh-CN": "将 MCP、HTTP API、本地 CLI、RSS/Atom/Reddit 订阅源与 Agent Skills 聚合到一个本地 MCP 网关。支持 MCP 工具注解透传与只读安全模式、结果智能压缩省流、stdio 空闲休眠、单上游直连路由、项目级配置一键写入与 25+ AI 客户端同步。"
       },
       "details": {
-        "en": "## Overview\n\n**MCP Unified Gateway** aggregates any upstream MCP servers (`stdio`, `Streamable HTTP`, `SSE`), arbitrary HTTP APIs (form, cURL paste, or OpenAPI 3 import), RSS/Atom/JSON/Reddit feeds, and **Agent Skills** (curated presets, `skills.sh`, GitHub repos, custom JSON indexes, and local AI clients) under your own custom categories, exposing **one unified local Streamable HTTP MCP endpoint** — available in both CodexHost Web primary sidebar and Codex Desktop plugin pages.\n\n### Highlights\n\n- **Skills Marketplace & Unified MCP Output**: Browse and install Agent Skills across Built-in Curated presets, `skills.sh`, official GitHub repos (`anthropics/skills`, `openai/skills`, `vercel-labs/agent-skills`), custom GitHub/JSON index sources, or paste any repo/URL directly — plus one-click local scan & consolidation from `~/.claude/skills`, `~/.codex/skills`, `~/.cursor/skills`, etc. Regardless of how many Skills are installed, the gateway exposes only **3 fixed read-only MCP tools** (`skills_list`, `skills_get`, `skills_read_file` with strict path/symlink sandbox) alongside **native MCP Prompts (`skill_<slug>`)** and strict `/mcp/c/<slug>` category isolation.\n- **Mode A RSS Aggregation with Strict Category Isolation**: Manage dozens of RSS 2.0 / Atom / JSON Feed / Reddit feeds without inflating context — only 3 fixed tools (`rss_list_feeds`, `rss_fetch_feeds`, `rss_fetch_item`) with TTL caching, Reddit `.json` enrichment, SSRF protection, and OPML import/export.\n- **Search & Add MCP in Seconds**: Built-in 22 curated presets + live Official MCP Registry search (`version=latest`, official-first ranking) + smart resolver for pasted remote URLs, `@scope/pkg`, npm/PyPI links, and GitHub `owner/repo`.\n- **Per-Tool Instant Switch & Token Savings**: Toggle any tool inline or inside the slide-out drawer with live context token estimates and per-turn token savings across progressive discovery mode.\n- **One-Click Local Consolidation & 23+ AI Clients Sync**: Pull existing MCPs and Skills from installed AI clients and write the single unified gateway to 23+ clients with master-detail management, inline path editing, native config preview, and backup snapshot preview.\n- **Security & Diagnostics**: Instant missing `${ENV_VAR}` badges on cards, secret-redacted config export by default, zero-config CodexHost session doc parsing, live OAuth 2.1 browser sign-in, and keyboard shortcuts (`/`, `N`, `R`, `Esc`).",
-        "zh-CN": "## 功能简介\n\n**MCP 聚合网关（MCP Unified Gateway）** 可以把市面上任意上游 MCP（`stdio`、`Streamable HTTP`、`SSE`）、任意普通 HTTP API（表单、粘贴 cURL 一键解析、OpenAPI 3 导入）、任意 RSS / Atom / JSON Feed / Reddit 订阅源以及 **Agent Skills**（内置多源聚合市场 + 本机 AI 客户端扫描收拢 + 自建托管）统一收拢并自由分类，聚合为**本机唯一一个 Streamable HTTP MCP 网关**，同时支持 **CodexHost Web 左侧一级侧边栏直达**与 **Codex Desktop 插件页面**。\n\n### 核心特性\n\n- **Skills 聚合市场与统一 MCP 输出中心**：内置精选离线市场 + `skills.sh` + GitHub 官方仓库（`anthropics/skills`、`openai/skills`、`vercel-labs/agent-skills`）+ 自定义 GitHub/JSON 索引源，支持搜索框直接粘贴仓库/链接智能识别与安装前只读预览、一键扫描收拢本机 `~/.claude/skills` / `~/.codex/skills` / `~/.cursor/skills` 等目录中的 Skills，并提供正文与附属文件可视化编辑；无论安装多少 Skill，对外恒定仅暴露 **3 个安全只读聚合工具**（`skills_list`、`skills_get`、`skills_read_file`，严格沙箱防路径穿越与符号链接逃逸）与 **原生 MCP Prompts（`skill_<slug>`）**，且完整支持 `/mcp/c/<slug>` 分类作用域硬隔离。\n- **模式 A 轻量 RSS 聚合与分类硬隔离**：无论管理多少条 RSS 2.0 / Atom / JSON Feed / Reddit 订阅源，对外恒定仅暴露 3 个精炼聚合工具（`rss_list_feeds`、`rss_fetch_feeds`、`rss_fetch_item`），内置内存 TTL 缓存、Reddit `.json` 增强、SSRF 防护与 OPML 批量导入导出。\n- **按名称搜索与官方 MCP Registry 即时接入**：内置 22 款高频精选预设 + 实时检索官方 MCP Registry + 智能地址解析与单行 Stdio 命令自动拆解。\n- **单工具即时开关与上下文 Token 省流估算**：在卡片或右侧抽屉内一键开关任意单个工具，实时估算每工具 Token 消耗及渐进式发现模式每轮节省的上下文 Token。\n- **本机扫描收拢 & 23+ AI 客户端主从分栏同步**：一键扫描并收拢本机已有 AI 客户端中的 MCP 与 Skills，支持 23 个内置目标主从分栏同步、行内路径编辑、原生配置预览与备份快照源码预览。\n- **安全诊断与快捷效率**：卡片即时告警未定义的 `${ENV_VAR}` 环境变量、配置导出默认 `<REDACTED>` 脱敏、免填 API Key 的 CodexHost 会话智能导入、OAuth 2.1 浏览器实时授权，以及 `/`、`N`、`R`、`Esc` 高效快捷键。"
+        "en": "## Overview\n\n**MCP Unified Gateway** aggregates any upstream MCP servers (`stdio`, `Streamable HTTP`, `SSE`), arbitrary HTTP APIs (form, cURL paste, or OpenAPI 3 import), RSS/Atom/JSON/Reddit feeds, and **Agent Skills** (curated presets, `skills.sh`, GitHub repos, custom JSON indexes, and local AI clients) under your own custom categories, exposing **one unified local Streamable HTTP MCP endpoint** — available in both CodexHost Web primary sidebar and Codex Desktop plugin pages.\n\n### Highlights\n\n- **Skills Marketplace & Unified MCP Output**: Browse and install Agent Skills across Built-in Curated presets, `skills.sh`, official GitHub repos (`anthropics/skills`, `openai/skills`, `vercel-labs/agent-skills`), custom GitHub/JSON index sources, or paste any repo/URL directly — plus one-click local scan & consolidation from `~/.claude/skills`, `~/.codex/skills`, `~/.cursor/skills`, etc. Regardless of how many Skills are installed, the gateway exposes only **3 fixed read-only MCP tools** (`skills_list`, `skills_get`, `skills_read_file` with strict path/symlink sandbox) alongside **native MCP Prompts (`skill_<slug>`)** and strict `/mcp/c/<slug>` category isolation.\n- **Mode A RSS Aggregation with Strict Category Isolation**: Manage dozens of RSS 2.0 / Atom / JSON Feed / Reddit feeds without inflating context — only 3 fixed tools (`rss_list_feeds`, `rss_fetch_feeds`, `rss_fetch_item`) with TTL caching, Reddit `.json` enrichment, SSRF protection, and OPML import/export.\n- **Search & Add MCP in Seconds**: Built-in 22 curated presets + live Official MCP Registry search (`version=latest`, official-first ranking) + smart resolver for pasted remote URLs, `@scope/pkg`, npm/PyPI links, and GitHub `owner/repo`.\n- **Per-Tool Instant Switch & Token Savings**: Toggle any tool inline or inside the slide-out drawer with live context token estimates and per-turn token savings across progressive discovery mode.\n- **Tool Annotations, Read-Only Safety & Smart Output Compression**: Full MCP 2025-03-26 `annotations` passthrough & semantic inference (`readOnlyHint`, `destructiveHint`, `idempotentHint`, `openWorldHint`), one-click Global Read-Only Mode (or per-request `X-MCP-Read-Only: 1` header), and budget-aware structured JSON / head+tail text compression with saved-character telemetry.\n- **Idle stdio Sleep, Single-Upstream Routing & Project-Level Sync**: Auto-reap idle `stdio` child processes after configurable timeout, expose dedicated `/mcp/u/<slug>` direct upstream endpoints, sync to **25+ AI clients** (including DeepSeek Desktop/Web Cordis YAML), and write project-level `.mcp.json` / `.cursor/mcp.json` / `.vscode/mcp.json` / `.codex/config.toml` / `opencode.json` in one click.\n- **Observability & Diagnostics**: Real-time call metrics cards, status/keyword audit log filtering, enhanced `/health` metrics, instant missing `${ENV_VAR}` badges on cards, secret-redacted config export by default, zero-config CodexHost session doc parsing, live OAuth 2.1 browser sign-in, and keyboard shortcuts (`/`, `N`, `R`, `Esc`).",
+        "zh-CN": "## 功能简介\n\n**MCP 聚合网关（MCP Unified Gateway）** 可以把市面上任意上游 MCP（`stdio`、`Streamable HTTP`、`SSE`）、任意普通 HTTP API（表单、粘贴 cURL 一键解析、OpenAPI 3 导入）、任意 RSS / Atom / JSON Feed / Reddit 订阅源以及 **Agent Skills**（内置多源聚合市场 + 本机 AI 客户端扫描收拢 + 自建托管）统一收拢并自由分类，聚合为**本机唯一一个 Streamable HTTP MCP 网关**，同时支持 **CodexHost Web 左侧一级侧边栏直达**与 **Codex Desktop 插件页面**。\n\n### 核心特性\n\n- **Skills 聚合市场与统一 MCP 输出中心**：内置精选离线市场 + `skills.sh` + GitHub 官方仓库（`anthropics/skills`、`openai/skills`、`vercel-labs/agent-skills`）+ 自定义 GitHub/JSON 索引源，支持搜索框直接粘贴仓库/链接智能识别与安装前只读预览、一键扫描收拢本机 `~/.claude/skills` / `~/.codex/skills` / `~/.cursor/skills` 等目录中的 Skills，并提供正文与附属文件可视化编辑；无论安装多少 Skill，对外恒定仅暴露 **3 个安全只读聚合工具**（`skills_list`、`skills_get`、`skills_read_file`，严格沙箱防路径穿越与符号链接逃逸）与 **原生 MCP Prompts（`skill_<slug>`）**，且完整支持 `/mcp/c/<slug>` 分类作用域硬隔离。\n- **模式 A 轻量 RSS 聚合与分类硬隔离**：无论管理多少条 RSS 2.0 / Atom / JSON Feed / Reddit 订阅源，对外恒定仅暴露 3 个精炼聚合工具（`rss_list_feeds`、`rss_fetch_feeds`、`rss_fetch_item`），内置内存 TTL 缓存、Reddit `.json` 增强、SSRF 防护与 OPML 批量导入导出。\n- **按名称搜索与官方 MCP Registry 即时接入**：内置 22 款高频精选预设 + 实时检索官方 MCP Registry + 智能地址解析与单行 Stdio 命令自动拆解。\n- **单工具即时开关与上下文 Token 省流估算**：在卡片或右侧抽屉内一键开关任意单个工具，实时估算每工具 Token 消耗及渐进式发现模式每轮节省的上下文 Token。\n- **MCP 工具注解透传、只读安全模式与结果智能压缩省流**：完整透传并语义推导 MCP 2025-03-26 工具 `annotations`（`readOnlyHint` / `destructiveHint` / `idempotentHint` / `openWorldHint`）；支持全局只读安全模式与单请求头 `X-MCP-Read-Only: 1` 动态拦截非只读/高危/CLI 工具；内置保结构 JSON 压缩与纯文本头尾截断省流引擎并实时统计节省字符与估算 Token。\n- **上游 stdio 空闲休眠、单上游直连路由与项目级配置同步**：无在途请求超时后自动休眠回收空闲 `stdio` 子进程释放内存；新增单上游直连端点 `/mcp/u/<id-or-slug>` 实现工具级精准隔离；内置同步目标扩至 **25 款 AI 客户端**（新增 DeepSeek Desktop / Web Cordis YAML），并支持一键向任意代码仓库写入 `.mcp.json`、`.cursor/mcp.json`、`.vscode/mcp.json`、`.codex/config.toml` 与 `opencode.json`。\n- **可观测性升级、单工具开关与安全诊断**：调试台新增调用总数/成功率/平均耗时/压缩省流 4 项实时指标卡与日志状态/关键词筛选，`/health` 暴露运行指标；支持单工具即时开关、卡片 `${ENV_VAR}` 缺失告警、默认 `<REDACTED>` 脱敏导出、免填 API Key 的 CodexHost 会话智能导入、OAuth 2.1 浏览器实时授权及 `/`、`N`、`R`、`Esc` 快捷键。"
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 61,
+      "downloads": 62,
       "categories": [
         "integrations",
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.8.2/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.9.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.8.2/preview-catalog.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.8.2/preview-targets.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.8.2/preview-smart-import.png",
-        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.8.2/preview-dark-drawer.png"
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.9.0/preview-catalog.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.9.0/preview-targets.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.9.0/preview-smart-import.png",
+        "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.9.0/preview-dark-drawer.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.8.2/mcp-gateway-0.8.2.zip",
-      "sha256": "2f831824f4a4f776190e98f3a451beb549e13c7505d4a7d631be4d227c42edb2",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/download/v0.9.0/mcp-gateway-0.9.0.zip",
+      "sha256": "ae20950326a1996af3f3232ed3c4bf02c7da9ce9272de9eb679bcadc48b0f456",
       "slots": [],
       "publishedAt": "2026-12-05T06:12:53Z",
-      "updatedAt": "2026-12-16T10:44:36Z",
+      "updatedAt": "2026-12-17T03:10:19Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2579,6 +2579,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.9.0",
+          "publishedAt": "2026-12-17T03:10:19Z",
+          "notes": "## v0.9.0 — MCP 工具注解与只读安全模式、输出智能压缩省流、stdio 空闲休眠、单上游直连与项目级同步\n\n本版本借鉴 GitHub 生态标杆项目（`samanhappy/mcphub`、`metatool-ai/metamcp`、`headroomlabs-ai/headroom`、`ErkundenSie/codexhost-mcp-hub`）的安全治理、上下文压缩与工程运维实践，保持**零外部依赖、纯 Node 22 ESM**，带来五大核心升级：\n\n### 1. MCP 2025-03-26 工具注解（Tool Annotations）全链路透传与只读安全模式\n- 探测上游 MCP、保存/导入快照、构建聚合目录以及通过 `tools/list`、`hub_search_tools`、`hub_describe_tool` 返回时，全链路保留并清洗标准 `annotations`（`title`、`readOnlyHint`、`destructiveHint`、`idempotentHint`、`openWorldHint`）。\n- 为自定义 HTTP API（`GET/HEAD` 自动标记只读、`DELETE` 标记高危、`PUT` 标记幂等）、本地 CLI、RSS 聚合工具与 Skills 聚合工具自动推导语义注解，并在卡片与工具详情抽屉展示直观的「只读 / 高危」徽章。\n- 网关新增**全局只读安全模式**（`gateway.readOnlyMode`）与**单请求动态只读请求头**（`X-MCP-Read-Only: 1`）：开启后严格拦截所有未声明 `readOnlyHint: true` 或声明了 `destructiveHint: true` 的工具及本地 CLI 调用，并在审计日志记录拦截详情；顶栏同步展示醒目的「只读模式」安全徽章。\n\n### 2. 工具返回结果智能压缩省流引擎\n- 新增 `gateway.maxToolOutputChars` 配置，支持在「网关与存储」一键切换 `关闭 / 16K / 32K / 64K` 或自定义上限。\n- 超限时自动对 JSON 文本执行**保结构智能裁剪**（截断超长数组并附省略提示对象、缩短超长字符串字段，确保输出仍为合法可解析 JSON），对纯文本执行**头尾保留 + 中间省略**裁剪，并在调试台、审计日志与 `/health` 实时展示节省字符数（`savedChars`）与估算节省 Token。\n\n### 3. 上游 `stdio` 子进程空闲自动休眠回收 + 单上游直连端点 `/mcp/u/<id-or-slug>`\n- 新增 `gateway.stdioIdleTimeoutSec`（默认 `600` 秒，设为 `0` 关闭），后台定时回收无在途请求的空闲 `stdio` 子进程释放本机内存，下次调用时按需无缝重新拉起。\n- 新增单上游直连端点 `/mcp/u/<id-or-slug>`，严格隔离并直出该上游 MCP 下的启用工具（拒绝越权调用其他上游/API/CLI 工具）；「一键复制配置」与「项目级配置写入」作用域下拉框同步支持选择任意单上游直连端点。\n\n### 4. 内置 AI 客户端扩至 25 款 + 项目级 MCP 配置一键写入\n- 新增 **DeepSeek Desktop**（`~/.dsh/profiles/desktop/cordis.patch.yml`，支持 `DSH_HOME`）与 **DeepSeek Web**（`~/.dsh/profiles/web/cordis.patch.yml`）两款内置客户端，泛化注释保留型 YAML 局部补丁引擎以原生支持 `dsh-cordis-yaml`（`mcp-manager:` 节点）配置读写。\n- 「一键分发与同步」新增**「项目级 MCP 配置一键写入」**工作台：指定任意代码仓库目录即可多选一键写入或移除 `.mcp.json`（Claude Code）、`.cursor/mcp.json`（Cursor）、`.vscode/mcp.json`（VS Code）、`.codex/config.toml`（Codex）与 `opencode.json`（OpenCode），支持总入口、分类直连或单上游直连作用域并自动备份原文件。\n\n### 5. 可观测性指标与日志多维筛选升级\n- 「调试与日志」顶部新增 4 项实时可观测性卡片（近期调用总数、调用成功率、平均耗时、输出压缩省流字符/估算 Token 与活跃 `stdio` 连接数）；审计日志支持按状态（全部 / 成功 / 失败）与关键词实时筛选，触发压缩的记录展示绿色省流徽章。\n- `GET /health` 同步增强，返回 `readOnlyMode`、`maxToolOutputChars`、`stdioIdleTimeoutSec`、`activeStdioConnections`、`totalCalls`、`errorCalls` 与 `savedChars`。",
+          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.9.0"
+        },
         {
           "version": "0.8.2",
           "publishedAt": "2026-12-16T10:44:36Z",
@@ -2602,12 +2608,6 @@
           "publishedAt": "2026-12-10T08:40:12Z",
           "notes": "## 0.7.2 更新内容\n\n- **后端端口冲突结构化诊断**：本地网关监听失败时自动记录结构化 `errorCode`（如 `EADDRINUSE` / `EACCES`），在端口被占用时自动探测本机下一个可用空闲端口 `suggestedPort`。\n- **全局启动异常诊断横幅与一键恢复**：\n  - 网关启动异常时在所有标签页顶部醒目展示诊断横幅，端口冲突场景明确提示占用端口号与排查建议，并展示原始错误信息。\n  - 提供**「一键改用空闲端口」**、**「重试启动」**与**「前往网关设置」**快捷操作。\n  - 顶栏状态徽章在端口冲突时升级为可点击的「端口 {port} 冲突」，悬浮可看完整报错，点击直达网关设置页。\n  - 设置页错误区同步升级为友好中英双语冲突提示。\n- **验证**：17/17 单元测试通过，已完成桌面端与 390px 移动端真实浏览器端到端实测，静态安全扫描 0 告警。",
           "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.7.2"
-        },
-        {
-          "version": "0.7.1",
-          "publishedAt": "2026-12-10T08:15:13Z",
-          "notes": "## v0.7.1 — Skills 多源聚合市场与统一 MCP 输出中心\n\n本版本在 `v0.7.0` 全新 **Skills 多源聚合市场与统一 MCP 输出中心** 基础上，修复内置「Security Audit Checklist」模板说明措辞触发 CodexHost 官方扩展市场 `Function constructor` 静态扫描正则误报的问题，确保自动校验与插件市场目录同步顺利通过。\n\n### 核心能力一览（承接 v0.7.0）\n- **Skills 多源聚合市场与本地托管**：整合内置精选离线市场、`skills.sh`、GitHub 官方仓库（`anthropics/skills`、`openai/skills`、`vercel-labs/agent-skills`）、自定义 GitHub/JSON 索引源与本机 AI 客户端（`~/.claude/skills`、`~/.codex/skills`、`~/.cursor/skills` 等）一键扫描收拢，支持搜索框直接粘贴仓库/链接智能识别与安装前只读预览。\n- **固定 3 工具 + 原生 MCP Prompts 与分类硬隔离**：无论安装多少个 Skill，对外恒定仅暴露 3 个安全只读聚合工具（`skills_list`、`skills_get`、`skills_read_file`，严格沙箱防路径穿越与符号链接逃逸）及原生 MCP Prompts（`skill_<slug>`），并完整执行 `/mcp/c/<slug>` 分类作用域硬隔离。\n- **全新「Skills 市场」工作台与全量配置迁移**：含 5 个右侧抽屉、「分类与工具」治理整合、中英双语、移动端无溢出适配，以及支持脱敏的 `bundle/export` & `bundle/import`。",
-          "url": "https://github.com/lonehsigle/codexhost-mcp-gateway/releases/tag/v0.7.1"
         }
       ]
     },
@@ -2706,7 +2706,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 674,
+      "downloads": 675,
       "categories": [
         "integrations",
         "tools",
@@ -3798,7 +3798,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10668,
+      "downloads": 10675,
       "categories": [
         "interface",
         "workflow"
@@ -3879,7 +3879,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14629,
+      "downloads": 14632,
       "categories": [
         "interface",
         "workflow"
@@ -4150,6 +4150,7 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
+      "stars": 1,
       "downloads": 17,
       "categories": [
         "workflow",
