@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T17:07:26.727Z",
+  "generatedAt": "2026-12-17T17:12:11.744Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -552,7 +552,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 14,
-      "downloads": 893,
+      "downloads": 894,
       "categories": [
         "analytics",
         "interface"
@@ -2104,7 +2104,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 28,
-      "downloads": 749,
+      "downloads": 750,
       "categories": [
         "workflow",
         "tools",
@@ -3108,7 +3108,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 14,
-      "downloads": 353,
+      "downloads": 354,
       "categories": [
         "workflow",
         "tools"
@@ -3755,7 +3755,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 15372,
+      "downloads": 15382,
       "categories": [
         "interface",
         "workflow"
@@ -3951,7 +3951,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 18,
-      "downloads": 1144,
+      "downloads": 1145,
       "categories": [
         "workflow",
         "tools"
@@ -4248,6 +4248,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 1,
+      "downloads": 1,
       "categories": [
         "tools",
         "integrations",
