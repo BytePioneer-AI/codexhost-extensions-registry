@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T02:41:47.029Z",
+  "generatedAt": "2026-12-17T02:47:20.567Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -472,7 +472,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 7,
-      "downloads": 100,
+      "downloads": 101,
       "categories": [
         "workflow"
       ],
@@ -745,7 +745,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 22,
-      "downloads": 731,
+      "downloads": 732,
       "categories": [
         "interface",
         "workflow"
@@ -1316,7 +1316,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 4,
-      "downloads": 116,
+      "downloads": 117,
       "categories": [
         "tools",
         "workflow"
@@ -2122,7 +2122,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 6,
-      "downloads": 71,
+      "downloads": 72,
       "categories": [
         "workflow",
         "tools"
@@ -2355,7 +2355,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 9,
-      "downloads": 71,
+      "downloads": 72,
       "categories": [
         "tools",
         "workflow"
@@ -3797,8 +3797,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 41,
-      "downloads": 10661,
+      "stars": 42,
+      "downloads": 10662,
       "categories": [
         "interface",
         "workflow"
@@ -3879,7 +3879,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14586,
+      "downloads": 14601,
       "categories": [
         "interface",
         "workflow"
@@ -4372,7 +4372,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 3,
-      "downloads": 84,
+      "downloads": 85,
       "categories": [
         "tools",
         "workflow"
