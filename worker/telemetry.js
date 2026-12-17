@@ -1777,6 +1777,41 @@ export async function recordReleaseDownloadD1(
   };
 }
 
+export function formatCompactBadgeCount(value) {
+  const n = Number(value);
+  if (!Number.isFinite(n) || n <= 0) return "0";
+  if (n >= 1_000_000) {
+    const m = (n / 1_000_000).toFixed(1).replace(/\.0$/u, "");
+    return `${m}M`;
+  }
+  if (n >= 10_000) {
+    return `${Math.floor(n / 1_000)}k`;
+  }
+  if (n >= 1_000) {
+    const k = (n / 1_000).toFixed(1).replace(/\.0$/u, "");
+    return `${k}k`;
+  }
+  return String(Math.floor(n));
+}
+
+export async function readMirrorReleaseDownloadsTotalD1(db) {
+  if (!db) return null;
+  try {
+    await ensureReleaseDownloadsTableD1(db);
+    const row = await db
+      .prepare(
+        `SELECT COALESCE(SUM(downloads), 0) AS total
+         FROM release_downloads_daily
+         WHERE source != 'github'`,
+      )
+      .first();
+    const total = Number(row?.total);
+    return Number.isFinite(total) && total >= 0 ? Math.floor(total) : 0;
+  } catch {
+    return null;
+  }
+}
+
 function buildEmptyReleaseDownloadsOverview(dayList) {
   return {
     summary: {

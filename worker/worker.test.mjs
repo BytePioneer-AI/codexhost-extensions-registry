@@ -1448,3 +1448,137 @@ test("readRegistryState falls back to GitHub raw blob API when GraphQL truncates
     },
   );
 });
+
+function createBadgeMockD1({ mirrorDownloads = 0, initialMeta = null } = {}) {
+  const meta = new Map();
+  if (initialMeta) {
+    meta.set("downloads-badge-snapshot", JSON.stringify(initialMeta));
+  }
+  return {
+    meta,
+    prepare(sql) {
+      const normalized = sql.replace(/\s+/g, " ").trim();
+      let bound = [];
+      const stmt = {
+        bind(...args) {
+          bound = args;
+          return stmt;
+        },
+        async run() {
+          if (normalized.startsWith("INSERT INTO worker_meta")) {
+            meta.set(bound[0], bound[1]);
+          }
+          return { success: true };
+        },
+        async first() {
+          if (normalized.includes("FROM release_downloads_daily")) {
+            return { total: mirrorDownloads };
+          }
+          if (normalized.includes("FROM worker_meta")) {
+            const val = meta.get(bound[0]);
+            return val === undefined ? null : { value: val };
+          }
+          return null;
+        },
+        async all() {
+          return { results: [] };
+        },
+      };
+      return stmt;
+    },
+    async batch(stmts) {
+      return Promise.all(stmts.map((s) => s.run()));
+    },
+  };
+}
+
+test("GET /badges/downloads.json aggregates paginated GitHub Releases, npm, and non-GitHub D1 mirror downloads with caching and fallback", async () => {
+  const edgeCache = createMockEdgeCache();
+  const db = createBadgeMockD1({ mirrorDownloads: 24500 });
+  let githubCalls = 0;
+  let npmCalls = 0;
+
+  await withMockedGlobals(
+    {
+      cachesValue: { default: edgeCache },
+      fetchImpl: async (url) => {
+        const target = String(url);
+        if (target.includes("/repos/BytePioneer-AI/codex-host/releases?per_page=100&page=1")) {
+          githubCalls += 1;
+          const page1 = Array.from({ length: 100 }, () => ({
+            assets: [{ download_count: 1000 }],
+          }));
+          return Response.json(page1);
+        }
+        if (target.includes("/repos/BytePioneer-AI/codex-host/releases?per_page=100&page=2")) {
+          githubCalls += 1;
+          return Response.json([{ assets: [{ download_count: 14000 }] }]);
+        }
+        if (target.startsWith("https://api.npmjs.org/downloads/point/2025-01-01:")) {
+          npmCalls += 1;
+          return Response.json({ downloads: 42120 });
+        }
+        throw new Error(`Unexpected fetch: ${target}`);
+      },
+    },
+    async () => {
+      const env = { GITHUB_TOKEN: "test-token", STATS_DB: db };
+      const ctx1 = makeCtx();
+      const res1 = await worker.fetch(
+        new Request("https://ext-stats.chost.dev/badges/downloads.json"),
+        env,
+        ctx1,
+      );
+      await ctx1.flush();
+      assert.equal(res1.status, 200);
+      assert.equal(res1.headers.get("Cache-Control"), "public, max-age=1800, s-maxage=1800");
+      assert.equal(res1.headers.get("Access-Control-Allow-Origin"), "*");
+      const body1 = await res1.json();
+      // 114,000 (GitHub) + 42,120 (npm) + 24,500 (mirror) = 180,620 -> "180k"
+      assert.deepEqual(body1, {
+        schemaVersion: 1,
+        label: "downloads",
+        message: "180k",
+        color: "444c56",
+        cacheSeconds: 1800,
+      });
+      assert.equal(githubCalls, 2);
+      assert.equal(npmCalls, 1);
+
+      const saved = JSON.parse(db.meta.get("downloads-badge-snapshot"));
+      assert.equal(saved.github, 114000);
+      assert.equal(saved.npm, 42120);
+      assert.equal(saved.mirror, 24500);
+      assert.equal(saved.total, 180620);
+
+      // Second request hits Edge Cache with zero upstream calls.
+      const res2 = await worker.fetch(
+        new Request("https://ext-stats.chost.dev/badges/downloads.json"),
+        env,
+      );
+      assert.equal(res2.status, 200);
+      assert.deepEqual(await res2.json(), body1);
+      assert.equal(githubCalls, 2);
+      assert.equal(npmCalls, 1);
+    },
+  );
+
+  // When GitHub and npm fail later, falls back to persisted D1 snapshot cleanly without dropping total.
+  const freshCache = createMockEdgeCache();
+  await withMockedGlobals(
+    {
+      cachesValue: { default: freshCache },
+      fetchImpl: async () => new Response("upstream error", { status: 503 }),
+    },
+    async () => {
+      const res = await worker.fetch(
+        new Request("https://ext-stats.chost.dev/badges/downloads.json"),
+        { STATS_DB: db },
+      );
+      assert.equal(res.status, 200);
+      assert.equal(res.headers.get("Cache-Control"), "public, max-age=120, s-maxage=120");
+      const body = await res.json();
+      assert.equal(body.message, "180k");
+    },
+  );
+});

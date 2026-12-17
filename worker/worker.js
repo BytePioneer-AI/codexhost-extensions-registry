@@ -4,6 +4,7 @@ import {
   clearDashboardSessionCookie,
   computeDailySponsorVisitorHash,
   createDashboardSessionCookie,
+  formatCompactBadgeCount,
   isAutomatedDownloadRequest,
   isAutomatedSponsorRequest,
   isDashboardAuthenticated,
@@ -20,6 +21,7 @@ import {
   readBoundedJson,
   readExtensionLikesD1,
   readExtensionStatsD1,
+  readMirrorReleaseDownloadsTotalD1,
   readRoleLikesD1,
   readWorkerMetaD1,
   recordExtensionInstallD1,
@@ -58,6 +60,16 @@ const mirrorProbeMaxMemEntries = 256;
 const latestReleaseCacheControl = "public, max-age=300, s-maxage=300";
 const latestReleaseStaleCacheControl = "public, max-age=30, s-maxage=30";
 const latestReleaseMetaKey = "last-latest-release";
+const downloadsBadgeCacheControl = "public, max-age=1800, s-maxage=1800";
+const downloadsBadgeStaleCacheControl = "public, max-age=120, s-maxage=120";
+const downloadsBadgeMetaKey = "downloads-badge-snapshot";
+const downloadsBadgeCacheSeconds = 1800;
+const downloadsBadgeFallbackFloor = 156000;
+const githubReleasesListBaseUrl =
+  "https://api.github.com/repos/BytePioneer-AI/codex-host/releases?per_page=100";
+const githubReleasesMaxPages = 10;
+const npmDownloadsPackage = "@codexhost/cli";
+const npmDownloadsStartDate = "2025-01-01";
 const installScriptCacheControl = "public, max-age=300, s-maxage=300";
 const releaseUpstreamTimeoutMs = 4500;
 const githubLatestReleaseUrl =
@@ -966,6 +978,139 @@ async function resolveLatestReleasePayload(origin, env = {}, ctx) {
   return { payload: null, cachedResponse: null, stale: false };
 }
 
+async function fetchGitHubTotalReleaseDownloads(token) {
+  let total = 0;
+  for (let page = 1; page <= githubReleasesMaxPages; page += 1) {
+    const releases = await fetchGitHubPublicJson(`${githubReleasesListBaseUrl}&page=${page}`, token);
+    if (!Array.isArray(releases)) {
+      return null;
+    }
+    for (const release of releases) {
+      if (!Array.isArray(release?.assets)) continue;
+      for (const asset of release.assets) {
+        const count = Number(asset?.download_count);
+        if (Number.isFinite(count) && count > 0) {
+          total += Math.floor(count);
+        }
+      }
+    }
+    if (releases.length < 100) break;
+  }
+  return total;
+}
+
+async function fetchNpmLifetimeDownloads(nowMs = Date.now()) {
+  const endDate = utcDayString(nowMs);
+  const endpoint = `https://api.npmjs.org/downloads/point/${npmDownloadsStartDate}:${endDate}/${npmDownloadsPackage}`;
+  try {
+    const response = await fetchWithTimeout(
+      endpoint,
+      {
+        headers: {
+          Accept: "application/json",
+          "User-Agent": "codexhost-extensions-registry-worker",
+        },
+        redirect: "follow",
+      },
+      releaseUpstreamTimeoutMs,
+    );
+    if (!response.ok) {
+      await response.body?.cancel?.().catch(() => {});
+      return null;
+    }
+    const payload = await response.json();
+    const downloads = Number(payload?.downloads);
+    return Number.isFinite(downloads) && downloads >= 0 ? Math.floor(downloads) : null;
+  } catch {
+    return null;
+  }
+}
+
+async function resolveDownloadsBadgeResponse(origin, env = {}, ctx) {
+  const cache = getDefaultCache();
+  const cacheKey = new Request(`${origin}/badges/downloads.json`, { method: "GET" });
+  if (cache) {
+    try {
+      const cached = await cache.match(cacheKey);
+      if (cached) return cached;
+    } catch {
+      // Fall through to live aggregation if Edge Cache is unavailable.
+    }
+  }
+
+  const token = env.GITHUB_TOKEN?.trim();
+  const db = env.STATS_DB ?? null;
+  const [githubLive, npmLive, mirrorLive, stored] = await Promise.all([
+    fetchGitHubTotalReleaseDownloads(token),
+    fetchNpmLifetimeDownloads(),
+    readMirrorReleaseDownloadsTotalD1(db),
+    db ? readWorkerMetaD1(db, downloadsBadgeMetaKey) : Promise.resolve(null),
+  ]);
+
+  const prevGithub =
+    typeof stored?.github === "number" && Number.isFinite(stored.github) && stored.github >= 0
+      ? Math.floor(stored.github)
+      : 0;
+  const prevNpm =
+    typeof stored?.npm === "number" && Number.isFinite(stored.npm) && stored.npm >= 0
+      ? Math.floor(stored.npm)
+      : 0;
+  const prevMirror =
+    typeof stored?.mirror === "number" && Number.isFinite(stored.mirror) && stored.mirror >= 0
+      ? Math.floor(stored.mirror)
+      : 0;
+
+  const hasAnyLive = githubLive !== null || npmLive !== null || mirrorLive !== null;
+  const hasStored = prevGithub + prevNpm + prevMirror > 0;
+
+  const github = githubLive !== null ? Math.max(githubLive, prevGithub) : prevGithub;
+  const npm = npmLive !== null ? Math.max(npmLive, prevNpm) : prevNpm;
+  const mirror = mirrorLive !== null ? Math.max(mirrorLive, prevMirror) : prevMirror;
+  const rawTotal = github + npm + mirror;
+  const total = hasAnyLive || hasStored ? rawTotal : downloadsBadgeFallbackFloor;
+  const isFresh = githubLive !== null && npmLive !== null;
+
+  const badgePayload = {
+    schemaVersion: 1,
+    label: "downloads",
+    message: formatCompactBadgeCount(total),
+    color: "444c56",
+    cacheSeconds: downloadsBadgeCacheSeconds,
+  };
+
+  const response = json(badgePayload, 200, {
+    "Cache-Control": isFresh ? downloadsBadgeCacheControl : downloadsBadgeStaleCacheControl,
+  });
+
+  if (cache) {
+    const putPromise = Promise.resolve(cache.put(cacheKey, response.clone())).catch(() => {});
+    if (ctx?.waitUntil) {
+      ctx.waitUntil(putPromise);
+    } else {
+      await putPromise;
+    }
+  }
+
+  if (db && hasAnyLive) {
+    const snapshot = {
+      schemaVersion: 1,
+      github,
+      npm,
+      mirror,
+      total,
+      updatedAt: new Date().toISOString(),
+    };
+    const persistPromise = writeWorkerMetaD1(db, downloadsBadgeMetaKey, snapshot);
+    if (ctx?.waitUntil) {
+      ctx.waitUntil(persistPromise);
+    } else {
+      await persistPromise;
+    }
+  }
+
+  return response;
+}
+
 async function fetchInstallScriptText() {
   try {
     const response = await fetchWithTimeout(
@@ -1160,6 +1305,19 @@ export default {
           "X-Download-Source": effectiveSource,
         },
       });
+    }
+
+    if (pathname === "/badges/downloads.json") {
+      if (method !== "GET" && method !== "HEAD") {
+        return json({ error: "Method not allowed" }, 405, {
+          Allow: "GET, HEAD, OPTIONS",
+          "Cache-Control": "no-store",
+        });
+      }
+      const badgeResponse = await resolveDownloadsBadgeResponse(url.origin, env, ctx);
+      return method === "HEAD"
+        ? new Response(null, { status: badgeResponse.status, headers: badgeResponse.headers })
+        : badgeResponse;
     }
 
     if (pathname === "/release/latest.json") {
