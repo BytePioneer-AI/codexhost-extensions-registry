@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T08:01:43.687Z",
+  "generatedAt": "2026-12-17T08:12:10.476Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -552,7 +552,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 14,
-      "downloads": 890,
+      "downloads": 892,
       "categories": [
         "analytics",
         "interface"
@@ -683,7 +683,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 10,
-      "downloads": 72,
+      "downloads": 74,
       "categories": [
         "tools",
         "workflow"
@@ -745,7 +745,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 22,
-      "downloads": 740,
+      "downloads": 741,
       "categories": [
         "interface",
         "workflow"
@@ -1850,7 +1850,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 141,
+      "downloads": 142,
       "categories": [
         "appearance",
         "interface"
@@ -1999,7 +1999,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 21,
+      "downloads": 22,
       "categories": [
         "analytics",
         "interface"
@@ -2128,7 +2128,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 7,
-      "downloads": 81,
+      "downloads": 83,
       "categories": [
         "workflow",
         "tools"
@@ -2208,7 +2208,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 27,
-      "downloads": 735,
+      "downloads": 736,
       "categories": [
         "workflow",
         "tools",
@@ -3263,7 +3263,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 13,
-      "downloads": 352,
+      "downloads": 353,
       "categories": [
         "workflow",
         "tools"
@@ -3867,7 +3867,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10728,
+      "downloads": 10729,
       "categories": [
         "interface",
         "workflow"
@@ -3948,7 +3948,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14993,
+      "downloads": 15006,
       "categories": [
         "interface",
         "workflow"
