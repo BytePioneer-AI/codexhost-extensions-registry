@@ -2177,3 +2177,113 @@ test("GET /install.sh proxies macOS installer script with 5m Edge Cache and reje
     globalThis.caches = originalCaches;
   }
 });
+
+test("GET /dl/latest/<unversioned-asset> resolves exact versioned asset via latest metadata, supports D1 stale fallback, and avoids 404 when upstream fails", async () => {
+  const originalFetch = globalThis.fetch;
+  const originalCaches = globalThis.caches;
+  const cacheStore = new Map();
+  globalThis.caches = {
+    default: {
+      async match(req) {
+        const hit = cacheStore.get(req.url);
+        return hit ? hit.clone() : undefined;
+      },
+      async put(req, res) {
+        cacheStore.set(req.url, res.clone());
+      },
+    },
+  };
+
+  const db = createSqliteD1();
+  const env = { STATS_DB: db };
+
+  try {
+    await withFakeNow(Date.parse("2026-12-17T12:00:00Z"), async () => {
+      // 1. Upstream provides v0.48.1 -> unversioned /dl/latest/codexhost-macos-arm64.dmg resolves to codexhost-0.48.1-macos-arm64.dmg and routes CNB when available
+      globalThis.fetch = async (targetUrl, init) => {
+        const href = String(targetUrl);
+        if (href.endsWith("/releases/latest")) {
+          return Response.json({
+            tag_name: "v0.48.1",
+            html_url: "https://github.com/BytePioneer-AI/codex-host/releases/tag/v0.48.1",
+            published_at: "2026-12-16T17:37:00Z",
+            draft: false,
+            prerelease: false,
+            assets: [
+              { name: "codexhost-0.48.1-macos-arm64.dmg", size: 75501620 },
+              { name: "codexhost-0.48.1-windows-x64.exe", size: 52865298 },
+            ],
+          });
+        }
+        if (href.endsWith("/repos/BytePioneer-AI/codex-host")) {
+          return Response.json({ stargazers_count: 4221 });
+        }
+        if (init?.headers?.Range === "bytes=0-0" && href.includes("cnb.cool")) {
+          return new Response("x", { status: 206, headers: { "Content-Type": "application/octet-stream" } });
+        }
+        return new Response("not found", { status: 404 });
+      };
+
+      const ctx1 = makeCtx();
+      const dlRes = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/latest/codexhost-macos-arm64.dmg",
+          { headers: { "User-Agent": "Mozilla/5.0" } },
+          { country: "CN" },
+        ),
+        env,
+        ctx1,
+      );
+      await ctx1.flush();
+      assert.equal(dlRes.status, 302);
+      assert.equal(
+        dlRes.headers.get("location"),
+        "https://cnb.cool/BytePioneer-AI/codex-host/-/releases/download/v0.48.1/codexhost-0.48.1-macos-arm64.dmg",
+      );
+      assert.equal(dlRes.headers.get("x-download-source"), "cnb");
+
+      const dlRow = db.sqlite
+        .prepare(`SELECT version, asset, source FROM release_downloads_daily LIMIT 1`)
+        .get();
+      assert.deepEqual({ ...dlRow }, {
+        version: "0.48.1",
+        asset: "codexhost-0.48.1-macos-arm64.dmg",
+        source: "cnb",
+      });
+
+      // 2. When Edge Cache is cleared and all upstreams fail, D1 stale fallback serves /release/latest.json with 30s TTL
+      cacheStore.clear();
+      globalThis.fetch = async () => new Response("rate limited", { status: 403 });
+      const staleRes = await worker.fetch(
+        new Request("https://ext-stats.chost.dev/release/latest.json"),
+        env,
+        makeCtx(),
+      );
+      assert.equal(staleRes.status, 200);
+      assert.equal(staleRes.headers.get("cache-control"), "public, max-age=30, s-maxage=30");
+      assert.equal((await staleRes.json()).tagName, "v0.48.1");
+
+      // 3. With empty DB + empty cache + all upstreams failing, unversioned /dl/latest/<asset> redirects to releases/latest landing page (not a 404 asset URL)
+      const emptyDb = createSqliteD1();
+      const ctxFallback = makeCtx();
+      const fallbackRes = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/latest/codexhost-macos-arm64.dmg",
+          { headers: { "User-Agent": "Mozilla/5.0" } },
+          { country: "US" },
+        ),
+        { STATS_DB: emptyDb },
+        ctxFallback,
+      );
+      await ctxFallback.flush();
+      assert.equal(fallbackRes.status, 302);
+      assert.equal(
+        fallbackRes.headers.get("location"),
+        "https://github.com/BytePioneer-AI/codex-host/releases/latest",
+      );
+    });
+  } finally {
+    globalThis.fetch = originalFetch;
+    globalThis.caches = originalCaches;
+  }
+});

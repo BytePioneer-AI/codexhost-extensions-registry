@@ -112,6 +112,8 @@ export const R2_RELEASES_BASE_URL = "https://dl.chost.dev/releases";
 export const RELEASE_TAG_PATTERN = /^v\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?$/u;
 export const RELEASE_ASSET_PATTERN =
   /^codexhost-[0-9A-Za-z._-]{1,100}(?:\.(?:dmg|exe|msi|apk|zip|tar\.gz|tgz|AppImage|deb|rpm|sha256)|-linux-(?:amd64|arm64))$/u;
+export const UNVERSIONED_CANONICAL_ASSET_PATTERN =
+  /^codexhost-(macos-(?:arm64|x64)\.dmg|windows-(?:x64|arm64)\.exe|linux-(?:x64|arm64)\.tar\.gz|android\.apk)$/u;
 export const ALLOWED_DOWNLOAD_SOURCES = new Set(["github", "cnb", "r2"]);
 export const ALLOWED_DOWNLOAD_CHANNELS = new Set(["web", "app"]);
 export const ALLOWED_DOWNLOAD_PLATFORMS = new Set([
@@ -1537,6 +1539,38 @@ export function inferDownloadVersion(tag, asset) {
     if (match && match[1].length <= 40) return match[1];
   }
   return "latest";
+}
+
+export function isUnversionedCanonicalReleaseAsset(asset) {
+  return typeof asset === "string" && UNVERSIONED_CANONICAL_ASSET_PATTERN.test(asset);
+}
+
+export function resolveLatestAssetFromPayload(payload, requestedAsset) {
+  if (!payload || typeof payload !== "object" || Array.isArray(payload)) return null;
+  const tagName = typeof payload.tagName === "string" ? payload.tagName.trim() : "";
+  if (!tagName || !RELEASE_TAG_PATTERN.test(tagName)) return null;
+  const match = UNVERSIONED_CANONICAL_ASSET_PATTERN.exec(requestedAsset);
+  if (!match) return null;
+  const suffix = match[1];
+  const version =
+    typeof payload.version === "string" && payload.version.trim()
+      ? payload.version.trim()
+      : tagName.replace(/^v/u, "");
+  const assets = Array.isArray(payload.assets) ? payload.assets : [];
+  const suffixLower = `-${suffix.toLowerCase()}`;
+  const matched = assets.find(
+    (entry) =>
+      typeof entry?.name === "string" &&
+      isSafeReleaseAssetName(entry.name) &&
+      entry.name.toLowerCase().endsWith(suffixLower),
+  );
+  const resolvedAsset = matched ? matched.name : `codexhost-${version}-${suffix}`;
+  if (!isSafeReleaseAssetName(resolvedAsset)) return null;
+  return {
+    tag: tagName,
+    version,
+    asset: resolvedAsset,
+  };
 }
 
 export function parseReleaseDownloadPath(pathname) {

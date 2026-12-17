@@ -7,6 +7,7 @@ import {
   isAutomatedDownloadRequest,
   isAutomatedSponsorRequest,
   isDashboardAuthenticated,
+  isUnversionedCanonicalReleaseAsset,
   normalizeSponsorCountry,
   normalizeSponsorSource,
   parseDownloadPingPayload,
@@ -14,6 +15,8 @@ import {
   parseReleaseDownloadPath,
   queryDashboardOverview,
   R2_RELEASES_BASE_URL,
+  RELEASE_REPO_NAME,
+  RELEASE_REPO_OWNER,
   readBoundedJson,
   readExtensionLikesD1,
   readExtensionStatsD1,
@@ -25,6 +28,7 @@ import {
   recordReleaseDownloadD1,
   recordRoleLikeD1,
   recordSponsorClickD1,
+  resolveLatestAssetFromPayload,
   resolveSponsorTarget,
   selectLatestRelease,
   SPONSOR_FALLBACK_URL,
@@ -52,6 +56,8 @@ const mirrorProbeNegativeTtlSeconds = 5 * 60;
 const mirrorProbeTimeoutMs = 1500;
 const mirrorProbeMaxMemEntries = 256;
 const latestReleaseCacheControl = "public, max-age=300, s-maxage=300";
+const latestReleaseStaleCacheControl = "public, max-age=30, s-maxage=30";
+const latestReleaseMetaKey = "last-latest-release";
 const installScriptCacheControl = "public, max-age=300, s-maxage=300";
 const releaseUpstreamTimeoutMs = 4500;
 const githubLatestReleaseUrl =
@@ -891,6 +897,75 @@ async function fetchMirrorManifestJson(manifestUrl) {
   }
 }
 
+async function resolveLatestReleasePayload(origin, env = {}, ctx) {
+  const cache = getDefaultCache();
+  const cacheKey = new Request(`${origin}/release/latest.json`, { method: "GET" });
+  if (cache) {
+    try {
+      const cached = await cache.match(cacheKey);
+      if (cached) {
+        const cachedPayload = await cached.clone().json().catch(() => null);
+        if (cachedPayload && typeof cachedPayload === "object") {
+          return { payload: cachedPayload, cachedResponse: cached, stale: false };
+        }
+      }
+    } catch {
+      // Fall through to upstream fetch if Edge Cache is unavailable.
+    }
+  }
+
+  const token = env.GITHUB_TOKEN?.trim();
+  const [githubRelease, cnbManifest, r2Manifest, repoInfo] = await Promise.all([
+    fetchGitHubPublicJson(githubLatestReleaseUrl, token),
+    fetchMirrorManifestJson(cnbLatestManifestUrl),
+    fetchMirrorManifestJson(r2LatestManifestUrl),
+    fetchGitHubPublicJson(githubRepoUrl, token),
+  ]);
+  const starsCount =
+    typeof repoInfo?.stargazers_count === "number" &&
+    Number.isSafeInteger(repoInfo.stargazers_count) &&
+    repoInfo.stargazers_count > 0
+      ? repoInfo.stargazers_count
+      : undefined;
+
+  const payload = selectLatestRelease({ githubRelease, cnbManifest, r2Manifest, starsCount });
+  if (payload) {
+    const response = json(payload, 200, {
+      "Cache-Control": latestReleaseCacheControl,
+    });
+    if (cache) {
+      const putPromise = Promise.resolve(cache.put(cacheKey, response.clone())).catch(() => {});
+      if (ctx?.waitUntil) {
+        ctx.waitUntil(putPromise);
+      } else {
+        await putPromise;
+      }
+    }
+    if (env.STATS_DB) {
+      const persistPromise = writeWorkerMetaD1(env.STATS_DB, latestReleaseMetaKey, payload);
+      if (ctx?.waitUntil) {
+        ctx.waitUntil(persistPromise);
+      } else {
+        await persistPromise;
+      }
+    }
+    return { payload, cachedResponse: response, stale: false };
+  }
+
+  if (env.STATS_DB) {
+    const stored = await readWorkerMetaD1(env.STATS_DB, latestReleaseMetaKey);
+    if (stored && stored.schemaVersion === 1 && typeof stored.tagName === "string") {
+      return {
+        payload: stored,
+        cachedResponse: json(stored, 200, { "Cache-Control": latestReleaseStaleCacheControl }),
+        stale: true,
+      };
+    }
+  }
+
+  return { payload: null, cachedResponse: null, stale: false };
+}
+
 async function fetchInstallScriptText() {
   try {
     const response = await fetchWithTimeout(
@@ -1007,34 +1082,62 @@ export default {
       const requestedSource = rawSource || "auto";
       const country = normalizeSponsorCountry(request.cf?.country);
 
+      let effectivePath = parsedPath;
+      if (parsedPath.tag === "latest" && isUnversionedCanonicalReleaseAsset(parsedPath.asset)) {
+        const latestResult = await resolveLatestReleasePayload(url.origin, env, ctx);
+        const resolved = resolveLatestAssetFromPayload(latestResult.payload, parsedPath.asset);
+        if (resolved) {
+          effectivePath = {
+            ...parsedPath,
+            tag: resolved.tag,
+            version: resolved.version,
+            asset: resolved.asset,
+          };
+        } else {
+          // Unversioned asset names do not exist on GitHub/CNB releases/latest/download;
+          // redirect to the Releases latest landing page rather than serving a 404 binary link.
+          return new Response(null, {
+            status: 302,
+            headers: {
+              Location: `https://github.com/${RELEASE_REPO_OWNER}/${RELEASE_REPO_NAME}/releases/latest`,
+              "Cache-Control": "no-store",
+              "Referrer-Policy": "no-referrer",
+              "X-Robots-Tag": "noindex, nofollow",
+              Vary: "CF-IPCountry",
+              "X-Download-Source": "github",
+            },
+          });
+        }
+      }
+
       let effectiveSource = "github";
       if (requestedSource === "cnb") {
         effectiveSource = "cnb";
       } else if (requestedSource === "r2") {
         // R2 only hosts versioned /releases/<tag>/<asset>; fall back cleanly to GitHub for `latest`.
-        if (parsedPath.tag !== "latest") {
+        if (effectivePath.tag !== "latest") {
           effectiveSource = "r2";
         }
       } else if (requestedSource === "auto") {
         const cnbMode = normalizeMirrorDownloadMode(env.CNB_DOWNLOAD_MODE);
         const r2Mode = normalizeMirrorDownloadMode(env.R2_DOWNLOAD_MODE);
         if (country === "CN") {
-          if (await shouldRouteToMirror("cnb", cnbMode, parsedPath, url.origin, ctx)) {
+          if (await shouldRouteToMirror("cnb", cnbMode, effectivePath, url.origin, ctx)) {
             effectiveSource = "cnb";
-          } else if (await shouldRouteToMirror("r2", r2Mode, parsedPath, url.origin, ctx)) {
+          } else if (await shouldRouteToMirror("r2", r2Mode, effectivePath, url.origin, ctx)) {
             effectiveSource = "r2";
           }
-        } else if (await shouldRouteToMirror("r2", r2Mode, parsedPath, url.origin, ctx)) {
+        } else if (await shouldRouteToMirror("r2", r2Mode, effectivePath, url.origin, ctx)) {
           effectiveSource = "r2";
         }
       }
 
-      const location = buildReleaseDownloadUrl(effectiveSource, parsedPath.tag, parsedPath.asset);
+      const location = buildReleaseDownloadUrl(effectiveSource, effectivePath.tag, effectivePath.asset);
       if (db && !isAutomatedDownloadRequest(request)) {
         const trackPromise = recordReleaseDownloadD1(db, {
-          version: parsedPath.version,
-          asset: parsedPath.asset,
-          platform: parsedPath.platform,
+          version: effectivePath.version,
+          asset: effectivePath.asset,
+          platform: effectivePath.platform,
           source: effectiveSource,
           channel: "web",
           country: country ?? "",
@@ -1066,56 +1169,15 @@ export default {
           "Cache-Control": "no-store",
         });
       }
-      const cache = getDefaultCache();
-      const cacheKey = new Request(`${url.origin}/release/latest.json`, { method: "GET" });
-      if (cache) {
-        try {
-          const cached = await cache.match(cacheKey);
-          if (cached) {
-            return method === "HEAD"
-              ? new Response(null, { status: cached.status, headers: cached.headers })
-              : cached;
-          }
-        } catch {
-          // Fall through to upstream fetch if Edge Cache is unavailable.
-        }
-      }
-
-      const token = env.GITHUB_TOKEN?.trim();
-      const [githubRelease, cnbManifest, r2Manifest, repoInfo] = await Promise.all([
-        fetchGitHubPublicJson(githubLatestReleaseUrl, token),
-        fetchMirrorManifestJson(cnbLatestManifestUrl),
-        fetchMirrorManifestJson(r2LatestManifestUrl),
-        fetchGitHubPublicJson(githubRepoUrl, token),
-      ]);
-      const starsCount =
-        typeof repoInfo?.stargazers_count === "number" &&
-        Number.isSafeInteger(repoInfo.stargazers_count) &&
-        repoInfo.stargazers_count > 0
-          ? repoInfo.stargazers_count
-          : undefined;
-
-      const payload = selectLatestRelease({ githubRelease, cnbManifest, r2Manifest, starsCount });
-      if (!payload) {
+      const { cachedResponse } = await resolveLatestReleasePayload(url.origin, env, ctx);
+      if (!cachedResponse) {
         return json({ error: "Latest release metadata unavailable" }, 503, {
           "Cache-Control": "no-store",
         });
       }
-
-      const response = json(payload, 200, {
-        "Cache-Control": latestReleaseCacheControl,
-      });
-      if (cache) {
-        const putPromise = Promise.resolve(cache.put(cacheKey, response.clone())).catch(() => {});
-        if (ctx?.waitUntil) {
-          ctx.waitUntil(putPromise);
-        } else {
-          await putPromise;
-        }
-      }
       return method === "HEAD"
-        ? new Response(null, { status: response.status, headers: response.headers })
-        : response;
+        ? new Response(null, { status: cachedResponse.status, headers: cachedResponse.headers })
+        : cachedResponse;
     }
 
     if (pathname === "/install.sh") {
