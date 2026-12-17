@@ -108,10 +108,11 @@ export const ALLOWED_SPONSOR_SOURCES = new Set(["en", "zh", "ko", "web"]);
 
 export const RELEASE_REPO_OWNER = "BytePioneer-AI";
 export const RELEASE_REPO_NAME = "codex-host";
+export const R2_RELEASES_BASE_URL = "https://dl.chost.dev/releases";
 export const RELEASE_TAG_PATTERN = /^v\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?$/u;
 export const RELEASE_ASSET_PATTERN =
   /^codexhost-[0-9A-Za-z._-]{1,100}(?:\.(?:dmg|exe|msi|apk|zip|tar\.gz|tgz|AppImage|deb|rpm|sha256)|-linux-(?:amd64|arm64))$/u;
-export const ALLOWED_DOWNLOAD_SOURCES = new Set(["github", "cnb"]);
+export const ALLOWED_DOWNLOAD_SOURCES = new Set(["github", "cnb", "r2"]);
 export const ALLOWED_DOWNLOAD_CHANNELS = new Set(["web", "app"]);
 export const ALLOWED_DOWNLOAD_PLATFORMS = new Set([
   "macos-arm64",
@@ -1423,7 +1424,7 @@ function normalizeGitHubReleaseCandidate(raw) {
   };
 }
 
-function normalizeCnbManifestCandidate(raw) {
+function normalizeMirrorManifestCandidate(raw, source) {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
   if (raw.schemaVersion !== 1 || raw.prerelease === true) return null;
   const tagName = typeof raw.tagName === "string" ? raw.tagName.trim() : "";
@@ -1431,7 +1432,7 @@ function normalizeCnbManifestCandidate(raw) {
   const assets = sanitizeReleaseAssets(raw.assets);
   if (assets.length === 0) return null;
   return {
-    source: "cnb",
+    source,
     tagName,
     version: tagName.replace(/^v/u, ""),
     publishedAt: typeof raw.publishedAt === "string" ? raw.publishedAt : "",
@@ -1440,34 +1441,50 @@ function normalizeCnbManifestCandidate(raw) {
   };
 }
 
-export function selectLatestRelease({ githubRelease = null, cnbManifest = null, starsCount } = {}) {
-  const gh = normalizeGitHubReleaseCandidate(githubRelease);
-  const cnb = normalizeCnbManifestCandidate(cnbManifest);
-  if (!gh && !cnb) return null;
+export function selectLatestRelease({
+  githubRelease = null,
+  cnbManifest = null,
+  r2Manifest = null,
+  starsCount,
+} = {}) {
+  const candidates = [
+    normalizeGitHubReleaseCandidate(githubRelease),
+    normalizeMirrorManifestCandidate(r2Manifest, "r2"),
+    normalizeMirrorManifestCandidate(cnbManifest, "cnb"),
+  ].filter(Boolean);
+  if (candidates.length === 0) return null;
 
-  let winner;
-  if (gh && cnb) {
-    const cmp = compareSemver(gh.version, cnb.version);
-    if (cmp < 0) {
-      winner = cnb;
-    } else if (cmp > 0) {
-      winner = gh;
-    } else {
-      // Same SemVer on both sources: keep GitHub as primary source and enrich sha256 from CNB manifest.
-      const cnbShaByName = new Map(
-        cnb.assets.filter((a) => a.sha256).map((a) => [a.name, a.sha256]),
-      );
-      winner = {
-        ...gh,
-        publishedAt: gh.publishedAt || cnb.publishedAt,
-        assets: gh.assets.map((asset) => {
-          const sha256 = asset.sha256 || cnbShaByName.get(asset.name);
-          return sha256 ? { ...asset, sha256 } : asset;
-        }),
-      };
+  // Pick the highest SemVer; on equal SemVer, preserve source priority (github > r2 > cnb).
+  let winner = candidates[0];
+  for (let i = 1; i < candidates.length; i += 1) {
+    if (compareSemver(candidates[i].version, winner.version) > 0) {
+      winner = candidates[i];
     }
-  } else {
-    winner = gh || cnb;
+  }
+
+  // Enrich missing publishedAt / sha256 from any peer source at the same SemVer.
+  const tiedPeers = candidates.filter(
+    (candidate) => candidate !== winner && compareSemver(candidate.version, winner.version) === 0,
+  );
+  if (tiedPeers.length > 0) {
+    const shaByName = new Map();
+    let publishedAt = winner.publishedAt;
+    for (const peer of tiedPeers) {
+      if (!publishedAt && peer.publishedAt) publishedAt = peer.publishedAt;
+      for (const asset of peer.assets) {
+        if (asset.sha256 && !shaByName.has(asset.name)) {
+          shaByName.set(asset.name, asset.sha256);
+        }
+      }
+    }
+    winner = {
+      ...winner,
+      publishedAt,
+      assets: winner.assets.map((asset) => {
+        const sha256 = asset.sha256 || shaByName.get(asset.name);
+        return sha256 ? { ...asset, sha256 } : asset;
+      }),
+    };
   }
 
   const payload = {
@@ -1568,6 +1585,13 @@ export function buildReleaseDownloadUrl(source, tag, asset) {
   }
   if (!isSafeReleaseAssetName(asset)) {
     throw new Error("Invalid release asset");
+  }
+  if (source === "r2") {
+    // R2 hosts versioned /releases/<tag>/<asset> objects only (not /releases/latest/<asset>).
+    if (tag === "latest") {
+      throw new Error("R2 download URL requires a versioned release tag");
+    }
+    return `${R2_RELEASES_BASE_URL}/${tag}/${asset}`;
   }
   if (source === "cnb") {
     return tag === "latest"
@@ -1727,10 +1751,12 @@ function buildEmptyReleaseDownloadsOverview(dayList) {
       todayDownloads: 0,
       githubTotal: 0,
       cnbTotal: 0,
+      r2Total: 0,
       webTotal: 0,
       appTotal: 0,
       githubRange: 0,
       cnbRange: 0,
+      r2Range: 0,
       webRange: 0,
       appRange: 0,
     },
@@ -1739,6 +1765,7 @@ function buildEmptyReleaseDownloadsOverview(dayList) {
       total: 0,
       github: 0,
       cnb: 0,
+      r2: 0,
       web: 0,
       app: 0,
     })),
@@ -1789,6 +1816,7 @@ async function queryReleaseDownloadsOverviewD1(db, startDay, today, dayList) {
     let totalDownloads = 0;
     let githubTotal = 0;
     let cnbTotal = 0;
+    let r2Total = 0;
     let webTotal = 0;
     let appTotal = 0;
     const sourcesTotal = new Map();
@@ -1800,6 +1828,7 @@ async function queryReleaseDownloadsOverviewD1(db, startDay, today, dayList) {
       totalDownloads += count;
       if (row.source === "github") githubTotal += count;
       else if (row.source === "cnb") cnbTotal += count;
+      else if (row.source === "r2") r2Total += count;
       if (row.channel === "web") webTotal += count;
       else if (row.channel === "app") appTotal += count;
       incMap(sourcesTotal, row.source, count);
@@ -1821,6 +1850,7 @@ async function queryReleaseDownloadsOverviewD1(db, startDay, today, dayList) {
       total: 0,
       github: 0,
       cnb: 0,
+      r2: 0,
       web: 0,
       app: 0,
     }));
@@ -1829,6 +1859,7 @@ async function queryReleaseDownloadsOverviewD1(db, startDay, today, dayList) {
     let todayDownloads = 0;
     let githubRange = 0;
     let cnbRange = 0;
+    let r2Range = 0;
     let webRange = 0;
     let appRange = 0;
 
@@ -1851,6 +1882,7 @@ async function queryReleaseDownloadsOverviewD1(db, startDay, today, dayList) {
       rangeDownloads += count;
       if (row.source === "github") githubRange += count;
       else if (row.source === "cnb") cnbRange += count;
+      else if (row.source === "r2") r2Range += count;
       if (row.channel === "web") webRange += count;
       else if (row.channel === "app") appRange += count;
 
@@ -1860,6 +1892,7 @@ async function queryReleaseDownloadsOverviewD1(db, startDay, today, dayList) {
         pt.total += count;
         if (row.source === "github") pt.github += count;
         else if (row.source === "cnb") pt.cnb += count;
+        else if (row.source === "r2") pt.r2 += count;
         if (row.channel === "web") pt.web += count;
         else if (row.channel === "app") pt.app += count;
       }
@@ -1889,10 +1922,12 @@ async function queryReleaseDownloadsOverviewD1(db, startDay, today, dayList) {
         todayDownloads,
         githubTotal,
         cnbTotal,
+        r2Total,
         webTotal,
         appTotal,
         githubRange,
         cnbRange,
+        r2Range,
         webRange,
         appRange,
       },

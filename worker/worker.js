@@ -1,4 +1,5 @@
 import {
+  ALLOWED_DOWNLOAD_SOURCES,
   buildReleaseDownloadUrl,
   clearDashboardSessionCookie,
   computeDailySponsorVisitorHash,
@@ -12,6 +13,7 @@ import {
   parseHeartbeatPayload,
   parseReleaseDownloadPath,
   queryDashboardOverview,
+  R2_RELEASES_BASE_URL,
   readBoundedJson,
   readExtensionLikesD1,
   readExtensionStatsD1,
@@ -44,11 +46,11 @@ const statsSnapshotHeartbeatMs = 60 * 60 * 1000;
 const syncCooldownMs = 60 * 1000;
 const syncCooldownCachePath = "/__internal/sync-cooldown";
 const syncCooldownCacheControl = "public, max-age=60";
-const cnbProbeCachePrefix = "/__internal/cnb-asset-probe/";
-const cnbProbePositiveTtlSeconds = 15 * 60;
-const cnbProbeNegativeTtlSeconds = 5 * 60;
-const cnbProbeTimeoutMs = 1500;
-const cnbProbeMaxMemEntries = 256;
+const mirrorProbeCachePrefix = "/__internal/mirror-asset-probe/";
+const mirrorProbePositiveTtlSeconds = 15 * 60;
+const mirrorProbeNegativeTtlSeconds = 5 * 60;
+const mirrorProbeTimeoutMs = 1500;
+const mirrorProbeMaxMemEntries = 256;
 const latestReleaseCacheControl = "public, max-age=300, s-maxage=300";
 const installScriptCacheControl = "public, max-age=300, s-maxage=300";
 const releaseUpstreamTimeoutMs = 4500;
@@ -57,6 +59,7 @@ const githubLatestReleaseUrl =
 const githubRepoUrl = "https://api.github.com/repos/BytePioneer-AI/codex-host";
 const cnbLatestManifestUrl =
   "https://cnb.cool/BytePioneer-AI/codex-host/-/releases/latest/download/release-manifest.json";
+const r2LatestManifestUrl = `${R2_RELEASES_BASE_URL}/latest/release-manifest.json`;
 const installScriptUpstreamUrl =
   "https://raw.githubusercontent.com/BytePioneer-AI/codex-host/main/scripts/install-macos.sh";
 const graphqlEndpoint = "https://api.github.com/graphql";
@@ -110,7 +113,7 @@ let lastPersistedOk;
 let lastSyncTriggeredAtMs = 0;
 let lastStatsSnapshotAtMs = 0;
 let inFlightSyncPromise = null;
-const cnbProbeMemCache = new Map();
+const mirrorProbeMemCache = new Map();
 
 class SyncCheckError extends Error {
   constructor(safeMessage) {
@@ -381,7 +384,7 @@ export function resetSyncState() {
   lastSyncTriggeredAtMs = 0;
   lastStatsSnapshotAtMs = 0;
   inFlightSyncPromise = null;
-  cnbProbeMemCache.clear();
+  mirrorProbeMemCache.clear();
 }
 
 export function checkAndDispatchSync(env = {}) {
@@ -722,7 +725,7 @@ function syncResultStatus(summary) {
   return 200;
 }
 
-function normalizeCnbDownloadMode(rawMode) {
+function normalizeMirrorDownloadMode(rawMode) {
   if (typeof rawMode !== "string") return "probe";
   const normalized = rawMode.trim().toLowerCase();
   if (normalized === "off" || normalized === "false" || normalized === "0") return "off";
@@ -730,20 +733,20 @@ function normalizeCnbDownloadMode(rawMode) {
   return "probe";
 }
 
-function writeCnbProbeMemCache(key, available, nowMs) {
-  if (cnbProbeMemCache.size >= cnbProbeMaxMemEntries) {
-    const oldestKey = cnbProbeMemCache.keys().next().value;
-    if (oldestKey !== undefined) cnbProbeMemCache.delete(oldestKey);
+function writeMirrorProbeMemCache(key, available, nowMs) {
+  if (mirrorProbeMemCache.size >= mirrorProbeMaxMemEntries) {
+    const oldestKey = mirrorProbeMemCache.keys().next().value;
+    if (oldestKey !== undefined) mirrorProbeMemCache.delete(oldestKey);
   }
-  const ttlMs = (available ? cnbProbePositiveTtlSeconds : cnbProbeNegativeTtlSeconds) * 1000;
-  cnbProbeMemCache.set(key, { available, expiresAtMs: nowMs + ttlMs });
+  const ttlMs = (available ? mirrorProbePositiveTtlSeconds : mirrorProbeNegativeTtlSeconds) * 1000;
+  mirrorProbeMemCache.set(key, { available, expiresAtMs: nowMs + ttlMs });
 }
 
-async function probeCnbAssetLive(cnbUrl) {
+async function probeMirrorAssetLive(assetUrl) {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), cnbProbeTimeoutMs);
+  const timer = setTimeout(() => controller.abort(), mirrorProbeTimeoutMs);
   try {
-    const response = await fetch(cnbUrl, {
+    const response = await fetch(assetUrl, {
       method: "GET",
       headers: {
         Range: "bytes=0-0",
@@ -754,7 +757,10 @@ async function probeCnbAssetLive(cnbUrl) {
     });
     const contentType = (response.headers.get("content-type") || "").toLowerCase();
     const isErrorPage =
-      contentType.includes("text/html") || contentType.includes("application/json");
+      contentType.includes("text/html") ||
+      contentType.includes("application/json") ||
+      contentType.includes("application/xml") ||
+      contentType.includes("text/xml");
     const available = (response.status === 200 || response.status === 206) && !isErrorPage;
     await response.body?.cancel?.().catch(() => {});
     return available;
@@ -765,17 +771,17 @@ async function probeCnbAssetLive(cnbUrl) {
   }
 }
 
-async function isCnbAssetAvailable(cnbUrl, tag, asset, origin, ctx) {
+async function isMirrorAssetAvailable(source, assetUrl, tag, asset, origin, ctx) {
   const nowMs = Date.now();
-  const memKey = `${tag}/${asset}`;
-  const memHit = cnbProbeMemCache.get(memKey);
+  const memKey = `${source}/${tag}/${asset}`;
+  const memHit = mirrorProbeMemCache.get(memKey);
   if (memHit && memHit.expiresAtMs > nowMs) {
     return memHit.available;
   }
 
   const cache = getDefaultCache();
   const cacheKey = new Request(
-    `${origin}${cnbProbeCachePrefix}${encodeURIComponent(tag)}/${encodeURIComponent(asset)}`,
+    `${origin}${mirrorProbeCachePrefix}${encodeURIComponent(source)}/${encodeURIComponent(tag)}/${encodeURIComponent(asset)}`,
     { method: "GET" },
   );
   if (cache) {
@@ -784,7 +790,7 @@ async function isCnbAssetAvailable(cnbUrl, tag, asset, origin, ctx) {
       if (cached) {
         const payload = await cached.json().catch(() => null);
         if (typeof payload?.available === "boolean") {
-          writeCnbProbeMemCache(memKey, payload.available, nowMs);
+          writeMirrorProbeMemCache(memKey, payload.available, nowMs);
           return payload.available;
         }
       }
@@ -793,11 +799,11 @@ async function isCnbAssetAvailable(cnbUrl, tag, asset, origin, ctx) {
     }
   }
 
-  const available = await probeCnbAssetLive(cnbUrl);
-  writeCnbProbeMemCache(memKey, available, nowMs);
+  const available = await probeMirrorAssetLive(assetUrl);
+  writeMirrorProbeMemCache(memKey, available, nowMs);
 
   if (cache) {
-    const ttlSeconds = available ? cnbProbePositiveTtlSeconds : cnbProbeNegativeTtlSeconds;
+    const ttlSeconds = available ? mirrorProbePositiveTtlSeconds : mirrorProbeNegativeTtlSeconds;
     const marker = Response.json(
       { available },
       { status: 200, headers: { "Cache-Control": `public, max-age=${ttlSeconds}` } },
@@ -810,6 +816,15 @@ async function isCnbAssetAvailable(cnbUrl, tag, asset, origin, ctx) {
     }
   }
   return available;
+}
+
+async function shouldRouteToMirror(source, mode, parsedPath, origin, ctx) {
+  if (mode === "off") return false;
+  // R2 only publishes versioned /releases/<tag>/<asset> objects, not /releases/latest/<asset>.
+  if (source === "r2" && parsedPath.tag === "latest") return false;
+  if (mode === "on") return true;
+  const mirrorUrl = buildReleaseDownloadUrl(source, parsedPath.tag, parsedPath.asset);
+  return isMirrorAssetAvailable(source, mirrorUrl, parsedPath.tag, parsedPath.asset, origin, ctx);
 }
 
 async function fetchWithTimeout(targetUrl, init = {}, timeoutMs = releaseUpstreamTimeoutMs) {
@@ -853,10 +868,10 @@ async function fetchGitHubPublicJson(targetUrl, token) {
   }
 }
 
-async function fetchCnbManifestJson() {
+async function fetchMirrorManifestJson(manifestUrl) {
   try {
     const response = await fetchWithTimeout(
-      cnbLatestManifestUrl,
+      manifestUrl,
       {
         headers: {
           Accept: "application/json",
@@ -986,7 +1001,7 @@ export default {
         return json({ error: parsedPath.error }, 400, { "Cache-Control": "no-store" });
       }
       const rawSource = (url.searchParams.get("source") ?? "").trim().toLowerCase();
-      if (rawSource && rawSource !== "auto" && rawSource !== "github" && rawSource !== "cnb") {
+      if (rawSource && rawSource !== "auto" && !ALLOWED_DOWNLOAD_SOURCES.has(rawSource)) {
         return json({ error: "Invalid source parameter" }, 400, { "Cache-Control": "no-store" });
       }
       const requestedSource = rawSource || "auto";
@@ -995,17 +1010,22 @@ export default {
       let effectiveSource = "github";
       if (requestedSource === "cnb") {
         effectiveSource = "cnb";
-      } else if (requestedSource === "auto" && country === "CN") {
-        const cnbMode = normalizeCnbDownloadMode(env.CNB_DOWNLOAD_MODE);
-        if (cnbMode === "on") {
-          effectiveSource = "cnb";
-        } else if (cnbMode === "probe") {
-          const cnbUrl = buildReleaseDownloadUrl("cnb", parsedPath.tag, parsedPath.asset);
-          if (
-            await isCnbAssetAvailable(cnbUrl, parsedPath.tag, parsedPath.asset, url.origin, ctx)
-          ) {
+      } else if (requestedSource === "r2") {
+        // R2 only hosts versioned /releases/<tag>/<asset>; fall back cleanly to GitHub for `latest`.
+        if (parsedPath.tag !== "latest") {
+          effectiveSource = "r2";
+        }
+      } else if (requestedSource === "auto") {
+        const cnbMode = normalizeMirrorDownloadMode(env.CNB_DOWNLOAD_MODE);
+        const r2Mode = normalizeMirrorDownloadMode(env.R2_DOWNLOAD_MODE);
+        if (country === "CN") {
+          if (await shouldRouteToMirror("cnb", cnbMode, parsedPath, url.origin, ctx)) {
             effectiveSource = "cnb";
+          } else if (await shouldRouteToMirror("r2", r2Mode, parsedPath, url.origin, ctx)) {
+            effectiveSource = "r2";
           }
+        } else if (await shouldRouteToMirror("r2", r2Mode, parsedPath, url.origin, ctx)) {
+          effectiveSource = "r2";
         }
       }
 
@@ -1062,9 +1082,10 @@ export default {
       }
 
       const token = env.GITHUB_TOKEN?.trim();
-      const [githubRelease, cnbManifest, repoInfo] = await Promise.all([
+      const [githubRelease, cnbManifest, r2Manifest, repoInfo] = await Promise.all([
         fetchGitHubPublicJson(githubLatestReleaseUrl, token),
-        fetchCnbManifestJson(),
+        fetchMirrorManifestJson(cnbLatestManifestUrl),
+        fetchMirrorManifestJson(r2LatestManifestUrl),
         fetchGitHubPublicJson(githubRepoUrl, token),
       ]);
       const starsCount =
@@ -1074,7 +1095,7 @@ export default {
           ? repoInfo.stargazers_count
           : undefined;
 
-      const payload = selectLatestRelease({ githubRelease, cnbManifest, starsCount });
+      const payload = selectLatestRelease({ githubRelease, cnbManifest, r2Manifest, starsCount });
       if (!payload) {
         return json({ error: "Latest release metadata unavailable" }, 503, {
           "Cache-Control": "no-store",
