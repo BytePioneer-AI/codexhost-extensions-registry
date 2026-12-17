@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T17:22:09.024Z",
+  "generatedAt": "2026-12-17T17:31:57.258Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3828,7 +3828,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 549,
+      "downloads": 550,
       "categories": [
         "tools",
         "workflow"
@@ -4174,7 +4174,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 4,
-      "downloads": 221,
+      "downloads": 222,
       "categories": [
         "appearance",
         "interface"
