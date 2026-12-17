@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T07:11:54.937Z",
+  "generatedAt": "2026-12-17T07:16:39.054Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -947,7 +947,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 13,
-      "downloads": 491,
+      "downloads": 492,
       "categories": [
         "appearance",
         "interface"
@@ -1786,7 +1786,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 8,
-      "downloads": 76,
+      "downloads": 77,
       "categories": [
         "tools",
         "workflow"
@@ -2208,7 +2208,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 27,
-      "downloads": 730,
+      "downloads": 731,
       "categories": [
         "workflow",
         "tools",
@@ -3948,7 +3948,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14872,
+      "downloads": 14883,
       "categories": [
         "interface",
         "workflow"
@@ -4021,7 +4021,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 533,
+      "downloads": 534,
       "categories": [
         "tools",
         "workflow"
@@ -4144,7 +4144,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 17,
-      "downloads": 1141,
+      "downloads": 1142,
       "categories": [
         "workflow",
         "tools"
