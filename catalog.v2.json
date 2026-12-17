@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T07:37:38.138Z",
+  "generatedAt": "2026-12-17T07:44:27.688Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -745,7 +745,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 22,
-      "downloads": 737,
+      "downloads": 738,
       "categories": [
         "interface",
         "workflow"
@@ -1025,7 +1025,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 73,
+      "downloads": 74,
       "categories": [
         "appearance",
         "interface"
@@ -1246,7 +1246,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 180,
+      "downloads": 181,
       "categories": [
         "appearance",
         "interface"
@@ -2367,7 +2367,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 9,
-      "downloads": 72,
+      "downloads": 73,
       "categories": [
         "tools",
         "workflow"
@@ -2718,7 +2718,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 681,
+      "downloads": 682,
       "categories": [
         "integrations",
         "tools",
@@ -3867,7 +3867,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10723,
+      "downloads": 10725,
       "categories": [
         "interface",
         "workflow"
@@ -3948,7 +3948,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14900,
+      "downloads": 14922,
       "categories": [
         "interface",
         "workflow"
