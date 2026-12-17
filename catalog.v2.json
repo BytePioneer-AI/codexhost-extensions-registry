@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T03:35:57.558Z",
+  "generatedAt": "2026-12-17T03:41:47.558Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -552,7 +552,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 14,
-      "downloads": 888,
+      "downloads": 889,
       "categories": [
         "analytics",
         "interface"
@@ -2482,7 +2482,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 2,
-      "downloads": 42,
+      "downloads": 43,
       "categories": [
         "tools",
         "integrations"
@@ -3861,7 +3861,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10682,
+      "downloads": 10683,
       "categories": [
         "interface",
         "workflow"
@@ -3942,7 +3942,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14634,
+      "downloads": 14645,
       "categories": [
         "interface",
         "workflow"
