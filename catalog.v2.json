@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T11:11:47.227Z",
+  "generatedAt": "2026-12-17T11:17:21.900Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2641,7 +2641,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 10,
-      "downloads": 284,
+      "downloads": 285,
       "categories": [
         "integrations",
         "tools"
