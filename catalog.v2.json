@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T01:42:02.679Z",
+  "generatedAt": "2026-12-17T01:47:05.107Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -471,8 +471,8 @@
       },
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
-      "stars": 6,
-      "downloads": 97,
+      "stars": 7,
+      "downloads": 98,
       "categories": [
         "workflow"
       ],
@@ -626,7 +626,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-agy-reply-spacing",
       "stars": 0,
-      "downloads": 8,
+      "downloads": 9,
       "categories": [
         "appearance"
       ],
@@ -744,8 +744,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
-      "stars": 21,
-      "downloads": 726,
+      "stars": 22,
+      "downloads": 727,
       "categories": [
         "interface",
         "workflow"
@@ -1786,7 +1786,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 8,
-      "downloads": 75,
+      "downloads": 76,
       "categories": [
         "tools",
         "workflow"
@@ -1925,7 +1925,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "integrations",
         "workflow",
@@ -2115,8 +2115,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
-      "stars": 5,
-      "downloads": 66,
+      "stars": 6,
+      "downloads": 67,
       "categories": [
         "workflow",
         "tools"
@@ -3873,7 +3873,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14566,
+      "downloads": 14568,
       "categories": [
         "interface",
         "workflow"
