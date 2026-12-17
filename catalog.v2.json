@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T02:22:00.730Z",
+  "generatedAt": "2026-12-17T02:26:47.685Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -552,7 +552,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 14,
-      "downloads": 885,
+      "downloads": 886,
       "categories": [
         "analytics",
         "interface"
@@ -683,7 +683,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 10,
-      "downloads": 66,
+      "downloads": 67,
       "categories": [
         "tools",
         "workflow"
@@ -745,7 +745,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 22,
-      "downloads": 728,
+      "downloads": 729,
       "categories": [
         "interface",
         "workflow"
@@ -1715,7 +1715,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 8,
-      "downloads": 166,
+      "downloads": 167,
       "categories": [
         "tools",
         "workflow"
@@ -2629,7 +2629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 10,
-      "downloads": 282,
+      "downloads": 283,
       "categories": [
         "integrations",
         "tools"
@@ -2891,7 +2891,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 11,
-      "downloads": 542,
+      "downloads": 543,
       "categories": [
         "interface"
       ],
@@ -3251,7 +3251,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 13,
-      "downloads": 349,
+      "downloads": 350,
       "categories": [
         "workflow",
         "tools"
@@ -3798,7 +3798,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 41,
-      "downloads": 10647,
+      "downloads": 10649,
       "categories": [
         "interface",
         "workflow"
@@ -3879,7 +3879,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 14574,
+      "downloads": 14575,
       "categories": [
         "interface",
         "workflow"
