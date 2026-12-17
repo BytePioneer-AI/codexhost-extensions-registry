@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T17:12:11.744Z",
+  "generatedAt": "2026-12-17T17:17:08.787Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1189,7 +1189,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 181,
+      "downloads": 182,
       "categories": [
         "appearance",
         "interface"
@@ -2104,7 +2104,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 28,
-      "downloads": 750,
+      "downloads": 751,
       "categories": [
         "workflow",
         "tools",
@@ -3529,7 +3529,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 686,
+      "downloads": 687,
       "categories": [
         "workflow",
         "interface"
@@ -3674,7 +3674,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10775,
+      "downloads": 10776,
       "categories": [
         "interface",
         "workflow"
@@ -3828,7 +3828,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 547,
+      "downloads": 548,
       "categories": [
         "tools",
         "workflow"
