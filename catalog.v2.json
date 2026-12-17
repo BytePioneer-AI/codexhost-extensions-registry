@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T13:36:56.627Z",
+  "generatedAt": "2026-12-17T13:54:09.992Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -626,7 +626,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 11,
-      "downloads": 78,
+      "downloads": 79,
       "categories": [
         "tools",
         "workflow"
@@ -2024,7 +2024,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 7,
-      "downloads": 93,
+      "downloads": 94,
       "categories": [
         "workflow",
         "tools"
@@ -3674,7 +3674,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10765,
+      "downloads": 10766,
       "categories": [
         "interface",
         "workflow"
@@ -3755,7 +3755,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 15303,
+      "downloads": 15305,
       "categories": [
         "interface",
         "workflow"
@@ -4227,6 +4227,55 @@
           "publishedAt": "2026-12-03T03:35:38Z",
           "notes": "## Theme Background v1.1.6 / 主题背景 v1.1.6\n\n### What's Updated / 本次更新内容\n\n- **Streaming Scroll Performance Optimization / 任务执行期滚动流畅度深度优化**\n  - Replaced all root/shell/column descendant `:has()` selectors across Desktop and CH Web with lightweight JS host marks to eliminate Blink `RecalcStyle` storms during streaming output.\n  - Cached hot host/flow/composer/running DOM references with O(1) streaming subtree skips in `MutationObserver`, split lightweight pet/column/layout sync paths, and promoted CH Web conversation/sidebar backdrops onto GPU layers (`translateZ(0)`) without affecting sticky headers.\n  - Baked static non-animated wallpaper blur (`blur > 0`) once onto an offscreen Canvas instead of running live per-frame CSS `filter: blur()` during scroll (dynamic wallpapers retain full `2048px` resolution at `60fps`).\n  - Switched the otter's working screen pulse to stepped pixel frames, scoped `will-change` strictly to active working elements, and added manual `wheel`-initiated scroll muting (`180ms` debounce) so manual scrolling pauses `100ms` timer writes without breaking auto-tail-follow timing.\n  - 移除 Desktop 与 CH Web 根级/壳层/列容器上的后代 `:has()` 选择器并改用轻量 JS 标记，大幅降低流式输出期样式重算；缓存高频 DOM 引用并在 `MutationObserver` 中 O(1) 跳过流式消息子树；静态壁纸模糊改为单次 Canvas 离屏烘焙（动态壁纸保留 `2048px / 60fps` 无损渲染）；水獭执行态改为步进帧并新增手动滚轮 180ms 静默防抖。\n\n- **Composer Typing Smoothness Optimization / 输入框打字流畅度深度优化**\n  - Cached composer editor nodes and skipped Lexical/editor internal DOM mutations and CH Web editor `data-phase` toggles in `MutationObserver` (zero DOM queries per keystroke), with a 4-sibling tail fast-path for Desktop activity checks.\n  - Split `input` vs `keydown` listeners, reused a single timer extension flag instead of recreating timers on every keystroke, eliminated redundant dataset writes, and restricted click submit probes to `<button>` targets.\n  - Synchronized all 6 otter typing SVG child animations onto a unified `280ms` harmonic pixel clock (`350ms` in working mode) with `contain: layout style`, plus `translateZ(0)` compositor isolation on CH Web `[data-composer-card]::before` and `contain: style` on `[data-input-scroll]`.\n  - 缓存输入框编辑器节点并在 `MutationObserver` 中跳过打字期内部 DOM 与 `data-phase` 变更（每次击键零 DOM 查询）；拆分 `input`/`keydown` 并复用单定时器避免频繁重建；将水獭打字态 6 组 SVG 动画对齐到 `280ms` 同频像素时钟并补齐输入框底板 GPU 合成层隔离。\n\n- **Compact Otter Thinking Timer Bubble / 紧凑型水獭思考计时气泡**\n  - Removed redundant `\"思考中\" / \"已完成\"` text labels from the otter's thinking bubble, keeping the crisp `[3×3 pixel-matrix orbit/checkmark + tabular clock]` pill neatly on the otter's left so it stays clear of CodexHost's centered `ChangesDock` (\"查看变更\") pill above the composer.\n  - 精简水獭思考气泡，去掉冗余状态文字仅保留 `[3×3 像素点阵动效/绿勾 + 等宽计时]` 紧凑胶囊并收紧偏移，彻底避免与输入框上方居中的「查看变更」胶囊遮挡。\n\n### Package Checksum / 安装包校验\n\n- `theme-background-1.1.6.zip` (`1,377,920 bytes`)\n- SHA-256: `16379c16d43cf3fc0777ca71bb867f6dce6ac5cd42ad1f8fcda8be302626d43c`",
           "url": "https://github.com/TimYuhong/codexhost-theme-background/releases/tag/v1.1.6"
+        }
+      ]
+    },
+    {
+      "id": "ui-designer-ardot",
+      "version": "1.0.0",
+      "name": {
+        "en": "UI Designer + Ardot (All AI)",
+        "zh-CN": "UI 设计师 · Ardot（全 AI 同步）"
+      },
+      "description": {
+        "en": "Shared UI Designer skill, multi-AI Ardot MCP sync, auto-logged-in right-sidebar Ardot canvas, and 1-click Generate App / Export / Silent-Auth toolbar.",
+        "zh-CN": "全 AI 共享 UI 设计师技能、多引擎 Ardot MCP 同步、右侧边栏免登 Ardot 画布，以及一键「生成应用」/ 导出 / 免登编辑工具栏。"
+      },
+      "details": {
+        "en": "Import and use immediately across Codex, Antigravity (agy), Gemini CLI, Claude Code, Cursor, and OpenCode. Deploys the shared UI Designer skill to ~/.agents/skills/ui-designer/SKILL.md and incrementally syncs the Ardot MCP connector with your local WorkBuddy credential across detected harnesses (always creating timestamped backups first). In CodexHost Web, opens live auto-logged-in Ardot canvases in a pinned right-sidebar tab with a full Ardot action toolbar: Generate App (posts the design-to-app prompt straight to the active chat thread), Refresh, Export PDF/PPTX, Open in Browser with silent auth, Copy Share Link, and canvas selection-to-chat relay.",
+        "zh-CN": "导入启用后即可面向 Codex、Antigravity (agy)、Gemini CLI、Claude Code、Cursor、OpenCode 统一生效。启动时自动部署共享 UI 设计师技能，并以带时间戳备份的增量方式同步多引擎 Ardot MCP 凭证；在 CodexHost Web 右侧边栏常驻免登「Ardot 画布」标签页，完整复刻顶部工具栏：一键「生成应用」（直发当前会话）、刷新画布、下载 PDF/PPTX、浏览器免登打开编辑、复制分享链接，以及画布选图层联动发对话。"
+      },
+      "author": "xiaero",
+      "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "integrations",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/xiaero/codexhost-ui-designer-ardot/releases/download/v1.0.0/icon.png",
+      "downloadUrl": "https://github.com/xiaero/codexhost-ui-designer-ardot/releases/download/v1.0.0/ui-designer-ardot.zip",
+      "sha256": "7f73b70ef49d94517ffcea656b587dd6d56916c302243c7f26fa65bfdd8fb459",
+      "slots": [],
+      "publishedAt": "2026-12-17T11:52:09Z",
+      "updatedAt": "2026-12-17T11:52:09Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-17T11:52:09Z",
+          "notes": "## UI Designer + Ardot (All AI) v1.0.0\n\n- 全 AI 共享 `ui-designer` 技能自动部署（`~/.agents/skills/ui-designer/SKILL.md`）并清理旧版重复副本\n- 多 AI 引擎 Ardot MCP 一键增量同步（Codex / Antigravity / Gemini CLI / Claude Code / Cursor / OpenCode），复用 WorkBuddy 凭证并保留时间戳备份\n- CodexHost Web 原生右侧边栏免登实时 Ardot 画布标签页（官方 `get_editor_token` + `/embed` `SAVE_TOKENS` 握手）\n- 完整顶部动作栏：一键「生成应用」、刷新、导出 PDF/PPTX、浏览器免登打开编辑、复制分享链接与画布选图层联动\n- 纯 Node 内置模块实现，零 `eval` / `new Function` / `child_process` 静态风险命中",
+          "url": "https://github.com/xiaero/codexhost-ui-designer-ardot/releases/tag/v1.0.0"
         }
       ]
     },
