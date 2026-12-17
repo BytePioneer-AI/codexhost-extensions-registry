@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T11:17:21.900Z",
+  "generatedAt": "2026-12-17T11:21:52.865Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -203,7 +203,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 388,
+      "downloads": 389,
       "categories": [
         "workflow",
         "tools"
@@ -2208,7 +2208,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 27,
-      "downloads": 740,
+      "downloads": 741,
       "categories": [
         "workflow",
         "tools",
@@ -4021,7 +4021,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 540,
+      "downloads": 541,
       "categories": [
         "tools",
         "workflow"
