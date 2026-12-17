@@ -1,0 +1,6 @@
+{
+  "id": "quota-waker",
+  "repository": "https://github.com/Deky0827/codexhost-quota-waker",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
