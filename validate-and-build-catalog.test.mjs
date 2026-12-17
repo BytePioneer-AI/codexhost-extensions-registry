@@ -215,8 +215,8 @@ test("loadSources validates featured metadata and applySourceCuration projects o
   assert.equal("featuredOrder" in demoted, false);
 });
 
-test("loadSources validates deprecation metadata, rejects featured+deprecated and self-replacement, and applySourceCuration syncs deprecation", async () => {
-  const dir = await mkdtemp(join(tmpdir(), "codexhost-registry-deprecation-"));
+test("loadSources validates archived flag, rejects featured+archived, and applySourceCuration syncs archived", async () => {
+  const dir = await mkdtemp(join(tmpdir(), "codexhost-registry-archived-"));
   try {
     await writeFile(
       join(dir, "legacy-ext.json"),
@@ -224,25 +224,11 @@ test("loadSources validates deprecation metadata, rejects featured+deprecated an
         id: "legacy-ext",
         repository: "https://github.com/owner/legacy-ext",
         trustTier: "community",
-        deprecation: {
-          replacedBy: "core",
-          reason: {
-            en: "Built into CodexHost.",
-            "zh-CN": "已内置于 CodexHost。",
-          },
-          since: "2026-12-17",
-        },
+        archived: true,
       }),
     );
     const loaded = await loadSources(dir);
-    assert.deepEqual(loaded[0]?.deprecation, {
-      replacedBy: "core",
-      reason: {
-        en: "Built into CodexHost.",
-        "zh-CN": "已内置于 CodexHost。",
-      },
-      since: "2026-12-17",
-    });
+    assert.equal(loaded[0]?.archived, true);
 
     await writeFile(
       join(dir, "bad-featured.json"),
@@ -250,21 +236,11 @@ test("loadSources validates deprecation metadata, rejects featured+deprecated an
         id: "bad-featured",
         repository: "https://github.com/owner/bad-featured",
         featured: true,
-        deprecation: { replacedBy: "core" },
+        archived: true,
       }),
     );
-    await assert.rejects(() => loadSources(dir), /Deprecated extensions cannot be featured/u);
+    await assert.rejects(() => loadSources(dir), /Archived extensions cannot be featured/u);
     await rm(join(dir, "bad-featured.json"));
-
-    await writeFile(
-      join(dir, "bad-self.json"),
-      JSON.stringify({
-        id: "bad-self",
-        repository: "https://github.com/owner/bad-self",
-        deprecation: { replacedBy: "bad-self" },
-      }),
-    );
-    await assert.rejects(() => loadSources(dir), /cannot be replacedBy itself/u);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
@@ -274,18 +250,18 @@ test("loadSources validates deprecation metadata, rejects featured+deprecated an
     {
       featured: true,
       featuredOrder: 0,
-      deprecation: { replacedBy: "core", reason: { en: "Native now" } },
+      archived: true,
     },
   );
   assert.equal("featured" in archived, false);
   assert.equal("featuredOrder" in archived, false);
-  assert.deepEqual(archived.deprecation, { replacedBy: "core", reason: { en: "Native now" } });
+  assert.equal(archived.archived, true);
 
   const restored = applySourceCuration(archived, {});
-  assert.equal("deprecation" in restored, false);
+  assert.equal("archived" in restored, false);
 });
 
-test("buildCatalog freezes deprecated snapshots when previousV2 exists, updates deprecation metadata, and validates missing snapshots or targets", async () => {
+test("buildCatalog freezes archived snapshots when previousV2 exists and runs validateSourceImpl when missing", async () => {
   const { mkdir, readFile } = await import("node:fs/promises");
   const { pathToFileURL } = await import("node:url");
   const dir = await mkdtemp(join(tmpdir(), "codexhost-registry-freeze-"));
@@ -298,11 +274,7 @@ test("buildCatalog freezes deprecated snapshots when previousV2 exists, updates 
         id: "old-ext",
         repository: "https://github.com/owner/old-ext",
         trustTier: "community",
-        deprecation: {
-          replacedBy: "new-ext",
-          reason: { en: "Use new-ext instead.", "zh-CN": "请改用 new-ext。" },
-          since: "2026-12-17",
-        },
+        archived: true,
       }),
     );
     await writeFile(
@@ -374,19 +346,15 @@ test("buildCatalog freezes deprecated snapshots when previousV2 exists, updates 
     const oldEntry = writtenV2.extensions.find((e) => e.id === "old-ext");
     assert.equal(oldEntry.version, "1.2.0");
     assert.equal(oldEntry.featured, undefined);
-    assert.deepEqual(oldEntry.deprecation, {
-      replacedBy: "new-ext",
-      reason: { en: "Use new-ext instead.", "zh-CN": "请改用 new-ext。" },
-      since: "2026-12-17",
-    });
+    assert.equal(oldEntry.archived, true);
 
-    // When no snapshot exists for a newly deprecated extension, validateSourceImpl runs.
+    // When no snapshot exists for a newly archived extension, validateSourceImpl runs.
     await writeFile(
-      join(sourcesDir, "brand-new-deprecated.json"),
+      join(sourcesDir, "brand-new-archived.json"),
       JSON.stringify({
-        id: "brand-new-deprecated",
-        repository: "https://github.com/owner/brand-new-deprecated",
-        deprecation: { replacedBy: "core" },
+        id: "brand-new-archived",
+        repository: "https://github.com/owner/brand-new-archived",
+        archived: true,
       }),
     );
     const validatedOnCheck = [];
@@ -417,47 +385,7 @@ test("buildCatalog freezes deprecated snapshots when previousV2 exists, updates 
       },
     });
     assert.equal(checkResult.failed, false);
-    assert.deepEqual(validatedOnCheck, ["brand-new-deprecated", "new-ext"]);
-
-    // Invalid replacedBy target fails validation.
-    await writeFile(
-      join(sourcesDir, "brand-new-deprecated.json"),
-      JSON.stringify({
-        id: "brand-new-deprecated",
-        repository: "https://github.com/owner/brand-new-deprecated",
-        deprecation: { replacedBy: "missing-target" },
-      }),
-    );
-    const badTarget = await buildCatalog({
-      directory: pathToFileURL(`${dir}/`),
-      sourcesPath: pathToFileURL(`${sourcesDir}/`),
-      checkOnly: true,
-      validateSourceImpl: async (source) => {
-        if (source.id === "brand-new-deprecated") {
-          throw new Error("should not fetch invalid replacedBy");
-        }
-        return {
-          v1Entry: undefined,
-          v2Entry: {
-            id: source.id,
-            version: "2.0.0",
-            name: { en: "New Ext", "zh-CN": "新插件" },
-            description: { en: "New desc", "zh-CN": "新描述" },
-            author: "author-new",
-            repository: source.repository,
-            trustTier: "community",
-            downloadUrl: `https://github.com/owner/${source.id}/releases/download/v2.0.0/${source.id}.zip`,
-            sha256: "c".repeat(64),
-            format: "codexhost",
-            targets: ["desktop", "web"],
-            apis: { page: 1 },
-          },
-          exemptedChildProcessFiles: [],
-        };
-      },
-    });
-    assert.equal(badTarget.failed, true);
-    assert.match(badTarget.markdown, /missing-target/u);
+    assert.deepEqual(validatedOnCheck, ["brand-new-archived", "new-ext"]);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

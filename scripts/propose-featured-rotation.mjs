@@ -159,17 +159,17 @@ export function mergeCatalogAndStats(catalog, stats, sourcesMap) {
         : (entry.downloads7d ?? 0);
     const likes =
       typeof stats?.likes?.[entry.id] === "number" ? stats.likes[entry.id] : (entry.likes ?? 0);
-    const deprecation = source.deprecation ?? entry.deprecation;
+    const archived = (source.archived ?? entry.archived) === true;
     entries.set(entry.id, {
       ...entry,
       downloads,
       downloads7d,
       likes,
-      featured: source.featured === true && !deprecation,
+      featured: source.featured === true && !archived,
       featuredOrder: typeof source.featuredOrder === "number" ? source.featuredOrder : undefined,
       allowChildProcess: source.allowChildProcess === true,
       trustTier: source.trustTier ?? entry.trustTier ?? "community",
-      ...(deprecation ? { deprecation } : {}),
+      ...(archived ? { archived: true } : {}),
     });
   }
   return entries;
@@ -266,7 +266,7 @@ export function scoreRotationCandidate(entry, context) {
 }
 
 export function evaluateCandidateEligibility(entry, historyRecord, nowMs, config) {
-  if (entry.deprecation) return { eligible: false, reason: "deprecated" };
+  if (entry.archived === true) return { eligible: false, reason: "archived" };
   if (entry.featured) return { eligible: false, reason: "already-featured" };
   if (!entry.icon || !Array.isArray(entry.screenshots) || entry.screenshots.length === 0) {
     return { eligible: false, reason: "missing-media" };
@@ -317,7 +317,7 @@ export function planFeaturedRotation({
   const allEntries = [...entriesMap.values()];
 
   const currentFeatured = allEntries
-    .filter((e) => e.featured && !e.deprecation)
+    .filter((e) => e.featured && e.archived !== true)
     .sort((a, b) => {
       const ao = a.featuredOrder ?? Number.POSITIVE_INFINITY;
       const bo = b.featuredOrder ?? Number.POSITIVE_INFINITY;

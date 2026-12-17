@@ -29,15 +29,6 @@ const githubHeaders = {
   "user-agent": "codexhost-desktop-extension-registry",
 };
 const safeAssetName = /^[\w.-]+\.zip$/iu;
-const deprecationReasonSchema = z.strictObject({
-  en: z.string().trim().min(1).max(1024),
-  "zh-CN": z.string().trim().min(1).max(1024).optional(),
-});
-const deprecationSchema = z.strictObject({
-  replacedBy: z.union([z.literal("core"), desktopExtensionIdSchema]).optional(),
-  reason: deprecationReasonSchema.optional(),
-  since: z.string().trim().min(1).max(64).optional(),
-});
 const sourceSchema = z
   .strictObject({
     id: desktopExtensionIdSchema,
@@ -48,21 +39,14 @@ const sourceSchema = z
     allowChildProcess: z.boolean().optional(),
     featured: z.boolean().optional(),
     featuredOrder: z.int().nonnegative().optional(),
-    deprecation: deprecationSchema.optional(),
+    archived: z.boolean().optional(),
   })
   .superRefine((source, ctx) => {
-    if (source.deprecation && source.featured === true) {
+    if (source.archived === true && source.featured === true) {
       ctx.addIssue({
         code: "custom",
         path: ["featured"],
-        message: "Deprecated extensions cannot be featured",
-      });
-    }
-    if (source.deprecation?.replacedBy === source.id) {
-      ctx.addIssue({
-        code: "custom",
-        path: ["deprecation", "replacedBy"],
-        message: "Extension cannot be replacedBy itself",
+        message: "Archived extensions cannot be featured",
       });
     }
   });
@@ -730,13 +714,13 @@ export function applySourceCuration(entry, source) {
   const {
     featured: _prevFeatured,
     featuredOrder: _prevFeaturedOrder,
-    deprecation: _prevDeprecation,
+    archived: _prevArchived,
     ...rest
   } = entry;
-  if (source.deprecation) {
+  if (source.archived === true) {
     return {
       ...rest,
-      deprecation: source.deprecation,
+      archived: true,
     };
   }
   return {
@@ -808,38 +792,16 @@ export async function buildCatalog({
     if (!checkOnly && counts === undefined && (process.env.CODEXHOST_DESKTOP_EXTENSIONS_STATS_URL?.trim() || process.env.STATS_URL)) {
       console.warn("Download stats unavailable; preserving previous catalog download counts.");
     }
-    const sourceIds = new Set(sources.map((source) => source.id));
-    const isDirectorySources = await lstat(
-      resolve(sourcesPath instanceof URL ? fileURLToPath(sourcesPath) : sourcesPath),
-    )
-      .then((info) => info.isDirectory())
-      .catch(() => false);
     for (const source of sources) {
       const previousEntry = existing.get(source.id);
       const prevV1 = existingV1.get(source.id);
       const prevV2 = existingV2.get(source.id);
-      if (
-        source.deprecation?.replacedBy &&
-        source.deprecation.replacedBy !== "core" &&
-        isDirectorySources &&
-        !sourceIds.has(source.deprecation.replacedBy) &&
-        !existingV2.has(source.deprecation.replacedBy)
-      ) {
-        failed = true;
-        report.push(
-          `- FAIL — ${inline(source.id)}: deprecation.replacedBy target '${inline(source.deprecation.replacedBy)}' was not found in sources or catalog`,
-        );
-        continue;
-      }
-      if (source.deprecation && validateFrozenSnapshot(prevV2, source)) {
+      if (source.archived === true && validateFrozenSnapshot(prevV2, source)) {
         if (prevV1) entries.push(prevV1);
         const curated = applySourceCuration(prevV2, source);
         entriesV2.push(curated);
-        const replacedNote = source.deprecation.replacedBy
-          ? ` -> ${inline(source.deprecation.replacedBy)}`
-          : "";
         report.push(
-          `- FROZEN — ${inline(curated.id)} ${inline(curated.version)} (${inline(curated.trustTier ?? source.trustTier)}, ${curated.targets.join("+")}) · deprecated${replacedNote} (preserved frozen snapshot)`,
+          `- FROZEN — ${inline(curated.id)} ${inline(curated.version)} (${inline(curated.trustTier ?? source.trustTier)}, ${curated.targets.join("+")}) · archived (preserved frozen snapshot)`,
         );
         continue;
       }

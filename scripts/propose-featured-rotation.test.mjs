@@ -175,25 +175,25 @@ test("applyFeaturedPlan updates only graduated and incoming source files in plac
   fs.rmSync(tmpDir, { recursive: true, force: true });
 });
 
-test("planFeaturedRotation excludes deprecated extensions from featured slots, incoming candidates, and runner-ups", () => {
+test("planFeaturedRotation excludes archived extensions from featured slots, incoming candidates, and runner-ups", () => {
   const entries = [
     makeEntry({ id: "anchor-0", featured: true, featuredOrder: 0, author: "a0" }),
     makeEntry({ id: "anchor-1", featured: true, featuredOrder: 1, author: "a1" }),
     makeEntry({ id: "roll-2", featured: true, featuredOrder: 2, author: "a2" }),
     makeEntry({ id: "roll-3", featured: true, featuredOrder: 3, author: "a3" }),
     makeEntry({
-      id: "deprecated-featured",
+      id: "archived-featured",
       featured: true,
       featuredOrder: 4,
       author: "a4",
-      deprecation: { replacedBy: "core" },
+      archived: true,
     }),
     makeEntry({
-      id: "deprecated-popular",
+      id: "archived-popular",
       downloads7d: 9999,
       likes: 100,
-      author: "c-dep",
-      deprecation: { replacedBy: "winner-1" },
+      author: "c-arch",
+      archived: true,
     }),
     makeEntry({ id: "winner-1", downloads7d: 120, likes: 4, categories: ["workflow"], author: "c1" }),
     makeEntry({ id: "winner-2", downloads7d: 90, likes: 3, categories: ["interface"], author: "c2" }),
@@ -211,8 +211,8 @@ test("planFeaturedRotation excludes deprecated extensions from featured slots, i
   const nextIds = plan.nextFeatured.map((item) => item.entry.id);
   const runnerUpIds = plan.runnerUps.map((item) => item.entry.id);
 
-  assert.equal(nextIds.includes("deprecated-featured"), false);
-  assert.equal(nextIds.includes("deprecated-popular"), false);
-  assert.equal(runnerUpIds.includes("deprecated-popular"), false);
+  assert.equal(nextIds.includes("archived-featured"), false);
+  assert.equal(nextIds.includes("archived-popular"), false);
+  assert.equal(runnerUpIds.includes("archived-popular"), false);
   assert.equal(plan.incoming.some((i) => i.entry.id === "winner-1"), true);
 });
