@@ -399,6 +399,7 @@ export function renderDashboardHtml({ authenticated, configured }) {
     const DOWNLOAD_SOURCE_LABELS = {
       "github": "GitHub Releases",
       "cnb": "腾讯 CNB 镜像 (cnb.cool)",
+      "r2": "Cloudflare R2 (dl.chost.dev)",
     };
     const DOWNLOAD_CHANNEL_LABELS = {
       "web": "官网 / 302 入口 (web)",
@@ -980,14 +981,15 @@ export function renderDashboardHtml({ authenticated, configured }) {
       if (!dl) return "";
       const ds = dl.summary || {
         totalDownloads: 0, rangeDownloads: 0, todayDownloads: 0,
-        githubTotal: 0, cnbTotal: 0, webTotal: 0, appTotal: 0,
-        githubRange: 0, cnbRange: 0, webRange: 0, appRange: 0,
+        githubTotal: 0, cnbTotal: 0, r2Total: 0, webTotal: 0, appTotal: 0,
+        githubRange: 0, cnbRange: 0, r2Range: 0, webRange: 0, appRange: 0,
       };
       const series = Array.isArray(dl.series) ? dl.series : [];
       const pick = (b) => (b ? b[mode] : []);
       const modeLabel = mode === "today" ? "今日" : "近" + d.days + "天累计";
       const yestDl = series.length >= 2 ? series[series.length - 2] : null;
-      const cnbShare = pct(ds.cnbTotal, ds.totalDownloads);
+      const mirrorTotal = Number(ds.cnbTotal || 0) + Number(ds.r2Total || 0);
+      const mirrorShare = pct(mirrorTotal, ds.totalDownloads);
       const webShare = pct(ds.webTotal, ds.totalDownloads);
 
       return \`
@@ -1006,7 +1008,7 @@ export function renderDashboardHtml({ authenticated, configured }) {
             <div class="card kpi-card">
               <div class="kpi-top"><span class="kpi-label">近 \${d.days} 天下载</span></div>
               <div class="kpi-value">\${fmt(ds.rangeDownloads)}</div>
-              <div class="kpi-sub">GitHub \${fmt(ds.githubRange)} · CNB \${fmt(ds.cnbRange)}</div>
+              <div class="kpi-sub">GitHub \${fmt(ds.githubRange)} · R2 \${fmt(ds.r2Range)} · CNB \${fmt(ds.cnbRange)}</div>
             </div>
             <div class="card kpi-card">
               <div class="kpi-top">
@@ -1017,18 +1019,19 @@ export function renderDashboardHtml({ authenticated, configured }) {
               <div class="kpi-sub">昨日 \${fmt(yestDl?.total)} · UTC 实时聚合</div>
             </div>
             <div class="card kpi-card">
-              <div class="kpi-top"><span class="kpi-label">CNB 国内镜像分流</span></div>
-              <div class="kpi-value" style="color:var(--green)">\${cnbShare}</div>
-              <div class="kpi-sub">累计 CNB \${fmt(ds.cnbTotal)} · GitHub \${fmt(ds.githubTotal)}</div>
+              <div class="kpi-top"><span class="kpi-label">镜像分流占比 (CNB + R2)</span></div>
+              <div class="kpi-value" style="color:var(--green)">\${mirrorShare}</div>
+              <div class="kpi-sub">CNB \${fmt(ds.cnbTotal)} · R2 \${fmt(ds.r2Total)} · GitHub \${fmt(ds.githubTotal)}</div>
             </div>
           </div>
 
           <div class="grid-2">
             <div class="card">
-              <div class="card-title">下载来源趋势 <span class="card-sub">近 \${d.days} 天 (UTC) · GitHub vs CNB</span></div>
+              <div class="card-title">下载来源趋势 <span class="card-sub">近 \${d.days} 天 (UTC) · GitHub vs R2 vs CNB</span></div>
               \${renderInteractiveChart("dl-by-source", series, [
                 { key: "total", label: "总下载", color: "var(--accent)" },
                 { key: "github", label: "GitHub", color: "var(--purple)" },
+                { key: "r2", label: "R2 镜像", color: "var(--cyan)" },
                 { key: "cnb", label: "CNB 镜像", color: "var(--green)" },
               ])}
             </div>

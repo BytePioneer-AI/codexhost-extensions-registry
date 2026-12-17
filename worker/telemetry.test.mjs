@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import worker, { resetSyncState } from "./worker.js";
+import { buildReleaseDownloadUrl, selectLatestRelease } from "./telemetry.js";
 
 const SCHEMA_SQL = readFileSync(new URL("./schema.sql", import.meta.url), "utf8");
 
@@ -1366,6 +1367,26 @@ test("POST /v1/downloads/ping enforces zero-ID allowlist and aggregates into D1"
     );
     assert.equal(ok2.status, 204);
 
+    // Valid ping with r2 source
+    const ok3 = await worker.fetch(
+      makeRequestWithCf(
+        "https://ext-stats.chost.dev/v1/downloads/ping",
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            version: "0.45.0",
+            asset: "codexhost-0.45.0-macos-arm64.dmg",
+            source: "r2",
+          }),
+        },
+        { country: "JP" },
+      ),
+      env,
+      makeCtx(),
+    );
+    assert.equal(ok3.status, 204);
+
     const rows = db.sqlite
       .prepare(
         `SELECT day, version, asset, platform, source, channel, country, downloads
@@ -1373,7 +1394,7 @@ test("POST /v1/downloads/ping enforces zero-ID allowlist and aggregates into D1"
       )
       .all()
       .map((r) => ({ ...r }));
-    assert.equal(rows.length, 2);
+    assert.equal(rows.length, 3);
     assert.deepEqual(rows[0], {
       day: "2026-12-13",
       version: "0.45.0",
@@ -1394,10 +1415,39 @@ test("POST /v1/downloads/ping enforces zero-ID allowlist and aggregates into D1"
       country: "US",
       downloads: 1,
     });
+    assert.deepEqual(rows[2], {
+      day: "2026-12-13",
+      version: "0.45.0",
+      asset: "codexhost-0.45.0-macos-arm64.dmg",
+      platform: "macos-arm64",
+      source: "r2",
+      channel: "app",
+      country: "JP",
+      downloads: 1,
+    });
   });
 });
 
-test("GET /dl/:tag/:asset strictly validates path/query and safely probes CNB for CN visitors", async () => {
+test("buildReleaseDownloadUrl supports github, cnb, and versioned r2 while rejecting r2 latest", () => {
+  assert.equal(
+    buildReleaseDownloadUrl("r2", "v0.49.0", "codexhost-0.49.0-macos-arm64.dmg"),
+    "https://dl.chost.dev/releases/v0.49.0/codexhost-0.49.0-macos-arm64.dmg",
+  );
+  assert.throws(
+    () => buildReleaseDownloadUrl("r2", "latest", "codexhost-0.49.0-macos-arm64.dmg"),
+    /versioned release tag/i,
+  );
+  assert.equal(
+    buildReleaseDownloadUrl("github", "latest", "codexhost-0.49.0-macos-arm64.dmg"),
+    "https://github.com/BytePioneer-AI/codex-host/releases/latest/download/codexhost-0.49.0-macos-arm64.dmg",
+  );
+  assert.equal(
+    buildReleaseDownloadUrl("cnb", "latest", "codexhost-0.49.0-macos-arm64.dmg"),
+    "https://cnb.cool/BytePioneer-AI/codex-host/-/releases/latest/download/codexhost-0.49.0-macos-arm64.dmg",
+  );
+});
+
+test("GET /dl/:tag/:asset strictly validates path/query and safely probes CNB and R2 mirrors", async () => {
   const db = createSqliteD1();
   const env = { STATS_DB: db };
   const originalFetch = globalThis.fetch;
@@ -1419,10 +1469,11 @@ test("GET /dl/:tag/:asset strictly validates path/query and safely probes CNB fo
         assert.equal(res.status, 400, `Expected 400 for ${badUrl}`);
       }
 
-      // Overseas visitor with source=auto goes straight to GitHub without probing CNB
-      let probeCalls = 0;
-      globalThis.fetch = async () => {
-        probeCalls += 1;
+      // Overseas visitor with source=auto probes R2 (not CNB); when R2 returns 404 -> falls back to GitHub and caches negative result
+      const probedUrls = [];
+      globalThis.fetch = async (targetUrl, init) => {
+        probedUrls.push(String(targetUrl));
+        assert.equal(init?.headers?.Range, "bytes=0-0");
         return new Response("not found", { status: 404 });
       };
 
@@ -1443,9 +1494,11 @@ test("GET /dl/:tag/:asset strictly validates path/query and safely probes CNB fo
         "https://github.com/BytePioneer-AI/codex-host/releases/download/v0.45.0/codexhost-0.45.0-macos-arm64.dmg",
       );
       assert.equal(usRes.headers.get("x-download-source"), "github");
-      assert.equal(probeCalls, 0);
+      assert.deepEqual(probedUrls, [
+        "https://dl.chost.dev/releases/v0.45.0/codexhost-0.45.0-macos-arm64.dmg",
+      ]);
 
-      // China visitor with source=auto when CNB returns 404 -> falls back to GitHub and caches negative result
+      // China visitor with source=auto for same asset probes CNB (404), reuses cached R2 negative result -> falls back to GitHub
       const ctxCnMiss1 = makeCtx();
       const cnMiss1 = await worker.fetch(
         makeRequestWithCf(
@@ -1459,9 +1512,12 @@ test("GET /dl/:tag/:asset strictly validates path/query and safely probes CNB fo
       await ctxCnMiss1.flush();
       assert.equal(cnMiss1.status, 302);
       assert.equal(cnMiss1.headers.get("x-download-source"), "github");
-      assert.equal(probeCalls, 1);
+      assert.deepEqual(probedUrls, [
+        "https://dl.chost.dev/releases/v0.45.0/codexhost-0.45.0-macos-arm64.dmg",
+        "https://cnb.cool/BytePioneer-AI/codex-host/-/releases/download/v0.45.0/codexhost-0.45.0-macos-arm64.dmg",
+      ]);
 
-      // Second CN request within 5 min hits negative cache (still 1 probe call)
+      // Second CN request within 5 min hits negative caches for both CNB and R2 (no new probes)
       const ctxCnMiss2 = makeCtx();
       const cnMiss2 = await worker.fetch(
         makeRequestWithCf(
@@ -1475,7 +1531,67 @@ test("GET /dl/:tag/:asset strictly validates path/query and safely probes CNB fo
       await ctxCnMiss2.flush();
       assert.equal(cnMiss2.status, 302);
       assert.equal(cnMiss2.headers.get("x-download-source"), "github");
-      assert.equal(probeCalls, 1);
+      assert.equal(probedUrls.length, 2);
+
+      // Overseas visitor with /dl/latest/<asset> skips R2 (0 probes) because R2 has no /releases/latest/<asset>
+      const ctxUsLatest = makeCtx();
+      const usLatest = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/latest/codexhost-0.45.0-macos-arm64.dmg",
+          { headers: { "User-Agent": "Mozilla/5.0" } },
+          { country: "US" },
+        ),
+        env,
+        ctxUsLatest,
+      );
+      await ctxUsLatest.flush();
+      assert.equal(usLatest.status, 302);
+      assert.equal(
+        usLatest.headers.get("location"),
+        "https://github.com/BytePioneer-AI/codex-host/releases/latest/download/codexhost-0.45.0-macos-arm64.dmg",
+      );
+      assert.equal(usLatest.headers.get("x-download-source"), "github");
+      assert.equal(probedUrls.length, 2);
+
+      // Explicit ?source=r2 with versioned tag redirects to R2 directly without probing
+      const ctxExplicitR2 = makeCtx();
+      const explicitR2 = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/v0.45.0/codexhost-0.45.0-macos-arm64.dmg?source=r2",
+          { headers: { "User-Agent": "Mozilla/5.0" } },
+          { country: "US" },
+        ),
+        env,
+        ctxExplicitR2,
+      );
+      await ctxExplicitR2.flush();
+      assert.equal(explicitR2.status, 302);
+      assert.equal(
+        explicitR2.headers.get("location"),
+        "https://dl.chost.dev/releases/v0.45.0/codexhost-0.45.0-macos-arm64.dmg",
+      );
+      assert.equal(explicitR2.headers.get("x-download-source"), "r2");
+      assert.equal(probedUrls.length, 2);
+
+      // Explicit ?source=r2 with tag=latest safely falls back to GitHub (no broken R2 /releases/latest/<asset> URL)
+      const ctxExplicitR2Latest = makeCtx();
+      const explicitR2Latest = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/latest/codexhost-0.45.0-macos-arm64.dmg?source=r2",
+          { headers: { "User-Agent": "Mozilla/5.0" } },
+          { country: "US" },
+        ),
+        env,
+        ctxExplicitR2Latest,
+      );
+      await ctxExplicitR2Latest.flush();
+      assert.equal(explicitR2Latest.status, 302);
+      assert.equal(
+        explicitR2Latest.headers.get("location"),
+        "https://github.com/BytePioneer-AI/codex-host/releases/latest/download/codexhost-0.45.0-macos-arm64.dmg",
+      );
+      assert.equal(explicitR2Latest.headers.get("x-download-source"), "github");
+      assert.equal(probedUrls.length, 2);
 
       // Explicit ?source=cnb redirects to CNB directly without probing
       const ctxExplicitCnb = makeCtx();
@@ -1495,7 +1611,7 @@ test("GET /dl/:tag/:asset strictly validates path/query and safely probes CNB fo
         "https://cnb.cool/BytePioneer-AI/codex-host/-/releases/latest/download/codexhost-0.45.0-android.apk",
       );
       assert.equal(explicitCnb.headers.get("x-download-source"), "cnb");
-      assert.equal(probeCalls, 1);
+      assert.equal(probedUrls.length, 2);
 
       // HEAD and bot/prefetch requests still 302 but do NOT increment D1
       const ctxHead = makeCtx();
@@ -1524,10 +1640,9 @@ test("GET /dl/:tag/:asset strictly validates path/query and safely probes CNB fo
       await ctxBot.flush();
       assert.equal(botRes.status, 302);
 
-      // Now simulate CNB populated for v0.46.0 (206 Partial Content) -> CN visitor auto-routes to CNB
+      // Simulate CNB populated for v0.46.0 (206 Partial Content) -> CN visitor auto-routes to CNB without probing R2
       globalThis.fetch = async (targetUrl, init) => {
-        probeCalls += 1;
-        assert.match(String(targetUrl), /^https:\/\/cnb\.cool\/BytePioneer-AI\/codex-host\/-\/releases\/download\/v0\.46\.0\//);
+        probedUrls.push(String(targetUrl));
         assert.equal(init?.headers?.Range, "bytes=0-0");
         return new Response("x", {
           status: 206,
@@ -1552,9 +1667,71 @@ test("GET /dl/:tag/:asset strictly validates path/query and safely probes CNB fo
         "https://cnb.cool/BytePioneer-AI/codex-host/-/releases/download/v0.46.0/codexhost-0.46.0-windows-x64.exe",
       );
       assert.equal(cnHit.headers.get("x-download-source"), "cnb");
-      assert.equal(probeCalls, 2);
+      assert.equal(
+        probedUrls[probedUrls.length - 1],
+        "https://cnb.cool/BytePioneer-AI/codex-host/-/releases/download/v0.46.0/codexhost-0.46.0-windows-x64.exe",
+      );
 
-      // CNB_DOWNLOAD_MODE="off" forces GitHub without probing
+      // Overseas visitor for v0.46.0 auto-routes to R2 (206 Partial Content)
+      const ctxUsR2Hit = makeCtx();
+      const usR2Hit = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/v0.46.0/codexhost-0.46.0-windows-x64.exe",
+          { headers: { "User-Agent": "Mozilla/5.0" } },
+          { country: "US" },
+        ),
+        env,
+        ctxUsR2Hit,
+      );
+      await ctxUsR2Hit.flush();
+      assert.equal(usR2Hit.status, 302);
+      assert.equal(
+        usR2Hit.headers.get("location"),
+        "https://dl.chost.dev/releases/v0.46.0/codexhost-0.46.0-windows-x64.exe",
+      );
+      assert.equal(usR2Hit.headers.get("x-download-source"), "r2");
+      assert.equal(
+        probedUrls[probedUrls.length - 1],
+        "https://dl.chost.dev/releases/v0.46.0/codexhost-0.46.0-windows-x64.exe",
+      );
+
+      // CN visitor when CNB 404s but R2 is available -> falls back from CNB to R2 before GitHub
+      globalThis.fetch = async (targetUrl, init) => {
+        const href = String(targetUrl);
+        probedUrls.push(href);
+        assert.equal(init?.headers?.Range, "bytes=0-0");
+        if (href.startsWith("https://cnb.cool/")) {
+          return new Response("not found", { status: 404 });
+        }
+        if (href.startsWith("https://dl.chost.dev/releases/")) {
+          return new Response("x", {
+            status: 206,
+            headers: { "Content-Type": "application/octet-stream" },
+          });
+        }
+        return new Response("not found", { status: 404 });
+      };
+
+      const ctxCnFallbackR2 = makeCtx();
+      const cnFallbackR2 = await worker.fetch(
+        makeRequestWithCf(
+          "https://ext-stats.chost.dev/dl/v0.48.0/codexhost-0.48.0-macos-arm64.dmg",
+          { headers: { "User-Agent": "Mozilla/5.0" } },
+          { country: "CN" },
+        ),
+        env,
+        ctxCnFallbackR2,
+      );
+      await ctxCnFallbackR2.flush();
+      assert.equal(cnFallbackR2.status, 302);
+      assert.equal(
+        cnFallbackR2.headers.get("location"),
+        "https://dl.chost.dev/releases/v0.48.0/codexhost-0.48.0-macos-arm64.dmg",
+      );
+      assert.equal(cnFallbackR2.headers.get("x-download-source"), "r2");
+
+      // CNB_DOWNLOAD_MODE="off" + R2_DOWNLOAD_MODE="off" forces GitHub without probing
+      const probesBeforeOff = probedUrls.length;
       const ctxOff = makeCtx();
       const offRes = await worker.fetch(
         makeRequestWithCf(
@@ -1562,19 +1739,19 @@ test("GET /dl/:tag/:asset strictly validates path/query and safely probes CNB fo
           { headers: { "User-Agent": "Mozilla/5.0" } },
           { country: "CN" },
         ),
-        { ...env, CNB_DOWNLOAD_MODE: "off" },
+        { ...env, CNB_DOWNLOAD_MODE: "off", R2_DOWNLOAD_MODE: "off" },
         ctxOff,
       );
       await ctxOff.flush();
       assert.equal(offRes.status, 302);
       assert.equal(offRes.headers.get("x-download-source"), "github");
-      assert.equal(probeCalls, 2);
+      assert.equal(probedUrls.length, probesBeforeOff);
 
       // Verify exact D1 counts (HEAD and Googlebot excluded; curl included)
       const totalRow = db.sqlite
         .prepare(`SELECT SUM(downloads) AS total FROM release_downloads_daily`)
         .get();
-      assert.equal(totalRow.total, 6);
+      assert.equal(totalRow.total, 11);
     });
   } finally {
     globalThis.fetch = originalFetch;
@@ -1614,6 +1791,18 @@ test("GET /v1/dashboard/overview and /dashboard expose release download summarie
     );
     await ctxWeb.flush();
 
+    const ctxR2Web = makeCtx();
+    await worker.fetch(
+      makeRequestWithCf(
+        "https://ext-stats.chost.dev/dl/v0.45.0/codexhost-0.45.0-macos-arm64.dmg?source=r2",
+        { headers: { "User-Agent": "Mozilla/5.0" } },
+        { country: "JP" },
+      ),
+      env,
+      ctxR2Web,
+    );
+    await ctxR2Web.flush();
+
     const pingRes = await worker.fetch(
       makeRequestWithCf(
         "https://ext-stats.chost.dev/v1/downloads/ping",
@@ -1645,37 +1834,43 @@ test("GET /v1/dashboard/overview and /dashboard expose release download summarie
     const overview = await overviewRes.json();
 
     assert.deepEqual(overview.downloads.summary, {
-      totalDownloads: 3,
-      rangeDownloads: 3,
-      todayDownloads: 2,
+      totalDownloads: 4,
+      rangeDownloads: 4,
+      todayDownloads: 3,
       githubTotal: 1,
       cnbTotal: 2,
-      webTotal: 2,
+      r2Total: 1,
+      webTotal: 3,
       appTotal: 1,
       githubRange: 1,
       cnbRange: 2,
-      webRange: 2,
+      r2Range: 1,
+      webRange: 3,
       appRange: 1,
     });
     assert.deepEqual(overview.downloads.breakdowns.versions.range, [
-      { dim: "0.45.0", count: 3 },
+      { dim: "0.45.0", count: 4 },
     ]);
     assert.deepEqual(overview.downloads.breakdowns.sources.range, [
       { dim: "cnb", count: 2 },
       { dim: "github", count: 1 },
+      { dim: "r2", count: 1 },
     ]);
     assert.deepEqual(overview.downloads.breakdowns.channels.range, [
-      { dim: "web", count: 2 },
+      { dim: "web", count: 3 },
       { dim: "app", count: 1 },
     ]);
     assert.deepEqual(overview.downloads.breakdowns.platforms.range, [
-      { dim: "macos-arm64", count: 2 },
+      { dim: "macos-arm64", count: 3 },
       { dim: "windows-x64", count: 1 },
     ]);
     assert.deepEqual(overview.downloads.breakdowns.countries.range, [
       { dim: "CN", count: 2 },
+      { dim: "JP", count: 1 },
       { dim: "US", count: 1 },
     ]);
+    const todaySeries = overview.downloads.series.find((p) => p.day === "2026-12-13");
+    assert.equal(todaySeries.r2, 1);
 
     const htmlRes = await worker.fetch(
       new Request("https://ext-stats.chost.dev/dashboard"),
@@ -1685,14 +1880,16 @@ test("GET /v1/dashboard/overview and /dashboard expose release download summarie
     const html = await htmlRes.text();
     assert.ok(html.includes('id="sec-downloads"'));
     assert.ok(html.includes("Release Downloads / 安装包下载"));
+    assert.ok(html.includes("Cloudflare R2 (dl.chost.dev)"));
   });
 });
 
-test("GET /release/latest.json merges GitHub and CNB by highest SemVer, strips Origin upstream, and caches 5m", async () => {
+test("GET /release/latest.json merges GitHub, R2, and CNB by highest SemVer, strips Origin upstream, and caches 5m", async () => {
   const originalFetch = globalThis.fetch;
   const originalCaches = globalThis.caches;
   const sha = "a".repeat(64);
   const sha2 = "b".repeat(64);
+  const sha3 = "c".repeat(64);
 
   const cacheStore = new Map();
   globalThis.caches = {
@@ -1708,7 +1905,7 @@ test("GET /release/latest.json merges GitHub and CNB by highest SemVer, strips O
   };
 
   try {
-    // 1. Both sources at v0.46.0 -> GitHub wins tie, enriched with CNB sha256 + starsCount; Edge Cache serves repeat calls
+    // 1. All 3 sources at v0.46.0 -> GitHub wins tie, enriched with R2/CNB sha256 + starsCount; Edge Cache serves repeat calls
     let fetchCount = 0;
     globalThis.fetch = async (targetUrl, init = {}) => {
       fetchCount += 1;
@@ -1730,6 +1927,16 @@ test("GET /release/latest.json merges GitHub and CNB by highest SemVer, strips O
       }
       if (urlStr.endsWith("/repos/BytePioneer-AI/codex-host")) {
         return Response.json({ stargazers_count: 4200 });
+      }
+      if (urlStr === "https://dl.chost.dev/releases/latest/release-manifest.json") {
+        return Response.json({
+          schemaVersion: 1,
+          tagName: "v0.46.0",
+          version: "0.46.0",
+          publishedAt: "2026-12-14T01:01:00Z",
+          prerelease: false,
+          assets: [{ name: "codexhost-0.46.0-macos-arm64.dmg", size: 73000000, sha256: sha }],
+        });
       }
       if (urlStr.includes("cnb.cool")) {
         return Response.json({
@@ -1767,7 +1974,7 @@ test("GET /release/latest.json merges GitHub and CNB by highest SemVer, strips O
       source: "github",
       assets: [{ name: "codexhost-0.46.0-macos-arm64.dmg", size: 73000000, sha256: sha }],
     });
-    assert.equal(fetchCount, 3);
+    assert.equal(fetchCount, 4);
 
     // Cached repeat call triggers 0 upstream fetches
     const resCached = await worker.fetch(
@@ -1776,9 +1983,9 @@ test("GET /release/latest.json merges GitHub and CNB by highest SemVer, strips O
       makeCtx(),
     );
     assert.equal(resCached.status, 200);
-    assert.equal(fetchCount, 3);
+    assert.equal(fetchCount, 4);
 
-    // 2. GitHub fails + CNB has v0.46.1 -> falls back cleanly to CNB without starsCount
+    // 2. GitHub fails + R2 fails + CNB has v0.46.1 -> falls back cleanly to CNB without starsCount
     cacheStore.clear();
     globalThis.fetch = async (targetUrl) => {
       const urlStr = String(targetUrl);
@@ -1811,7 +2018,70 @@ test("GET /release/latest.json merges GitHub and CNB by highest SemVer, strips O
       { name: "codexhost-0.46.1-windows-x64.exe", size: 50600000, sha256: sha2 },
     ]);
 
-    // 3. Both upstream sources fail -> 503 with no-store
+    // 3. R2 has highest SemVer (v0.47.0) ahead of GitHub (v0.46.0) and CNB (v0.46.1) -> R2 wins
+    cacheStore.clear();
+    globalThis.fetch = async (targetUrl) => {
+      const urlStr = String(targetUrl);
+      if (urlStr === "https://dl.chost.dev/releases/latest/release-manifest.json") {
+        return Response.json({
+          schemaVersion: 1,
+          tagName: "v0.47.0",
+          version: "0.47.0",
+          publishedAt: "2026-12-15T01:00:00Z",
+          prerelease: false,
+          assets: [{ name: "codexhost-0.47.0-macos-arm64.dmg", size: 74000000, sha256: sha3 }],
+        });
+      }
+      if (urlStr.includes("cnb.cool")) {
+        return Response.json({
+          schemaVersion: 1,
+          tagName: "v0.46.1",
+          version: "0.46.1",
+          publishedAt: "2026-12-14T03:00:00Z",
+          prerelease: false,
+          assets: [{ name: "codexhost-0.46.1-windows-x64.exe", size: 50600000, sha256: sha2 }],
+        });
+      }
+      return new Response("err", { status: 502 });
+    };
+
+    const ctxR2Win = makeCtx();
+    const resR2Win = await worker.fetch(
+      new Request("https://ext-stats.chost.dev/release/latest.json"),
+      {},
+      ctxR2Win,
+    );
+    await ctxR2Win.flush();
+    assert.equal(resR2Win.status, 200);
+    const bodyR2Win = await resR2Win.json();
+    assert.equal(bodyR2Win.tagName, "v0.47.0");
+    assert.equal(bodyR2Win.source, "r2");
+    assert.deepEqual(bodyR2Win.assets, [
+      { name: "codexhost-0.47.0-macos-arm64.dmg", size: 74000000, sha256: sha3 },
+    ]);
+
+    // 4. Direct selectLatestRelease tie-breaking: R2 + CNB equal SemVer without GitHub -> R2 wins and merges CNB sha256
+    const tiedMirror = selectLatestRelease({
+      r2Manifest: {
+        schemaVersion: 1,
+        tagName: "v0.48.0",
+        publishedAt: "",
+        prerelease: false,
+        assets: [{ name: "codexhost-0.48.0-macos-arm64.dmg", size: 75000000 }],
+      },
+      cnbManifest: {
+        schemaVersion: 1,
+        tagName: "v0.48.0",
+        publishedAt: "2026-12-16T00:00:00Z",
+        prerelease: false,
+        assets: [{ name: "codexhost-0.48.0-macos-arm64.dmg", size: 75000000, sha256: sha3 }],
+      },
+    });
+    assert.equal(tiedMirror.source, "r2");
+    assert.equal(tiedMirror.publishedAt, "2026-12-16T00:00:00Z");
+    assert.equal(tiedMirror.assets[0].sha256, sha3);
+
+    // 5. All upstream sources fail -> 503 with no-store
     cacheStore.clear();
     globalThis.fetch = async () => new Response("err", { status: 502 });
     const res3 = await worker.fetch(
@@ -1822,7 +2092,7 @@ test("GET /release/latest.json merges GitHub and CNB by highest SemVer, strips O
     assert.equal(res3.status, 503);
     assert.equal(res3.headers.get("cache-control"), "no-store");
 
-    // 4. POST not allowed -> 405
+    // 6. POST not allowed -> 405
     const res4 = await worker.fetch(
       new Request("https://ext-stats.chost.dev/release/latest.json", { method: "POST" }),
       {},
