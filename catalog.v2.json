@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T03:31:59.885Z",
+  "generatedAt": "2026-12-17T03:35:57.558Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2050,7 +2050,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "workflow",
         "tools",
@@ -3452,6 +3452,63 @@
       ]
     },
     {
+      "id": "quota-waker",
+      "version": "1.0.6",
+      "name": {
+        "en": "Quota Waker",
+        "zh-CN": "额度唤醒器"
+      },
+      "description": {
+        "en": "Send short scheduled requests to Codex and Antigravity with a five-minute buffer per round.",
+        "zh-CN": "按每轮预留五分钟缓冲的排期向 Codex 和 Antigravity 发送简短定时请求，用于唤醒每日额度窗口。"
+      },
+      "details": {
+        "en": "## Scheduled requests\n\nQuota Waker can send one short, no-tools request to each installed CLI. The first request is scheduled at 05:05 by default, then five hours and five minutes after the previous success, up to four rounds. Each service runs independently. Delays move later rounds forward.\n\nThe extension reports whether the CLI request completed. It cannot verify or promise a provider-side quota reset. A completed request may use account quota. Keep the CodexHost Host running for scheduled requests.",
+        "zh-CN": "## 定时请求\n\n额度唤醒器可分别通过已安装的 CLI 向每个平台发送一条简短、无需工具的请求。默认首轮在 05:05，后续从上次成功起间隔五小时零五分钟，每天最多四轮。两端独立运行，延迟会顺延后续轮次。\n\n插件报告 CLI 请求是否完成，无法核验或保证服务商侧的额度重置。成功请求可能消耗账号额度。定时运行期间需保持 CodexHost Host 运行。"
+      },
+      "author": "Deky0827",
+      "repository": "https://github.com/Deky0827/codexhost-quota-waker",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/Deky0827/codexhost-quota-waker/releases/download/v1.0.6/icon.png",
+      "screenshots": [
+        "https://github.com/Deky0827/codexhost-quota-waker/releases/download/v1.0.6/preview.png"
+      ],
+      "downloadUrl": "https://github.com/Deky0827/codexhost-quota-waker/releases/download/v1.0.6/codexhost-quota-waker-1.0.6.zip",
+      "sha256": "5073a4030bc8cc3f91343c6940543644a9de55e0ba49407ade1ca8032bfb7867",
+      "slots": [],
+      "publishedAt": "2026-12-17T02:37:51Z",
+      "updatedAt": "2026-12-17T02:37:51Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "widget": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.6",
+          "publishedAt": "2026-12-17T02:37:51Z",
+          "notes": "## 额度唤醒器 / Quota Waker\n\n- 补齐 CodexHost 插件市场要求的清单作者字段，作者为 Deky0827。\n- 定时任务每轮预留五分钟。默认从 05:05 开始，之后从上一次成功起间隔五小时零五分钟。手动请求即时发送、单独计数。\n\n### English\n\n- Adds the manifest author required by the CodexHost registry.\n- Adds five minutes of buffer to each scheduled wake. Manual requests still start immediately and are tracked separately.\n\nZIP SHA-256: `5073a4030bc8cc3f91343c6940543644a9de55e0ba49407ade1ca8032bfb7867`",
+          "url": "https://github.com/Deky0827/codexhost-quota-waker/releases/tag/v1.0.6"
+        },
+        {
+          "version": "1.0.4",
+          "publishedAt": "2026-12-17T01:53:43Z",
+          "notes": "## 额度唤醒器 / Quota Waker\n\n通过 CodexHost 在 Host 所在机器上向已安装并登录的 Codex CLI 和 Antigravity CLI 发送简短定时请求。默认每天 05:00 开始，每个服务最多四轮，两个服务分别启用。\n\n- 手动请求独立记录，不占定时轮次，也不改变下次定时时间。\n- 独立页面可按服务重置当天排期，从下一个未到时段继续。\n- Web 端从「插件」工作区导入 ZIP 并启用，再从顶部切页栏打开「额度唤醒器」。\n\nCLI 请求可能消耗账号额度。服务商负责额度窗口的计算。\n\n### English\n\nSend short scheduled requests through the Codex and Antigravity CLIs installed on the CodexHost Host. Manual requests are tracked separately. The standalone page lets users reset an individual service's schedule. Import the attached ZIP from the Plugins workspace.\n\nSHA-256 for `codexhost-quota-waker-1.0.4.zip`\n\n`7ae6a793d4f7b12f6ddde22f16b50864db99c05808ef0f884e08733583b3ca56`",
+          "url": "https://github.com/Deky0827/codexhost-quota-waker/releases/tag/v1.0.4"
+        }
+      ]
+    },
+    {
       "id": "remu-studio",
       "version": "0.3.14",
       "name": {
@@ -3804,7 +3861,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10681,
+      "downloads": 10682,
       "categories": [
         "interface",
         "workflow"
