@@ -174,3 +174,45 @@ test("applyFeaturedPlan updates only graduated and incoming source files in plac
   });
   fs.rmSync(tmpDir, { recursive: true, force: true });
 });
+
+test("planFeaturedRotation excludes deprecated extensions from featured slots, incoming candidates, and runner-ups", () => {
+  const entries = [
+    makeEntry({ id: "anchor-0", featured: true, featuredOrder: 0, author: "a0" }),
+    makeEntry({ id: "anchor-1", featured: true, featuredOrder: 1, author: "a1" }),
+    makeEntry({ id: "roll-2", featured: true, featuredOrder: 2, author: "a2" }),
+    makeEntry({ id: "roll-3", featured: true, featuredOrder: 3, author: "a3" }),
+    makeEntry({
+      id: "deprecated-featured",
+      featured: true,
+      featuredOrder: 4,
+      author: "a4",
+      deprecation: { replacedBy: "core" },
+    }),
+    makeEntry({
+      id: "deprecated-popular",
+      downloads7d: 9999,
+      likes: 100,
+      author: "c-dep",
+      deprecation: { replacedBy: "winner-1" },
+    }),
+    makeEntry({ id: "winner-1", downloads7d: 120, likes: 4, categories: ["workflow"], author: "c1" }),
+    makeEntry({ id: "winner-2", downloads7d: 90, likes: 3, categories: ["interface"], author: "c2" }),
+  ];
+
+  const entriesMap = new Map(entries.map((e) => [e.id, e]));
+  const historyMap = new Map([
+    ["anchor-0", { lastFeaturedAtMs: NOW - 2 * DAY_MS, lastUnfeaturedAtMs: null }],
+    ["anchor-1", { lastFeaturedAtMs: NOW - 2 * DAY_MS, lastUnfeaturedAtMs: null }],
+    ["roll-2", { lastFeaturedAtMs: NOW - 4 * DAY_MS, lastUnfeaturedAtMs: null }],
+    ["roll-3", { lastFeaturedAtMs: NOW - 2 * DAY_MS, lastUnfeaturedAtMs: null }],
+  ]);
+
+  const plan = planFeaturedRotation({ entriesMap, historyMap, nowMs: NOW });
+  const nextIds = plan.nextFeatured.map((item) => item.entry.id);
+  const runnerUpIds = plan.runnerUps.map((item) => item.entry.id);
+
+  assert.equal(nextIds.includes("deprecated-featured"), false);
+  assert.equal(nextIds.includes("deprecated-popular"), false);
+  assert.equal(runnerUpIds.includes("deprecated-popular"), false);
+  assert.equal(plan.incoming.some((i) => i.entry.id === "winner-1"), true);
+});

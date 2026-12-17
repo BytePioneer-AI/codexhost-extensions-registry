@@ -29,16 +29,43 @@ const githubHeaders = {
   "user-agent": "codexhost-desktop-extension-registry",
 };
 const safeAssetName = /^[\w.-]+\.zip$/iu;
-const sourceSchema = z.strictObject({
-  id: desktopExtensionIdSchema,
-  repository: z.string().regex(github),
-  asset: z.string().regex(safeAssetName).optional(),
-  trustTier: z.enum(["official", "community"]).default("community"),
-  minCodexHostVersion: z.string().min(1).optional(),
-  allowChildProcess: z.boolean().optional(),
-  featured: z.boolean().optional(),
-  featuredOrder: z.int().nonnegative().optional(),
+const deprecationReasonSchema = z.strictObject({
+  en: z.string().trim().min(1).max(1024),
+  "zh-CN": z.string().trim().min(1).max(1024).optional(),
 });
+const deprecationSchema = z.strictObject({
+  replacedBy: z.union([z.literal("core"), desktopExtensionIdSchema]).optional(),
+  reason: deprecationReasonSchema.optional(),
+  since: z.string().trim().min(1).max(64).optional(),
+});
+const sourceSchema = z
+  .strictObject({
+    id: desktopExtensionIdSchema,
+    repository: z.string().regex(github),
+    asset: z.string().regex(safeAssetName).optional(),
+    trustTier: z.enum(["official", "community"]).default("community"),
+    minCodexHostVersion: z.string().min(1).optional(),
+    allowChildProcess: z.boolean().optional(),
+    featured: z.boolean().optional(),
+    featuredOrder: z.int().nonnegative().optional(),
+    deprecation: deprecationSchema.optional(),
+  })
+  .superRefine((source, ctx) => {
+    if (source.deprecation && source.featured === true) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["featured"],
+        message: "Deprecated extensions cannot be featured",
+      });
+    }
+    if (source.deprecation?.replacedBy === source.id) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["deprecation", "replacedBy"],
+        message: "Extension cannot be replacedBy itself",
+      });
+    }
+  });
 const legacySourcesSchema = z.strictObject({
   schemaVersion: z.literal(1),
   sources: z.array(sourceSchema),
@@ -700,12 +727,36 @@ async function validateSource(source, previous, starsByRepository, downloads) {
 }
 
 export function applySourceCuration(entry, source) {
-  const { featured: _prevFeatured, featuredOrder: _prevFeaturedOrder, ...rest } = entry;
+  const {
+    featured: _prevFeatured,
+    featuredOrder: _prevFeaturedOrder,
+    deprecation: _prevDeprecation,
+    ...rest
+  } = entry;
+  if (source.deprecation) {
+    return {
+      ...rest,
+      deprecation: source.deprecation,
+    };
+  }
   return {
     ...rest,
     ...(source.featured !== undefined ? { featured: source.featured } : {}),
     ...(source.featuredOrder !== undefined ? { featuredOrder: source.featuredOrder } : {}),
   };
+}
+
+function validateFrozenSnapshot(prevV2, source) {
+  if (!prevV2 || typeof prevV2 !== "object") return false;
+  return (
+    prevV2.id === source.id &&
+    desktopExtensionCatalogEntrySchema.shape.version.safeParse(prevV2.version).success &&
+    desktopExtensionCatalogEntrySchema.shape.sha256.safeParse(prevV2.sha256).success &&
+    desktopExtensionZipUrlSchema.safeParse(prevV2.downloadUrl).success &&
+    Array.isArray(prevV2.targets) &&
+    prevV2.targets.length > 0 &&
+    Boolean(prevV2.apis && typeof prevV2.apis === "object")
+  );
 }
 
 function inline(text) {
@@ -720,6 +771,7 @@ export async function buildCatalog({
   directory = new URL("./", import.meta.url),
   sourcesPath = new URL("sources/", directory),
   checkOnly = false,
+  validateSourceImpl = validateSource,
 } = {}) {
   const report = [
     "# Desktop & Web extension safety report",
@@ -756,8 +808,41 @@ export async function buildCatalog({
     if (!checkOnly && counts === undefined && (process.env.CODEXHOST_DESKTOP_EXTENSIONS_STATS_URL?.trim() || process.env.STATS_URL)) {
       console.warn("Download stats unavailable; preserving previous catalog download counts.");
     }
+    const sourceIds = new Set(sources.map((source) => source.id));
+    const isDirectorySources = await lstat(
+      resolve(sourcesPath instanceof URL ? fileURLToPath(sourcesPath) : sourcesPath),
+    )
+      .then((info) => info.isDirectory())
+      .catch(() => false);
     for (const source of sources) {
       const previousEntry = existing.get(source.id);
+      const prevV1 = existingV1.get(source.id);
+      const prevV2 = existingV2.get(source.id);
+      if (
+        source.deprecation?.replacedBy &&
+        source.deprecation.replacedBy !== "core" &&
+        isDirectorySources &&
+        !sourceIds.has(source.deprecation.replacedBy) &&
+        !existingV2.has(source.deprecation.replacedBy)
+      ) {
+        failed = true;
+        report.push(
+          `- FAIL — ${inline(source.id)}: deprecation.replacedBy target '${inline(source.deprecation.replacedBy)}' was not found in sources or catalog`,
+        );
+        continue;
+      }
+      if (source.deprecation && validateFrozenSnapshot(prevV2, source)) {
+        if (prevV1) entries.push(prevV1);
+        const curated = applySourceCuration(prevV2, source);
+        entriesV2.push(curated);
+        const replacedNote = source.deprecation.replacedBy
+          ? ` -> ${inline(source.deprecation.replacedBy)}`
+          : "";
+        report.push(
+          `- FROZEN — ${inline(curated.id)} ${inline(curated.version)} (${inline(curated.trustTier ?? source.trustTier)}, ${curated.targets.join("+")}) · deprecated${replacedNote} (preserved frozen snapshot)`,
+        );
+        continue;
+      }
       try {
         const count =
           counts !== undefined && Object.hasOwn(counts, source.id)
@@ -765,7 +850,7 @@ export async function buildCatalog({
             : previousEntry?.downloads;
         const { data: downloads } =
           desktopExtensionCatalogEntrySchema.shape.downloads.safeParse(count);
-        const { v1Entry, v2Entry, exemptedChildProcessFiles } = await validateSource(
+        const { v1Entry, v2Entry, exemptedChildProcessFiles } = await validateSourceImpl(
           source,
           previousEntry,
           starsByRepository,
