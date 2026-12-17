@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T04:21:40.807Z",
+  "generatedAt": "2026-12-17T04:27:16.878Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2050,7 +2050,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 0,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "workflow",
         "tools",
@@ -2202,7 +2202,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 27,
-      "downloads": 720,
+      "downloads": 721,
       "categories": [
         "workflow",
         "tools",
@@ -2555,7 +2555,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 63,
+      "downloads": 64,
       "categories": [
         "integrations",
         "tools",
@@ -3677,7 +3677,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 668,
+      "downloads": 669,
       "categories": [
         "workflow",
         "interface"
@@ -3861,7 +3861,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10693,
+      "downloads": 10694,
       "categories": [
         "interface",
         "workflow"
