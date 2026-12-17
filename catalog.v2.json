@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T12:02:20.242Z",
+  "generatedAt": "2026-12-17T12:11:48.576Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -745,7 +745,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 22,
-      "downloads": 749,
+      "downloads": 750,
       "categories": [
         "interface",
         "workflow"
@@ -947,7 +947,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 14,
-      "downloads": 497,
+      "downloads": 498,
       "categories": [
         "appearance",
         "interface"
@@ -1614,7 +1614,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-freehand",
       "stars": 2,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "integrations"
       ],
@@ -1850,7 +1850,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 142,
+      "downloads": 143,
       "categories": [
         "appearance",
         "interface"
@@ -1925,7 +1925,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "integrations",
         "workflow",
@@ -2050,7 +2050,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 0,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "workflow",
         "tools",
@@ -2561,7 +2561,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 64,
+      "downloads": 65,
       "categories": [
         "integrations",
         "tools",
@@ -2641,7 +2641,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 10,
-      "downloads": 285,
+      "downloads": 286,
       "categories": [
         "integrations",
         "tools"
@@ -2980,7 +2980,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/openconnector",
       "stars": 1,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "tools",
         "integrations"
@@ -3322,7 +3322,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 5,
-      "downloads": 205,
+      "downloads": 206,
       "categories": [
         "workflow",
         "tools"
@@ -3399,7 +3399,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 5,
-      "downloads": 327,
+      "downloads": 328,
       "categories": [
         "tools",
         "workflow"
@@ -3475,6 +3475,7 @@
       "author": "Deky0827",
       "repository": "https://github.com/Deky0827/codexhost-quota-waker",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "tools",
         "workflow"
@@ -3867,7 +3868,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10751,
+      "downloads": 10752,
       "categories": [
         "interface",
         "workflow"
@@ -4021,7 +4022,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 543,
+      "downloads": 545,
       "categories": [
         "tools",
         "workflow"
@@ -4367,7 +4368,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 4,
-      "downloads": 220,
+      "downloads": 221,
       "categories": [
         "appearance",
         "interface"
@@ -4441,7 +4442,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 3,
-      "downloads": 85,
+      "downloads": 86,
       "categories": [
         "tools",
         "workflow"
