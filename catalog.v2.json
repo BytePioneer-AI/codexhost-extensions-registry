@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T17:02:15.224Z",
+  "generatedAt": "2026-12-17T17:07:26.727Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2103,7 +2103,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 27,
+      "stars": 28,
       "downloads": 749,
       "categories": [
         "workflow",
@@ -3107,7 +3107,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 13,
+      "stars": 14,
       "downloads": 353,
       "categories": [
         "workflow",
@@ -3950,7 +3950,7 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 17,
+      "stars": 18,
       "downloads": 1144,
       "categories": [
         "workflow",
@@ -4247,7 +4247,7 @@
       },
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
-      "stars": 0,
+      "stars": 1,
       "categories": [
         "tools",
         "integrations",
