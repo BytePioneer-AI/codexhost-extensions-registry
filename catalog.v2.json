@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T08:52:27.409Z",
+  "generatedAt": "2026-12-17T09:02:06.313Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -456,7 +456,7 @@
     },
     {
       "id": "big-feature-panel",
-      "version": "1.4.3",
+      "version": "1.4.4",
       "name": {
         "en": "Crew",
         "zh-CN": "Crew"
@@ -477,18 +477,18 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.3/crew-icon.png",
+      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.4/crew-icon.png",
       "screenshots": [
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.3/crew-launch.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.3/crew-roles.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.3/crew-stages.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.3/crew-progress.png"
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.4/crew-launch.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.4/crew-roles.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.4/crew-stages.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.4/crew-progress.png"
       ],
-      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.3/crew.zip",
-      "sha256": "3ab04d7b09437482c876bea059df79a830a37d11e4e22190dab2d8b953e3026f",
+      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.4/crew.zip",
+      "sha256": "e301c52370ca96cdeec0fa5b77efb3ef82cc8a1126356f82d616651eebafcf1d",
       "slots": [],
       "publishedAt": "2026-12-04T08:09:37Z",
-      "updatedAt": "2026-12-15T08:28:06Z",
+      "updatedAt": "2026-12-17T08:57:00Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -500,6 +500,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.4.4",
+          "publishedAt": "2026-12-17T08:57:00Z",
+          "notes": "- Collapsed roles in **Team** show the provider icon beside the selected model.\n- In **Task**, set **Max iterations** or choose **As many as needed**. The limit applies separately to each subfeature. Presets and **Same as last run** keep your choice.",
+          "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.4.4"
+        },
         {
           "version": "1.4.3",
           "publishedAt": "2026-12-15T08:28:06Z",
@@ -523,12 +529,6 @@
           "publishedAt": "2026-12-10T19:20:02Z",
           "notes": "- **Native right sidebar tab.** Crew opens after launch or on the first visit to a chat with a saved run, including finished runs. CodexHost remembers the sidebar layout per chat when you close the tab or collapse the sidebar.\n- **Shorter follow-up assignments.** The full role and initial stage prompts are sent once when the executor chat starts. Later assignments carry the current task and the context needed to resume.\n- **Automatic context compaction.** A new assignment in an existing executor chat runs `/compact` before dispatch on Codex, OpenCode, Claude Code and Antigravity. This applies to rework and subfeature assignments. First assignments and informational messages go straight to the executor.\n- **Executor reuse.** Crew keeps the same chat for each role and returns the saved receipt when an initial launch is retried exactly. A busy executor or unresolved compaction defers the new assignment.\n\nOn CodexHost 0.42.0, Crew checks that a native Codex chat is idle again immediately before submitting `/compact`. The Host cannot perform that check atomically with the command, so a turn started from another client at that instant can still be interrupted. Start a new Crew run to use the updated coordinator helper.\n\n[Full changelog](https://github.com/merfmerfeg/codexhost-crew/blob/v1.4.0/docs/release-notes.md)",
           "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.4.0"
-        },
-        {
-          "version": "1.3.0",
-          "publishedAt": "2026-12-09T21:40:04Z",
-          "notes": "# Crew 1.3.0\n\nSelect **Crew** beside the composer in an existing chat to make that chat the coordinator. Leave the task description blank to let the coordinator propose a task from the discussion. Confirm the proposed scope and plan in the same chat before Crew sends work to the team.\n\nIf the chat is busy, CodexHost queues the launch until the current turn and pending messages finish. **New crew** in the sidebar opens a separate coordinator chat.",
-          "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.3.0"
         }
       ],
       "featured": true,
@@ -2846,7 +2846,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 5,
-      "downloads": 106,
+      "downloads": 107,
       "categories": [
         "interface"
       ],
@@ -3110,7 +3110,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 40,
+      "downloads": 41,
       "categories": [
         "interface"
       ],
@@ -3867,7 +3867,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10733,
+      "downloads": 10737,
       "categories": [
         "interface",
         "workflow"
@@ -3948,7 +3948,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 15058,
+      "downloads": 15061,
       "categories": [
         "interface",
         "workflow"
@@ -4021,7 +4021,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 535,
+      "downloads": 536,
       "categories": [
         "tools",
         "workflow"
@@ -4144,7 +4144,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 17,
-      "downloads": 1142,
+      "downloads": 1143,
       "categories": [
         "workflow",
         "tools"
