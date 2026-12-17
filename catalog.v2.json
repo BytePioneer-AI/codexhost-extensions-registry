@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T03:01:44.553Z",
+  "generatedAt": "2026-12-17T03:06:53.663Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3798,7 +3798,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10666,
+      "downloads": 10668,
       "categories": [
         "interface",
         "workflow"
@@ -4150,7 +4150,6 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
-      "stars": 1,
       "downloads": 17,
       "categories": [
         "workflow",
