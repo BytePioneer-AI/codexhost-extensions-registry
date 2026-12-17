@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T02:11:59.540Z",
+  "generatedAt": "2026-12-17T02:16:46.636Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2034,7 +2034,7 @@
     },
     {
       "id": "group-knowledge-base",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "name": {
         "en": "External Brain Knowledge Base (MCP)",
         "zh-CN": "外脑知识库 (MCP)"
@@ -2057,16 +2057,16 @@
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.2.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.2.1/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.2.0/screenshot-main.png",
-        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.2.0/screenshot-hittest.png"
+        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.2.1/screenshot-main.png",
+        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.2.1/screenshot-hittest.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.2.0/group-knowledge-base-v1.2.0.zip",
-      "sha256": "efaad52629a6f92bb8953953491ccfa9d34fba9c36ee2ec8ca1ea6f71aa3d038",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.2.1/group-knowledge-base-v1.2.1.zip",
+      "sha256": "0489590805bd47bdd37275a4324e743d54ed3c91c1ce688a23e8bb9aa87e03a7",
       "slots": [],
       "publishedAt": "2026-12-16T09:21:59Z",
-      "updatedAt": "2026-12-16T10:52:02Z",
+      "updatedAt": "2026-12-17T02:14:31Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2078,6 +2078,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.2.1",
+          "publishedAt": "2026-12-17T02:14:31Z",
+          "notes": "## 外脑知识库 (MCP) v1.2.1 — 安全加固、性能跃升与体验全面打磨\n\n本次迭代基于全量源码深度审计与真实浏览器端到端实测，针对解包安全、大规模批量入库性能、MCP 作用域硬隔离、群记忆精准协同及前端交互/暗黑视觉进行了系统性修复与优化（**100% 向下兼容 `v1.0.0` / `v1.1.0` / `v1.2.0` 数据与接口，零第三方运行时依赖**）。\n\n### 安全与解包加固\n- **POSIX PAX 多字节中文路径无损解包**：修复 `backend/archive.mjs` 中 `parsePaxHeaders` 按字符长度而非 UTF-8 字节长度切片导致超长中文路径 `.tar.gz`/`.tar` 截断错位的问题，并补齐全局 PAX 头（`g`）与 PAX `size` 覆盖支持。\n- **Zip Bomb 防护加固**：按实际解压后的 `data.byteLength` 累计总量、动态收紧 `zlib.inflateRawSync` 的 `maxOutputLength`，并对解压后真实体积做压缩比二次校验，彻底阻断伪造小 `uncompSize` 绕过。\n- **ZIP 目录位兼容与重复路径去重**：仅在 DOS/NTFS/VFAT 平台上识别 DOS 目录属性位（`extAttr & 0x10`）；同压缩包内重复 `relPath` 自动后项覆盖去重。\n- **MCP 端点硬隔离与容错**：为 `kb_feedback`、`resources/read`（`kb/<slug>/index`、`room/<roomId>/catalog`）补齐 `/mcp/room/<roomId>` 与 `/mcp/kb/<slug>` 作用域强校验；畸形百分比编码路由返回 `400 Bad Request` 而非 `500`；补齐 `POST /query/kb/<slug>` 与 `GET /sse/kb/<slug>`；`mcp.stop()` 完整清理 SSE 心跳定时器并主动释放长连接。\n\n### 性能与数据一致性\n- **消除批量导入 `O(N²)` 与列表查询 N+1**：重构 `listDocuments` / `listDocumentsByFolderSource` 为批量聚合查询；批量导入/同步/删除仅在结束时原子重写一次 `INDEX.md`；新增 `idx_documents_folder_source` 复合索引与 `PRAGMA busy_timeout = 5000`。\n- **增量同步与清理闭环**：本机目录增量同步在文件变更时自动重建 `parsed_chunks` 文本分段，并将原已向量化文档准确标记为 `stale`；删除 MOC 文档自动清理悬空 `folder_sources.moc_doc_id`；删除知识库同步清理 `vault/<slug>` 托管目录；入库前预检 `MAX_DOCS_PER_KB` 容量上限与 `shortId` 唯一性查重。\n- **代码后缀全链路对齐**：补齐 `.kt/.swift/.c/.cc/.cpp/.h/.hpp/.cs/.rb/.php/.bash/.zsh/.scss/.vue/.svelte/.proto/.graphql/.tf` 等 18 种代码文件在文本直读（`kb_read_content`）、智能分段与前端详情页中的一致支持。\n- **外部模型与宿主通信健壮性**：模型客户端新增流式字节上限读取、对 `429/502/503/504` 的退避重试（尊重 `Retry-After`）以及 `Float32Array` `NaN`/`Infinity` 向量校验；群共享记忆 RPC 补齐 `15s` 超时中止。\n\n### 群记忆三层脑协同与检索精度\n- **跨项目群记忆隔离**：带 `roomId` 联查 `group-memory` 时默认不再串扰无关 `project:*` 记忆，仅精准匹配当前群、全局规则及该群绑定的 `defaultCwd` 项目路径。\n- **导航卡标记防注入与 4 KiB 自适应压缩**：清洗知识库/文档标题中的 `<!--`、`-->` 与换行符；新增 `buildAdaptiveKbNavCard`，按群共享记忆剩余字节预算自动在 `full → compact → minimal` 三档之间逐级自适应压缩，显著提高与 `group-memory` 共存成功率。\n- **Rerank Logit 归一化与缺失文档降权**：对 `[0, 1]` 区间外的交叉编码器原始 logit 自动执行 Sigmoid 归一化；源文件 `missing` 文档检索得分乘 `0.55` 降权并在 MCP 结果中显式标注 `[FILE MISSING]`。\n\n### 前端管理台、群聊右侧栏与打包规范\n- **核心交互修复**：彻底修复快速新建抽屉切换来源/探测路径时表单草稿丢失、详情页编辑切子 Tab 草稿丢失，以及手动输入 Room ID 勾选共享库在刷新后回弹/跳回默认房间的问题；浏览器文件夹导入完整过滤忽略目录与后缀、实时响应「包含代码文件」开关、增加前端体积预检并在提交成功后释放大数据缓存。\n- **检索筛选、容错与视觉打磨**：文档工具栏支持动态扩展名下拉、状态/类型筛选（MOC / 需关注 / 已分段 / 已向量化）与一键清除搜索；群聊右侧栏全部异步事件补齐 `try/catch` 错误横幅展示；修复暗黑模式主按钮与激活子标签文字对比度（`#042f2e`），优化长标题换行与移动端响应式布局。\n- **打包校验对齐官方注册表**：`scripts/pack.mjs` 新增 `manifest.json`（≤ 128 KiB）、脚本入口（≤ 2 MiB）、样式文件（≤ 256 KiB）与 ZIP（≤ 64 MiB）体积强校验；自动化测试扩充至 **17 项全绿**。",
+          "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.2.1"
+        },
         {
           "version": "1.2.0",
           "publishedAt": "2026-12-16T10:52:02Z",
@@ -3608,7 +3614,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 662,
+      "downloads": 663,
       "categories": [
         "workflow",
         "interface"
@@ -3792,7 +3798,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 41,
-      "downloads": 10642,
+      "downloads": 10644,
       "categories": [
         "interface",
         "workflow"
