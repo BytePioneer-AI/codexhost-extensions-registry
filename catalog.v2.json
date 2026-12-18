@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T02:06:42.182Z",
+  "generatedAt": "2026-12-18T02:11:10.732Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -688,7 +688,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 22,
-      "downloads": 762,
+      "downloads": 763,
       "categories": [
         "interface",
         "workflow"
@@ -1930,7 +1930,7 @@
     },
     {
       "id": "group-knowledge-base",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "name": {
         "en": "External Brain Knowledge Base (MCP)",
         "zh-CN": "外脑知识库 (MCP)"
@@ -1953,16 +1953,16 @@
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.3.2/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.4.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.3.2/screenshot-main.png",
-        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.3.2/screenshot-hittest.png"
+        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.4.0/screenshot-main.png",
+        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.4.0/screenshot-hittest.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.3.2/group-knowledge-base-v1.3.2.zip",
-      "sha256": "a24ee95f863fc396b899237cab9043ea65e645db201defa8995871cf442cfe72",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.4.0/group-knowledge-base-v1.4.0.zip",
+      "sha256": "23f0409e7309915735770bb212c11b4bb9d86809aaaa98aef9ec161341fb44e4",
       "slots": [],
       "publishedAt": "2026-12-16T09:21:59Z",
-      "updatedAt": "2026-12-17T04:13:04Z",
+      "updatedAt": "2026-12-18T02:08:15Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1974,6 +1974,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.4.0",
+          "publishedAt": "2026-12-18T02:08:15Z",
+          "notes": "## v1.4.0 — 全面适配最新版 CodexHost (`v0.49.0`)\n\n本版本全面对齐 CodexHost `v0.49.0`（及 `v0.45–v0.49+` 主干契约）的后端 IPC、群聊模型、内置 Harness、CH Web / Desktop 扩展 API 与打包规范，同时保持对老版本 CodexHost 的平滑降级兼容。\n\n### 核心更新\n\n- **后端 IPC 安全门禁与快速收尾**\n  - 加固 `toJsonSafe()` 严格 JSON 清洗（拦截嵌套数组/对象中的 `undefined`、`NaN`/`Infinity`、`function`、`symbol`、`Buffer`/`Uint8Array` 与循环引用，标准化 `Date`）。\n  - 新增统一 IPC 载荷护栏（`1.85 MiB` 安全阈值，对齐宿主 `2 MiB` 上限）：对超大文档内容自动温和截断，不可裁剪载荷返回可读错误。\n  - 优化 `dispose()` 并行收尾并控制在 `750ms` 预算内，满足宿主 `1000ms` 关停超时上限。\n- **新版群聊模型、历史席位匹配与远端隔离**\n  - 新增 `extractGroupRoomId` / `extractThreadId` 解析，全面兼容 `group:<uuid>`、`group-room:<uuid>`、`codex://groups/<uuid>`、`codex://threads/<id>` 前缀。\n  - 隔离远端镜像群与远端 Peer 成员；保留 `memoryMaxBytes`、`leaderMemberId`、`formerSeatHistoryVersion` 字段。\n  - 标准化 `formerThreadIds` 并升级 4 级优先级会话反查（活跃当前 → 活跃历史席位 → 已移出当前 → 已移出历史席位），MCP `kb_list` / `kb_search` 透传 `matchedFormerThread`。\n- **全量内置 Harness 与 `ctx.harnesses.describe` 并发限流**\n  - 内置补齐 CodexHost `v0.49.0` 全部 23+ 款 Harness 显示名称（`antigravity`、`cursor-cli`、`kimi-code`、`kiro-cli`、`minimax-code`、`doubao`、`dsh`、`workbuddy`、`workbuddy-cn`、`qoder`、`qwen-code`、`copilot`、`grok`、`roo` 等）。\n  - 会话协助可选接入 `ctx.harnesses.describe`，严格限制并发 ≤ 6（远低于宿主 16 路限流）+ `1500ms` 超时失败回退。\n- **CH Web 扩展 API、独立主面板防误关与主题变量对齐**\n  - 捕获阶段拦截 `Escape` 键：打开内部抽屉或内联表单时仅关闭内部层并阻断冒泡，避免误关 CodexHost `v0.49.0` 独立主面板；无内部层时正常放行给宿主。\n  - CH Web 全面同步 `data-cx-color-scheme`、`data-color-scheme`、`data-theme` 与 `--cx-page-*` / `--dsw-alias-*` 亮暗主题变量及顶栏安全区 `var(--dsh-frame-top-clearance, 0px)`。\n  - 订阅 `api.threads?.watchGroups` 与 `api.storage?.onChange` 静默热刷新；右侧栏新增「管理台」按钮调用 `api.panels?.openMain` 与 `context.setTitle` 动态缺口数角标；会话协助支持 `api.navigate?.openThread` 直达原生会话。\n  - 修复兄弟插件单扩展隔离下的任务看板跳转：当 `api.rightSidebar.openTab(\"task-board\")` 返回 `false` 时自动降级点击 `[data-cx-web-ext-right-strip-action^=\"group-task-board:\"]`。\n- **官方 v0.49 打包门禁与专项测试**\n  - `scripts/pack.mjs` 完全对齐官方 `hostExtensionManifestV2Schema`、`host-extension-package.ts` 与 Desktop 静态链接器校验；新增 4 组 CodexHost `v0.49+` 专项单元测试（共 29 项测试全绿）。\n\n### 校验信息\n\n- 资产文件：`group-knowledge-base-v1.4.0.zip`（765,461 bytes，25 files）\n- SHA-256：`23f0409e7309915735770bb212c11b4bb9d86809aaaa98aef9ec161341fb44e4`",
+          "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.4.0"
+        },
         {
           "version": "1.3.2",
           "publishedAt": "2026-12-17T04:13:04Z",
@@ -1997,12 +2003,6 @@
           "publishedAt": "2026-12-17T02:14:31Z",
           "notes": "## 外脑知识库 (MCP) v1.2.1 — 安全加固、性能跃升与体验全面打磨\n\n本次迭代基于全量源码深度审计与真实浏览器端到端实测，针对解包安全、大规模批量入库性能、MCP 作用域硬隔离、群记忆精准协同及前端交互/暗黑视觉进行了系统性修复与优化（**100% 向下兼容 `v1.0.0` / `v1.1.0` / `v1.2.0` 数据与接口，零第三方运行时依赖**）。\n\n### 安全与解包加固\n- **POSIX PAX 多字节中文路径无损解包**：修复 `backend/archive.mjs` 中 `parsePaxHeaders` 按字符长度而非 UTF-8 字节长度切片导致超长中文路径 `.tar.gz`/`.tar` 截断错位的问题，并补齐全局 PAX 头（`g`）与 PAX `size` 覆盖支持。\n- **Zip Bomb 防护加固**：按实际解压后的 `data.byteLength` 累计总量、动态收紧 `zlib.inflateRawSync` 的 `maxOutputLength`，并对解压后真实体积做压缩比二次校验，彻底阻断伪造小 `uncompSize` 绕过。\n- **ZIP 目录位兼容与重复路径去重**：仅在 DOS/NTFS/VFAT 平台上识别 DOS 目录属性位（`extAttr & 0x10`）；同压缩包内重复 `relPath` 自动后项覆盖去重。\n- **MCP 端点硬隔离与容错**：为 `kb_feedback`、`resources/read`（`kb/<slug>/index`、`room/<roomId>/catalog`）补齐 `/mcp/room/<roomId>` 与 `/mcp/kb/<slug>` 作用域强校验；畸形百分比编码路由返回 `400 Bad Request` 而非 `500`；补齐 `POST /query/kb/<slug>` 与 `GET /sse/kb/<slug>`；`mcp.stop()` 完整清理 SSE 心跳定时器并主动释放长连接。\n\n### 性能与数据一致性\n- **消除批量导入 `O(N²)` 与列表查询 N+1**：重构 `listDocuments` / `listDocumentsByFolderSource` 为批量聚合查询；批量导入/同步/删除仅在结束时原子重写一次 `INDEX.md`；新增 `idx_documents_folder_source` 复合索引与 `PRAGMA busy_timeout = 5000`。\n- **增量同步与清理闭环**：本机目录增量同步在文件变更时自动重建 `parsed_chunks` 文本分段，并将原已向量化文档准确标记为 `stale`；删除 MOC 文档自动清理悬空 `folder_sources.moc_doc_id`；删除知识库同步清理 `vault/<slug>` 托管目录；入库前预检 `MAX_DOCS_PER_KB` 容量上限与 `shortId` 唯一性查重。\n- **代码后缀全链路对齐**：补齐 `.kt/.swift/.c/.cc/.cpp/.h/.hpp/.cs/.rb/.php/.bash/.zsh/.scss/.vue/.svelte/.proto/.graphql/.tf` 等 18 种代码文件在文本直读（`kb_read_content`）、智能分段与前端详情页中的一致支持。\n- **外部模型与宿主通信健壮性**：模型客户端新增流式字节上限读取、对 `429/502/503/504` 的退避重试（尊重 `Retry-After`）以及 `Float32Array` `NaN`/`Infinity` 向量校验；群共享记忆 RPC 补齐 `15s` 超时中止。\n\n### 群记忆三层脑协同与检索精度\n- **跨项目群记忆隔离**：带 `roomId` 联查 `group-memory` 时默认不再串扰无关 `project:*` 记忆，仅精准匹配当前群、全局规则及该群绑定的 `defaultCwd` 项目路径。\n- **导航卡标记防注入与 4 KiB 自适应压缩**：清洗知识库/文档标题中的 `<!--`、`-->` 与换行符；新增 `buildAdaptiveKbNavCard`，按群共享记忆剩余字节预算自动在 `full → compact → minimal` 三档之间逐级自适应压缩，显著提高与 `group-memory` 共存成功率。\n- **Rerank Logit 归一化与缺失文档降权**：对 `[0, 1]` 区间外的交叉编码器原始 logit 自动执行 Sigmoid 归一化；源文件 `missing` 文档检索得分乘 `0.55` 降权并在 MCP 结果中显式标注 `[FILE MISSING]`。\n\n### 前端管理台、群聊右侧栏与打包规范\n- **核心交互修复**：彻底修复快速新建抽屉切换来源/探测路径时表单草稿丢失、详情页编辑切子 Tab 草稿丢失，以及手动输入 Room ID 勾选共享库在刷新后回弹/跳回默认房间的问题；浏览器文件夹导入完整过滤忽略目录与后缀、实时响应「包含代码文件」开关、增加前端体积预检并在提交成功后释放大数据缓存。\n- **检索筛选、容错与视觉打磨**：文档工具栏支持动态扩展名下拉、状态/类型筛选（MOC / 需关注 / 已分段 / 已向量化）与一键清除搜索；群聊右侧栏全部异步事件补齐 `try/catch` 错误横幅展示；修复暗黑模式主按钮与激活子标签文字对比度（`#042f2e`），优化长标题换行与移动端响应式布局。\n- **打包校验对齐官方注册表**：`scripts/pack.mjs` 新增 `manifest.json`（≤ 128 KiB）、脚本入口（≤ 2 MiB）、样式文件（≤ 256 KiB）与 ZIP（≤ 64 MiB）体积强校验；自动化测试扩充至 **17 项全绿**。",
           "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.2.1"
-        },
-        {
-          "version": "1.2.0",
-          "publishedAt": "2026-12-16T10:52:02Z",
-          "notes": "## v1.2.0 — 文件夹/压缩包开箱即用 & 群记忆三层脑深度联动\n\n在保持 **纯 Node 22.5+ 零第三方依赖**、**100% 向下兼容 `v1.0.0`/`v1.1.0` 本地数据与接口** 与 **LGPL-3.0-only** 协议的前提下，`v1.2.0` 重点围绕**群聊长期记忆协同**与**目录/压缩包零门槛批量接入**两大场景完成核心能力升级。\n\n### 核心新增与优化\n\n#### 1. 与群记忆（`group-memory` / 群共享记忆）的三层脑协作联动\n- **群共享记忆零冲突自动同步外脑导航卡**\n  - 新增独立标记区块 `<!-- group-kb:v1:<gap>:<sha256> --> ... <!-- group-kb:end -->`，将知识库总览、高频目录与 MCP 检索指令一键同步或撤回至 CodexHost 群共享记忆；\n  - 完整保留原生 `<!-- group-memory:... -->` 块与所有人工笔记，内置 4 KiB 共享记忆预算实时检测，避免互相覆盖或超限。\n- **同机只读桥接 `group-memory` SQLite：联合召回与红线纠错预警**\n  - 新增纯只读桥接层（严格 `readOnly: true` 短句柄，严禁写库，严格按 `roomId` 跨群隔离）；\n  - 外脑检索（管理台命中测试、群聊右侧栏与 MCP `kb_search` / `POST /query`）自动联合查询同群近期 `[correction]` / `[rule]` / `[decision]` 条目，命中冲突或纠错时在顶部弹出醒目预警，提醒 Agent 以最新群规覆盖旧版文档。\n- **温记忆 → 冷外脑双向沉淀闭环**\n  - 新增「从群记忆沉淀」抽屉：自动识别高赞、置顶、4 KiB 溢出或触发衰减预警的群记忆条目，支持一键升格为永久外脑索引卡；\n  - 知识缺口雷达自动反查同群 `group-memory` 线索，支持一键带线索补齐外脑索引卡并关闭缺口。\n- **冷外脑 → 温记忆红线提炼**\n  - 索引卡详情与列表新增「提炼红线」按钮，一键生成并复制严格匹配 `group-memory` `extract()` 正则的单行群规，粘贴到群聊即可被群记忆自动捕获。\n\n#### 2. 文件夹目录 & 压缩包开箱即用批量导入与托管\n- **本机文件夹零复制挂载 + 一键增量同步**\n  - 直接填写或选择本机文件夹路径，递归扫描支持格式（Markdown / TXT / JSON / YAML / CSV / 代码 / PDF 等）生成索引卡，不复制原文件；\n  - 随时一键「增量同步」：新增文件自动建卡、变更文件刷新大纲与原文摘要同时保留人工备注与关联问题、已移除文件标记 `missing` 保留历史可追溯。\n- **浏览器文件夹选择与拖放递归读取**\n  - 导入抽屉支持浏览器直接选择整个文件夹（`<input webkitdirectory>`）或直接将本地文件夹拖入上传区（`webkitGetAsEntry()` 递归解析目录树），零额外配置即可成批导入。\n- **零依赖原生压缩包解包（`.zip` / `.tar.gz` / `.tgz` / `.tar`）**\n  - 基于 Node 22 原生 `Buffer` + `node:zlib` 纯内置实现，支持 Store/Deflate ZIP 与 POSIX/USTAR/PAX/GNU TAR；\n  - 内置 Zip Slip 路径穿越防护、Zip Bomb 解压倍率/体积上限保护，自动过滤 `.DS_Store`、`__MACOSX`、`.git`、`node_modules` 等噪声文件。\n- **自动生成目录图谱总览卡（Folder MOC）**\n  - 每个导入的文件夹或压缩包自动生成一张汇总目录结构与全部子文件 `[[wikilinks]]` 互链的 Folder MOC 索引卡；\n  - MCP `kb_get_doc_index` 读取 MOC 卡时自动附带有效子文件清单 `folderChildren`（自动过滤 `missing` 项）；含未解析 PDF 时自动提供一键转交 CodexHost 会话补全摘要与页码定位。\n\n### 验证\n- **13/13** 自动化单元与集成测试全部通过（覆盖零配置外脑、BM25+向量/重排、图谱/修订/备份、MCP 9 工具、本机目录挂载与增量同步、`.zip`/`.tar.gz` 原生解包与安全防护、群记忆只读桥接/跨群隔离/纠错预警/导航卡零冲突同步与撤回）；\n- 全套真实浏览器端到端交互实测通过（7 组核心业务路径全绿、0 未捕获页面异常，已更新高清界面截图）；\n- 静态安全扫描与插件包校验通过（`group-knowledge-base-v1.2.0.zip`，无任何违禁 API 与外部依赖）。",
-          "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.2.0"
         }
       ]
     },
@@ -3320,7 +3320,7 @@
       "author": "Deky0827",
       "repository": "https://github.com/Deky0827/codexhost-quota-waker",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "tools",
         "workflow"
@@ -4248,7 +4248,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 1,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "tools",
         "integrations",
