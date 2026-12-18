@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T13:57:08.006Z",
+  "generatedAt": "2026-12-18T14:02:44.506Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -20,7 +20,7 @@
       "author": "jolchmo",
       "repository": "https://github.com/jolchmo/codexhost-ext-switchboard",
       "stars": 1,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "workflow",
         "tools"
@@ -88,7 +88,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 4,
-      "downloads": 26,
+      "downloads": 27,
       "categories": [
         "tools",
         "analytics"
@@ -890,7 +890,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 14,
-      "downloads": 509,
+      "downloads": 510,
       "categories": [
         "appearance",
         "interface"
@@ -1189,7 +1189,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 184,
+      "downloads": 185,
       "categories": [
         "appearance",
         "interface"
@@ -1821,7 +1821,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 29,
+      "downloads": 30,
       "categories": [
         "integrations",
         "workflow",
@@ -1895,7 +1895,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 22,
+      "downloads": 24,
       "categories": [
         "analytics",
         "interface"
@@ -2318,7 +2318,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 1,
-      "downloads": 32,
+      "downloads": 33,
       "categories": [
         "interface"
       ],
@@ -2872,7 +2872,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 4,
-      "downloads": 121,
+      "downloads": 122,
       "categories": [
         "appearance",
         "workflow",
@@ -3165,7 +3165,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 5,
-      "downloads": 206,
+      "downloads": 207,
       "categories": [
         "workflow",
         "tools"
@@ -3242,7 +3242,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 5,
-      "downloads": 329,
+      "downloads": 330,
       "categories": [
         "tools",
         "workflow"
@@ -4180,7 +4180,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 4,
-      "downloads": 224,
+      "downloads": 225,
       "categories": [
         "appearance",
         "interface"
