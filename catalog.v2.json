@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T08:12:31.899Z",
+  "generatedAt": "2026-12-18T08:16:47.975Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -551,7 +551,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 13,
+      "stars": 14,
       "downloads": 896,
       "categories": [
         "analytics",
@@ -687,7 +687,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
-      "stars": 21,
+      "stars": 22,
       "downloads": 805,
       "categories": [
         "interface",
@@ -1560,7 +1560,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 1,
-      "downloads": 85,
+      "downloads": 86,
       "categories": [
         "interface",
         "tools"
@@ -2101,7 +2101,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 28,
+      "stars": 29,
       "downloads": 791,
       "categories": [
         "workflow",
@@ -2381,7 +2381,7 @@
       },
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
-      "stars": 2,
+      "stars": 3,
       "downloads": 46,
       "categories": [
         "tools",
@@ -2534,7 +2534,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
-      "stars": 10,
+      "stars": 11,
       "downloads": 286,
       "categories": [
         "integrations",
@@ -3673,7 +3673,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 42,
+      "stars": 43,
       "downloads": 10816,
       "categories": [
         "interface",
