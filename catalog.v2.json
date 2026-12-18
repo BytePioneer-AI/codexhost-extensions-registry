@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T06:21:47.009Z",
+  "generatedAt": "2026-12-18T06:27:00.661Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3024,7 +3024,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 10,
-      "downloads": 328,
+      "downloads": 329,
       "categories": [
         "appearance",
         "interface",
@@ -3755,7 +3755,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 15801,
+      "downloads": 15820,
       "categories": [
         "interface",
         "workflow"
