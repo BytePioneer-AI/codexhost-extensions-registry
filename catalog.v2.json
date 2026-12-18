@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T12:17:16.346Z",
+  "generatedAt": "2026-12-18T12:22:03.198Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2102,7 +2102,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 29,
-      "downloads": 805,
+      "downloads": 806,
       "categories": [
         "workflow",
         "tools",
@@ -2953,7 +2953,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 49,
+      "downloads": 50,
       "categories": [
         "interface"
       ],
@@ -3674,7 +3674,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 45,
-      "downloads": 10834,
+      "downloads": 10835,
       "categories": [
         "interface",
         "workflow"
