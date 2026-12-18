@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T07:56:46.788Z",
+  "generatedAt": "2026-12-18T08:03:56.556Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -606,7 +606,9 @@
           "notes": "## What's Changed in v0.3.4\n\nFocused runtime performance, caching, rendering, and CSS optimization release with zero UI or data-honesty regressions.\n\n### Networking, Caching & Live Sync\n- **Overview batch coalescing & bounded LRU cache**: Batches overview `inspectUsage` updates (`120ms / 8 items`, concurrency 4) to reduce full-tree re-renders from up to 50 down to 6–7, and caches verified snapshots by `(sessionId, updatedAt, revision)` for 60s (never caching transient RPC failures) for instant 0-RPC Overview ↔ Inspector round trips.\n- **Session page cache & dormant background hooks**: Caches visited session list pages per revision and suspends Inspector `useUsage` / `useHistory` / SSE connections while browsing Overview.\n- **Incremental history short-circuit (`historySince`)**: Skips `session/page` fetches when `session/projections` reports an unchanged `asOfSeq`, separates explicit loads from live background sync, eliminates initial double `inspectUsage` on first SSE connect, switches NDJSON framing to linear O(n) scanning, and defers background refreshes while `document.visibilityState === 'hidden'`.\n\n### Rendering, Indexing & Algorithms\n- **Single-pass record pre-indexing**: Pre-parses `tool/call` JSON arguments, labels, and lowercased search text once per history window; shares deferred filtered results between `Inspector` and `RecordBrowser`.\n- **Fine-grained `React.memo` isolation**: Memoizes all Inspector cards, `RecordRow`, `FileRow`, `CommandRow` (with cached shell token highlighting), and `OverviewSessionCard`, and reuses `summary` across Inspector and diagnostic report export.\n- **Static SVG timeline & accessible SVG activity strip**: Caches the 200-bar static SVG timeline layer while updating only the cursor/highlight overlays, and consolidates the Performance card's up-to-200 `<button>` strip into a single keyboard-accessible SVG slider (`role=\"slider\"`).\n- **Fast paths**: Direct `indexOf` fast path in `findTextMatches` (retaining full Unicode case-expansion fallback), single-sort Treemap `packRects`, and O(1) Map lookup in `relatedSessions`.\n\n### CSS & Assets\n- **Minified CSS output**: Minifies both `web/style.css` (`79.8 KB → 67.2 KB`, `-15.8%`) and embedded CSS in `lib/client.js`.\n- **Rendering containment**: Adds `flex-shrink: 0` + `content-visibility: auto; contain-intrinsic-block-size: auto 31px` on collapsed scrollable list items and `contain: layout style` on Overview cards.\n\n### Package Checksum\n- `ch-context-0.3.4.zip` SHA-256: `7bf78124d0a79dd0c92d380522c6d995551429d941bac30e5a81aff1a4566e6c`",
           "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.3.4"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 3
     },
     {
       "id": "chat-quick-open",
@@ -666,9 +668,7 @@
           "notes": "## Chat Quick Open / 会话文件直开 v1.0.3\n\nMake inline file paths, folders, `~/` paths, relative paths, bare filenames, and links directly clickable across **Codex Desktop** and **CH Web**.\n\n在 **Codex Desktop** 与 **CH Web** 会话中直接点击行内文件路径、文件夹、相对文件名与链接，支持对话内大图灯箱预览、悬停缩略图、macOS Quick Look 与 Finder 定位。\n\n### Highlights / 更新要点\n- **Context-aware path resolution**: Resolves absolute paths, `~/` paths, relative paths, and bare filenames via conversation path anchors, parent directories, overlapping path segments, and active thread `cwd` with local `fs.stat` validation.\n- **In-window image lightbox & clean hover preview**: Click images to browse the turn gallery (`←` / `→`), with automatic suppression of duplicate host tooltips and zero stuck-hover state on detach / `pointercancel` / `focusin`.\n- **Live Codex Desktop & CH Web support**: Supports zero-rect composer portals, live active sidebar row detection, streaming unmark/recovery, nested candidate unwrapping, `path:10:2-12:4` line/column ranges, keyboard `Enter` open, and client-side URL opening for non-loopback CH Web browsers.\n- **Security & resilience**: Zero external network calls, zero credential reads, fail-closed remote session guard, `realpath` relative-probe containment, hung-mount circuit breaker, 1s settings timeout cap, and LaunchServices / Mach-O / ELF / PE / bundle executable guards.\n\n### Release Assets\n- `chat-quick-open-1.0.3.zip` — SHA-256: `157a916b642d073b4c608ceae1a643f9eeb89680371a2b1a7daffbb3f4a57549`\n- `icon.png` — SHA-256: `61308eff228d891fef6ab6aa8bf1a9fb76538392585ac641b1f21f0f202e91f8`",
           "url": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open/releases/tag/v1.0.3"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 5
+      ]
     },
     {
       "id": "chatgpt-codex-tabs",
@@ -2082,9 +2082,7 @@
           "notes": "## 更新内容\n\n- **库内筛选**：记忆超过 5 条时，可按类型或关键词筛选当前库。\n- **复制为 Markdown**：一键复制当前可见的记忆条目。\n- **候选全选**：提炼出的候选记忆支持全选，保存按钮显示已选数量。\n- **编辑体验**：自动聚焦、字数计数，`⌘/Ctrl + Enter` 保存、`Esc` 取消；新建记忆库可直接回车。\n- **更稳的界面**：切换语言不再清空正在编辑的内容；全局搜索词在刷新后保留。\n- 新增插件图标与界面截图；补充单元测试与打包校验脚本。数据格式不变，可直接升级。\n\n## What's new\n\n- Filter a library by type or keyword once it has more than five entries.\n- Copy the visible entries as Markdown.\n- Select all review candidates; the save button shows the selection count.\n- Editor autofocus, character count, `⌘/Ctrl + Enter` to save and `Esc` to cancel.\n- Switching language no longer clears an open form; the search query is kept.\n- New icon and screenshots, unit tests and a pack script. Storage format is unchanged.\n\n下载 `group-memory.zip`，在 CodexHost「插件 → 导入插件」安装，或在插件中心直接更新。许可证：`LGPL-3.0-only`。",
           "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.1.0"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 3
+      ]
     },
     {
       "id": "group-task-board",
@@ -2104,7 +2102,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 28,
-      "downloads": 789,
+      "downloads": 790,
       "categories": [
         "workflow",
         "tools",
@@ -3589,7 +3587,9 @@
           "notes": "修复了侧栏悬停卡里新关联的 GitHub Issue 状态留白的问题。卡片会优先查询缺少状态的条目，一旦取得结果就显示「进行中」或「已关闭」。如果 GitHub 暂时没有返回状态，卡片会显示「状态待确认」，稍后自动更新。\n\nNewly linked GitHub issues could appear without a status in the sidebar hover card. The card now checks items with a missing status first and shows “Open” or “Closed” as soon as GitHub confirms it. While the status is unavailable, the card shows “Status unknown” and updates automatically when the lookup succeeds.",
           "url": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/tag/v0.10.6"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 5
     },
     {
       "id": "sidebar-organizer",
