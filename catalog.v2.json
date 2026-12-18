@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T01:36:56.903Z",
+  "generatedAt": "2026-12-18T01:42:45.489Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -672,7 +672,7 @@
     },
     {
       "id": "chatgpt-codex-tabs",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "name": {
         "en": "Codex Tabs",
         "zh-CN": "Codex 标签栏"
@@ -694,17 +694,17 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.7.0/icon.png",
+      "icon": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.7.1/icon.png",
       "screenshots": [
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.7.0/web-windows.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.7.0/web-menu.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.7.0/codex-menu.png"
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.7.1/web-windows.png",
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.7.1/web-menu.png",
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.7.1/codex-menu.png"
       ],
-      "downloadUrl": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.7.0/chatgpt-codex-tabs.zip",
-      "sha256": "15ec10c0f3d731f07b715628a3125f0978fb7b281f7195c388dcd4e858bb4f0f",
+      "downloadUrl": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.7.1/chatgpt-codex-tabs.zip",
+      "sha256": "cab219e1180bd2181129fb322ca6e90d8e6458eb24b0f81ffbd521651be12c8e",
       "slots": [],
       "publishedAt": "2026-12-02T14:50:16Z",
-      "updatedAt": "2026-12-14T15:36:04Z",
+      "updatedAt": "2026-12-18T01:39:28Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -716,6 +716,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.7.1",
+          "publishedAt": "2026-12-18T01:39:28Z",
+          "notes": "## Fixes\n\n- Switching tabs and starting a new chat with `+` keep working in newer ChatGPT / Codex Desktop builds (26.1212+) when the sidebar is hidden (`⇧⌘S`). Navigation now uses the app's `navigate-to-route` message instead of the `open-in-main-window` IPC that newer builds ignore.\n- Active tab highlighting stays in sync while the sidebar is hidden or collapsed, by reading the active page's route from React Router instead of relying only on visible sidebar rows. The bar also hides on `/settings` using that route.\n- Threads created in the current session upgrade from `client-new-thread:` IDs to their real conversation IDs as soon as the sidebar row or CodexHost exposes one, and keep that mapping when the sidebar is hidden.\n\nThanks to @xzxxn777 for tracking this down and contributing #3.\n\n## Install\n\n- CodexHost plugin market: Codex Tabs updates itself the next time the market syncs.\n- Or import `chatgpt-codex-tabs.zip` below in CodexHost.\n- Without CodexHost: `chatgpt-codex-tabs-standalone.tar.gz`, see the README.",
+          "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.7.1"
+        },
         {
           "version": "1.7.0",
           "publishedAt": "2026-12-14T15:36:04Z",
@@ -739,12 +745,6 @@
           "publishedAt": "2026-12-04T12:27:05Z",
           "notes": "## New\n\n- **Open in new window in the Codex desktop app.** Right-click a tab and pick **Open in new window**, or drag the tab off the bar. The thread opens in a new window of the app itself. Until now this only worked in CodexHost.\n\n## Fixes\n\n- **Pop-out windows on Windows.** In the CodexHost desktop app on Windows, popping a tab out did nothing: the window backend only knew macOS. It now opens each popped-out tab as a Microsoft Edge app window (Chrome's, if Edge is missing). That browser runs on its own profile and leaves yours alone. Like on macOS, this needs the local build with a backend (`python3 build_extension.py --windows`); the market version still hides the option in the desktop app. Not yet tested on a real Windows machine, so reports are welcome.\n\n## Install\n\n- CodexHost plugin market: **Codex Tabs** updates itself.\n- Or import `chatgpt-codex-tabs.zip` below in CodexHost.\n- Without CodexHost: `chatgpt-codex-tabs-standalone.tar.gz`, see the README.",
           "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.4.0"
-        },
-        {
-          "version": "1.3.1",
-          "publishedAt": "2026-12-03T20:17:51Z",
-          "notes": "## Fixes\n\n- **Thread options… no longer slips away.** On the way from **Thread options…** to CodexHost's thread menu, the pointer crosses the tab menu's edge, and that used to close the thread menu. Now it only closes when you stop on another item in the tab menu.\n- **The bar stays put when you switch threads.** CodexHost rebuilds the conversation column on every switch and took the bar out with it for a moment, so the conversation jumped up and back down. The bar now goes back in before the next frame is drawn.\n\n## Install\n\n- CodexHost plugin market: **Codex Tabs** updates itself.\n- Or import `chatgpt-codex-tabs.zip` below in CodexHost.\n- Without CodexHost: `chatgpt-codex-tabs-standalone.tar.gz`, see the README.",
-          "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.3.1"
         }
       ],
       "featured": true,
@@ -2955,7 +2955,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 46,
+      "downloads": 47,
       "categories": [
         "interface"
       ],
@@ -3755,7 +3755,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 15497,
+      "downloads": 15498,
       "categories": [
         "interface",
         "workflow"
