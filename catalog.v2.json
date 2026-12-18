@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T12:36:56.291Z",
+  "generatedAt": "2026-12-18T12:41:50.049Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2953,7 +2953,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 50,
+      "downloads": 51,
       "categories": [
         "interface"
       ],
@@ -3106,7 +3106,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 14,
-      "downloads": 356,
+      "downloads": 357,
       "categories": [
         "workflow",
         "tools"
