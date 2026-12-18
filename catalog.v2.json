@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T18:57:50.192Z",
+  "generatedAt": "2026-12-18T19:02:26.127Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -890,7 +890,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 14,
-      "downloads": 514,
+      "downloads": 515,
       "categories": [
         "appearance",
         "interface"
@@ -1046,7 +1046,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 0,
-      "downloads": 44,
+      "downloads": 45,
       "categories": [
         "appearance",
         "interface"
@@ -3817,7 +3817,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 16507,
+      "downloads": 16511,
       "categories": [
         "interface",
         "workflow"
