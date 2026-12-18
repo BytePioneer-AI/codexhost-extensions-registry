@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T16:27:03.395Z",
+  "generatedAt": "2026-12-18T16:32:43.587Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -552,7 +552,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 14,
-      "downloads": 903,
+      "downloads": 904,
       "categories": [
         "analytics",
         "interface"
@@ -688,7 +688,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 23,
-      "downloads": 835,
+      "downloads": 837,
       "categories": [
         "interface",
         "workflow"
@@ -2382,7 +2382,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 3,
-      "downloads": 49,
+      "downloads": 50,
       "categories": [
         "tools",
         "integrations"
@@ -3589,7 +3589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 704,
+      "downloads": 705,
       "categories": [
         "workflow",
         "interface"
@@ -3817,7 +3817,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 16202,
+      "downloads": 16232,
       "categories": [
         "interface",
         "workflow"
