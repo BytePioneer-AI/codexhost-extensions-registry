@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T15:24:48.075Z",
+  "generatedAt": "2026-12-18T15:31:58.781Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -968,7 +968,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 78,
+      "downloads": 79,
       "categories": [
         "appearance",
         "interface"
