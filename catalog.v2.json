@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T01:58:45.757Z",
+  "generatedAt": "2026-12-18T02:01:58.765Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2008,7 +2008,7 @@
     },
     {
       "id": "group-memory",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "name": {
         "en": "Memory Library",
         "zh-CN": "增强记忆库"
@@ -2030,18 +2030,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.1/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.0/screenshot-library.png",
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.0/screenshot-review.png",
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.0/screenshot-publish.png",
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.0/screenshot-dark-en.png"
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.1/screenshot-library.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.1/screenshot-review.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.1/screenshot-publish.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.1/screenshot-dark-en.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.0/group-memory.zip",
-      "sha256": "d23d3b651a89b24e5fb84cb9afefb756d5873df58c4d5fa8ac60c0ed317d149e",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.1/group-memory.zip",
+      "sha256": "c4b78805eecd03ca437508ee2b7b9270d76f1f8646fe60777f2a7675c581dbc1",
       "slots": [],
       "publishedAt": "2026-12-12T15:09:13Z",
-      "updatedAt": "2026-12-17T04:48:19Z",
+      "updatedAt": "2026-12-18T01:57:31Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2052,6 +2052,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.4.1",
+          "publishedAt": "2026-12-18T01:57:31Z",
+          "notes": "## 1.4.1 更新（适配 CodexHost v0.49.0+）\n\n- **修复 Desktop 群发布预览 CLI 兼容性**：替换新版已移除的 `codexhost group status` 子命令，改用 `codexhost group read <roomId> --limit 1 --format json` 并规范化 `totalSeq` 为 `lastSeq`。\n- **拦截群内私聊悄悄话**：在前端 `groups.mjs` 与后端 `engine.mjs` 双重过滤新版 `visibleToMemberIds` / `private: true` 群内私聊消息，绝不提炼入库。\n- **适配新版消息注释与静默回复**：提炼候选前自动剥离前导 `<response-annotations>...</response-annotations>` 引用注释块，并跳过纯 `[[NO_REPLY]]` 静默回复。\n- **适配 Leader Mode、忙碌排队唤醒与远端成员**：复盘下拉将群领队（`leaderMemberId`）置顶并标注「领队 / Leader」，过滤离线远端成员；忙碌成员进入 `pendingWakes` 队列时返回明确排队提示，不再误报未唤醒。\n- **增强 CLI 探测与新版 `thread://` 链接校验**：优先读取 `CODEXHOST_CLI_PATH` 并补充 Linux 常见路径；支持 `thread://<id>?hostId=local`，明确拒绝远端 `hostId` 与 `remote:` / `remote-control:` / `web-remote:` 会话。\n\n## 1.4.1 Summary\n\nCompatibility update for CodexHost v0.49.0+:\n- Replaces the removed `group status` CLI call with `group read --limit 1` for Desktop publish previews.\n- Blocks private group whispers (`visibleToMemberIds` / `private: true`) in both group review and extraction.\n- Strips leading `<response-annotations>` blocks and skips `[[NO_REPLY]]` messages.\n- Highlights the group leader (`leaderMemberId`), filters offline remote members, and handles queued busy-member wakes (`pendingWakes`).\n- Prefers `CODEXHOST_CLI_PATH` and validates `thread://<id>?hostId=...` links.\n\n### 安装 / Install\n\n下载 `group-memory.zip`，在 CodexHost Desktop「设置 → 插件」或 Web「插件 → 插件中心」选择「导入插件」上传即可。旧版数据库与快照完全向后兼容，无需迁移。",
+          "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.4.1"
+        },
         {
           "version": "1.4.0",
           "publishedAt": "2026-12-17T04:48:19Z",
@@ -2075,12 +2081,6 @@
           "publishedAt": "2026-12-13T07:15:11Z",
           "notes": "## 更新内容\n\n- **库内筛选**：记忆超过 5 条时，可按类型或关键词筛选当前库。\n- **复制为 Markdown**：一键复制当前可见的记忆条目。\n- **候选全选**：提炼出的候选记忆支持全选，保存按钮显示已选数量。\n- **编辑体验**：自动聚焦、字数计数，`⌘/Ctrl + Enter` 保存、`Esc` 取消；新建记忆库可直接回车。\n- **更稳的界面**：切换语言不再清空正在编辑的内容；全局搜索词在刷新后保留。\n- 新增插件图标与界面截图；补充单元测试与打包校验脚本。数据格式不变，可直接升级。\n\n## What's new\n\n- Filter a library by type or keyword once it has more than five entries.\n- Copy the visible entries as Markdown.\n- Select all review candidates; the save button shows the selection count.\n- Editor autofocus, character count, `⌘/Ctrl + Enter` to save and `Esc` to cancel.\n- Switching language no longer clears an open form; the search query is kept.\n- New icon and screenshots, unit tests and a pack script. Storage format is unchanged.\n\n下载 `group-memory.zip`，在 CodexHost「插件 → 导入插件」安装，或在插件中心直接更新。许可证：`LGPL-3.0-only`。",
           "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.1.0"
-        },
-        {
-          "version": "1.0.0",
-          "publishedAt": "2026-12-12T15:09:13Z",
-          "notes": "首次发布。提供本机记忆库、关键词搜索、按需提炼、反馈排序与版本回滚。群共享记忆只在预览并确认后更新；不会自动扫描或注入普通会话。\n\n下载 `group-memory.zip`，在 CodexHost 的「插件 → 导入插件」安装。许可证：`LGPL-3.0-only`。\n\nInitial release: local memory libraries, keyword search, on-demand review, feedback ranking, and history. Group publishing requires explicit confirmation. Regular sessions are not scanned or injected automatically.",
-          "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.0.0"
         }
       ],
       "featured": true,
@@ -3674,7 +3674,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10787,
+      "downloads": 10788,
       "categories": [
         "interface",
         "workflow"
@@ -3828,7 +3828,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 553,
+      "downloads": 554,
       "categories": [
         "tools",
         "workflow"
