@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T20:22:11.314Z",
+  "generatedAt": "2026-12-18T20:47:02.874Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -688,7 +688,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 23,
-      "downloads": 841,
+      "downloads": 842,
       "categories": [
         "interface",
         "workflow"
