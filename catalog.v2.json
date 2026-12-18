@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T07:16:40.835Z",
+  "generatedAt": "2026-12-18T07:22:06.515Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -138,7 +138,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
-      "stars": 3,
+      "stars": 2,
       "downloads": 41,
       "categories": [
         "workflow",
@@ -551,7 +551,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 14,
+      "stars": 13,
       "downloads": 896,
       "categories": [
         "analytics",
@@ -625,7 +625,7 @@
       },
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
-      "stars": 12,
+      "stars": 11,
       "downloads": 91,
       "categories": [
         "tools",
@@ -687,7 +687,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
-      "stars": 22,
+      "stars": 21,
       "downloads": 803,
       "categories": [
         "interface",
@@ -1509,7 +1509,7 @@
       },
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-freehand",
-      "stars": 3,
+      "stars": 4,
       "downloads": 5,
       "categories": [
         "integrations"
@@ -2103,7 +2103,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 29,
+      "stars": 28,
       "downloads": 785,
       "categories": [
         "workflow",
@@ -2614,7 +2614,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 699,
+      "downloads": 700,
       "categories": [
         "integrations",
         "tools",
@@ -3673,7 +3673,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 43,
+      "stars": 42,
       "downloads": 10815,
       "categories": [
         "interface",
@@ -3755,7 +3755,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 15883,
+      "downloads": 15890,
       "categories": [
         "interface",
         "workflow"
