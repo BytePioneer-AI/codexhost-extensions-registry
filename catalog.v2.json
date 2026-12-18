@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T14:22:26.376Z",
+  "generatedAt": "2026-12-18T14:27:19.206Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -890,7 +890,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 14,
-      "downloads": 511,
+      "downloads": 512,
       "categories": [
         "appearance",
         "interface"
@@ -2102,7 +2102,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 29,
-      "downloads": 811,
+      "downloads": 812,
       "categories": [
         "workflow",
         "tools",
@@ -2829,6 +2829,7 @@
         "integrations"
       ],
       "trustTier": "community",
+      "icon": "https://raw.githubusercontent.com/mrytsr/openconnector/c812720655aa01b36b9fb6fd5a254ce14ec4299a/assets/icon.png",
       "downloadUrl": "https://github.com/mrytsr/openconnector/releases/download/v1.0.5/openconnector-1.0.5.zip",
       "sha256": "04e2d5271cdef72ce77264cb0deda51ae41f700b888e340541ca368835bdb057",
       "slots": [],
@@ -3077,7 +3078,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 10,
-      "downloads": 330,
+      "downloads": 331,
       "categories": [
         "appearance",
         "interface",
@@ -3810,7 +3811,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 16129,
+      "downloads": 16147,
       "categories": [
         "interface",
         "workflow"
