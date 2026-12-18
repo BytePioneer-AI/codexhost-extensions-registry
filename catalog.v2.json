@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T07:36:52.941Z",
+  "generatedAt": "2026-12-18T07:42:28.796Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1189,7 +1189,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 182,
+      "downloads": 183,
       "categories": [
         "appearance",
         "interface"
@@ -2104,7 +2104,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 28,
-      "downloads": 787,
+      "downloads": 788,
       "categories": [
         "workflow",
         "tools",
@@ -4174,7 +4174,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 4,
-      "downloads": 223,
+      "downloads": 224,
       "categories": [
         "appearance",
         "interface"
@@ -4248,7 +4248,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 1,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "tools",
         "integrations",
