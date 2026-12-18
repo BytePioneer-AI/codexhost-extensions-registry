@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T04:37:02.015Z",
+  "generatedAt": "2026-12-18T04:41:40.365Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -88,7 +88,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 4,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "tools",
         "analytics"
@@ -3674,7 +3674,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 42,
-      "downloads": 10803,
+      "downloads": 10804,
       "categories": [
         "interface",
         "workflow"
