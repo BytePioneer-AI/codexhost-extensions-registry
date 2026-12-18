@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T13:51:43.661Z",
+  "generatedAt": "2026-12-18T13:57:08.006Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -362,7 +362,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 4,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "interface",
         "workflow"
@@ -688,7 +688,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 23,
-      "downloads": 823,
+      "downloads": 824,
       "categories": [
         "interface",
         "workflow"
@@ -1396,7 +1396,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 5,
-      "downloads": 59,
+      "downloads": 60,
       "categories": [
         "interface",
         "workflow"
@@ -1682,7 +1682,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 9,
-      "downloads": 79,
+      "downloads": 80,
       "categories": [
         "tools",
         "workflow"
@@ -1946,7 +1946,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 0,
-      "downloads": 10,
+      "downloads": 11,
       "categories": [
         "workflow",
         "tools",
@@ -2024,7 +2024,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 8,
-      "downloads": 114,
+      "downloads": 115,
       "categories": [
         "workflow",
         "tools"
@@ -2181,7 +2181,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 157,
+      "downloads": 158,
       "categories": [
         "appearance",
         "interface",
@@ -2261,7 +2261,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 9,
-      "downloads": 85,
+      "downloads": 86,
       "categories": [
         "tools",
         "workflow"
@@ -2689,7 +2689,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 5,
-      "downloads": 110,
+      "downloads": 111,
       "categories": [
         "interface"
       ],
@@ -3527,7 +3527,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 702,
+      "downloads": 703,
       "categories": [
         "workflow",
         "interface"
@@ -3828,7 +3828,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 569,
+      "downloads": 571,
       "categories": [
         "tools",
         "workflow"
