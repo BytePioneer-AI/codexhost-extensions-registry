@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T12:56:54.162Z",
+  "generatedAt": "2026-12-18T13:07:23.458Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -890,7 +890,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 14,
-      "downloads": 507,
+      "downloads": 508,
       "categories": [
         "appearance",
         "interface"
@@ -3106,7 +3106,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 14,
-      "downloads": 357,
+      "downloads": 358,
       "categories": [
         "workflow",
         "tools"
