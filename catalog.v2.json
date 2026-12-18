@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T20:47:02.874Z",
+  "generatedAt": "2026-12-18T21:52:01.334Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2612,7 +2612,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 715,
+      "downloads": 716,
       "categories": [
         "integrations",
         "tools",
@@ -3589,7 +3589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 705,
+      "downloads": 706,
       "categories": [
         "workflow",
         "interface"
@@ -3890,7 +3890,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 580,
+      "downloads": 581,
       "categories": [
         "tools",
         "workflow"
