@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T10:01:57.628Z",
+  "generatedAt": "2026-12-18T10:12:14.110Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3674,7 +3674,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 44,
-      "downloads": 10824,
+      "downloads": 10826,
       "categories": [
         "interface",
         "workflow"
@@ -3755,7 +3755,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 15947,
+      "downloads": 15968,
       "categories": [
         "interface",
         "workflow"
@@ -3828,7 +3828,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 563,
+      "downloads": 564,
       "categories": [
         "tools",
         "workflow"
@@ -3951,7 +3951,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 18,
-      "downloads": 1152,
+      "downloads": 1154,
       "categories": [
         "workflow",
         "tools"
