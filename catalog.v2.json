@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T15:31:58.781Z",
+  "generatedAt": "2026-12-18T15:37:20.344Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -890,7 +890,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 14,
-      "downloads": 512,
+      "downloads": 513,
       "categories": [
         "appearance",
         "interface"
@@ -2612,7 +2612,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 711,
+      "downloads": 712,
       "categories": [
         "integrations",
         "tools",
@@ -2689,7 +2689,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 5,
-      "downloads": 112,
+      "downloads": 113,
       "categories": [
         "interface"
       ],
@@ -3736,7 +3736,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 45,
-      "downloads": 10844,
+      "downloads": 10845,
       "categories": [
         "interface",
         "workflow"
@@ -3890,7 +3890,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 573,
+      "downloads": 574,
       "categories": [
         "tools",
         "workflow"
@@ -4242,7 +4242,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 4,
-      "downloads": 225,
+      "downloads": 226,
       "categories": [
         "appearance",
         "interface"
