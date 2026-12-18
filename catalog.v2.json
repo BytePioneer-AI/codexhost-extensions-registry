@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T03:12:05.838Z",
+  "generatedAt": "2026-12-18T03:16:46.053Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -472,7 +472,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 7,
-      "downloads": 113,
+      "downloads": 114,
       "categories": [
         "workflow"
       ],
@@ -688,7 +688,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 22,
-      "downloads": 778,
+      "downloads": 780,
       "categories": [
         "interface",
         "workflow"
@@ -2024,7 +2024,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 7,
-      "downloads": 104,
+      "downloads": 105,
       "categories": [
         "workflow",
         "tools"
@@ -2104,7 +2104,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 28,
-      "downloads": 763,
+      "downloads": 764,
       "categories": [
         "workflow",
         "tools",
@@ -2598,7 +2598,7 @@
     },
     {
       "id": "mcp-sync-hub",
-      "version": "2.7.7",
+      "version": "2.7.8",
       "name": {
         "en": "MCP Sync Hub",
         "zh-CN": "MCP 统一中心"
@@ -2621,15 +2621,15 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.7/icon.png",
+      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.8/icon.png",
       "screenshots": [
-        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.7/preview.png"
+        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.8/preview.png"
       ],
-      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.7/mcp-sync-hub-2.7.7.zip",
-      "sha256": "ea6fcd748db5a8a2a7c49250c0fcc358fe0d644fc70b4350410d76ba22cc9b80",
+      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.7.8/mcp-sync-hub-2.7.8.zip",
+      "sha256": "032481319482dffe7d8fa7251334768241c5538bae59a3ed071dd03405557548",
       "slots": [],
       "publishedAt": "2026-11-26T07:44:25Z",
-      "updatedAt": "2026-12-15T02:53:13Z",
+      "updatedAt": "2026-12-18T03:15:19Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2641,6 +2641,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "2.7.8",
+          "publishedAt": "2026-12-18T03:15:19Z",
+          "notes": "### ✨ DeepSeek Harness 默认懒加载配置开关\n- 在「AI 配置」页为 **DeepSeek Desktop / DeepSeek Web** 新增「默认按需懒加载（`toolLoading: on-demand`）」独立开关（默认开启，按目标独立持久化）。\n- 新增或同步至 DeepSeek Harness 时，自动为未显式指定加载方式的 MCP 写入 `toolLoading: on-demand`（兼容 DSH `0.3.0+`），并完整保留单条 MCP 已有的 `toolLoading` 显式配置（如 `eager`）。\n\n### 🛠️ YAML 解析、AI 配置状态与自动同步修复\n- **DeepSeek Harness / Hermes YAML**：修复双引号长字符串按 80 列折行时行尾反斜杠续行（`\\`）被误插空格的问题，正确区分奇偶反斜杠、保留空行折行，修复续行内 `#` 注释与引号内锚点误判以及 YAML 转义解码问题；写入内容保持在文档结束标记 `...` 之前，无实际变更时不重写文件。\n- **AI 配置与 RPC 状态一致性**：修复异步旧响应覆盖最新页面状态，以及后端快照与 revision 修订号不一致的问题。\n- **自动同步与文件监听**：修复切换配置路径后旧文件监听状态残留、写入期间外部编辑可能被漏检，以及插件设置变更在部分 RPC 路径下未持久化的问题。\n- 补充 11 项回归测试，全套自动化测试扩展至 **179 项全部通过**。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.7...v2.7.8",
+          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.8"
+        },
         {
           "version": "2.7.7",
           "publishedAt": "2026-12-15T02:53:13Z",
@@ -2664,12 +2670,6 @@
           "publishedAt": "2026-12-08T12:35:05Z",
           "notes": "### 🛠️ Codex TOML 重复键修复\n- **修复 Codex `config.toml` 受管子表键泄漏导致 `duplicate key` 的严重问题**：修复 `updateCodexToml()` 在更新含 `[mcp_servers.<name>.http_headers]` 或 `[mcp_servers.<name>.env]` 的 MCP 服务时未区分主表与受管子表，将子表中的 `Authorization` / 环境变量等键误判为扩展字段并复制回 `[mcp_servers.<name>]` 主表的问题（如 Notion OAuth 令牌连续刷新两次后产生重复 `Authorization` 导致 Codex 无法启动）。\n- **增强写回校验与自愈能力**：对每个生成的 Codex MCP 表块逐块执行严格 TOML 校验（`strict: true`），并对历史已存在的重复根级扩展键按 key path 去重，同时继续完整保留 `startup_timeout_sec` 等扩展字段与未知子表。\n\n### ✨ 同步目标状态可视化升级\n- **区分待新增 / 待更新 / 待移除 AI 状态**：在「管理已同步 AI」弹窗与 MCP 列表同步列中以独立色彩徽章和实时计数清晰区分「已生效 / 待新增 / 待更新 / 待移除」状态，并支持直接点击待处理计数打开管理弹窗（包含 95 项自动化测试全部通过）。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.3...v2.7.4",
           "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.4"
-        },
-        {
-          "version": "2.7.3",
-          "publishedAt": "2026-12-07T08:14:41Z",
-          "notes": "### 🎨 品牌图标更新与全新构建发布\n- **钴蓝轨道同步环品牌图标**：更新 `brandIcon()` 矢量图标与 `256×256` 透明圆角抗锯齿 `assets/icon.png` 为钴蓝轨道同步环方案，并以独立版本号发布全新安装包（避免市场索引与 `v2.7.2` 校验值不一致）。\n- 包含 `v2.7.2` 的全部优化：非阻塞 `activate()` 启动、顶部居中 Toast 防遮挡、顶部栏精修、AI 配置整卡切换与全套布局/交互/可访问性升级（93 项自动化测试通过）。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.2...v2.7.3",
-          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.3"
         }
       ]
     },
@@ -3755,7 +3755,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 15616,
+      "downloads": 15628,
       "categories": [
         "interface",
         "workflow"
