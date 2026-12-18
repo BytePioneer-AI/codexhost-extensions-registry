@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T10:47:30.501Z",
+  "generatedAt": "2026-12-18T10:57:20.533Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -688,7 +688,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 22,
-      "downloads": 815,
+      "downloads": 817,
       "categories": [
         "interface",
         "workflow"
@@ -2102,7 +2102,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 29,
-      "downloads": 802,
+      "downloads": 803,
       "categories": [
         "workflow",
         "tools",
@@ -2612,7 +2612,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 707,
+      "downloads": 708,
       "categories": [
         "integrations",
         "tools",
@@ -3674,7 +3674,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 44,
-      "downloads": 10829,
+      "downloads": 10831,
       "categories": [
         "interface",
         "workflow"
@@ -3755,7 +3755,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 15984,
+      "downloads": 15985,
       "categories": [
         "interface",
         "workflow"
@@ -3828,7 +3828,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 564,
+      "downloads": 566,
       "categories": [
         "tools",
         "workflow"
@@ -3951,7 +3951,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 18,
-      "downloads": 1155,
+      "downloads": 1156,
       "categories": [
         "workflow",
         "tools"
