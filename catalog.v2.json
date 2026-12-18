@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T12:06:48.353Z",
+  "generatedAt": "2026-12-18T12:10:07.050Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3873,14 +3873,14 @@
     },
     {
       "id": "task-chimes",
-      "version": "0.4.0",
+      "version": "0.5.1",
       "name": {
         "en": "Task Chimes",
         "zh-CN": "任务提示音"
       },
       "description": {
-        "en": "Hear a chime on your Windows or macOS host when a turn finishes, fails or needs your approval or answer. Works with Pet Companion or on its own.",
-        "zh-CN": "任务完成、失败、等待审批或提问时，在运行 CodexHost 的 Windows 或 macOS 电脑上播放提示音。可与宠物伙伴一起使用。"
+        "en": "Task sounds with Smart and confirmed root-only modes. Unknown sessions stay silent in strict mode.",
+        "zh-CN": "任务提示音，保留智能模式。严格模式只提醒已确认的一级会话，未知层级静默，可能漏报。"
       },
       "details": {
         "en": "## Step away from the screen\nGet a distinct sound for each of four events, even with the main window minimized. Check the last five alert batches to see which chat needed you. Previews never replace these records. Choose Clear or Soft, adjust volume and preview or mute individual alerts. Custom WAV clips and quiet hours are supported. Smart mode skips successful turns from known child threads.\n\n## Windows and macOS hosts\nSound plays on the host computer, including when settings are opened remotely. Windows uses a fixed PowerShell command and .NET SoundPlayer. On macOS, /usr/bin/afplay plays a WAV from a private temporary directory that the plugin removes after playback. No network service or external audio package is needed. Chat titles stay in memory and are hidden on remote pages. The plugin never reads conversation content or changes your pet or system settings.",
@@ -3895,12 +3895,12 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.4.0/icon.png",
-      "downloadUrl": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.4.0/task-chimes-0.4.0.zip",
-      "sha256": "dc90efe1a75fccba668e65f5be26b3a253e06759520e1665d2972254e1fd3784",
+      "icon": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.5.1/icon.png",
+      "downloadUrl": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.5.1/task-chimes-0.5.1.zip",
+      "sha256": "9adb8422c64a5931b06e203f94d33fca6e95c761bc378e2b66fbec0d7c352778",
       "slots": [],
       "publishedAt": "2026-12-14T20:14:47Z",
-      "updatedAt": "2026-12-16T06:54:18Z",
+      "updatedAt": "2026-12-18T12:06:45Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3913,6 +3913,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.5.1",
+          "publishedAt": "2026-12-18T12:06:45Z",
+          "notes": "新增“严格一级”模式。登记本机一级会话后，只有已登记且能取得完整会话树的任务才会响。未登记或层级不明的任务保持静默。原有智能模式仍可使用。\n\n识别出原生子智能体后，完成、失败、审批和提问都不再发声。进入播放队列后出现的子智能体标记也会在播放前检查。旧版宿主可能不提供这类标记，智能模式仍有漏判的可能。需要更保守的过滤时，可按 README 配置本机身份摘要。\n\n升级保留音量、音色和合并偏好，不补播历史事件。支持 Windows 和 macOS 主机。",
+          "url": "https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.5.1"
+        },
         {
           "version": "0.4.0",
           "publishedAt": "2026-12-16T06:54:18Z",
