@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T15:17:04.140Z",
+  "generatedAt": "2026-12-18T15:22:26.281Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2673,7 +2673,7 @@
     },
     {
       "id": "mobile-ux",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "name": {
         "en": "Mobile UX",
         "zh-CN": "移动端体验优化"
@@ -2683,8 +2683,8 @@
         "zh-CN": "优化手机上的菜单、滚动和输入体验。快速翻看消息时输入框留在原位，会话、文件夹和分区操作从屏幕底部打开。"
       },
       "details": {
-        "en": "On iPhone, the composer sits above the keyboard. Pop-up menus grow out of the button you tapped, with rows sized for a thumb. Scroll through a long action sheet with the title and back button in view, then tap above the sheet to return to the sidebar. Settings open one group at a time.",
-        "zh-CN": "在 iPhone 上打字时，输入框贴着键盘。弹出菜单从点按的按钮处展开，每一行都方便手指点按。滑动操作列表时，标题和返回键保持可见，轻点面板上方回到侧栏。设置按分组逐级打开。"
+        "en": "On iPhone, the composer sits above the keyboard. Pop-up menus grow out of the button you tapped, with rows sized for a thumb. Scroll through a long action sheet with the title and back button in view, then tap above the sheet to return to the sidebar. Settings open one group at a time. Pull a sheet down to close it, and swipe the sidebar away from anywhere on it.",
+        "zh-CN": "在 iPhone 上打字时，输入框贴着键盘。弹出菜单从点按的按钮处展开，每一行都方便手指点按。滑动操作列表时，标题和返回键保持可见，轻点面板上方回到侧栏。设置按分组逐级打开。面板往下拉就能关闭，侧栏在任意位置左滑即可收起。"
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
@@ -2694,18 +2694,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.1.0/icon.png",
+      "icon": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.2.0/icon.png",
       "screenshots": [
-        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.1.0/navigation.png",
-        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.1.0/session-actions.png",
-        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.1.0/scroll.png",
-        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.1.0/keyboard.png"
+        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.2.0/navigation.png",
+        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.2.0/session-actions.png",
+        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.2.0/scroll.png",
+        "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.2.0/keyboard.png"
       ],
-      "downloadUrl": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.1.0/mobile-ux-1.1.0.zip",
-      "sha256": "532fd9b4726c8020f0b2be9ed63700da3c90a098b2a3dc2c16bb356468b97daf",
+      "downloadUrl": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/download/v1.2.0/mobile-ux-1.2.0.zip",
+      "sha256": "bacd271e7032bf48fb505938f0252c58d56d522764cccd000a2d6be1f61d6fbd",
       "slots": [],
       "publishedAt": "2026-12-06T05:24:28Z",
-      "updatedAt": "2026-12-08T04:24:29Z",
+      "updatedAt": "2026-12-18T15:21:21Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2714,6 +2714,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-12-18T15:21:21Z",
+          "notes": "在 CodexHost 插件市场搜索「移动端体验优化」或「Mobile UX」即可安装或更新。手动安装请下载下方的 `mobile-ux-1.2.0.zip`。\n\n- 操作面板和设置可以往下拉来关闭。松手时看手速，甩得快就关上，慢慢放开就弹回原位。\n- 侧栏打开后，在任意位置向左滑就能收起，不用再去点旁边的空白处。\n- 在设置的二级页面用系统返回手势，会回到分组列表，不会把整个设置关掉。\n- 侧栏顶部的导入会话、MCP 管理、插件、角色等入口改成图块，三个一排，图标在上、文字在下。\n- 弹出菜单从按下的那个按钮处展开，加号菜单和模型菜单也一样。\n- iPhone 横过来打字时，输入框不再被键盘挡住。弹出键盘时页面不再闪一下空白。\n- 侧栏行、输入栏按钮和右侧栏按钮都能更容易点中，点按区域至少 44pt。\n- 打开“减弱动态效果”后，面板改为淡入淡出。\n- 换了新图标。\n\nPull sheets down to close them, swipe the sidebar away from anywhere, sidebar shortcuts as tiles, a steadier keyboard on iPhone, and a new icon.",
+          "url": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/tag/v1.2.0"
+        },
         {
           "version": "1.1.0",
           "publishedAt": "2026-12-08T04:24:29Z",
