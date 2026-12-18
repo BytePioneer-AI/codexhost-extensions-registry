@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T14:17:28.578Z",
+  "generatedAt": "2026-12-18T14:22:26.376Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -688,7 +688,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 23,
-      "downloads": 824,
+      "downloads": 825,
       "categories": [
         "interface",
         "workflow"
@@ -890,7 +890,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 14,
-      "downloads": 510,
+      "downloads": 511,
       "categories": [
         "appearance",
         "interface"
@@ -2689,7 +2689,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/codexhost-mobile-ux",
       "stars": 5,
-      "downloads": 111,
+      "downloads": 112,
       "categories": [
         "interface"
       ],
@@ -2746,7 +2746,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 11,
-      "downloads": 551,
+      "downloads": 552,
       "categories": [
         "interface"
       ],
@@ -2829,7 +2829,6 @@
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/openconnector/c812720655aa01b36b9fb6fd5a254ce14ec4299a/assets/icon.png",
       "downloadUrl": "https://github.com/mrytsr/openconnector/releases/download/v1.0.5/openconnector-1.0.5.zip",
       "sha256": "04e2d5271cdef72ce77264cb0deda51ae41f700b888e340541ca368835bdb057",
       "slots": [],
@@ -3811,7 +3810,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 16107,
+      "downloads": 16129,
       "categories": [
         "interface",
         "workflow"
@@ -3884,7 +3883,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 571,
+      "downloads": 573,
       "categories": [
         "tools",
         "workflow"
