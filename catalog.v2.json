@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T14:07:03.812Z",
+  "generatedAt": "2026-12-18T14:10:09.252Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2102,7 +2102,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 29,
-      "downloads": 810,
+      "downloads": 811,
       "categories": [
         "workflow",
         "tools",
@@ -2932,6 +2932,62 @@
           "publishedAt": "2026-11-30T09:18:51Z",
           "notes": "## Pet Companion 1.0.10\n\nA standalone CodexHost extension with two offline built-in pets: the original CodexHost otter (selected on first install) and the expressive otter maid. Also includes a persistent desktop companion window, session/child-Agent task cards and Web notification avatars.\n\n### Install\n- **Desktop:** Settings → Plugins → Import, then enable Pet Companion.\n- **Web:** Plugins → Plugin Center → Import, then enable the extension. Open its page from the plugin workspace page switcher.\n\nRequires a CodexHost build with the extension APIs merged in #1332 and the independent CodexHost Desktop Shell for native floating windows. Disabling the extension or exiting the shared Host closes the pet window. The ZIP checksum and icon/screenshots are attached; the checksum file is for `pet-companion.zip`.\n\n### Validation\n- `npm test -- --reporter=dot`: 13 files, 74 tests passed.\n- ZIP import, backend enable/disable, archive integrity, bundled image decoding and built-in pet behavior verified in an isolated Host test environment.\n- Native OS floating-window behavior has not been tested on physical Windows/macOS/Linux hosts.",
           "url": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/tag/v1.0.10"
+        }
+      ]
+    },
+    {
+      "id": "pet-companion-focus",
+      "version": "1.2.3",
+      "name": {
+        "en": "Task Pet",
+        "zh-CN": "任务宠物"
+      },
+      "description": {
+        "en": "An offline otter and local pet library with optional root-only notifications.",
+        "zh-CN": "离线水獭和本地宠物库，可只显示任务状态或仅提醒已确认的一级会话。"
+      },
+      "details": {
+        "en": "Preview local ZIPs before importing. No built-in marketplace. Unknown sessions stay quiet in strict mode.",
+        "zh-CN": "本地 ZIP 先预览再导入。无内置市场。严格模式下未知层级静默，可能漏报。"
+      },
+      "author": "dooublemai-boop · Local changes by Paiven",
+      "repository": "https://github.com/paiwoo/codexhost-task-pet",
+      "stars": 0,
+      "categories": [
+        "appearance",
+        "workflow",
+        "integrations"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.3/icon.png",
+      "downloadUrl": "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.3/pet-companion-focus-1.2.3.zip",
+      "sha256": "1652d47fcbd50ed31b8bce9a1ed9e12c0e6c443ada2be32cd932cbf55e0f5eff",
+      "slots": [],
+      "publishedAt": "2026-12-18T12:05:19Z",
+      "updatedAt": "2026-12-18T12:05:19Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "desktop": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.2.3",
+          "publishedAt": "2026-12-18T12:05:19Z",
+          "notes": "桌宠会从任务卡片、计数和提醒中排除已识别的原生子智能体。普通会话即使和子智能体同名也不会因名称被隐藏。\n\n旧版宿主可能缺少子智能体身份。可在插件数据目录中提供本机识别配置，保守过滤无法确认的 Codex 会话，部分正常任务也可能暂时不显示。支持从本机加载 Codex 图标。安装包不包含本机识别记录和 Codex 图标。\n\n保留原有完成组一键已读、离线水獭和本地宠物库。项目衍生自 dooublemai-boop/codexhost-pet-companion，沿用 LGPL-3.0-only 许可。请勿与原版同时启用。",
+          "url": "https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.3"
+        },
+        {
+          "version": "1.2.2",
+          "publishedAt": "2026-12-18T09:41:57Z",
+          "notes": "Task Pet 把运行中、等待处理和已完成的任务放在桌宠旁。点击完成组左侧的勾，可以一次确认当前组已有的完成提醒。点击任务仍会打开对应会话。\n\n本版默认使用离线水獭，可预览和导入本地宠物。支持仅显示状态和严格一级提醒。严格模式需要配置确认的一级会话，层级未知时可能漏报。\n\n名称优先采用宿主公开标题。缺名时会尝试从本机当前会话和已加载的侧栏补充，取不到时显示短码。部分原生子智能体仍可能缺少名称或父级信息。\n\n本项目衍生自 dooublemai-boop/codexhost-pet-companion，保留 LGPL-3.0-only 许可。扩展 ID 为 pet-companion-focus。请勿与原版同时启用。",
+          "url": "https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.2"
         }
       ]
     },
