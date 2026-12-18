@@ -1,5 +1,7 @@
 {
   "id": "ch-context",
   "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-  "trustTier": "community"
+  "trustTier": "community",
+  "featured": true,
+  "featuredOrder": 3
 }
