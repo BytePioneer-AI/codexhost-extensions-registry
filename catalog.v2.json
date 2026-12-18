@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T12:46:52.865Z",
+  "generatedAt": "2026-12-18T12:50:46.446Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1610,7 +1610,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
-      "stars": 9,
+      "stars": 10,
       "downloads": 170,
       "categories": [
         "tools",
@@ -1681,7 +1681,7 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
-      "stars": 8,
+      "stars": 9,
       "downloads": 78,
       "categories": [
         "tools",
@@ -3674,7 +3674,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 45,
-      "downloads": 10835,
+      "downloads": 10836,
       "categories": [
         "interface",
         "workflow"
@@ -3755,7 +3755,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 16060,
+      "downloads": 16061,
       "categories": [
         "interface",
         "workflow"
