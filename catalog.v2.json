@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T04:06:45.271Z",
+  "generatedAt": "2026-12-19T04:16:53.748Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -550,7 +550,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 14,
-      "downloads": 908,
+      "downloads": 909,
       "categories": [
         "analytics",
         "interface"
@@ -2018,7 +2018,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 8,
-      "downloads": 122,
+      "downloads": 123,
       "categories": [
         "workflow",
         "tools"
@@ -3592,7 +3592,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 710,
+      "downloads": 711,
       "categories": [
         "workflow",
         "interface"
@@ -3737,7 +3737,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 45,
-      "downloads": 10866,
+      "downloads": 10867,
       "categories": [
         "interface",
         "workflow"
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 16648,
+      "downloads": 16678,
       "categories": [
         "interface",
         "workflow"
@@ -4022,7 +4022,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 19,
-      "downloads": 1164,
+      "downloads": 1165,
       "categories": [
         "workflow",
         "tools"
