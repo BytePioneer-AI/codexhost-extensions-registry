@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T03:06:56.014Z",
+  "generatedAt": "2026-12-19T03:11:45.815Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -362,7 +362,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 4,
-      "downloads": 16,
+      "downloads": 17,
       "categories": [
         "interface",
         "workflow"
@@ -472,7 +472,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 8,
-      "downloads": 120,
+      "downloads": 121,
       "categories": [
         "workflow"
       ],
@@ -684,7 +684,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 23,
-      "downloads": 861,
+      "downloads": 862,
       "categories": [
         "interface",
         "workflow"
@@ -2018,7 +2018,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 8,
-      "downloads": 119,
+      "downloads": 120,
       "categories": [
         "workflow",
         "tools"
@@ -2096,7 +2096,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 30,
-      "downloads": 829,
+      "downloads": 830,
       "categories": [
         "workflow",
         "tools",
@@ -3734,7 +3734,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 45,
-      "downloads": 10857,
+      "downloads": 10858,
       "categories": [
         "interface",
         "workflow"
@@ -3815,7 +3815,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 16564,
+      "downloads": 16573,
       "categories": [
         "interface",
         "workflow"
