@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T07:36:55.088Z",
+  "generatedAt": "2026-12-19T07:41:40.922Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1555,7 +1555,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 1,
-      "downloads": 86,
+      "downloads": 87,
       "categories": [
         "interface",
         "tools"
