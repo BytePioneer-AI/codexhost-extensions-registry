@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T20:12:05.785Z",
+  "generatedAt": "2026-12-19T21:12:25.289Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -550,7 +550,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 15,
-      "downloads": 914,
+      "downloads": 915,
       "categories": [
         "analytics",
         "interface"
@@ -765,7 +765,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 105,
+      "downloads": 106,
       "categories": [
         "appearance",
         "interface"
@@ -2752,7 +2752,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 12,
-      "downloads": 566,
+      "downloads": 567,
       "categories": [
         "interface"
       ],
@@ -3605,7 +3605,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 14,
-      "downloads": 722,
+      "downloads": 723,
       "categories": [
         "workflow",
         "interface"
