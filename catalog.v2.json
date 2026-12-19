@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T12:37:22.390Z",
+  "generatedAt": "2026-12-19T12:47:15.007Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -549,7 +549,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 14,
+      "stars": 15,
       "downloads": 913,
       "categories": [
         "analytics",
@@ -2751,7 +2751,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 11,
+      "stars": 12,
       "downloads": 561,
       "categories": [
         "interface"
@@ -3749,7 +3749,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 45,
-      "downloads": 10937,
+      "downloads": 10938,
       "categories": [
         "interface",
         "workflow"
@@ -3830,7 +3830,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 17270,
+      "downloads": 17271,
       "categories": [
         "interface",
         "workflow"
