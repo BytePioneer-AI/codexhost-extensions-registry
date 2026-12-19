@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T23:51:44.117Z",
+  "generatedAt": "2026-12-19T23:57:17.778Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2607,7 +2607,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 14,
-      "downloads": 757,
+      "downloads": 758,
       "categories": [
         "integrations",
         "tools",
