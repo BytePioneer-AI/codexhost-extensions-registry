@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T02:16:44.521Z",
+  "generatedAt": "2026-12-19T02:41:49.722Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -684,7 +684,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 23,
-      "downloads": 851,
+      "downloads": 852,
       "categories": [
         "interface",
         "workflow"
@@ -3013,7 +3013,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 52,
+      "downloads": 53,
       "categories": [
         "interface"
       ],
