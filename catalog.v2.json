@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T03:56:44.123Z",
+  "generatedAt": "2026-12-19T04:06:45.271Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -684,7 +684,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 23,
-      "downloads": 864,
+      "downloads": 865,
       "categories": [
         "interface",
         "workflow"
@@ -2018,7 +2018,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 8,
-      "downloads": 120,
+      "downloads": 122,
       "categories": [
         "workflow",
         "tools"
@@ -2606,7 +2606,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 12,
-      "downloads": 722,
+      "downloads": 724,
       "categories": [
         "integrations",
         "tools",
@@ -3016,7 +3016,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 53,
+      "downloads": 54,
       "categories": [
         "interface"
       ],
@@ -3592,7 +3592,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 709,
+      "downloads": 710,
       "categories": [
         "workflow",
         "interface"
@@ -3737,7 +3737,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 45,
-      "downloads": 10864,
+      "downloads": 10866,
       "categories": [
         "interface",
         "workflow"
@@ -3818,7 +3818,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 16637,
+      "downloads": 16648,
       "categories": [
         "interface",
         "workflow"
@@ -3891,7 +3891,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 583,
+      "downloads": 584,
       "categories": [
         "tools",
         "workflow"
@@ -4022,7 +4022,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 19,
-      "downloads": 1163,
+      "downloads": 1164,
       "categories": [
         "workflow",
         "tools"
