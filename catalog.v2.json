@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T15:23:15.902Z",
+  "generatedAt": "2026-12-19T15:28:22.923Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -624,7 +624,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 12,
-      "downloads": 96,
+      "downloads": 97,
       "categories": [
         "tools",
         "workflow"
@@ -1890,7 +1890,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 26,
+      "downloads": 27,
       "categories": [
         "analytics",
         "interface"
@@ -3320,7 +3320,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 5,
-      "downloads": 332,
+      "downloads": 333,
       "categories": [
         "tools",
         "workflow"
@@ -3831,7 +3831,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 18,
-      "downloads": 17367,
+      "downloads": 17399,
       "categories": [
         "interface",
         "workflow"
