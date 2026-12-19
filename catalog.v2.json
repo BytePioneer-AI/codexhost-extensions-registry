@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T03:11:45.815Z",
+  "generatedAt": "2026-12-19T03:16:50.339Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2312,7 +2312,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 1,
-      "downloads": 33,
+      "downloads": 34,
       "categories": [
         "interface"
       ],
@@ -3815,7 +3815,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 16573,
+      "downloads": 16574,
       "categories": [
         "interface",
         "workflow"
