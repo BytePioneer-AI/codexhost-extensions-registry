@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T03:51:50.372Z",
+  "generatedAt": "2026-12-19T03:56:44.123Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -684,7 +684,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 23,
-      "downloads": 863,
+      "downloads": 864,
       "categories": [
         "interface",
         "workflow"
@@ -816,7 +816,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 4,
-      "downloads": 58,
+      "downloads": 59,
       "categories": [
         "interface",
         "appearance"
@@ -2751,7 +2751,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 11,
-      "downloads": 553,
+      "downloads": 554,
       "categories": [
         "interface"
       ],
@@ -3737,7 +3737,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 45,
-      "downloads": 10863,
+      "downloads": 10864,
       "categories": [
         "interface",
         "workflow"
