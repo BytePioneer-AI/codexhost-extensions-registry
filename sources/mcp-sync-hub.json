@@ -1,5 +1,8 @@
 {
   "id": "mcp-sync-hub",
   "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-  "trustTier": "community"
+  "trustTier": "community",
+  "featured": true,
+  "featuredOrder": 1,
+  "featuredPinned": true
 }

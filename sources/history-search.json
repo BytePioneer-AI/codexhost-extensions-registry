@@ -1,7 +1,5 @@
 {
   "id": "history-search",
   "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
-  "trustTier": "community",
-  "featured": true,
-  "featuredOrder": 4
+  "trustTier": "community"
 }

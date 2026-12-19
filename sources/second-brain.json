@@ -2,7 +2,5 @@
   "id": "second-brain",
   "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
   "trustTier": "community",
-  "allowChildProcess": true,
-  "featured": true,
-  "featuredOrder": 5
+  "allowChildProcess": true
 }

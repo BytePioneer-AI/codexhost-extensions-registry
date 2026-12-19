@@ -1,7 +1,5 @@
 {
   "id": "claude-style",
   "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-  "trustTier": "community",
-  "featured": true,
-  "featuredOrder": 1
+  "trustTier": "community"
 }

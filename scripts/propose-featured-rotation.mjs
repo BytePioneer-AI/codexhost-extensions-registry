@@ -167,6 +167,7 @@ export function mergeCatalogAndStats(catalog, stats, sourcesMap) {
       likes,
       featured: source.featured === true && !archived,
       featuredOrder: typeof source.featuredOrder === "number" ? source.featuredOrder : undefined,
+      featuredPinned: source.featuredPinned === true && source.featured === true && !archived,
       allowChildProcess: source.allowChildProcess === true,
       trustTier: source.trustTier ?? entry.trustTier ?? "community",
       ...(archived ? { archived: true } : {}),
@@ -328,12 +329,18 @@ export function planFeaturedRotation({
       const order = entry.featuredOrder ?? idx;
       const rec = historyMap.get(entry.id);
       const tenureDays = daysBetween(rec?.lastFeaturedAtMs ?? null, nowMs);
-      const isAnchor = order < config.anchorSlots;
+      const isPinned = entry.featuredPinned === true;
+      const isAnchor = isPinned || order < config.anchorSlots;
       const minTenureDays = isAnchor ? config.anchorMinTenureDays : config.rollingMinTenureDays;
-      const eligibleToGraduate = tenureDays === null ? true : tenureDays >= minTenureDays;
+      const eligibleToGraduate = isPinned
+        ? false
+        : tenureDays === null
+          ? true
+          : tenureDays >= minTenureDays;
       return {
         entry,
         order,
+        isPinned,
         isAnchor,
         tenureDays,
         minTenureDays,
@@ -358,9 +365,11 @@ export function planFeaturedRotation({
       const aTenure = a.tenureDays ?? 999;
       const bTenure = b.tenureDays ?? 999;
       if (Math.abs(bTenure - aTenure) >= 0.5) return bTenure - aTenure;
-      // Tie-break: graduate stronger organic performers first so they thrive below
-      const dl7Delta = (b.entry.downloads7d ?? 0) - (a.entry.downloads7d ?? 0);
+      // Tie-break: graduate weaker performers first (fewer 7d downloads, then fewer likes)
+      const dl7Delta = (a.entry.downloads7d ?? 0) - (b.entry.downloads7d ?? 0);
       if (dl7Delta !== 0) return dl7Delta;
+      const likesDelta = (a.entry.likes ?? 0) - (b.entry.likes ?? 0);
+      if (likesDelta !== 0) return likesDelta;
       return a.order - b.order;
     });
 
@@ -471,7 +480,12 @@ export function planFeaturedRotation({
     .slice(0, config.runnerUpLimit);
 
   const nextFeatured = [
-    ...actualKept.map((k) => ({ entry: k.entry, order: k.order, status: "kept", tenureDays: k.tenureDays })),
+    ...actualKept.map((k) => ({
+      entry: k.entry,
+      order: k.order,
+      status: k.isPinned ? "pinned" : "kept",
+      tenureDays: k.tenureDays,
+    })),
     ...incoming.map((inc) => ({ entry: inc.entry, order: inc.order, status: "new", score: inc.score })),
   ].sort((a, b) => a.order - b.order);
 
@@ -612,7 +626,12 @@ export function renderRotationPrBody(plan, { nowIso = new Date().toISOString(), 
   lines.push("| --- | --- | --- | --- | --- | --- |");
   for (const item of plan.nextFeatured) {
     const e = item.entry;
-    const badge = item.status === "new" ? "✨ 新入选" : `📌 保留（${formatTenure(item.tenureDays)}）`;
+    const badge =
+      item.status === "new"
+        ? "✨ 新入选"
+        : item.status === "pinned"
+          ? "🔒 常驻"
+          : `📌 保留（${formatTenure(item.tenureDays)}）`;
     lines.push(
       `| #${item.order} | ${badge} | ${formatName(e)} | \`${e.author}\` | ${formatCategory(e)} | ${e.downloads7d ?? 0} / ${e.likes ?? 0} |`,
     );

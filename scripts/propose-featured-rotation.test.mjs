@@ -216,3 +216,40 @@ test("planFeaturedRotation excludes archived extensions from featured slots, inc
   assert.equal(runnerUpIds.includes("archived-popular"), false);
   assert.equal(plan.incoming.some((i) => i.entry.id === "winner-1"), true);
 });
+
+test("planFeaturedRotation never graduates featuredPinned slots and retires weaker rolling slots first on tenure tie", () => {
+  const entries = [
+    makeEntry({ id: "pin-0", featured: true, featuredOrder: 0, featuredPinned: true, downloads7d: 50, likes: 2, author: "p0" }),
+    makeEntry({ id: "pin-1", featured: true, featuredOrder: 1, featuredPinned: true, downloads7d: 40, likes: 1, author: "p1" }),
+    makeEntry({ id: "pin-2", featured: true, featuredOrder: 2, featuredPinned: true, downloads7d: 30, likes: 1, author: "p2" }),
+    makeEntry({ id: "roll-strong", featured: true, featuredOrder: 3, downloads7d: 280, likes: 18, author: "r1" }),
+    makeEntry({ id: "roll-weak", featured: true, featuredOrder: 4, downloads7d: 25, likes: 1, author: "r2" }),
+    makeEntry({ id: "roll-mid", featured: true, featuredOrder: 5, downloads7d: 90, likes: 6, author: "r3" }),
+    makeEntry({ id: "cand-1", downloads7d: 220, likes: 12, categories: ["analytics"], author: "c1" }),
+    makeEntry({ id: "cand-2", downloads7d: 180, likes: 10, categories: ["appearance"], author: "c2" }),
+  ];
+
+  const entriesMap = new Map(entries.map((e) => [e.id, e]));
+  const historyMap = new Map([
+    ["pin-0", { lastFeaturedAtMs: NOW - 60 * DAY_MS, lastUnfeaturedAtMs: null }],
+    ["pin-1", { lastFeaturedAtMs: NOW - 60 * DAY_MS, lastUnfeaturedAtMs: null }],
+    ["pin-2", { lastFeaturedAtMs: NOW - 60 * DAY_MS, lastUnfeaturedAtMs: null }],
+    ["roll-strong", { lastFeaturedAtMs: NOW - 5 * DAY_MS, lastUnfeaturedAtMs: null }],
+    ["roll-weak", { lastFeaturedAtMs: NOW - 5 * DAY_MS, lastUnfeaturedAtMs: null }],
+    ["roll-mid", { lastFeaturedAtMs: NOW - 5 * DAY_MS, lastUnfeaturedAtMs: null }],
+  ]);
+
+  const plan = planFeaturedRotation({ entriesMap, historyMap, nowMs: NOW });
+
+  assert.deepEqual(
+    plan.graduated.map((g) => g.entry.id),
+    ["roll-weak", "roll-mid"],
+  );
+  const keptIds = new Set(plan.kept.map((k) => k.entry.id));
+  assert.equal(keptIds.has("pin-0"), true);
+  assert.equal(keptIds.has("pin-1"), true);
+  assert.equal(keptIds.has("pin-2"), true);
+  assert.equal(keptIds.has("roll-strong"), true);
+  const body = renderRotationPrBody(plan, { nowIso: new Date(NOW).toISOString() });
+  assert.match(body, /🔒 常驻/);
+});

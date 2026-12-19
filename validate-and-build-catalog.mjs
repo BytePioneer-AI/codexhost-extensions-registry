@@ -39,6 +39,7 @@ const sourceSchema = z
     allowChildProcess: z.boolean().optional(),
     featured: z.boolean().optional(),
     featuredOrder: z.int().nonnegative().optional(),
+    featuredPinned: z.boolean().optional(),
     archived: z.boolean().optional(),
   })
   .superRefine((source, ctx) => {
@@ -47,6 +48,13 @@ const sourceSchema = z
         code: "custom",
         path: ["featured"],
         message: "Archived extensions cannot be featured",
+      });
+    }
+    if (source.featuredPinned === true && source.featured !== true) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["featuredPinned"],
+        message: "Pinned extensions must also be featured",
       });
     }
   });
