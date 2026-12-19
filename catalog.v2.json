@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T03:21:45.921Z",
+  "generatedAt": "2026-12-19T03:24:08.083Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3888,7 +3888,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 581,
+      "downloads": 582,
       "categories": [
         "tools",
         "workflow"
