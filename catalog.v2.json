@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T08:16:39.612Z",
+  "generatedAt": "2026-12-19T08:21:57.459Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2377,7 +2377,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 3,
-      "downloads": 51,
+      "downloads": 52,
       "categories": [
         "tools",
         "integrations"
@@ -3593,7 +3593,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 714,
+      "downloads": 715,
       "categories": [
         "workflow",
         "interface"
@@ -3738,7 +3738,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 45,
-      "downloads": 10908,
+      "downloads": 10909,
       "categories": [
         "interface",
         "workflow"
@@ -3819,7 +3819,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 16945,
+      "downloads": 16955,
       "categories": [
         "interface",
         "workflow"
@@ -3892,7 +3892,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 594,
+      "downloads": 595,
       "categories": [
         "tools",
         "workflow"
