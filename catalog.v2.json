@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T15:36:36.330Z",
+  "generatedAt": "2026-12-19T15:42:06.360Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2377,7 +2377,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 3,
-      "downloads": 53,
+      "downloads": 54,
       "categories": [
         "tools",
         "integrations"
@@ -3831,7 +3831,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 18,
-      "downloads": 17439,
+      "downloads": 17449,
       "categories": [
         "interface",
         "workflow"
