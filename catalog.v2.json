@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T13:36:45.863Z",
+  "generatedAt": "2026-12-19T13:47:04.389Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -887,7 +887,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 16,
-      "downloads": 522,
+      "downloads": 523,
       "categories": [
         "appearance",
         "interface"
@@ -2377,7 +2377,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 3,
-      "downloads": 52,
+      "downloads": 53,
       "categories": [
         "tools",
         "integrations"
@@ -2752,7 +2752,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 12,
-      "downloads": 563,
+      "downloads": 564,
       "categories": [
         "interface"
       ],
@@ -3096,7 +3096,7 @@
       },
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
-      "stars": 10,
+      "stars": 11,
       "downloads": 338,
       "categories": [
         "appearance",
@@ -3749,7 +3749,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 46,
-      "downloads": 10946,
+      "downloads": 10949,
       "categories": [
         "interface",
         "workflow"
