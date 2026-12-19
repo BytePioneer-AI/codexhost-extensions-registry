@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T19:56:56.012Z",
+  "generatedAt": "2026-12-19T20:12:05.785Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -4344,7 +4344,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 1,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "tools",
         "integrations",
