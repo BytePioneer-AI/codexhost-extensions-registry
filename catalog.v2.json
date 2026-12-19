@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T02:12:03.158Z",
+  "generatedAt": "2026-12-19T02:14:46.063Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -530,9 +530,7 @@
           "notes": "- **Native right sidebar tab.** Crew opens after launch or on the first visit to a chat with a saved run, including finished runs. CodexHost remembers the sidebar layout per chat when you close the tab or collapse the sidebar.\n- **Shorter follow-up assignments.** The full role and initial stage prompts are sent once when the executor chat starts. Later assignments carry the current task and the context needed to resume.\n- **Automatic context compaction.** A new assignment in an existing executor chat runs `/compact` before dispatch on Codex, OpenCode, Claude Code and Antigravity. This applies to rework and subfeature assignments. First assignments and informational messages go straight to the executor.\n- **Executor reuse.** Crew keeps the same chat for each role and returns the saved receipt when an initial launch is retried exactly. A busy executor or unresolved compaction defers the new assignment.\n\nOn CodexHost 0.42.0, Crew checks that a native Codex chat is idle again immediately before submitting `/compact`. The Host cannot perform that check atomically with the command, so a turn started from another client at that instant can still be interrupted. Start a new Crew run to use the updated coordinator helper.\n\n[Full changelog](https://github.com/merfmerfeg/codexhost-crew/blob/v1.4.0/docs/release-notes.md)",
           "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.4.0"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 2
+      ]
     },
     {
       "id": "ch-context",
@@ -606,9 +604,7 @@
           "notes": "## What's Changed in v0.3.4\n\nFocused runtime performance, caching, rendering, and CSS optimization release with zero UI or data-honesty regressions.\n\n### Networking, Caching & Live Sync\n- **Overview batch coalescing & bounded LRU cache**: Batches overview `inspectUsage` updates (`120ms / 8 items`, concurrency 4) to reduce full-tree re-renders from up to 50 down to 6–7, and caches verified snapshots by `(sessionId, updatedAt, revision)` for 60s (never caching transient RPC failures) for instant 0-RPC Overview ↔ Inspector round trips.\n- **Session page cache & dormant background hooks**: Caches visited session list pages per revision and suspends Inspector `useUsage` / `useHistory` / SSE connections while browsing Overview.\n- **Incremental history short-circuit (`historySince`)**: Skips `session/page` fetches when `session/projections` reports an unchanged `asOfSeq`, separates explicit loads from live background sync, eliminates initial double `inspectUsage` on first SSE connect, switches NDJSON framing to linear O(n) scanning, and defers background refreshes while `document.visibilityState === 'hidden'`.\n\n### Rendering, Indexing & Algorithms\n- **Single-pass record pre-indexing**: Pre-parses `tool/call` JSON arguments, labels, and lowercased search text once per history window; shares deferred filtered results between `Inspector` and `RecordBrowser`.\n- **Fine-grained `React.memo` isolation**: Memoizes all Inspector cards, `RecordRow`, `FileRow`, `CommandRow` (with cached shell token highlighting), and `OverviewSessionCard`, and reuses `summary` across Inspector and diagnostic report export.\n- **Static SVG timeline & accessible SVG activity strip**: Caches the 200-bar static SVG timeline layer while updating only the cursor/highlight overlays, and consolidates the Performance card's up-to-200 `<button>` strip into a single keyboard-accessible SVG slider (`role=\"slider\"`).\n- **Fast paths**: Direct `indexOf` fast path in `findTextMatches` (retaining full Unicode case-expansion fallback), single-sort Treemap `packRects`, and O(1) Map lookup in `relatedSessions`.\n\n### CSS & Assets\n- **Minified CSS output**: Minifies both `web/style.css` (`79.8 KB → 67.2 KB`, `-15.8%`) and embedded CSS in `lib/client.js`.\n- **Rendering containment**: Adds `flex-shrink: 0` + `content-visibility: auto; contain-intrinsic-block-size: auto 31px` on collapsed scrollable list items and `contain: layout style` on Overview cards.\n\n### Package Checksum\n- `ch-context-0.3.4.zip` SHA-256: `7bf78124d0a79dd0c92d380522c6d995551429d941bac30e5a81aff1a4566e6c`",
           "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.3.4"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 3
+      ]
     },
     {
       "id": "chat-quick-open",
@@ -748,7 +744,7 @@
         }
       ],
       "featured": true,
-      "featuredOrder": 0
+      "featuredOrder": 5
     },
     {
       "id": "claude-brand",
@@ -946,9 +942,7 @@
           "notes": "## v1.9.7\n- **整合 PR #2（感谢 @HanMo-max）**：优先精准匹配 CodexHost 官方品牌标记 `[data-codexhost-mark], [data-codexhost-wordmark]` 并立即短路返回，同时额外排除 `[data-row-key]`、`[data-group-room-id]`、`[role=\"option\"]`、`[role=\"menuitem\"]` 等列表行节点。",
           "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.7"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 1
+      ]
     },
     {
       "id": "claude-style-plus-plus",
@@ -2161,7 +2155,9 @@
           "notes": "## v1.3.0 更新日志\n\n### 已完成界面交付产物直达与内置只读预览器\n\n- **已完成卡片强化交付入口**：取消已完成卡片原有的整体灰暗淡化，改为绿色语义左边框；卡片内直接呈现带类型图标的**产物芯片**（最多 3 个 + `+N 项` 快捷芯片）以及绿色渐变主按钮 **「查看产物」/「查看产物 (N)」**，并自动隐藏已完成态不再需要的「需人工介入」与派发按钮；「已取消」任务保留独立删除线区分。\n- **已完成筛选统计横幅**：切换至「已完成」标签时顶部展示已完成任务数与交付产物总数汇总横幅，方便快速验收全部成果。\n- **任务详情页产物置顶高亮**：已完成/已取消任务详情页自动将「交付产物（点击可直接预览）」以绿色高亮卡片置顶，支持单键预览、新窗打开外链、复制路径与移除。\n- **新增后端安全只读 `artifact.preview` RPC 与内联产物预览器**：\n  - 支持基于群聊 `defaultCwd` 解析相对路径，兼容 `~/` 与 `file://`；\n  - 支持 **Markdown（渲染/源码一键切换）、代码与纯文本（256 KiB 截断提示）、图片（点击原图/适应缩放）、音频/视频播放、目录浏览（支持逐级下钻与返回上层）、外部 HTTP(S) 链接**，以及缺失文件、超大文件（> 8 MiB）与二进制文件友好提示；SVG 按纯文本安全展示避免脚本执行风险；\n  - 支持多产物标签页与上一项/下一项分页器连续浏览，可一键复制路径或跳转对应任务详情。\n\n### 右侧栏整体美观度优化与跨群总览页样式统一\n\n- **顶部工具栏减负**：将「复制协作规则」「复制简报」收拢进右上角 **「更多工具」** 下拉菜单（附说明文案，兼容 Shadow DOM 点击外部自动关闭），刷新按钮改为精致图标按钮。\n- **状态筛选与卡片层次升级**：筛选胶囊补齐「待办」与「已完成」计数徽章；全面优化卡片圆角、边框、轻阴影以及浅色/深色双主题对比度，并保持右侧栏（`web/style.css`）与独立跨群总览页（`page/style.css`）样式一致。\n\n### 资产校验\n\n- `group-task-board-v1.3.0.zip` SHA-256: `cf7947eae38836ee18469cd0c47ef6134aa4b7ea037ce0d3b983f6cc3cbde346`",
           "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.3.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 2
     },
     {
       "id": "hdd-fairy",
@@ -2296,9 +2292,7 @@
           "notes": "## History Search / 全平台历史搜索 v1.3.0\n\nUnified CodexHost (manifestVersion: 2) extension for full-text local conversation search across **Codex**, **Antigravity**, **CodeBuddy**, and **Claude Code** on Desktop and Web.\n\n### Highlights / 核心特性\n- **Four local sources (read-only)**: Indexes Codex (JSONL & SQLite), Antigravity (.gemini/antigravity-cli, legacy dirs & sidecars with <USER_REQUEST> wrapper cleanup), CodeBuddy, and Claude Code.\n- **Draggable floating widget (widget)**: One-click edge tuck (›/‹), edge-snap drag, and Alt+Shift+K (⌥⇧K) popover search on Desktop & Web.\n- **Full-width page (page) & Web right-sidebar tab (web)**: Follow host --cx-page-* light/dark theme and zh-CN/\u001bn locale.\n- **In-place thread jump (web + desktop)**: Jump directly inside your current Desktop or Web window via native \u0007pi.navigate.openThread(threadId) — works over remote Web too.\n- **Zero-dependency incremental backend (\backend)**: Built-in \node:sqlite FTS5 trigram + worker_threads background SHA-256 fingerprint sync + automatic WAL compaction. No child_process.",
           "url": "https://github.com/shaunsheepzzz/codexhost-ext-history-search/releases/tag/v1.3.0"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 4
+      ]
     },
     {
       "id": "intelligence-picker",
@@ -2669,7 +2663,9 @@
           "notes": "### 🛠️ Codex TOML 重复键修复\n- **修复 Codex `config.toml` 受管子表键泄漏导致 `duplicate key` 的严重问题**：修复 `updateCodexToml()` 在更新含 `[mcp_servers.<name>.http_headers]` 或 `[mcp_servers.<name>.env]` 的 MCP 服务时未区分主表与受管子表，将子表中的 `Authorization` / 环境变量等键误判为扩展字段并复制回 `[mcp_servers.<name>]` 主表的问题（如 Notion OAuth 令牌连续刷新两次后产生重复 `Authorization` 导致 Codex 无法启动）。\n- **增强写回校验与自愈能力**：对每个生成的 Codex MCP 表块逐块执行严格 TOML 校验（`strict: true`），并对历史已存在的重复根级扩展键按 key path 去重，同时继续完整保留 `startup_timeout_sec` 等扩展字段与未知子表。\n\n### ✨ 同步目标状态可视化升级\n- **区分待新增 / 待更新 / 待移除 AI 状态**：在「管理已同步 AI」弹窗与 MCP 列表同步列中以独立色彩徽章和实时计数清晰区分「已生效 / 待新增 / 待更新 / 待移除」状态，并支持直接点击待处理计数打开管理弹窗（包含 95 项自动化测试全部通过）。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.7.3...v2.7.4",
           "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.7.4"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 1
     },
     {
       "id": "mobile-ux",
@@ -2809,7 +2805,9 @@
           "notes": "## 思考换挡 0.2.1\n\n- 修复新对话中切换档位时面板闪动。宿主在选档期间会把 Harness 图标换成加载圈，插件不再因此重建滑杆，滑块不会跳回旧档位，说明文字和面板高度保持不变。\n- 输入框信号格不再显示灰色。还没展开过菜单的模型（例如 Antigravity 的 Gemini 4 Carbon）按同一 Harness 其他模型的档位或通用强度顺序估计格数；展开一次后改用实际刻度。\n- 已记住的档位只增不清。刷新模型目录、查看其他模型都不再清空记录。使用常见档位名称的提供方（如 DeepSeek）也会显示档位说明。\n\n## ThinkShift 0.2.1\n\n- Fixed the panel flickering when changing tiers in a new conversation. The host shows a spinner instead of the Harness icon while a selection is pending; the picker no longer rebuilds its slider, snaps the thumb back or drops the description.\n- The composer signal is no longer gray. Models whose menu has not been opened yet, such as Gemini 4 Carbon in Antigravity, are ranked from the same Harness's other models or the usual strength order until their own stops are read.\n- Remembered tiers only grow or get corrected. A model directory reload or reading another model no longer clears them. Providers that use the usual tier names, such as DeepSeek, also show tier descriptions.",
           "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.1"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 3
     },
     {
       "id": "openconnector",
@@ -3148,7 +3146,9 @@
           "notes": "**Full Changelog**: https://github.com/SgAlice/codexhost-prism-facets/compare/v1.2.4...v1.2.5",
           "url": "https://github.com/SgAlice/codexhost-prism-facets/releases/tag/v1.2.5"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 4
     },
     {
       "id": "prompt-enhancement",
@@ -3649,9 +3649,7 @@
           "notes": "修复了侧栏悬停卡里新关联的 GitHub Issue 状态留白的问题。卡片会优先查询缺少状态的条目，一旦取得结果就显示「进行中」或「已关闭」。如果 GitHub 暂时没有返回状态，卡片会显示「状态待确认」，稍后自动更新。\n\nNewly linked GitHub issues could appear without a status in the sidebar hover card. The card now checks items with a missing status first and shows “Open” or “Closed” as soon as GitHub confirms it. While the status is unavailable, the card shows “Status unknown” and updates automatically when the lookup succeeds.",
           "url": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/tag/v0.10.6"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 5
+      ]
     },
     {
       "id": "sidebar-organizer",
@@ -3931,7 +3929,9 @@
           "notes": "First release.\n\n- One table of every skill against every harness on this computer. A lit cell means the harness can load the skill, including from shared folders such as `~/.agents/skills`.\n- Click a grey cell to add a skill; it goes to the folder the most harnesses read. **Codex only** on the notice, or ⌥-click, keeps it to one harness.\n- Click a lit cell to remove it. The confirm box lists who else loses it. Removed skills sit in a 30-day trash, with Undo on the notice.\n- Per-harness view with \"Install N missing\", version-mismatch detection with unify and undo, and a Locations row.\n- 18 harnesses: Codex, Claude Code, Grok, OpenCode, Pi, Antigravity, WorkBuddy, CodeBuddy, Cursor, Copilot, Qwen Code, Kiro, Qoder, Kimi Code, ZCode, Hermes, OMP, DeepSeek Harness.\n\nInstall: search **Skill Duck** (技能鸭) in CodexHost's plugin center once it is listed, or download `skill-duck.zip` below and choose **Import plugin**. Tested on CodexHost 0.34 and macOS 27.\n\n---\n\n首个版本。一张表看清每个 Harness 能用哪些 Skill，点灰格子添加（默认放进读的 Harness 最多的目录），点亮格子移除（先列出会一起失效的 Harness，移除的进回收站，30 天内可撤销）。还有单个 Harness 一键补齐、版本不一致检测和统一。支持 18 个 Harness。下载 `skill-duck.zip` 后在 CodexHost 插件中心选「导入插件」即可安装。",
           "url": "https://github.com/yuanruoyu515/skill-duck/releases/tag/v0.1.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 0
     },
     {
       "id": "task-chimes",
