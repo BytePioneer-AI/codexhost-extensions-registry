@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T18:21:50.730Z",
+  "generatedAt": "2026-12-19T18:27:10.305Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2019,7 +2019,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 8,
-      "downloads": 132,
+      "downloads": 133,
       "categories": [
         "workflow",
         "tools"
@@ -2607,7 +2607,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 14,
-      "downloads": 754,
+      "downloads": 755,
       "categories": [
         "integrations",
         "tools",
@@ -3904,7 +3904,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 26,
-      "downloads": 611,
+      "downloads": 612,
       "categories": [
         "tools",
         "workflow"
