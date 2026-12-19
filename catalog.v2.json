@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T09:22:02.198Z",
+  "generatedAt": "2026-12-19T09:27:04.976Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -684,7 +684,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 23,
-      "downloads": 900,
+      "downloads": 901,
       "categories": [
         "interface",
         "workflow"
@@ -3819,7 +3819,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 17092,
+      "downloads": 17102,
       "categories": [
         "interface",
         "workflow"
@@ -3939,18 +3939,18 @@
     },
     {
       "id": "task-chimes",
-      "version": "0.5.1",
+      "version": "0.6.0",
       "name": {
         "en": "Task Chimes",
         "zh-CN": "任务提示音"
       },
       "description": {
-        "en": "Task sounds with Smart and confirmed root-only modes. Unknown sessions stay silent in strict mode.",
-        "zh-CN": "任务提示音，保留智能模式。严格模式只提醒已确认的一级会话，未知层级静默，可能漏报。"
+        "en": "Hear distinct sounds for completions, failures, approvals and questions. Listen to main chats only, or keep just the failure sound for subtasks.",
+        "zh-CN": "任务完成、失败、等审批或等你回答时，电脑会响起不同的提示音。可以只听主会话，也能单独给子任务留一声失败提醒。"
       },
       "details": {
-        "en": "## Step away from the screen\nGet a distinct sound for each of four events, even with the main window minimized. Check the last five alert batches to see which chat needed you. Previews never replace these records. Choose Clear or Soft, adjust volume and preview or mute individual alerts. Custom WAV clips and quiet hours are supported. Smart mode skips successful turns from known child threads.\n\n## Windows and macOS hosts\nSound plays on the host computer, including when settings are opened remotely. Windows uses a fixed PowerShell command and .NET SoundPlayer. On macOS, /usr/bin/afplay plays a WAV from a private temporary directory that the plugin removes after playback. No network service or external audio package is needed. Chat titles stay in memory and are hidden on remote pages. The plugin never reads conversation content or changes your pet or system settings.",
-        "zh-CN": "## 离开屏幕也能听到提醒\n主窗口最小化后，插件仍在 CodexHost 后台检查任务状态。打开插件就能查看最近 5 批提醒，试听不会覆盖记录。默认使用清透音效，也可切换到柔和。四类提醒可以分别试听、关闭或使用自定义 WAV。智能模式下，已识别的子会话成功结束时保持安静。支持音量调节和跨夜勿扰。\n\n## 适用于 Windows 和 macOS 主机\n声音从运行 CodexHost 的电脑播放。在其他设备打开设置，试听也会在这台电脑响起。Windows 通过固定的 PowerShell 命令调用系统播放器。macOS 使用 /usr/bin/afplay 播放私有临时目录中的 WAV，播放后删除该目录。两种方式均无需联网。会话标题只留在内存中，远程页面自动隐藏。插件不读取对话正文，不改动宠物或系统通知设置。"
+        "en": "## Hear when a task needs you\nMinimize CodexHost on Windows or macOS. A rising pair of notes signals completion, a falling pair signals failure. Approvals and questions have their own sounds.\n\n## Pick the chats and events\nChoose Main chats only to mute subtasks, native subagents and unidentified tasks. Want to hear subtask failures? Enable CodexHost subtasks, expand the row and select Failed. Global event switches apply to all groups.\n\n## Find the chat that rang\nGroup simultaneous alerts into one sound. Open Latest alert to see each task and review up to five batches. Hide chat titles when screen sharing. Previews leave this history intact.\n\n## Choose your sound\nTry Clear or Soft, import a WAV up to three seconds long or set quiet hours. Notifications play on the host computer even when you open settings on a phone.\n\nThe host may omit native subagent labels. New installs mute unidentified events, which can also silence a main chat. The extension reads no conversation content and leaves system volume unchanged.",
+        "zh-CN": "## 让声音告诉你什么时候回来\n在 Windows 或 Mac 上把 CodexHost 窗口最小化，任务结束或需要你操作时，主机仍能播放提示音。完成是向上的两声，失败是向下的两声。审批和提问也各有自己的声音。\n\n## 只听你关心的任务\n点「只提醒主会话」，子任务、原生子智能体和归属不明的任务就都静音了。想知道子任务有没有失败？打开「CodexHost 子任务」，展开这一行，只勾「运行失败」。在「什么时候响」里关掉的事件，对所有任务都静音。\n\n## 刚才是哪条会话响了？\n同时结束的任务可以合成一声。展开「最近提醒」能看到同一批的任务，也能回看最近 5 批。共享屏幕时可以隐藏标题。试听不会覆盖记录。\n\n## 声音和勿扰\n试听清透或柔和两套声音，也可以导入一段最长 3 秒的 WAV。设置跨夜勿扰后，早上不会补响。用手机打开设置时，声音仍从运行 CodexHost 的电脑播放。\n\n宿主可能没有提供完整的子智能体标记。新安装默认跳过归属不明的任务，因此也可能漏掉主会话。插件不读取对话正文，不修改系统音量。"
       },
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
@@ -3961,12 +3961,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.5.1/icon.png",
-      "downloadUrl": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.5.1/task-chimes-0.5.1.zip",
-      "sha256": "9adb8422c64a5931b06e203f94d33fca6e95c761bc378e2b66fbec0d7c352778",
+      "icon": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.0/icon.png",
+      "screenshots": [
+        "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.0/task-chimes-main.png",
+        "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.0/task-chimes-events.png",
+        "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.0/task-chimes-batch.png",
+        "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.0/task-chimes-mobile.png"
+      ],
+      "downloadUrl": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.0/task-chimes-0.6.0.zip",
+      "sha256": "8be9adb6073c59d4a8dab7c83511fe8d329ebfa7e2da8b5ca67d70ee322944f3",
       "slots": [],
       "publishedAt": "2026-12-14T20:14:47Z",
-      "updatedAt": "2026-12-18T12:06:45Z",
+      "updatedAt": "2026-12-19T09:26:35Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3979,6 +3985,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.6.0",
+          "publishedAt": "2026-12-19T09:26:35Z",
+          "notes": "想只听主会话的声音，点一下「只提醒主会话」就行。也可以打开「CodexHost 子任务」，展开这一行，只勾选「运行失败」。\n\n修复了开启本机保护后，新主会话不在旧名单里就可能漏响的问题。旧设置会转换成可直接查看的开关，原来的音量、勿扰时段和自定义声音都保留。\n\n宿主有时无法提供完整的任务关系。新安装默认让归属不明的任务静音，可能漏掉部分提醒。声音由运行 CodexHost 的 Windows 或 Mac 电脑播放。",
+          "url": "https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.6.0"
+        },
         {
           "version": "0.5.1",
           "publishedAt": "2026-12-18T12:06:45Z",
