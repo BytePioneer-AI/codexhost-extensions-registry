@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T12:02:06.809Z",
+  "generatedAt": "2026-12-19T12:07:11.002Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -886,7 +886,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 15,
+      "stars": 16,
       "downloads": 519,
       "categories": [
         "appearance",
