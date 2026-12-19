@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T09:47:18.440Z",
+  "generatedAt": "2026-12-19T09:51:56.843Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2945,20 +2945,20 @@
     },
     {
       "id": "pet-companion-focus",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "name": {
         "en": "Task Pet",
         "zh-CN": "任务宠物"
       },
       "description": {
-        "en": "An offline otter and local pet library with optional root-only notifications.",
-        "zh-CN": "离线水獭和本地宠物库，可只显示任务状态或仅提醒已确认的一级会话。"
+        "en": "Keep an otter on your desktop. See which tasks need you, reopen a chat or mark a group of completions as read.",
+        "zh-CN": "让桌面上的水獭帮你看任务。展开浮窗，查看进度、回到原会话，或一次标记整组完成提醒。"
       },
       "details": {
-        "en": "Preview local ZIPs before importing. No built-in marketplace. Unknown sessions stay quiet in strict mode.",
-        "zh-CN": "本地 ZIP 先预览再导入。无内置市场。严格模式下未知层级静默，可能漏报。"
+        "en": "## Keep tasks in sight\nEnable the always-on-top pet in CodexHost Desktop. Hover over the otter for running and waiting tasks. Click a task to return to its chat. Click the otter to pin the task panel and click again to close it. Right-click for settings.\n\n## Clear a group in one click\nThe check beside Completed marks the completions already in that group as read. New arrivals, questions and approvals stay visible. This only changes the pet’s records.\n\n## Choose how much to see\nGroup subtasks with their main chats. With Task Chimes, use Status only to keep counts and links without pop-ups or tab reminders. Optional main-chat lists pause alerts when the task tree is incomplete.\n\n## Bring your own pet\nUse the offline otter or preview a licensed ZIP before adding it to your collection. Web supports the library and tab alerts. The floating window needs the desktop shell.\n\nMaintained by Paiven, based on Pet Companion by dooublemai-boop under LGPL-3.0-only. Enable only one of the two extensions.",
+        "zh-CN": "## 切到别的窗口，任务还看得见\n在桌面端打开「显示桌面置顶宠物」，水獭旁边会显示运行和等待的任务数。把鼠标移过去查看任务，点一条就能回到原会话。左键点击水獭固定任务面板，再点一次收起。右键打开浮窗设置。\n\n## 看完一组，点一次勾\n点「已完成」左边的勾，把这一组已有的完成提醒标为已读。后来完成的任务会留下，审批和提问也会保留。这个操作只影响桌宠，不改变会话的未读状态。\n\n## 按你的习惯提醒\n打开「按主会话分组」，就能把已识别的子任务合在一起计数。已经在用任务提示音？打开「仅显示状态」，任务数和会话入口还在，完成卡和标签页提醒会停下。若只想关注几个主会话，可以保存一份链接列表。宿主没提供完整层级时，列表提醒会暂停。\n\n## 换一只宠物\n内置水獭可离线使用。选择有权使用的宠物 ZIP，先预览，喜欢再加入收藏。独立浮窗需要 CodexHost 桌面端，网页端可以管理宠物和标签页提醒。\n\nTask Pet 由 Paiven 基于 dooublemai-boop 的 Pet Companion 维护，沿用 LGPL-3.0-only。请勿同时启用两款桌宠。"
       },
-      "author": "dooublemai-boop · Local changes by Paiven",
+      "author": "Paiven · dooublemai-boop",
       "repository": "https://github.com/paiwoo/codexhost-task-pet",
       "stars": 0,
       "categories": [
@@ -2967,12 +2967,17 @@
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.3/icon.png",
-      "downloadUrl": "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.3/pet-companion-focus-1.2.3.zip",
-      "sha256": "1652d47fcbd50ed31b8bce9a1ed9e12c0e6c443ada2be32cd932cbf55e0f5eff",
+      "icon": "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.4/icon.png",
+      "screenshots": [
+        "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.4/task-pet-overview.png",
+        "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.4/task-pet-settings.png",
+        "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.4/task-pet-library.png"
+      ],
+      "downloadUrl": "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.4/pet-companion-focus-1.2.4.zip",
+      "sha256": "b7856e8e303723c5e2f92622e1b257d76bfd527f7d2c565726947d0b5698a496",
       "slots": [],
       "publishedAt": "2026-12-18T12:05:19Z",
-      "updatedAt": "2026-12-18T12:05:19Z",
+      "updatedAt": "2026-12-19T09:47:59Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2985,6 +2990,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.2.4",
+          "publishedAt": "2026-12-19T09:47:59Z",
+          "notes": "在桌面上看任务，点一条回到原会话。\n\n这次更新补上了浮窗、设置和宠物库的截图。设置页把任务分组和指定会话提醒分开说明。宠物库会标明自己导入的数量，只有一只宠物时，宽屏可以直接在旁边导入 ZIP。\n\n已有收藏、设置和完成记录会保留。Task Pet 由 Paiven 基于 dooublemai-boop 的 Pet Companion 维护，沿用 LGPL-3.0-only。请只启用其中一款。",
+          "url": "https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.4"
+        },
         {
           "version": "1.2.3",
           "publishedAt": "2026-12-18T12:05:19Z",
