@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T12:47:15.007Z",
+  "generatedAt": "2026-12-19T12:51:36.954Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -550,7 +550,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 15,
-      "downloads": 913,
+      "downloads": 914,
       "categories": [
         "analytics",
         "interface"
@@ -2607,7 +2607,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 13,
-      "downloads": 746,
+      "downloads": 748,
       "categories": [
         "integrations",
         "tools",
@@ -2752,7 +2752,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 12,
-      "downloads": 561,
+      "downloads": 562,
       "categories": [
         "interface"
       ],
@@ -3749,7 +3749,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 45,
-      "downloads": 10938,
+      "downloads": 10942,
       "categories": [
         "interface",
         "workflow"
@@ -3830,7 +3830,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 17271,
+      "downloads": 17272,
       "categories": [
         "interface",
         "workflow"
@@ -3903,7 +3903,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 24,
-      "downloads": 601,
+      "downloads": 602,
       "categories": [
         "tools",
         "workflow"
