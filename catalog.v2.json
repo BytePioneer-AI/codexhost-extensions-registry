@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T14:46:49.692Z",
+  "generatedAt": "2026-12-19T14:52:08.870Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -684,7 +684,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 24,
-      "downloads": 911,
+      "downloads": 912,
       "categories": [
         "interface",
         "workflow"
@@ -2879,7 +2879,7 @@
       },
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
-      "stars": 4,
+      "stars": 5,
       "downloads": 122,
       "categories": [
         "appearance",
@@ -3603,7 +3603,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
-      "stars": 13,
+      "stars": 14,
       "downloads": 717,
       "categories": [
         "workflow",
@@ -3829,7 +3829,7 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 17,
+      "stars": 18,
       "downloads": 17307,
       "categories": [
         "interface",
