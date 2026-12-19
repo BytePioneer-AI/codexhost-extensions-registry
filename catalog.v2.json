@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T11:02:00.187Z",
+  "generatedAt": "2026-12-19T11:06:46.858Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1890,7 +1890,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "analytics",
         "interface"
@@ -2097,7 +2097,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 32,
-      "downloads": 846,
+      "downloads": 847,
       "categories": [
         "workflow",
         "tools",
@@ -3242,7 +3242,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 5,
-      "downloads": 208,
+      "downloads": 209,
       "categories": [
         "workflow",
         "tools"
@@ -3684,7 +3684,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 4,
-      "downloads": 50,
+      "downloads": 51,
       "categories": [
         "interface"
       ],
