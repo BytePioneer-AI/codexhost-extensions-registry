@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T09:51:56.843Z",
+  "generatedAt": "2026-12-19T09:56:53.449Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -684,7 +684,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 23,
-      "downloads": 903,
+      "downloads": 904,
       "categories": [
         "interface",
         "workflow"
@@ -2097,7 +2097,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 32,
-      "downloads": 843,
+      "downloads": 844,
       "categories": [
         "workflow",
         "tools",
@@ -3604,7 +3604,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 13,
-      "downloads": 715,
+      "downloads": 716,
       "categories": [
         "workflow",
         "interface"
@@ -3749,7 +3749,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 45,
-      "downloads": 10919,
+      "downloads": 10920,
       "categories": [
         "interface",
         "workflow"
@@ -3830,7 +3830,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 17,
-      "downloads": 17116,
+      "downloads": 17139,
       "categories": [
         "interface",
         "workflow"
