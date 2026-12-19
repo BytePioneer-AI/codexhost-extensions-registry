@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T07:16:44.530Z",
+  "generatedAt": "2026-12-19T07:22:18.103Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -684,7 +684,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 23,
-      "downloads": 890,
+      "downloads": 892,
       "categories": [
         "interface",
         "workflow"
@@ -887,7 +887,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 15,
-      "downloads": 517,
+      "downloads": 518,
       "categories": [
         "appearance",
         "interface"
@@ -2097,7 +2097,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 32,
-      "downloads": 836,
+      "downloads": 838,
       "categories": [
         "workflow",
         "tools",
@@ -2607,7 +2607,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 13,
-      "downloads": 734,
+      "downloads": 735,
       "categories": [
         "integrations",
         "tools",
@@ -3955,7 +3955,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 0,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "workflow",
         "tools"
