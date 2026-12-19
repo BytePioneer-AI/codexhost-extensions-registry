@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T23:16:53.178Z",
+  "generatedAt": "2026-12-19T23:31:51.087Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -550,7 +550,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 15,
-      "downloads": 915,
+      "downloads": 916,
       "categories": [
         "analytics",
         "interface"
@@ -1606,7 +1606,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 10,
-      "downloads": 172,
+      "downloads": 173,
       "categories": [
         "tools",
         "workflow"
