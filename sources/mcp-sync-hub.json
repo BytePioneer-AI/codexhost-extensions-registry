@@ -4,5 +4,6 @@
   "trustTier": "community",
   "featured": true,
   "featuredOrder": 1,
-  "featuredPinned": true
+  "featuredPinned": true,
+  "allowChildProcess": true
 }
