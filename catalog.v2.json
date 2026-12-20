@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T12:51:42.927Z",
+  "generatedAt": "2026-12-20T12:57:04.139Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -550,7 +550,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 16,
-      "downloads": 918,
+      "downloads": 919,
       "categories": [
         "analytics",
         "interface"
@@ -2097,7 +2097,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 33,
-      "downloads": 872,
+      "downloads": 873,
       "categories": [
         "workflow",
         "tools",
@@ -3806,7 +3806,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11063,
+      "downloads": 11064,
       "categories": [
         "interface",
         "workflow"
@@ -3960,7 +3960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 627,
+      "downloads": 628,
       "categories": [
         "tools",
         "workflow"
@@ -4103,7 +4103,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 21,
-      "downloads": 1177,
+      "downloads": 1178,
       "categories": [
         "workflow",
         "tools"
