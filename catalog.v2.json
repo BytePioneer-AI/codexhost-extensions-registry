@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T14:31:49.922Z",
+  "generatedAt": "2026-12-20T14:35:51.129Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -608,7 +608,7 @@
     },
     {
       "id": "chat-line-spacing",
-      "version": "1.3.6",
+      "version": "1.3.8",
       "name": {
         "en": "AGY Reply Spacing",
         "zh-CN": "AGY 回复排版"
@@ -629,12 +629,12 @@
         "appearance"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.3.6/icon.png",
-      "downloadUrl": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.3.6/chat-line-spacing-1.3.6.zip",
-      "sha256": "21763257194638cd1d8b43b2281a7ba43096bb84fcfda4bd1d6251c3c527db2f",
+      "icon": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.3.8/icon.png",
+      "downloadUrl": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.3.8/chat-line-spacing-1.3.8.zip",
+      "sha256": "9fc44be7855da1cf6bdc9a89b168661b8ae31ba644e07274503099937e5bb9a9",
       "slots": [],
       "publishedAt": "2026-12-20T13:33:59Z",
-      "updatedAt": "2026-12-20T14:23:12Z",
+      "updatedAt": "2026-12-20T14:33:54Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -643,6 +643,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.3.8",
+          "publishedAt": "2026-12-20T14:33:54Z",
+          "notes": "修复普通会话 AGY 不生效：普通会话模型 slot 的 :has() 选择器改为非嵌套分支，兼容 slot 包装层和 slot 本身就是按钮的两种 CodexHost 结构。群聊历史/流式回复保持修复。同步精简为单一样式表。",
+          "url": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/tag/v1.3.8"
+        },
         {
           "version": "1.3.6",
           "publishedAt": "2026-12-20T14:23:12Z",
@@ -666,12 +672,6 @@
           "publishedAt": "2026-12-20T13:33:59Z",
           "notes": "修复 CodexHost 0.47 普通会话不生效：普通会话的 composer 已移动到 data-conversation-content 下，插件改用新容器定位 AGY 窗格。默认回复行高调整为 1.8 倍，列表项间距调整为 8 px。保留群聊、分屏和现有自定义设置。",
           "url": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/tag/v1.3.3"
-        },
-        {
-          "version": "1.3.2",
-          "publishedAt": "2026-12-16T12:11:22Z",
-          "notes": "支持群聊中的 AGY 历史消息和流式回复，按发送者徽标单独排版，不影响其他成员。保留单聊、分屏和现有设置。优化长对话样式匹配，移除全页 DOM 监听。",
-          "url": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/tag/v1.3.2"
         }
       ]
     },
