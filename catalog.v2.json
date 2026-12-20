@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T08:48:56.616Z",
+  "generatedAt": "2026-12-20T08:56:33.637Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2606,7 +2606,7 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 15,
+      "stars": 16,
       "downloads": 768,
       "categories": [
         "integrations",
@@ -3097,7 +3097,7 @@
       },
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
-      "stars": 11,
+      "stars": 12,
       "downloads": 345,
       "categories": [
         "appearance",
@@ -3831,7 +3831,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 18375,
+      "downloads": 18385,
       "categories": [
         "interface",
         "workflow"
