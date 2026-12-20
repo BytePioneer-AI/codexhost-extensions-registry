@@ -1,0 +1,6 @@
+{
+  "id": "relay-baton",
+  "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
