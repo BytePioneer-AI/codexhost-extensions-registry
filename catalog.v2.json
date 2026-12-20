@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T12:32:16.914Z",
+  "generatedAt": "2026-12-20T12:41:42.006Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3806,7 +3806,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11053,
+      "downloads": 11059,
       "categories": [
         "interface",
         "workflow"
@@ -3960,7 +3960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 626,
+      "downloads": 627,
       "categories": [
         "tools",
         "workflow"
