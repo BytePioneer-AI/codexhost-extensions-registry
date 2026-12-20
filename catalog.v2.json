@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T03:01:45.185Z",
+  "generatedAt": "2026-12-20T03:07:50.453Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -549,7 +549,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 15,
+      "stars": 16,
       "downloads": 916,
       "categories": [
         "analytics",
