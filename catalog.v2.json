@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T18:16:50.339Z",
+  "generatedAt": "2026-12-20T18:26:44.091Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3245,7 +3245,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 12,
-      "downloads": 348,
+      "downloads": 349,
       "categories": [
         "appearance",
         "interface",
