@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T14:27:34.371Z",
+  "generatedAt": "2026-12-20T14:29:35.248Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1016,18 +1016,18 @@
     },
     {
       "id": "claude-style-plus-plus",
-      "version": "1.0.11",
+      "version": "1.0.14",
       "name": {
         "en": "Claude Style --",
         "zh-CN": "Claude Style --"
       },
       "description": {
-        "en": "A slim CodexHost Web theme based on Claude Style by @Solren-zhen. Includes preset palettes, fonts, the Clawd pixel crab, a conversation outline, and Claude Logo.",
-        "zh-CN": "基于 @Solren-zhen 的 Claude Style 改编，面向 CodexHost Web。保留主题预设、字体、Clawd 像素蟹和对话大纲，并整合 Claude Logo。"
+        "en": "A slim CodexHost Web companion based on Claude Style by @Solren-zhen. It keeps typography, the Clawd pixel crab, a conversation outline, sound cues, and Claude Logo while following CodexHost's native colors.",
+        "zh-CN": "基于 @Solren-zhen 的 Claude Style 改编，面向 CodexHost Web。保留字体、Clawd 像素蟹、对话大纲、提示音并整合 Claude Logo，配色跟随 CodexHost 宿主。"
       },
       "details": {
-        "en": "**Based on Claude Style by [@Solren-zhen](https://github.com/Solren-zhen).** [View the original project](https://github.com/Solren-zhen/codexhost-claude-style).\n\nChoose from six palettes or keep the host colors. The pixel crab sits to the left of the composer controls; the crab and outline hide while Settings is open. This edition removes the timer capsule and custom color controls, and includes Claude Logo while preserving the native sidebar controls.\n\nUse on its own, without Claude Style or Claude Logo. This community fork is not affiliated with or endorsed by Anthropic, CodexHost, or the upstream authors.",
-        "zh-CN": "**基于 [@Solren-zhen](https://github.com/Solren-zhen) 的 Claude Style 改编。** [查看上游项目](https://github.com/Solren-zhen/codexhost-claude-style)。\n\n面向 CodexHost Web：可选六套主题预设或沿用宿主配色；像素蟹左移给输入框控件让位，打开设置时像素蟹和大纲暂时隐藏。本版移除计时胶囊和自定义配色入口，整合 Claude Logo，并保留原生侧栏操作。\n\n请单独启用，不要与原 Claude Style 或 Claude Logo 同时启用。本扩展独立维护，未获 Anthropic、CodexHost 或上游作者背书。"
+        "en": "**Based on Claude Style by [@Solren-zhen](https://github.com/Solren-zhen).** [View the original project](https://github.com/Solren-zhen/codexhost-claude-style).\n\nFollow CodexHost's native light/dark colors while keeping the typography, pixel crab, outline rail, sound cues, and Claude Logo. The crab hides while Settings, model, or Agent pickers are open and moves slightly upward in group chats.\n\nUse on its own, without Claude Style or Claude Logo. This community fork is not affiliated with Anthropic, CodexHost, or the upstream authors.",
+        "zh-CN": "**基于 [@Solren-zhen](https://github.com/Solren-zhen) 的 Claude Style 改编。** [查看上游项目](https://github.com/Solren-zhen/codexhost-claude-style)。\n\n跟随 CodexHost 原生明暗配色，保留字体、像素蟹、对话大纲、提示音和 Claude Logo。打开设置、模型或 Agent 选择器时隐藏小螃蟹，群聊中小螃蟹会稍微上移以避开角色。\n\n请单独启用，不要与原 Claude Style 或 Claude Logo 同时启用。本扩展独立维护，未获 Anthropic、CodexHost 或上游作者背书。"
       },
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
@@ -1038,18 +1038,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.11/icon.png",
+      "icon": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.14/icon.png",
       "screenshots": [
-        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.11/preview-light.png",
-        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.11/preview-dark.png"
+        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.14/preview-light.png",
+        "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.14/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.11/claude-style-plus-plus-1.0.11.zip",
-      "sha256": "92c99680fb4d8cca625446650b2865a0156cde574d869c2e8f5ea39653ba80eb",
+      "downloadUrl": "https://github.com/hhucz/claude-style-plus-plus/releases/download/v1.0.14/claude-style-plus-plus-1.0.14.zip",
+      "sha256": "37bbc5038e2000ab5ba75ee22ec1fd11d95fbf0bb7ad945317d6cb559f9a884c",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-29T09:54:48Z",
-      "updatedAt": "2026-12-15T07:37:49Z",
+      "updatedAt": "2026-12-20T14:28:10Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1060,6 +1060,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.0.14",
+          "publishedAt": "2026-12-20T14:28:10Z",
+          "notes": "Follow CodexHost native colors and remove the obsolete theme preset setting.\n\n- Hide the crab while model and Agent pickers are open.\n- Lift the crab slightly in group chats to avoid covering characters.\n- Keep the extension on CodexHost native light/dark colors.",
+          "url": "https://github.com/hhucz/claude-style-plus-plus/releases/tag/v1.0.14"
+        },
         {
           "version": "1.0.11",
           "publishedAt": "2026-12-15T07:37:49Z",
@@ -1083,12 +1089,6 @@
           "publishedAt": "2026-12-10T14:56:35Z",
           "notes": "适配新版 CodexHost Web：侧栏展开和收起按钮统一使用 Claude 星芒，不改变原生按钮布局和交互。 / Use the Claude spark for both states of the CodexHost Web sidebar toggle without changing its layout or interaction.",
           "url": "https://github.com/hhucz/claude-style-plus-plus/releases/tag/v1.0.8"
-        },
-        {
-          "version": "1.0.7",
-          "publishedAt": "2026-11-29T09:54:48Z",
-          "notes": "免费、非官方的 CH Web 社区精简版。基于 [@Solren-zhen 的 Claude Style](https://github.com/Solren-zhen/codexhost-claude-style)。集成 Web Logo，移除 Desktop 主界面注入；请勿与原 Claude Style 或独立 Claude Logo 同时启用。",
-          "url": "https://github.com/hhucz/claude-style-plus-plus/releases/tag/v1.0.7"
         }
       ]
     },
