@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T13:16:39.354Z",
+  "generatedAt": "2026-12-20T13:21:42.940Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -765,7 +765,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 107,
+      "downloads": 108,
       "categories": [
         "appearance",
         "interface"
@@ -2815,7 +2815,7 @@
     },
     {
       "id": "next-prompt",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "name": {
         "en": "Next Prompt Suggestions",
         "zh-CN": "下一步输入建议"
@@ -2838,16 +2838,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.4.0/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.4.1/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.4.0/preview-light.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.4.0/preview-dark.png"
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.4.1/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.4.1/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.4.0/codexhost-next-prompt-v0.4.0.zip",
-      "sha256": "c7e7b7e93ff828b600c8c9b746baaefc71edb996eb9e57acc573544888e4979d",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.4.1/codexhost-next-prompt-v0.4.1.zip",
+      "sha256": "129f6839626e51ffedd8d4e552d0d8335f0a567a83650bec3846cbe8fe70668f",
       "slots": [],
       "publishedAt": "2026-12-20T12:59:40Z",
-      "updatedAt": "2026-12-20T13:15:35Z",
+      "updatedAt": "2026-12-20T13:18:55Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2857,6 +2857,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.4.1",
+          "publishedAt": "2026-12-20T13:18:55Z",
+          "notes": "## Bug Fixes (v0.4.1)\n\n- **Fix `Extension backend could not complete the call` / Host `SIGKILL`**: Replaced long-running synchronous `suggest` IPC with non-blocking `startSuggest` (<5ms) + lightweight `pollSuggest` (350ms) polling so CodexHost Host Runtime never triggers its IPC hang timeout while local CLIs (`agy`, `codex`, `claude`, `opencode`) generate suggestions. Also shows the active provider name next to the elapsed timer during loading (e.g. `agy · 4s`).\n- **Pixel-Aligned Pill Bar Above Centered Composer**: Automatically mounts inside the centered composer column when present, and aligns the extension mount container's width and horizontal offset to the composer card on render and resize.\n- **Prevent Overlap with Scrolled Conversation Text**: Added a subtle frosted canvas backdrop and z-index layering on the above-composer bar so scrolled messages underneath never bleed through pills or status notices.",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v0.4.1"
+        },
         {
           "version": "0.4.0",
           "publishedAt": "2026-12-20T13:15:35Z",
@@ -3870,7 +3876,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11074,
+      "downloads": 11075,
       "categories": [
         "interface",
         "workflow"
@@ -3951,7 +3957,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 18823,
+      "downloads": 18825,
       "categories": [
         "interface",
         "workflow"
@@ -4024,7 +4030,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 629,
+      "downloads": 630,
       "categories": [
         "tools",
         "workflow"
