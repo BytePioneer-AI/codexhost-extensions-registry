@@ -1,0 +1,6 @@
+{
+  "id": "next-prompt",
+  "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
