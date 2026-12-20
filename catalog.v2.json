@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T14:20:43.999Z",
+  "generatedAt": "2026-12-20T14:25:28.564Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -608,7 +608,7 @@
     },
     {
       "id": "chat-line-spacing",
-      "version": "1.3.5",
+      "version": "1.3.6",
       "name": {
         "en": "AGY Reply Spacing",
         "zh-CN": "AGY 回复排版"
@@ -629,12 +629,12 @@
         "appearance"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.3.5/icon.png",
-      "downloadUrl": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.3.5/chat-line-spacing-1.3.5.zip",
-      "sha256": "3e6bf7a72fcc2836c8cad8d61c6eaf4b2285764d80ccd3699b981fbdec40596c",
+      "icon": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.3.6/icon.png",
+      "downloadUrl": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.3.6/chat-line-spacing-1.3.6.zip",
+      "sha256": "21763257194638cd1d8b43b2281a7ba43096bb84fcfda4bd1d6251c3c527db2f",
       "slots": [],
       "publishedAt": "2026-12-20T13:33:59Z",
-      "updatedAt": "2026-12-20T13:52:24Z",
+      "updatedAt": "2026-12-20T14:23:12Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -643,6 +643,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.3.6",
+          "publishedAt": "2026-12-20T14:23:12Z",
+          "notes": "修复群聊历史回复仍未生效：AGY harness badge 位于 agent-card 的消息头，而不是保证位于第一列头像。插件现在匹配整条群聊 article 内的 AGY harness badge，再定位历史或流式正文。普通会话保持修复。",
+          "url": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/tag/v1.3.6"
+        },
         {
           "version": "1.3.5",
           "publishedAt": "2026-12-20T13:52:24Z",
@@ -666,12 +672,6 @@
           "publishedAt": "2026-12-16T12:11:22Z",
           "notes": "支持群聊中的 AGY 历史消息和流式回复，按发送者徽标单独排版，不影响其他成员。保留单聊、分屏和现有设置。优化长对话样式匹配，移除全页 DOM 监听。",
           "url": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/tag/v1.3.2"
-        },
-        {
-          "version": "1.2.2",
-          "publishedAt": "2026-12-15T07:37:45Z",
-          "notes": "仅在检测到 Antigravity CLI 模型选择器时加载回复排版样式，减少其他会话的样式计算。切换模型或关闭 AGY 窗格时自动更新，保留分屏隔离和现有排版设置。",
-          "url": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/tag/v1.2.2"
         }
       ]
     },
@@ -2676,7 +2676,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 16,
-      "downloads": 775,
+      "downloads": 776,
       "categories": [
         "integrations",
         "tools",
@@ -4005,7 +4005,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11086,
+      "downloads": 11087,
       "categories": [
         "interface",
         "workflow"
@@ -4159,7 +4159,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 632,
+      "downloads": 633,
       "categories": [
         "tools",
         "workflow"
