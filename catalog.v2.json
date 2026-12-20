@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T16:21:07.265Z",
+  "generatedAt": "2026-12-20T16:24:23.897Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2010,7 +2010,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 0,
-      "downloads": 13,
+      "downloads": 14,
       "categories": [
         "workflow",
         "tools",
@@ -2327,7 +2327,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 9,
-      "downloads": 92,
+      "downloads": 93,
       "categories": [
         "tools",
         "workflow"
@@ -2676,7 +2676,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 16,
-      "downloads": 781,
+      "downloads": 782,
       "categories": [
         "integrations",
         "tools",
@@ -3521,7 +3521,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 5,
-      "downloads": 333,
+      "downloads": 334,
       "categories": [
         "tools",
         "workflow"
@@ -4087,7 +4087,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 19086,
+      "downloads": 19113,
       "categories": [
         "interface",
         "workflow"
