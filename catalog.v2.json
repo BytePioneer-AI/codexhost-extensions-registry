@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T20:56:43.893Z",
+  "generatedAt": "2026-12-20T21:02:08.033Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2326,6 +2326,7 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
+      "stars": 9,
       "downloads": 93,
       "categories": [
         "tools",
@@ -4159,7 +4160,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 638,
+      "downloads": 639,
       "categories": [
         "tools",
         "workflow"
@@ -4302,7 +4303,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 21,
-      "downloads": 1180,
+      "downloads": 1181,
       "categories": [
         "workflow",
         "tools"
