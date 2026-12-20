@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T13:48:32.382Z",
+  "generatedAt": "2026-12-20T13:50:21.513Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -624,7 +624,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-agy-reply-spacing",
       "stars": 0,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "appearance"
       ],
