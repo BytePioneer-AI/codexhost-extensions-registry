@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T10:23:37.464Z",
+  "generatedAt": "2026-12-20T10:29:03.001Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -963,7 +963,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 84,
+      "downloads": 85,
       "categories": [
         "appearance",
         "interface"
@@ -2019,7 +2019,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 8,
-      "downloads": 137,
+      "downloads": 138,
       "categories": [
         "workflow",
         "tools"
@@ -2097,7 +2097,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 33,
-      "downloads": 867,
+      "downloads": 868,
       "categories": [
         "workflow",
         "tools",
@@ -2607,7 +2607,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 16,
-      "downloads": 769,
+      "downloads": 770,
       "categories": [
         "integrations",
         "tools",
@@ -3078,7 +3078,8 @@
           "notes": "## 变更\n\n- 整个插件改为仅在移动端生效，桌面浏览器等效禁用。\n- 桌面端不再注入样式、监听 DOM 或安装任何手势。\n- 移动判定使用 `pointer: coarse` + `hover: none`，触屏笔记本等有鼠标悬停能力的设备仍视为桌面端。\n- 清理详情页残留的旧返回键说明。\n\n## 验证\n\n- 桌面视口：插件注入样式数量为 0\n- 移动视口：注入样式数量正常，功能保持可用",
           "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.1.2"
         }
-      ]
+      ],
+      "archived": true
     },
     {
       "id": "prism-facets",
@@ -3804,7 +3805,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 46,
-      "downloads": 11040,
+      "downloads": 11041,
       "categories": [
         "interface",
         "workflow"
@@ -3885,7 +3886,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 18634,
+      "downloads": 18668,
       "categories": [
         "interface",
         "workflow"
@@ -3958,7 +3959,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 624,
+      "downloads": 625,
       "categories": [
         "tools",
         "workflow"
