@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T18:41:50.200Z",
+  "generatedAt": "2026-12-20T18:51:55.933Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -550,7 +550,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 16,
-      "downloads": 921,
+      "downloads": 922,
       "categories": [
         "analytics",
         "interface"
@@ -1959,7 +1959,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 27,
+      "downloads": 28,
       "categories": [
         "analytics",
         "interface"
@@ -2166,7 +2166,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 33,
-      "downloads": 876,
+      "downloads": 878,
       "categories": [
         "workflow",
         "tools",
@@ -2676,7 +2676,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 16,
-      "downloads": 782,
+      "downloads": 783,
       "categories": [
         "integrations",
         "tools",
@@ -3331,7 +3331,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 1,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "workflow"
       ],
@@ -3861,7 +3861,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 15,
-      "downloads": 731,
+      "downloads": 732,
       "categories": [
         "workflow",
         "interface"
@@ -4006,7 +4006,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11105,
+      "downloads": 11107,
       "categories": [
         "interface",
         "workflow"
