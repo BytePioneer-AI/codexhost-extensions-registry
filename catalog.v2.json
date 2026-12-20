@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T13:06:21.798Z",
+  "generatedAt": "2026-12-20T13:11:43.667Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -550,7 +550,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 16,
-      "downloads": 919,
+      "downloads": 920,
       "categories": [
         "analytics",
         "interface"
@@ -684,7 +684,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 25,
-      "downloads": 942,
+      "downloads": 943,
       "categories": [
         "interface",
         "workflow"
@@ -887,7 +887,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 16,
-      "downloads": 526,
+      "downloads": 527,
       "categories": [
         "appearance",
         "interface"
@@ -2752,7 +2752,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 13,
-      "downloads": 571,
+      "downloads": 572,
       "categories": [
         "interface"
       ],
@@ -2831,6 +2831,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "workflow",
         "tools",
@@ -3242,7 +3243,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 14,
-      "downloads": 364,
+      "downloads": 365,
       "categories": [
         "workflow",
         "tools"
@@ -3863,7 +3864,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11069,
+      "downloads": 11070,
       "categories": [
         "interface",
         "workflow"
