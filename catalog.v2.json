@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T14:35:51.129Z",
+  "generatedAt": "2026-12-20T14:38:33.984Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -624,7 +624,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-agy-reply-spacing",
       "stars": 0,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "appearance"
       ],
@@ -1032,7 +1032,7 @@
       "author": "hhucz (community fork)",
       "repository": "https://github.com/hhucz/claude-style-plus-plus",
       "stars": 1,
-      "downloads": 86,
+      "downloads": 87,
       "categories": [
         "appearance",
         "interface"
@@ -4086,7 +4086,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 18855,
+      "downloads": 18856,
       "categories": [
         "interface",
         "workflow"
