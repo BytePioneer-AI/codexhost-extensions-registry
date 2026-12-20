@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T08:01:55.953Z",
+  "generatedAt": "2026-12-20T08:06:58.113Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -684,7 +684,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 25,
-      "downloads": 932,
+      "downloads": 933,
       "categories": [
         "interface",
         "workflow"
@@ -3098,7 +3098,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 11,
-      "downloads": 343,
+      "downloads": 344,
       "categories": [
         "appearance",
         "interface",
@@ -3831,7 +3831,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 18198,
+      "downloads": 18218,
       "categories": [
         "interface",
         "workflow"
@@ -3904,7 +3904,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 621,
+      "downloads": 622,
       "categories": [
         "tools",
         "workflow"
