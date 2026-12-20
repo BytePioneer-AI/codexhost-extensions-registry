@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T17:41:45.769Z",
+  "generatedAt": "2026-12-20T18:16:50.339Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1110,7 +1110,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 1,
-      "downloads": 50,
+      "downloads": 51,
       "categories": [
         "appearance",
         "interface"
@@ -2446,7 +2446,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 4,
-      "downloads": 58,
+      "downloads": 59,
       "categories": [
         "tools",
         "integrations"
@@ -3331,7 +3331,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 1,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "workflow"
       ],
@@ -4600,7 +4600,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 1,
-      "downloads": 6,
+      "downloads": 7,
       "categories": [
         "tools",
         "integrations",
