@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T10:21:25.761Z",
+  "generatedAt": "2026-12-20T10:23:37.464Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -139,7 +139,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 3,
-      "downloads": 43,
+      "downloads": 44,
       "categories": [
         "workflow",
         "tools",
@@ -203,7 +203,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 395,
+      "downloads": 396,
       "categories": [
         "workflow",
         "tools"
@@ -2377,7 +2377,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 4,
-      "downloads": 56,
+      "downloads": 57,
       "categories": [
         "tools",
         "integrations"
@@ -3804,7 +3804,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 46,
-      "downloads": 11039,
+      "downloads": 11040,
       "categories": [
         "interface",
         "workflow"
@@ -3885,7 +3885,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 18625,
+      "downloads": 18634,
       "categories": [
         "interface",
         "workflow"
