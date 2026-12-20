@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T13:52:14.655Z",
+  "generatedAt": "2026-12-20T13:54:07.626Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -608,7 +608,7 @@
     },
     {
       "id": "chat-line-spacing",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "name": {
         "en": "AGY Reply Spacing",
         "zh-CN": "AGY 回复排版"
@@ -624,17 +624,17 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-agy-reply-spacing",
       "stars": 0,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "appearance"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.3.4/icon.png",
-      "downloadUrl": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.3.4/chat-line-spacing-1.3.4.zip",
-      "sha256": "33eecc017ef224d82b1909c22acda9a9f7a849fa16efa7ab9e6747c5e393ff03",
+      "icon": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.3.5/icon.png",
+      "downloadUrl": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/download/v1.3.5/chat-line-spacing-1.3.5.zip",
+      "sha256": "3e6bf7a72fcc2836c8cad8d61c6eaf4b2285764d80ccd3699b981fbdec40596c",
       "slots": [],
       "publishedAt": "2026-12-20T13:33:59Z",
-      "updatedAt": "2026-12-20T13:38:05Z",
+      "updatedAt": "2026-12-20T13:52:24Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -643,6 +643,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.3.5",
+          "publishedAt": "2026-12-20T13:52:24Z",
+          "notes": "修复群聊回复未生效：CodexHost 群聊消息采用 avatar-column + agent-card 两列结构，插件现在从 AGY 头像定位整条消息，再定位历史或流式正文。普通会话、群聊历史和流式回复均支持。默认回复行高 1.8 倍，列表项间距 8 px。",
+          "url": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/tag/v1.3.5"
+        },
         {
           "version": "1.3.4",
           "publishedAt": "2026-12-20T13:38:05Z",
@@ -666,12 +672,6 @@
           "publishedAt": "2026-12-15T07:37:45Z",
           "notes": "仅在检测到 Antigravity CLI 模型选择器时加载回复排版样式，减少其他会话的样式计算。切换模型或关闭 AGY 窗格时自动更新，保留分屏隔离和现有排版设置。",
           "url": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/tag/v1.2.2"
-        },
-        {
-          "version": "1.2.1",
-          "publishedAt": "2026-12-12T13:33:02Z",
-          "notes": "仅适用于 CH Web 的 Antigravity CLI 回复。默认行高 2 倍，列表项间距 12 px。段距与缩进默认跟随 CH，可分别调整。分屏时，其他 Agent 的回复保持原样。\n\nFor Antigravity CLI replies in CH Web only. Defaults to double line height and 12 px between list items. Adjust paragraph spacing and first-line or hanging indents independently. Requires CSS @scope and :has() support.\n\nSHA-256 (chat-line-spacing-1.2.1.zip): 20ff8b52575bd2d75f8c52751954238ce6bf633d4417ff803b2acae144ae2104",
-          "url": "https://github.com/hhucz/codexhost-agy-reply-spacing/releases/tag/v1.2.1"
         }
       ]
     },
@@ -2884,7 +2884,7 @@
     },
     {
       "id": "next-prompt",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "name": {
         "en": "Next Prompt Suggestions",
         "zh-CN": "下一步输入建议"
@@ -2907,16 +2907,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.5.0/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.5.1/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.5.0/preview-light.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.5.0/preview-dark.png"
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.5.1/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.5.1/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.5.0/codexhost-next-prompt-v0.5.0.zip",
-      "sha256": "7d16276d4446e21dfeecca6bfc70b8b59ad521e92666b09b87d3c29e2f3ff4be",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.5.1/codexhost-next-prompt-v0.5.1.zip",
+      "sha256": "7a1ee3e5594283cac668f96d61aeff3802f8f2f9ebce8b18b6fcdb306682b7b9",
       "slots": [],
       "publishedAt": "2026-12-20T12:59:40Z",
-      "updatedAt": "2026-12-20T13:47:00Z",
+      "updatedAt": "2026-12-20T13:52:26Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2926,6 +2926,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.5.1",
+          "publishedAt": "2026-12-20T13:52:26Z",
+          "notes": "## Bug Fixes (v0.5.1)\n\n- **Keep Generating in Background Across Session Switches**: Switching to another conversation no longer cancels the previous session's in-flight suggestion job—it finishes in the background, saves to memory + disk cache, and appears immediately when you switch back (or resumes the live loading bar if still running).\n- **Reliable Remount & Active Index Preservation**: Cleanly unmounts the previous session's bar on switch, runs a post-switch remount pass after React swaps the composer DOM, and preserves which suggestion (`1/3`, `2/3`, `3/3`) you were viewing when switching back.\n- **Auto-Resume Superseded Sessions**: If another session's new turn supersedes an away session's background job, the away session is automatically queued to regenerate when you return to it.",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v0.5.1"
+        },
         {
           "version": "0.5.0",
           "publishedAt": "2026-12-20T13:47:00Z",
@@ -2949,12 +2955,6 @@
           "publishedAt": "2026-12-20T12:59:40Z",
           "notes": "## Highlights (v0.3.0)\n\n- **Persisted Turn Cache**: Saves recent session suggestions under `ctx.dataDir/suggestion-cache-v1.json` (LRU capped at 32 sessions) so reloading or revisiting a finished thread restores pills instantly without invoking any CLI.\n- **Smart Local Heuristic Fallback**: Optional `fallbackToHeuristics` synthesizes context-grounded suggestions from edited files, tool errors, and assistant questions whenever local CLIs are offline or time out (marked with a subtle ⚡ badge and one-click AI retry).\n- **Activity-Enriched Prompt & Style Control**: Injects concise touched-file and tool-error highlights into the prompt and adds `replyStyle` (`auto` / `concise` / `detailed`).\n- **Built-in CLI Diagnostics Settings Page**: Inspect detected `claude` / `codex` / `opencode` binaries and cooldowns, clear disk cache, reset cooldowns, and run a one-click live generation test right inside CodexHost Settings.\n- **Enhanced UX & Hooks**: Live elapsed timer on shimmer skeletons, `ArrowLeft` / `ArrowRight` pill navigation, optional `api.conversation?.observeMessages` settled-message hook, plus light and dark marketplace preview screenshots.",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v0.3.0"
-        },
-        {
-          "version": "0.2.0",
-          "publishedAt": "2026-12-20T12:47:19Z",
-          "notes": "## Highlights\n\n- **Turn-Complete Auto-Suggestions**: Automatically triggers when an AI turn completes (`running: true -> false`) while the Web composer is empty, with automatic retry for lagging session projections (`180ms -> 420ms -> 850ms`) and deferred generation when clearing an active draft.\n- **Native CodexHost Context Parsing**: Reads recent `user/message`, nested `assistant/message` (`data.message.content`, excluding `reasoning` blocks), `tool/call` path/command hints, and `tool/result` error highlights.\n- **Reuses Local Authenticated CLIs**: Follows the active session harness across `claude`, `codex`, and `opencode` with automatic fallback, cooldown on unauthenticated providers, unsupported-model fallback, and stateless/ephemeral non-persisting invocations.\n- **Fast, Non-Intrusive UX**: 1–3 pill bar above the composer (or inside `composer-dock`), shimmer skeleton loading, `Tab` to accept the 1st suggestion when empty, `Cmd/Ctrl+Click` to send immediately, `Alt/Option+1/2/3` quick-pick, `Alt/Option+R` refresh, and `Alt/Option+G` / compact dock trigger for on-demand suggestions.",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v0.2.0"
         }
       ]
     },
@@ -3951,7 +3951,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11081,
+      "downloads": 11082,
       "categories": [
         "interface",
         "workflow"
@@ -4032,7 +4032,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 18825,
+      "downloads": 18835,
       "categories": [
         "interface",
         "workflow"
