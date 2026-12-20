@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T14:15:00.858Z",
+  "generatedAt": "2026-12-20T14:20:43.999Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -624,7 +624,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-agy-reply-spacing",
       "stars": 0,
-      "downloads": 10,
+      "downloads": 12,
       "categories": [
         "appearance"
       ],
@@ -2166,7 +2166,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 33,
-      "downloads": 873,
+      "downloads": 874,
       "categories": [
         "workflow",
         "tools",
@@ -2446,7 +2446,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 4,
-      "downloads": 57,
+      "downloads": 58,
       "categories": [
         "tools",
         "integrations"
@@ -2676,7 +2676,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 16,
-      "downloads": 774,
+      "downloads": 775,
       "categories": [
         "integrations",
         "tools",
@@ -2884,7 +2884,7 @@
     },
     {
       "id": "next-prompt",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "name": {
         "en": "Next Prompt Suggestions",
         "zh-CN": "下一步输入建议"
@@ -2900,23 +2900,24 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "workflow",
         "tools",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.6.1/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.7.0/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.6.1/preview-light.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.6.1/preview-dark.png"
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.7.0/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.7.0/preview-dark.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.7.0/preview-mobile.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.6.1/codexhost-next-prompt-v0.6.1.zip",
-      "sha256": "5a0f752e0e6f7f16b396002f8d79f92f4d2b263f5cdf266381d20ff8a5ff5ebf",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v0.7.0/codexhost-next-prompt-v0.7.0.zip",
+      "sha256": "b59a9db87b6b1f5efddebf708dd34036435d12509dbbcd956539f14557e102f2",
       "slots": [],
       "publishedAt": "2026-12-20T12:59:40Z",
-      "updatedAt": "2026-12-20T14:13:15Z",
+      "updatedAt": "2026-12-20T14:18:18Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2926,6 +2927,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.7.0",
+          "publishedAt": "2026-12-20T14:18:18Z",
+          "notes": "## Highlights (v0.7.0)\n\n- **Mobile & Narrow-Viewport Two-Row Card (`<= 640px`)**: Automatically transitions into a compact two-row card on phones: full-width 2-line readable suggestion pill on top + spacious 30px thumb-friendly control row below (`‹ 1/3 ›`, labeled `↵ Send`, `↻`, `×`), with `@media (hover: hover)` guards to prevent sticky iOS/Android hover states.\n- **Swipe Left / Right to Switch**: Swipe horizontally directly on the suggestion pill on touchscreens to cycle `1/3 -> 2/3 -> 3/3` without hijacking vertical page scroll.\n- **Virtual Keyboard & Composer Alignment Polish**: Listens to `window.visualViewport` resize for mobile soft keyboards, snaps cleanly to 100% width on narrow viewports, and widens desktop card `rightJump` tolerance so composer cards with inline side buttons align flush.\n- **Mobile Preview Screenshot**: Added `preview-mobile.png` to the manifest and Release assets.",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v0.7.0"
+        },
         {
           "version": "0.6.1",
           "publishedAt": "2026-12-20T14:13:15Z",
@@ -2949,12 +2956,6 @@
           "publishedAt": "2026-12-20T13:47:00Z",
           "notes": "## Highlights (v0.5.0)\n\n- **Clean Single-Suggestion Switcher (Default)**: Displays the top suggestion in full right above the composer with a compact `‹ 1/3 ›` switcher (click `‹`, `›`, or `1/3` to cycle). Prefer seeing all pills at once? Switch `Display layout` back to `Show all pills side by side` in plugin settings anytime.\n- **Effortless Keyboard Flow**: In an empty focused composer, press **`Tab`** to accept the currently displayed suggestion and **`Shift+Tab`** (or `Option/Alt + [ / ]`) to cycle `1/3 -> 2/3 -> 3/3` without leaving the input box.\n- **Improved Wide-Screen Alignment**: Scans live composer card geometry inside full-width wrapper forms and attaches a `ResizeObserver` so the bar aligns pixel-for-pixel with the centered composer card even when toggling sidebars.",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v0.5.0"
-        },
-        {
-          "version": "0.4.1",
-          "publishedAt": "2026-12-20T13:18:55Z",
-          "notes": "## Bug Fixes (v0.4.1)\n\n- **Fix `Extension backend could not complete the call` / Host `SIGKILL`**: Replaced long-running synchronous `suggest` IPC with non-blocking `startSuggest` (<5ms) + lightweight `pollSuggest` (350ms) polling so CodexHost Host Runtime never triggers its IPC hang timeout while local CLIs (`agy`, `codex`, `claude`, `opencode`) generate suggestions. Also shows the active provider name next to the elapsed timer during loading (e.g. `agy · 4s`).\n- **Pixel-Aligned Pill Bar Above Centered Composer**: Automatically mounts inside the centered composer column when present, and aligns the extension mount container's width and horizontal offset to the composer card on render and resize.\n- **Prevent Overlap with Scrolled Conversation Text**: Added a subtle frosted canvas backdrop and z-index layering on the above-composer bar so scrolled messages underneath never bleed through pills or status notices.",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v0.4.1"
         }
       ]
     },
@@ -4085,7 +4086,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 18853,
+      "downloads": 18855,
       "categories": [
         "interface",
         "workflow"
