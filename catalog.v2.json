@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T11:41:35.573Z",
+  "generatedAt": "2026-12-20T11:46:46.895Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -550,7 +550,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 16,
-      "downloads": 917,
+      "downloads": 918,
       "categories": [
         "analytics",
         "interface"
@@ -3886,7 +3886,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 18782,
+      "downloads": 18798,
       "categories": [
         "interface",
         "workflow"
