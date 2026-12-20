@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T14:42:29.388Z",
+  "generatedAt": "2026-12-20T14:47:19.880Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -624,7 +624,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-agy-reply-spacing",
       "stars": 0,
-      "downloads": 13,
+      "downloads": 14,
       "categories": [
         "appearance"
       ],
@@ -753,7 +753,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 25,
-      "downloads": 943,
+      "downloads": 944,
       "categories": [
         "interface",
         "workflow"
@@ -886,7 +886,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 4,
-      "downloads": 63,
+      "downloads": 64,
       "categories": [
         "interface",
         "appearance"
@@ -956,7 +956,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 16,
-      "downloads": 527,
+      "downloads": 528,
       "categories": [
         "appearance",
         "interface"
@@ -1253,7 +1253,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 186,
+      "downloads": 187,
       "categories": [
         "appearance",
         "interface"
@@ -3330,7 +3330,8 @@
       },
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
-      "stars": 0,
+      "stars": 1,
+      "downloads": 1,
       "categories": [
         "workflow"
       ],
@@ -3442,7 +3443,7 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
-      "stars": 5,
+      "stars": 6,
       "downloads": 210,
       "categories": [
         "workflow",
@@ -3940,7 +3941,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 4,
-      "downloads": 51,
+      "downloads": 52,
       "categories": [
         "interface"
       ],
@@ -4378,7 +4379,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
       "stars": 1,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "workflow",
         "tools"
@@ -4444,7 +4445,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 2,
-      "downloads": 36,
+      "downloads": 37,
       "categories": [
         "workflow",
         "tools"
