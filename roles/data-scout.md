@@ -2,7 +2,7 @@
 slug: data-scout
 name:
   en: "Data Scout"
-  zh-CN: "数据处理ds"
+  zh-CN: "数据侦察员"
 description:
   en: "Low-cost read-only data I/O scout for bulk file scanning, targeted indexing, and compact context summaries to save tokens for senior models."
   zh-CN: "面向大规模只读数据 I/O 的低成本检索与粗略摘要角色，主要承接主力开发及上位模型的海量读取外包，也接受其他成员下单，快速定位目标位置并压缩上下文以节约 token。"

@@ -86,7 +86,7 @@
       "slug": "data-scout",
       "name": {
         "en": "Data Scout",
-        "zh-CN": "数据处理ds"
+        "zh-CN": "数据侦察员"
       },
       "description": {
         "en": "Low-cost read-only data I/O scout for bulk file scanning, targeted indexing, and compact context summaries to save tokens for senior models.",
