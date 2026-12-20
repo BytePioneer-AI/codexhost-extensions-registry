@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T13:43:23.465Z",
+  "generatedAt": "2026-12-20T13:46:37.371Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -834,7 +834,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 108,
+      "downloads": 109,
       "categories": [
         "appearance",
         "interface"
@@ -1574,7 +1574,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-freehand",
       "stars": 4,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "integrations"
       ],
@@ -2900,7 +2900,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "workflow",
         "tools",
@@ -3945,7 +3945,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11078,
+      "downloads": 11081,
       "categories": [
         "interface",
         "workflow"
@@ -4638,7 +4638,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "appearance",
         "interface"
