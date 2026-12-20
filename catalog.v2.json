@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T12:17:03.845Z",
+  "generatedAt": "2026-12-20T12:26:44.685Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -3455,7 +3455,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "workflow"
       ],
@@ -3887,7 +3887,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 18819,
+      "downloads": 18820,
       "categories": [
         "interface",
         "workflow"
