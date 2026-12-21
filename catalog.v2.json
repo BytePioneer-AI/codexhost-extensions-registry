@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T12:18:18.339Z",
+  "generatedAt": "2026-12-21T13:08:34.477Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -282,7 +282,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 401,
+      "downloads": 402,
       "categories": [
         "workflow",
         "tools"
@@ -629,7 +629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 16,
-      "downloads": 930,
+      "downloads": 931,
       "categories": [
         "analytics",
         "interface"
@@ -1820,7 +1820,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 10,
-      "downloads": 176,
+      "downloads": 177,
       "categories": [
         "tools",
         "workflow"
@@ -1891,7 +1891,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 9,
-      "downloads": 81,
+      "downloads": 82,
       "categories": [
         "tools",
         "workflow"
@@ -1955,7 +1955,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 151,
+      "downloads": 152,
       "categories": [
         "appearance",
         "interface"
@@ -2317,7 +2317,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 36,
-      "downloads": 911,
+      "downloads": 912,
       "categories": [
         "workflow",
         "tools",
@@ -2646,8 +2646,8 @@
       },
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
-      "stars": 4,
-      "downloads": 63,
+      "stars": 5,
+      "downloads": 65,
       "categories": [
         "tools",
         "integrations"
@@ -2720,7 +2720,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 70,
+      "downloads": 71,
       "categories": [
         "integrations",
         "tools",
@@ -2877,7 +2877,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 17,
-      "downloads": 807,
+      "downloads": 809,
       "categories": [
         "integrations",
         "tools",
@@ -3022,7 +3022,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 13,
-      "downloads": 626,
+      "downloads": 632,
       "categories": [
         "interface"
       ],
@@ -3101,7 +3101,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 4,
-      "downloads": 21,
+      "downloads": 24,
       "categories": [
         "workflow",
         "tools",
@@ -4252,8 +4252,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 48,
-      "downloads": 11204,
+      "stars": 49,
+      "downloads": 11211,
       "categories": [
         "interface",
         "workflow"
@@ -4334,7 +4334,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 20,
-      "downloads": 20017,
+      "downloads": 20098,
       "categories": [
         "interface",
         "workflow"
@@ -4463,8 +4463,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 27,
-      "downloads": 663,
+      "stars": 28,
+      "downloads": 665,
       "categories": [
         "tools",
         "workflow"
@@ -4510,6 +4510,58 @@
       "featuredOrder": 0
     },
     {
+      "id": "smart-file-actions",
+      "version": "1.1.1",
+      "name": {
+        "en": "Smart File Actions & Path Copy",
+        "zh-CN": "智能文件直开与路径复制"
+      },
+      "description": {
+        "en": "Customizable per-type click actions for chat file links (System Default / Reveal in Folder / Sidebar), a clean context menu (files: Open/Reveal, Copy Path, Copy File; web links: Open, Copy Link), and automatic path expansion on partial-selection copy.",
+        "zh-CN": "按文件类型自由定制点击行为（默认应用直开 / 定位到文件夹 / 侧栏预览），极简右键菜单（文件：打开或定位 / 复制路径 / 复制文件；网页：默认浏览器打开 / 复制链接），并在划选复制包含路径超链接的文字时自动展开完整本地路径。"
+      },
+      "details": {
+        "en": "Designed for desktop users who prefer OS-native file handling over narrow sidebars, with fully customizable per-category rules for sharing:\n- **Per-category click routing**: Independently choose Open with Default App, Reveal in Folder, or Native Sidebar for 14 categories plus custom extension overrides.\n- **Minimal complementary context menu**: Files show 3 actions (Open vs Reveal, Copy Path, Copy File); web links show 2 actions (Open in Default Browser, Copy Link).\n- **Smart copy path expansion**: Selecting even a single character of a path hyperlink automatically expands the full local path into the copied plain text.",
+        "zh-CN": "专为不喜欢右侧栏反复打断排版的桌面用户设计，同时保留全套可自由切换的分类规则供分享使用：\n- **按类型自由配置点击行为**：图片、音频、视频、文本/办公文档、HTML、可执行程序、批处理、安装包（APK 等）、脚本、代码/配置、3D 工程、压缩包、文件夹与网址均可独立选择「默认应用打开 / 定位到文件夹 / 原版侧栏预览」，并支持按后缀自定义覆盖（如 `.log=open, .md=reveal`）。\n- **极简互补右键菜单**：文件右键只留 3 项——自动与默认点击互补的「在默认应用中打开 / 定位到所在文件夹」、「复制路径」与「复制文件（写入系统文件剪贴板，可直接粘贴实体文件）」；网页右键只留「在默认浏览器打开」与「复制链接」。\n- **复制自动解析路径超链接**：划选正文时只要带上路径超链接里哪怕 1 个字，复制出来的纯文本会自动把完整本地路径解析进去（文件名直接展开为完整路径，中文描述则保留文字并附带完整路径）。\n- **脱离宿主进程作业组**：Windows 下启动 `.exe` / `.cmd` / `.bat` 与默认应用均脱离宿主进程树，重启客户端不误关已打开的程序。"
+      },
+      "author": "nisekoe",
+      "repository": "https://github.com/nisekoe/codexhost-ext-smart-file-actions",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://raw.githubusercontent.com/nisekoe/codexhost-ext-smart-file-actions/2de591c6c604e5302574c9bebfa00e3187579b35/assets/icon.png",
+      "downloadUrl": "https://github.com/nisekoe/codexhost-ext-smart-file-actions/releases/download/v1.1.1/smart-file-actions-v1.1.1.zip",
+      "sha256": "cbf13e7fbd565c7cbd81f1d0463d7c59d64e78ea21766d8e1a353ef83c13cc91",
+      "slots": [],
+      "publishedAt": "2026-12-21T13:08:17Z",
+      "updatedAt": "2026-12-21T13:08:17Z",
+      "format": "codexhost",
+      "targets": [
+        "web"
+      ],
+      "apis": {
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.1.1",
+          "publishedAt": "2026-12-21T13:08:17Z",
+          "notes": "Patch release `v1.1.1` of Smart File Actions & Path Copy (`smart-file-actions`) for CodexHost.\n\n### Fixes & Hardening\n- **Windows `.cmd`/`.bat` launch hardening**: Invoke `%SystemRoot%\\System32\\cmd.exe /d /c` instead of bare `cmd.exe /c` to avoid PATH hijacking and AutoRun side effects.\n- **Home-directory `~` path expansion**: Support `~/` and `~\\` paths in backend path resolution via `os.homedir()`.\n- **Strict `file://` URI encoding**: Percent-encode each path segment via `encodeURIComponent` in `toFileHref` (preserving Windows drive letters), fixing filenames containing `%` or `?` and Linux `text/uri-list` file clipboard copy.\n- **URL quote escaping**: Escape `\"` to `%22` before passing URLs to OS launchers.\n- **Tests**: Added round-trip coverage for `%` and `?` filenames (`4/4` passing).",
+          "url": "https://github.com/nisekoe/codexhost-ext-smart-file-actions/releases/tag/v1.1.1"
+        },
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-21T12:55:43Z",
+          "notes": "Initial public release of Smart File Actions & Path Copy (`smart-file-actions`) for CodexHost.\n\n- Per-category click routing across 14 file categories + custom extension overrides\n- Minimal complementary right-click menu (Open/Reveal, Copy Path, Copy File; Web Open & Copy Link)\n- Auto-expand path hyperlinks on copy (even 1 character touched)\n- Zero external dependencies, 4/4 unit tests passing",
+          "url": "https://github.com/nisekoe/codexhost-ext-smart-file-actions/releases/tag/v1.1.0"
+        }
+      ]
+    },
+    {
       "id": "task-chimes",
       "version": "0.6.0",
       "name": {
@@ -4527,7 +4579,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 1,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "workflow",
         "tools"
