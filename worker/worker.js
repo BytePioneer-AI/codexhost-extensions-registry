@@ -39,6 +39,12 @@ import {
   writeWorkerMetaD1,
 } from "./telemetry.js";
 import { renderDashboardHtml } from "./dashboard-html.js";
+import {
+  buildRelayHealthResponse,
+  readRelayHealthState,
+  RELAY_HEALTH_CACHE_CONTROL,
+  runRelayHealthProbe,
+} from "./relay-health.js";
 
 const prefix = "count:";
 const extensionLikePrefix = "ext-like:";
@@ -1141,6 +1147,15 @@ export default {
     if (!env.STATS_DB && env.STATS_KV) {
       tasks.push(refreshStatsSnapshot(env.STATS_KV));
     }
+    if (env?.STATS_DB || env?.STATS_KV || env?.RELAY_NODES_URL) {
+      tasks.push(
+        Promise.resolve()
+          .then(() => runRelayHealthProbe(env))
+          .catch(() => {
+            // Isolate relay health probe failures so extension sync and telemetry are never affected.
+          }),
+      );
+    }
     ctx.waitUntil(Promise.allSettled(tasks));
   },
   async fetch(request, env = {}, ctx) {
@@ -1154,6 +1169,51 @@ export default {
     if (method === "GET" && pathname === "/health") {
       const sync = await getLastSyncCheck(env);
       return json(db ? { ok: true, storage: "d1", sync: sync ?? null } : { ok: true, sync: sync ?? null });
+    }
+
+    if (pathname === "/v1/relay/health.json") {
+      if (method !== "GET" && method !== "HEAD") {
+        return json({ error: "Method not allowed" }, 405, {
+          Allow: "GET, HEAD, OPTIONS",
+          "Cache-Control": "no-store",
+        });
+      }
+      const cache = getDefaultCache();
+      const cacheKey = new Request(`${url.origin}/v1/relay/health.json`, { method: "GET" });
+      if (cache) {
+        try {
+          const cached = await cache.match(cacheKey);
+          if (cached) {
+            return method === "HEAD"
+              ? new Response(null, { status: cached.status, headers: cached.headers })
+              : cached;
+          }
+        } catch {
+          // Fall through to storage if Edge Cache is unavailable.
+        }
+      }
+
+      let storedState = null;
+      try {
+        storedState = await readRelayHealthState(env);
+      } catch {
+        storedState = null;
+      }
+      const payload = buildRelayHealthResponse(storedState, Date.now());
+      const response = json(payload, 200, {
+        "Cache-Control": RELAY_HEALTH_CACHE_CONTROL,
+      });
+      if (cache) {
+        const putPromise = Promise.resolve(cache.put(cacheKey, response.clone())).catch(() => {});
+        if (ctx?.waitUntil) {
+          ctx.waitUntil(putPromise);
+        } else {
+          await putPromise;
+        }
+      }
+      return method === "HEAD"
+        ? new Response(null, { status: response.status, headers: response.headers })
+        : response;
     }
 
     if (pathname === "/go" || pathname.startsWith("/go/")) {
