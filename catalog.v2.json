@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T03:42:23.006Z",
+  "generatedAt": "2026-12-21T03:46:50.966Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1794,7 +1794,7 @@
     },
     {
       "id": "github-primer-themes",
-      "version": "1.2.7",
+      "version": "1.2.8",
       "name": {
         "en": "GitHub Primer Themes",
         "zh-CN": "GitHub 官方外观主题"
@@ -1816,19 +1816,19 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.7/icon.png",
+      "icon": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.8/icon.png",
       "screenshots": [
-        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.7/preview-dark.png",
-        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.7/preview-light.png",
-        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.7/preview-widget.png"
+        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.8/preview-dark.png",
+        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.8/preview-light.png",
+        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.8/preview-widget.png"
       ],
-      "downloadUrl": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.7/github-primer-themes-1.2.7.zip",
-      "sha256": "203ac5df1562fe355bc6e85e0b27a89d878d397129b6ee296619ad27ef743588",
+      "downloadUrl": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.8/github-primer-themes-1.2.8.zip",
+      "sha256": "582753e84882aee34334b1a2995cecef18a846711a0f8db788598cc8d81d44e9",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-24T10:59:53Z",
-      "updatedAt": "2026-12-21T03:21:37Z",
+      "updatedAt": "2026-12-21T03:45:35Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1841,6 +1841,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.2.8",
+          "publishedAt": "2026-12-21T03:45:35Z",
+          "notes": "### Fixes\n\n- **Floating subscription quota capsule (`QuotaFloatingOrb`) & detail popover**: Rebound all `--orb-*` variables (`--orb-glass-bg`, `--orb-glass-shadow*`, `--orb-track`, `--orb-divider`, `--orb-row-hover`, `--orb-tone-*`, `--orb-name-*`) and `.dockSurface` on `[data-quota-orb=\"dock\"]` / `:has(> [data-quota-orb=\"dock\"])` and `[data-quota-orb-popover]` onto official `@primer/primitives@11.10.0` overlay & semantic tokens, eliminating white-on-white unreadable quota percentages and icons under cross-scheme configurations.\n- **Session Summary Island (`FloatingSummaryIsland`)**: Mapped `--csp-bg`, `--csp-ring`, and `--csp-shadow` onto official Primer overlay tokens.",
+          "url": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/tag/v1.2.8"
+        },
         {
           "version": "1.2.7",
           "publishedAt": "2026-12-21T03:21:37Z",
@@ -1864,12 +1870,6 @@
           "publishedAt": "2026-11-25T02:31:43Z",
           "notes": "## GitHub Primer Themes v1.2.4\n\n### Fixed\n- **Markdown Table Cell Padding**: Restore GitHub `.markdown-body` standard `padding: 6px 13px` on `table th` and `table td`, overriding CH Web's native borderless `th:first-child / td:first-child { padding-left: 0 }` and `td:last-child { padding-right: 0 }` so leftmost and rightmost column text never touches the table grid borders.",
           "url": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/tag/v1.2.4"
-        },
-        {
-          "version": "1.2.3",
-          "publishedAt": "2026-11-24T10:59:53Z",
-          "notes": "## GitHub Primer Themes v1.2.3\n\nOfficial GitHub appearance themes for **codexhost** (Codex Desktop & CH Web), sourced 100% verbatim from GitHub's official [`@primer/primitives@11.10.0`](https://github.com/primer/primitives).\n\n### Highlights\n- **14 Official GitHub Primer Themes**:\n  - **Light (3 + 3 High Contrast)**: Light default, Light protanopia & deuteranopia (`Beta`), Light tritanopia (`Beta`)\n  - **Dark (4 + 4 High Contrast)**: Dark default, Dark protanopia & deuteranopia (`Beta`), Dark tritanopia (`Beta`), **Soft dark** (`dark_dimmed`)\n- **Authentic GitHub Dashboard Hierarchy**: Matches GitHub's inset main canvas + elevated sidebar/composer/cards, `6px` Primer radius, PrettyLights code syntax highlighting, GitHub diff colors, Markdown tables, and styled annotation comment popovers.\n- **Cross-Platform Page & Edge-Docking Widget**: GitHub-style **Theme preferences** page (`Single theme` / `Sync with system` + `Increase contrast` + Primer CSS Token Inspector) and a draggable edge-docking floating switcher tab kept safely away from the bottom send button.\n- **Zero Backend**: Pure frontend `manifestVersion: 2` extension with cross-device Host storage sync.",
-          "url": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/tag/v1.2.3"
         }
       ]
     },
@@ -2172,7 +2172,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 34,
-      "downloads": 893,
+      "downloads": 894,
       "categories": [
         "workflow",
         "tools",
@@ -2877,7 +2877,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 13,
-      "downloads": 575,
+      "downloads": 576,
       "categories": [
         "interface"
       ],
@@ -3301,7 +3301,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 12,
-      "downloads": 353,
+      "downloads": 354,
       "categories": [
         "appearance",
         "interface",
@@ -4062,7 +4062,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 48,
-      "downloads": 11154,
+      "downloads": 11155,
       "categories": [
         "interface",
         "workflow"
@@ -4143,7 +4143,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 20,
-      "downloads": 19467,
+      "downloads": 19490,
       "categories": [
         "interface",
         "workflow"
