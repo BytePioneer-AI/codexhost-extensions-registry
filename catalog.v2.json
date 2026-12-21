@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T04:14:49.347Z",
+  "generatedAt": "2026-12-21T04:22:25.981Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -1891,7 +1891,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 30,
+      "downloads": 31,
       "categories": [
         "integrations",
         "workflow",
@@ -4062,7 +4062,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 48,
-      "downloads": 11159,
+      "downloads": 11160,
       "categories": [
         "interface",
         "workflow"
@@ -4143,7 +4143,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 20,
-      "downloads": 19548,
+      "downloads": 19554,
       "categories": [
         "interface",
         "workflow"
