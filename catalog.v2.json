@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T01:26:56.653Z",
+  "generatedAt": "2026-12-21T01:28:48.442Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2884,7 +2884,7 @@
     },
     {
       "id": "next-prompt",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "name": {
         "en": "Next Prompt Suggestions",
         "zh-CN": "下一步输入建议"
@@ -2900,24 +2900,24 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 2,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "workflow",
         "tools",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.1.2/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.2.0/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.1.2/preview-light.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.1.2/preview-dark.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.1.2/preview-mobile.png"
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.2.0/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.2.0/preview-dark.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.2.0/preview-mobile.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.1.2/codexhost-next-prompt-v1.1.2.zip",
-      "sha256": "b1a357b4f6a562d1ec3846c5e74d59276d8197ef2611b6442a6eb48248c6109d",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.2.0/codexhost-next-prompt-v1.2.0.zip",
+      "sha256": "e60bac8a3b0a6087309ad0d48e999e69df609c1739813c8bebc5efdddc5a9815",
       "slots": [],
       "publishedAt": "2026-12-20T12:59:40Z",
-      "updatedAt": "2026-12-21T01:18:42Z",
+      "updatedAt": "2026-12-21T01:26:25Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2927,6 +2927,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-12-21T01:26:25Z",
+          "notes": "## Highlights\n\n- **Smarter Context Signals**:\n  - Detects already-completed milestones (`alreadyTested`, `alreadyCommitted`, `alreadyReleased`, `alreadySummarized`) from both tool history and the assistant's reply so suggestions never repeat actions that were just finished.\n  - Filters out completed changelog/summary numbered lists from `extractExplicitChoices` so only genuine pending decision choices are extracted.\n  - Extracts trailing direct questions (`extractTrailingQuestion`) and explicit assistant offers (`extractPendingOffers`) to anchor slot #1 directly on what the assistant just asked or offered.\n- **Workspace-Aware Local Preference Learning (Zero Upload)**:\n  - Classifies feedback into 7 intents (`verify`, `implement`, `commit_release`, `review_edge`, `explain_doc`, `select_choice`, `general`), weights same-workspace history 1.5×, and retains up to 3 secret-sanitized phrasing exemplars.\n  - Re-ranks instant local previews using learned intent weights and injects concise learned style hints into AI prompts.\n  - Added `enablePreferenceLearning` toggle in settings (default on) and displays the learned profile summary right in the Diagnostics settings page (with one-click **Reset stats**).",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.2.0"
+        },
         {
           "version": "1.1.2",
           "publishedAt": "2026-12-21T01:18:42Z",
@@ -2950,12 +2956,6 @@
           "publishedAt": "2026-12-20T14:48:25Z",
           "notes": "## Highlights\n\n- **Progressive Two-Stage Preview**: Instantly reveals context- and choice-grounded local suggestions when CLI calls take >1.2s (with a pulsing \"Refining with AI…\" indicator), then seamlessly swaps in the AI output when ready.\n- **Optional Local / Lightweight HTTP Endpoint**: Direct support for Ollama (`/api/chat` & `/v1/chat/completions`), LM Studio, or any OpenAI-compatible lightweight endpoint for 1–2s generation.\n- **Choice Extraction & Smart Auto-Skip**: Automatically extracts explicit decision options (`1/2/3`, `Option A/B`, `方案一/方案二`) from the assistant's reply, forwards workspace/branch context, and skips interrupted or trivial ack-only turns.\n- **Local Preference Learning**: Silently tracks acceptance stats in `ctx.dataDir` (zero upload) to adapt prompt brevity to your habits.\n- **Ghost Text Mode, Full-Text Popover & Fluid Mobile Swipe**: Added minimal keyboard-first Ghost Text display mode, hover/long-press full-text preview popover for truncated pills, live damped horizontal drag tracking, directional slide animations, and light haptic feedback.\n- **Multi-CLI Expansion & Windows Hardening**: Added `gemini` and `cursor-agent` CLI adapters, safe Windows `.cmd` shim resolution to direct `node` execution (`shell: false`), `taskkill /T /F` process-tree cleanup, and 3-OS CI (`ubuntu` / `macos` / `windows`).\n- **Upgraded Engine Diagnostics**: Side-by-side per-engine benchmark buttons, acceptance & top-1 hit rate metrics, per-provider average latency, and recent error log.",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.0.0"
-        },
-        {
-          "version": "0.8.0",
-          "publishedAt": "2026-12-20T14:26:27Z",
-          "notes": "## Highlights (v0.8.0)\n\n- **Multi-Tab Same-Turn Deduplication & 2-Way Concurrency**: Desktop, Web, and Mobile tabs viewing the same session share a single in-flight CLI job instead of killing and restarting each other, and up to 2 distinct sessions can generate concurrently without superseding each other.\n- **Interactive Prompt Auto-Yield**: Automatically hides the suggestion bar while CodexHost displays an approval (`[data-approval-key]`), plan-review (`[data-plan-review-key]`), or question card inside `[data-composer-seat]`, and restores cleanly once closed.\n- **Background Tab Battery Saving & Wake-Up Sync**: Throttles polling from `350ms` to `1500ms` while the page is hidden/locked, immediately resumes and realigns layout when returning to foreground.\n- **Anti-Double-Send Guard & Historical Mount Protection**: Prevents accidental double-tap sends within `600ms`, and guards `api.conversation.observeMessages` with a `1s` post-switch quiet window + baseline sequence check so opening older threads never spuriously triggers in `turn-and-updated` mode.\n- **Broader CLI PATH Discovery**: Added `mise`, `asdf`, `fnm`, and `/opt/local/bin` shims for smoother out-of-the-box local CLI detection.",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v0.8.0"
         }
       ]
     },
@@ -4006,7 +4006,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11121,
+      "downloads": 11122,
       "categories": [
         "interface",
         "workflow"
@@ -4087,7 +4087,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 19240,
+      "downloads": 19241,
       "categories": [
         "interface",
         "workflow"
