@@ -1,0 +1,6 @@
+{
+  "id": "codex-account-waker",
+  "repository": "https://github.com/doubleauu/codex-account-waker",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
