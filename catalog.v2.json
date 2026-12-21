@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T06:05:57.460Z",
+  "generatedAt": "2026-12-21T07:06:55.033Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -19,7 +19,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail",
-      "stars": 0,
+      "stars": 1,
+      "downloads": 2,
       "categories": [
         "integrations",
         "workflow",
@@ -616,7 +617,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 16,
-      "downloads": 928,
+      "downloads": 929,
       "categories": [
         "analytics",
         "interface"
@@ -819,7 +820,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 966,
+      "downloads": 967,
       "categories": [
         "interface",
         "workflow"
@@ -1021,8 +1022,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 16,
-      "downloads": 534,
+      "stars": 17,
+      "downloads": 535,
       "categories": [
         "appearance",
         "interface"
@@ -2031,7 +2032,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "analytics",
         "interface"
@@ -2082,7 +2083,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 1,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "workflow",
         "tools",
@@ -2160,7 +2161,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 9,
-      "downloads": 146,
+      "downloads": 147,
       "categories": [
         "workflow",
         "tools"
@@ -2237,8 +2238,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 35,
-      "downloads": 898,
+      "stars": 36,
+      "downloads": 901,
       "categories": [
         "workflow",
         "tools",
@@ -2568,7 +2569,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 4,
-      "downloads": 61,
+      "downloads": 62,
       "categories": [
         "tools",
         "integrations"
@@ -2641,7 +2642,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 68,
+      "downloads": 69,
       "categories": [
         "integrations",
         "tools",
@@ -2798,7 +2799,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 16,
-      "downloads": 801,
+      "downloads": 803,
       "categories": [
         "integrations",
         "tools",
@@ -2927,7 +2928,7 @@
     },
     {
       "id": "model-tier-picker",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "name": {
         "en": "ThinkShift",
         "zh-CN": "思考换挡"
@@ -2943,23 +2944,23 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 13,
-      "downloads": 577,
+      "downloads": 579,
       "categories": [
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.6/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.7/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.6/gpt-ultra-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.6/gpt-ultra-light-en.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.6/gemini-3-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.6/haiku-auto-en.png"
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.7/gpt-ultra-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.7/gpt-ultra-light-en.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.7/gemini-3-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.7/haiku-auto-en.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.6/model-tier-picker-0.2.6.zip",
-      "sha256": "fc26f930d1e4d1d833bb01993e0845bd6e48f2e68fbf5daf9f9d77637812644f",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.7/model-tier-picker-0.2.7.zip",
+      "sha256": "a0bbfaa50a65f50ffe23b0fdeb6531dc44fc093a0f4b7690d8b2807e42590578",
       "slots": [],
       "publishedAt": "2026-11-28T06:37:19Z",
-      "updatedAt": "2026-12-03T08:59:42Z",
+      "updatedAt": "2026-12-21T07:04:38Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2970,6 +2971,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.2.7",
+          "publishedAt": "2026-12-21T07:04:38Z",
+          "notes": "## 思考换挡 0.2.7\n\n- 修复 CodexHost 0.51.0 起打开模型菜单不显示滑杆、仍是原生「思考强度」列表的问题（[#2](https://github.com/sduhantao-maker/codexhost-thinkshift/issues/2)）。0.51.0 在档位列表和模型列表开头各加了一个空的滑动高亮指示条，插件现在会跳过它，滑杆和模型列表样式恢复正常。\n- 适配 CodexHost 0.52.0 的手机工具栏：宿主把角色按钮固定在发送按钮旁，只显示头像。插件不再改动这个角色按钮，模型按钮按实际剩余宽度显示名字和档位。\n- 感谢 @zhouxin916336322-glitch 的详细报告和准确定位。\n\n## ThinkShift 0.2.7\n\n- Fixed the slider missing from the model menu since CodexHost 0.51.0, which still opened the native thinking list ([#2](https://github.com/sduhantao-maker/codexhost-thinkshift/issues/2)). CodexHost 0.51.0 starts the tier list and the model list with an empty sliding highlight indicator. The plugin now skips it, so the slider and the model list styles are back.\n- Adapted to the CodexHost 0.52.0 phone toolbar, which pins the Role button beside the send button and shows only its avatar. The plugin leaves that Role button alone, and the model button sizes its name and tier to the space actually left.\n- Thanks to @zhouxin916336322-glitch for the detailed report and accurate diagnosis.",
+          "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.7"
+        },
         {
           "version": "0.2.6",
           "publishedAt": "2026-12-03T08:59:42Z",
@@ -2993,12 +3000,6 @@
           "publishedAt": "2026-11-30T07:03:08Z",
           "notes": "## 思考换挡 0.2.2\n\n- 修复手机上输入框的档位徽标被挤成半个字母的问题（例如 Max 只剩一截 M）。模型按钮放不下时，现在先缩短模型名，档位徽标保持完整。以 Claude Code 的 Max 为例，宽 384 点及以上的屏幕都能完整显示。更窄的屏幕上，徽标在按钮内加省略号，不会压到旁边的 Harness 按钮。\n- 手机上的模型名改为显示具体型号。插件去掉提供方路径和开头的厂商名，例如 claude-opus-5-5 显示为 opus-5-5，GPT-6.2-Astra 显示为 6.2-Astra。放不下时从末尾省略，型号的开头始终可见。宽 440 点的屏幕能完整显示 opus-5-5 和 Max。\n- 电脑上仍显示完整的模型名，按钮的悬停提示和无障碍名称不变。\n\n## ThinkShift 0.2.2\n\n- Fixed the composer tier badge being squeezed to a sliver on phones, with Max showing only part of the M. When the model button runs out of room, the model name now shortens first and the tier badge stays whole. With Claude Code's Max, screens 384 points wide and up show it in full. On narrower screens the badge ellipsizes inside the button instead of running into the Harness button.\n- On phones the model name now shows the specific model. The provider path and a leading vendor name are dropped, so claude-opus-5-5 reads opus-5-5 and GPT-6.2-Astra reads 6.2-Astra. When even that does not fit, it is cut from the end, so the start of the model name stays visible. A 440-point screen shows opus-5-5 and Max in full.\n- Desktop keeps the full model name, and the button's tooltip and accessible name are unchanged.",
           "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.2"
-        },
-        {
-          "version": "0.2.1",
-          "publishedAt": "2026-11-28T07:29:27Z",
-          "notes": "## 思考换挡 0.2.1\n\n- 修复新对话中切换档位时面板闪动。宿主在选档期间会把 Harness 图标换成加载圈，插件不再因此重建滑杆，滑块不会跳回旧档位，说明文字和面板高度保持不变。\n- 输入框信号格不再显示灰色。还没展开过菜单的模型（例如 Antigravity 的 Gemini 4 Carbon）按同一 Harness 其他模型的档位或通用强度顺序估计格数；展开一次后改用实际刻度。\n- 已记住的档位只增不清。刷新模型目录、查看其他模型都不再清空记录。使用常见档位名称的提供方（如 DeepSeek）也会显示档位说明。\n\n## ThinkShift 0.2.1\n\n- Fixed the panel flickering when changing tiers in a new conversation. The host shows a spinner instead of the Harness icon while a selection is pending; the picker no longer rebuilds its slider, snaps the thumb back or drops the description.\n- The composer signal is no longer gray. Models whose menu has not been opened yet, such as Gemini 4 Carbon in Antigravity, are ranked from the same Harness's other models or the usual strength order until their own stops are read.\n- Remembered tiers only grow or get corrected. A model directory reload or reading another model no longer clears them. Providers that use the usual tier names, such as DeepSeek, also show tier descriptions.",
-          "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.1"
         }
       ],
       "featured": true,
@@ -3022,7 +3023,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 3,
-      "downloads": 16,
+      "downloads": 17,
       "categories": [
         "workflow",
         "tools",
@@ -3148,7 +3149,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 5,
-      "downloads": 127,
+      "downloads": 128,
       "categories": [
         "appearance",
         "workflow",
@@ -3367,7 +3368,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 12,
-      "downloads": 355,
+      "downloads": 356,
       "categories": [
         "appearance",
         "interface",
@@ -3452,8 +3453,8 @@
       },
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
-      "stars": 3,
-      "downloads": 11,
+      "stars": 4,
+      "downloads": 14,
       "categories": [
         "workflow"
       ],
@@ -3507,7 +3508,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 15,
-      "downloads": 370,
+      "downloads": 371,
       "categories": [
         "workflow",
         "tools"
@@ -3776,7 +3777,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
-      "stars": 0,
+      "stars": 1,
       "downloads": 3,
       "categories": [
         "workflow"
@@ -3983,7 +3984,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 15,
-      "downloads": 738,
+      "downloads": 739,
       "categories": [
         "workflow",
         "interface"
@@ -4128,7 +4129,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 48,
-      "downloads": 11167,
+      "downloads": 11173,
       "categories": [
         "interface",
         "workflow"
@@ -4209,7 +4210,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 20,
-      "downloads": 19601,
+      "downloads": 19646,
       "categories": [
         "interface",
         "workflow"
@@ -4265,6 +4266,62 @@
       ]
     },
     {
+      "id": "skill-deck",
+      "version": "1.1.2",
+      "name": {
+        "en": "Skill Deck",
+        "zh-CN": "Skill 看板"
+      },
+      "description": {
+        "en": "Discover all local AI skills across your machine with a collapsible Harness & category tree, flat drag-and-drop Kanban board, Markdown editor, and cross-client symlink sync.",
+        "zh-CN": "自动扫描电脑中所有本地 AI Skill，内置可折叠 Harness 归属树与功能分类、极简无嵌套拖拽看板、Markdown 预览编辑与跨客户端软链同步。"
+      },
+      "details": {
+        "en": "## Skill Deck — Local AI Skill Kanban & Manager\n\nAutomatically discover every `SKILL.md` across your computer and organize them in one clean workspace shared between CodexHost Desktop and Web.\n\n### Highlights\n\n- **Full-Machine Skill Discovery**: Scans 18+ local AI ecosystems (`~/.agents`, `~/.codex`, `~/.claude`, `~/.cursor`, `~/.gemini` / Antigravity, `~/.workbuddy`, `~/.codebuddy`, `~/.windsurf`, `~/.copilot`, `~/.kiro`, `~/.opencode`, `~/.qwen`, `~/.trae`, `~/.cline`, `~/.roo`, `~/.hermes`, `~/.openclaw`, and more), local project skill folders, and user-defined custom directories.\n- **Smart Symlink Deduplication**: Resolves physical paths via `realpath` so symlinked skills show once with every mounted client badge instead of cluttering your board with duplicates.\n- **Collapsible Harness Tree & Smart Categories**: Organizes skills by cross-harness shared vs Harness-exclusive suites (Codex, Cursor, Claude, Antigravity, WorkBuddy, local workspaces) and 8 functional categories.\n- **Flat Hairline Kanban Board**: Switch seamlessly between Category Board and customizable Workflow Board (*Inbox*, *Core Active*, *In Review*, *Archived*) with drag-and-drop, collapsible inline tree folders, priority tags, favorites, and personal notes.\n- **Live Inspector & Safe Editor**: Preview formatted `SKILL.md` documentation, inspect companion scripts/references, edit source Markdown with automatic timestamped backups, scaffold new skills, and link/unlink skills across AI clients.",
+        "zh-CN": "## Skill 看板（Skill Deck）\n\n自动发现本机所有 AI 客户端与项目目录中的 `SKILL.md`，在 CodexHost Desktop 与 Web 间共享同一套可视化分类树与看板状态。\n\n### 核心特性\n\n- **全机 Skill 自动扫描**：自动识别 18+ 本地 AI 工具目录（`~/.agents`、`~/.codex`、`~/.claude`、`~/.cursor`、`~/.gemini` / Antigravity、`~/.workbuddy`、`~/.codebuddy`、`~/.windsurf`、`~/.copilot`、`~/.kiro`、`~/.opencode`、`~/.qwen`、`~/.trae`、`~/.cline`、`~/.roo`、`~/.hermes`、`~/.openclaw` 等）、常见工作区技能目录及自定义扫描路径。\n- **智能软链去重与来源聚合**：通过真实路径解析自动合并软链接副本，一条记录即可查看该 Skill 在哪些 AI 客户端中生效。\n- **可折叠 Harness 归属树与 8 大智能分类**：自动区分跨端通用共享、Harness 专属套件（如 Cloudflare / Notion 插件、官方精选、系统内置等）与本地项目目录，支持侧栏树形导航与看板内默认折叠。\n- **极简单层细线看板**：彻底去除卡片套卡片，支持「按分类看板」与「工作流看板」一键切换、跨列拖拽、整组批量移动、星标置顶、优先级与自定义标签。\n- **详情抽屉与安全编辑**：内置安全的 Markdown 渲染预览、附属文件浏览、源码编辑器（保存前自动备份）、新建 Skill 向导以及跨客户端软链挂载/取消挂载。"
+      },
+      "author": "VenomQAQ",
+      "repository": "https://github.com/VenomQAQ/codexhost-skill-deck",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/VenomQAQ/codexhost-skill-deck/releases/download/v1.1.2/icon.png",
+      "screenshots": [
+        "https://github.com/VenomQAQ/codexhost-skill-deck/releases/download/v1.1.2/preview.png"
+      ],
+      "downloadUrl": "https://github.com/VenomQAQ/codexhost-skill-deck/releases/download/v1.1.2/skill-deck-1.1.2.zip",
+      "sha256": "ac55dbb29c0a47509874a9e328e58b7d06dd4214f7b906b6f058f0ec1f703e08",
+      "slots": [],
+      "publishedAt": "2026-12-21T06:38:53Z",
+      "updatedAt": "2026-12-21T06:38:53Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.1.2",
+          "publishedAt": "2026-12-21T06:38:53Z",
+          "notes": "## What's New in v1.1.2\n\n- Removed `node:child_process` usage (replaced file manager reveal with one-click copy folder path) so the package passes CodexHost official extension registry automated static checks cleanly.\n- Includes full-machine AI Skill discovery, collapsible Harness tree & 8 smart categories, flat hairline Kanban workspace, Markdown preview/editor with automatic backups, and cross-client symlink sync.",
+          "url": "https://github.com/VenomQAQ/codexhost-skill-deck/releases/tag/v1.1.2"
+        },
+        {
+          "version": "1.1.1",
+          "publishedAt": "2026-12-21T03:11:42Z",
+          "notes": "## What's New in v1.1.1\n\n- **Full-Machine Skill Discovery**: Scans 18+ local AI ecosystems (`~/.agents`, `~/.codex`, `~/.claude`, `~/.cursor`, `~/.gemini` / Antigravity, `~/.workbuddy`, `~/.windsurf`, `~/.copilot`, etc.), local project skill folders, and custom scan roots with `realpath` symlink deduplication.\n- **Collapsible Harness Tree & 8 Smart Categories**: Automatically separates cross-harness shared skills from Harness-exclusive suites (Cloudflare/Notion plugins, curated & built-in skills) and local workspaces, folding built-in suites cleanly by default.\n- **Flat Hairline Kanban Workspace**: Zero nested cards — switch between **Category Board** and **Workflow Board**, drag-and-drop across lanes, batch-move groups, or switch to the collapsible **Tree Table** and **Sources** views.\n- **Live Inspector & Safe Editor**: Safe Markdown preview, source editor with automatic timestamped backups, companion file browser, new skill scaffolding, and cross-client symlink sync.\n\n### Installation\nImport `https://github.com/VenomQAQ/codexhost-skill-deck` or download `skill-deck-1.1.1.zip` in CodexHost **Settings → Plugins** (Desktop) or **Plugins** workspace (Web).",
+          "url": "https://github.com/VenomQAQ/codexhost-skill-deck/releases/tag/v1.1.1"
+        }
+      ]
+    },
+    {
       "id": "skill-duck",
       "version": "0.3.0",
       "name": {
@@ -4282,7 +4339,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 655,
+      "downloads": 658,
       "categories": [
         "tools",
         "workflow"
@@ -4425,7 +4482,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 22,
-      "downloads": 1189,
+      "downloads": 1190,
       "categories": [
         "workflow",
         "tools"
