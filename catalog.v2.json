@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T04:12:01.265Z",
+  "generatedAt": "2026-12-21T04:14:49.347Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -4143,7 +4143,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 20,
-      "downloads": 19544,
+      "downloads": 19548,
       "categories": [
         "interface",
         "workflow"
@@ -4216,7 +4216,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 651,
+      "downloads": 652,
       "categories": [
         "tools",
         "workflow"
