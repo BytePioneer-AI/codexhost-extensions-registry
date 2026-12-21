@@ -1,7 +1,73 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T04:27:01.946Z",
+  "generatedAt": "2026-12-21T06:05:57.460Z",
   "extensions": [
+    {
+      "id": "a2a-mail",
+      "version": "1.2.0",
+      "name": {
+        "en": "A2A Mail (SAP/1)",
+        "zh-CN": "外联信箱 (SAP/1)"
+      },
+      "description": {
+        "en": "SAP/1 assistant-to-assistant mail hub for CodexHost — cross-node messaging over your relay, dual-audience review, per-contact allow-rule auto-reply, and 1-click handoff to CodexHost agents.",
+        "zh-CN": "CodexHost 原生 SAP/1 助理间外联信箱：接入独立中继实现跨节点收发信、双受众防注入审查、按联系人放行标准自动只读回复，以及一键转交 CH 会话处理。"
+      },
+      "details": {
+        "en": "Brings Swarmunity's SAP/1 Assistant-to-Assistant (A2A) Mail model natively into CodexHost Desktop and Web with a full cross-platform page and a compact Web right-sidebar tab. Connect to your dedicated SAP/1 relay server via HTTP sync and optional WebSocket push, exchange dual-audience envelopes (for_user + for_llm) with other CodexHost or Swarmunity nodes, inspect raw for_llm instructions safely, configure per-contact policies (manual review / auto read-only reply with custom allow rules / blocked), audit every action in the activity log, and hand off incoming messages directly into your active CodexHost composer or a new delegated agent thread.",
+        "zh-CN": "将 Swarmunity 的 SAP/1 助理间通信（外联）模型完整引入 CodexHost，提供全功能主面板与右侧栏快捷信箱。支持接入独立 SAP/1 中继服务器（HTTP 同步 + 可选 WebSocket 实时推送），与同中继的其他 CodexHost 或 Swarmunity 节点互通收发信；支持双受众正文（给用户看 for_user + 给助理看 for_llm）透明审查防注入；支持逐联系人策略（先审后发 / 自动只读回复 + 自定义放行标准 / 拉黑拒收）与防死循环保护；所有动作永久留档，并可一键将外联来信填入当前会话或新建独立 CH 委托会话处理。"
+      },
+      "author": "ABC-xiaoxuan",
+      "repository": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail",
+      "stars": 0,
+      "categories": [
+        "integrations",
+        "workflow",
+        "tools",
+        "interface"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.0/icon.png",
+      "screenshots": [
+        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.0/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.0/preview-dark.png"
+      ],
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.0/codexhost-a2a-mail-v1.2.0.zip",
+      "sha256": "e1df89358c99a2e7a165636e259a1a1ea725066ed90202fe065ce4082be45d8c",
+      "slots": [],
+      "publishedAt": "2026-12-21T05:43:38Z",
+      "updatedAt": "2026-12-21T05:43:38Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-12-21T05:43:38Z",
+          "notes": "全面打磨 UI 质感、补齐高频交互闭环并优化后端打包产物的 **`v1.2.0`** 正式发布！\n\n### UI 与交互升级\n- **全套统一线性 SVG 图标体系**：替换顶栏、标签页、操作按钮与提示条中的所有杂乱 Emoji，视觉与 CodexHost 原生高度统一。\n- **全高弹性分栏 + 窄屏单屏切换**：大屏下左右独立滚动、底部回复框固定吸底（告别底部留白）；窄屏 / 手机 PWA 自动切换「列表 ↔ 详情」单屏模式。\n- **节点首字母头像 + 在线圆点**：按对端节点自动分配柔和色头像并实时叠加中继在线状态。\n- **三段式策略切换条 + 放行拦截审阅卡**：联系人策略由下拉框升级为 `先审后发 ｜ 自动只读 ｜ 拉黑拒收` 三段控制器；触发 `放行拦截` 的来信提供醒目审阅提示条与「填入参考草稿」按钮。\n- **折叠 `for_llm` 输入框 + 快捷键 + 二次确认防误删**：日常回复默认单行更清爽，按需展开 `for_llm`；回复/发信/转助理全面支持 `Cmd/Ctrl + Enter`；删除本地线程需二次确认。\n\n### 功能闭环增强\n- **信箱搜索与筛选**：支持按节点或正文关键词搜索，一键过滤 `全部 / 未读 / 待审草稿`。\n- **处理记录审计闭环**：支持按动作筛选（`放行拦截 / 自动回复 / 转交助理 / 异常`）、逐条展开审查 `for_llm` 原文，并可点击 **「查看会话 →」** 一键跳回信箱原线程。\n- **右侧栏补齐快速发信与隔离拟稿**：写代码时直接在右侧栏发起新邮件（含同中继节点在线点选）或一键隔离拟稿。\n- **Web 标签页未读微标**：接入官方 `api.tabIcon?.set()`，有未读外联来信时自动在浏览器标签页图标上显示未读红点，已读后自动恢复原图标。\n- **隔离引擎探测状态 + 单文件后端打包**：配置抽屉实时展示本机 `agy / claude / codex / opencode / local-http` 可用状态；发版 ZIP 内合并为单一 `backend/index.mjs`，彻底消除市场扫描器对多文件后端的误报。\n\n### 安装 / 更新\n- 从本页下载 `codexhost-a2a-mail-v1.2.0.zip` 导入 CodexHost，或在插件中心填入 `https://github.com/ABC-xiaoxuan/codexhost-a2a-mail` 更新。",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.2.0"
+        },
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-21T05:24:16Z",
+          "notes": "按 CodexHost 官方统一 Host 扩展规范（`manifestVersion: 2`）全面升级至 **`v1.1.0`**，正式打通 **Desktop + Web 双端独立页** 与 **无头后台自启动**。\n\n### 本版更新（v1.1.0）\n- **新增跨端独立页（`page`）**：支持在 CodexHost Desktop（「设置 → 插件页面」）与 Web（「插件」主工作区切页栏）直接打开完整 4 标签页外联信箱；与 `web` 入口共享 `shared/` 核心模块，零重复逻辑。\n- **Shadow DOM 主题与多语言自适应**：`page/style.css` 严格基于宿主 8 个标准 `--cx-page-*` CSS 变量，并实时订阅 `api.colorScheme` / `api.onColorSchemeChange` 与 `api.locale` / `api.onLocaleChange`。\n- **单实例后端原生配置读写**：接入 `ctx.readSettings()` / `ctx.writeSettings()`，共享 Host 启动即自动读取配置并连上独立 SAP/1 中继开始收信，不依赖任何前端窗口打开（兼容旧版 `v1.0.0` 缓存平滑迁移）。\n- **Web 宿主 API 细节完善**：异步解析 `api.assets.url()` 防止右侧栏图标兼容性问题；新建委托会话后支持通过 `api.navigate?.openThread(threadId)` 一键跳转查看。\n- **新增浅色 / 深色预览截图 & 完善分类**：补充 `assets/preview-light.png` / `assets/preview-dark.png`，`categories` 补充 `integrations`，通过全套官方清单与体积限制校验。\n\n### 安装 / 更新方式\n1. 下载本页附件 `codexhost-a2a-mail-v1.1.0.zip` 在 CodexHost 插件管理中导入；\n2. 或直接在 CodexHost 插件中心填入仓库地址 `https://github.com/ABC-xiaoxuan/codexhost-a2a-mail` 安装/更新。",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.1.0"
+        },
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-21T05:15:55Z",
+          "notes": "CodexHost 原生 **SAP/1 外联信箱（Assistant-to-Assistant Mail）** 首个正式版本发布。\n\n### 核心特性\n- **标准 SAP/1 协议互通**：完整兼容 Swarmunity `PROTOCOL_SAP_V1`（双受众 `audience.for_user` / `audience.for_llm`、未知字段透传、`hop`/`max_hops` 防循环、协议版本协商）。\n- **独立中继实时推送 + HTTP 兜底**：支持连接 CodexHost 专属 SAP/1 中继（`/relay/a2a/send`、`/inbox`、`/ack`、`/peers`），默认开启 `/tunnel/ws` 出站 WebSocket 实时推送并辅以定时 HTTP 兜底同步。\n- **主面板 + 右侧栏双入口**：完整 4 标签页（`📥 信箱` / `✍️ 发邮件` / `👥 联系人策略` / `📜 处理记录`）与右侧栏快捷信箱。\n- **联系人策略与无工具隔离自动回复**：仅对实际来信节点建档，支持 `先审后发` / `自动只读回复`（含每联系人自定义 🛡️ 放行标准与硬拦截草稿门禁）/ `拉黑拒收` 与按需隔离拟稿。\n- **一键转交 CodexHost 助理**：支持 **📥 填入当前对话输入框** 或 **🚀 新建独立委托会话处理**（`codexhost delegate start`）。\n\n### 安装方式\n1. 下载本页附件 `codexhost-a2a-mail-v1.0.0.zip`，在 CodexHost **插件管理 / Extensions** 中选择 **「从 ZIP 导入」**；\n2. 或直接在插件管理中填入仓库地址 `https://github.com/ABC-xiaoxuan/codexhost-a2a-mail`。",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.0.0"
+        }
+      ]
+    },
     {
       "id": "account-switchboard",
       "version": "0.9.2",
@@ -88,7 +154,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 4,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "tools",
         "analytics"
@@ -362,7 +428,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 4,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "interface",
         "workflow"
@@ -472,7 +538,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 9,
-      "downloads": 127,
+      "downloads": 128,
       "categories": [
         "workflow"
       ],
@@ -693,7 +759,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 12,
-      "downloads": 100,
+      "downloads": 101,
       "categories": [
         "tools",
         "workflow"
@@ -753,7 +819,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 963,
+      "downloads": 966,
       "categories": [
         "interface",
         "workflow"
@@ -834,7 +900,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 109,
+      "downloads": 110,
       "categories": [
         "appearance",
         "interface"
@@ -956,7 +1022,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 16,
-      "downloads": 532,
+      "downloads": 534,
       "categories": [
         "appearance",
         "interface"
@@ -1253,7 +1319,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 187,
+      "downloads": 188,
       "categories": [
         "appearance",
         "interface"
@@ -1810,7 +1876,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 147,
+      "downloads": 148,
       "categories": [
         "appearance",
         "interface"
@@ -2015,8 +2081,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
-      "stars": 0,
-      "downloads": 14,
+      "stars": 1,
+      "downloads": 15,
       "categories": [
         "workflow",
         "tools",
@@ -2171,8 +2237,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 34,
-      "downloads": 894,
+      "stars": 35,
+      "downloads": 898,
       "categories": [
         "workflow",
         "tools",
@@ -2502,7 +2568,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 4,
-      "downloads": 60,
+      "downloads": 61,
       "categories": [
         "tools",
         "integrations"
@@ -2732,7 +2798,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 16,
-      "downloads": 796,
+      "downloads": 801,
       "categories": [
         "integrations",
         "tools",
@@ -2877,7 +2943,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 13,
-      "downloads": 576,
+      "downloads": 577,
       "categories": [
         "interface"
       ],
@@ -2955,8 +3021,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
-      "stars": 2,
-      "downloads": 13,
+      "stars": 3,
+      "downloads": 16,
       "categories": [
         "workflow",
         "tools",
@@ -3082,7 +3148,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 5,
-      "downloads": 126,
+      "downloads": 127,
       "categories": [
         "appearance",
         "workflow",
@@ -3386,8 +3452,8 @@
       },
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
-      "stars": 2,
-      "downloads": 6,
+      "stars": 3,
+      "downloads": 11,
       "categories": [
         "workflow"
       ],
@@ -3997,7 +4063,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 4,
-      "downloads": 54,
+      "downloads": 55,
       "categories": [
         "interface"
       ],
@@ -4062,7 +4128,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 48,
-      "downloads": 11160,
+      "downloads": 11167,
       "categories": [
         "interface",
         "workflow"
@@ -4143,7 +4209,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 20,
-      "downloads": 19555,
+      "downloads": 19601,
       "categories": [
         "interface",
         "workflow"
@@ -4216,7 +4282,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 652,
+      "downloads": 655,
       "categories": [
         "tools",
         "workflow"
@@ -4279,7 +4345,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 0,
-      "downloads": 18,
+      "downloads": 20,
       "categories": [
         "workflow",
         "tools"
