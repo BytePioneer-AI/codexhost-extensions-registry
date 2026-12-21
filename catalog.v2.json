@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T01:02:39.618Z",
+  "generatedAt": "2026-12-21T01:06:52.778Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -550,7 +550,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 16,
-      "downloads": 922,
+      "downloads": 923,
       "categories": [
         "analytics",
         "interface"
@@ -1810,7 +1810,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 146,
+      "downloads": 147,
       "categories": [
         "appearance",
         "interface"
@@ -2166,7 +2166,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 33,
-      "downloads": 882,
+      "downloads": 883,
       "categories": [
         "workflow",
         "tools",
@@ -2446,7 +2446,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 4,
-      "downloads": 59,
+      "downloads": 60,
       "categories": [
         "tools",
         "integrations"
@@ -2676,7 +2676,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 16,
-      "downloads": 784,
+      "downloads": 785,
       "categories": [
         "integrations",
         "tools",
@@ -2899,8 +2899,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
-      "stars": 1,
-      "downloads": 5,
+      "stars": 2,
+      "downloads": 7,
       "categories": [
         "workflow",
         "tools",
@@ -3245,7 +3245,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 12,
-      "downloads": 349,
+      "downloads": 350,
       "categories": [
         "appearance",
         "interface",
@@ -3861,7 +3861,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 15,
-      "downloads": 732,
+      "downloads": 733,
       "categories": [
         "workflow",
         "interface"
@@ -4006,7 +4006,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11116,
+      "downloads": 11118,
       "categories": [
         "interface",
         "workflow"
