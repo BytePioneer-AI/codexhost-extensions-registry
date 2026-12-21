@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T01:57:08.153Z",
+  "generatedAt": "2026-12-21T02:02:21.279Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -362,7 +362,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 4,
-      "downloads": 17,
+      "downloads": 18,
       "categories": [
         "interface",
         "workflow"
@@ -550,7 +550,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 16,
-      "downloads": 923,
+      "downloads": 924,
       "categories": [
         "analytics",
         "interface"
@@ -753,7 +753,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 955,
+      "downloads": 956,
       "categories": [
         "interface",
         "workflow"
@@ -1624,7 +1624,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 1,
-      "downloads": 87,
+      "downloads": 88,
       "categories": [
         "interface",
         "tools"
@@ -2676,7 +2676,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 16,
-      "downloads": 787,
+      "downloads": 789,
       "categories": [
         "integrations",
         "tools",
@@ -2900,7 +2900,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 2,
-      "downloads": 8,
+      "downloads": 9,
       "categories": [
         "workflow",
         "tools",
@@ -2930,7 +2930,7 @@
         {
           "version": "1.3.0",
           "publishedAt": "2026-12-21T01:39:09Z",
-          "notes": "## Highlights\n\n- **Append Chaining (`Shift+Click` / `+`)**: Combine multiple suggestions into one compound instruction automatically joined with `，然后` / `, then ` (using native Lexical tail paste so `Cmd+Z` cleanly undoes the appended chunk), auto-advancing the switcher for effortless multi-step chaining.\n- **Directed Refresh (`↻` hover / right-click)**: Choose a focused direction (**🧪 Verify & Test** / **🚀 Commit & Wrap-up** / **🔍 Deep Review**) to steer both instant local previews and AI generation.\n- **0ms Pinned Quick Prompts Drawer (`★` / right-click `✨`)**: Star great suggestions directly in the bar (persisted in `ctx.dataDir/suggestion-prefs-v1.json`) and merge them with personal high-frequency shortcuts configured in `pinnedPrompts`.\n- **Per-Session Auto-Suggest Mute (right-click `×` or inside `★` menu)**: Mute individual threads to save CLI quota without disabling the extension globally; muted threads show a dimmed `✨` dock trigger that unmutes on click, with one-click **Unmute all** in Diagnostics.",
+          "notes": "## Highlights（核心亮点）\n\n- **追加拼接复合指令（`Shift+单击` / `+`）**：将多条建议自动用「，然后 / `, then `」拼进输入框，采用原生 Lexical 尾部粘贴（保留 `Cmd/Ctrl+Z` 单步撤回），并自动切至下一条候选方便连续叠加。\n- **一键定向换一批（悬停 / 右键 `↻`）**：呼出方向浮层（**🧪 偏向测试验证 / 🚀 偏向提交收尾 / 🔍 偏向边界深挖**），同步引导本地预览与 AI 生成。\n- **0ms 常用固定指令 & 收藏抽屉（`★` / 右键底栏 `✨`）**：合并展示设置项 `pinnedPrompts` 与建议条一键星标收藏（持久化于 `ctx.dataDir/suggestion-prefs-v1.json`，跨端同步），支持秒填、直接发送或追加拼接。\n- **单会话静音免打扰（右键 `×` 或 `★` 抽屉底部）**：对指定会话暂停自动触发省额度；底栏 `✨` 显示淡化静音态，点击即恢复并生成，内置诊断页新增静音计数与一键「全部取消静音」。\n\n---\n\n## 快速上手（Usage Guide）\n\n1. **拼接多条建议**：点建议条右侧 `+`（或 `Shift+单击`）填入第 1 条 → 自动切到第 2 条 → 再点 `+` 自动拼成「第 1 条，然后第 2 条」→ 回车发送（手动打字或按 `Esc` 立即退出拼接态）。\n2. **定向换一批**：直接点 `↻` 普通刷新；**悬停约 0.3s 或右键 `↻`** 选择 **🧪 测试验证 / 🚀 提交收尾 / 🔍 边界深挖** 定向重生成。\n3. **0ms 调用常用指令**：点 `★` 或在空态**右键底栏 `✨`** 打开收藏抽屉（单击秒填、`Cmd/Ctrl+单击` 秒发、点 `+` 追加），在顶部点 **☆ 收藏当前建议** 或在设置 `pinnedPrompts` 中用 `|` / 换行预填常用短语。\n4. **单会话静音**：**右键 `×`** 或在 `★` 抽屉底部点击 **🔕 本会话静音**；恢复时点一下淡化的 `✨` 图标，或在诊断页一键 **全部取消静音**。\n\n---\n\n## Verification\n- Automated tests: **26/26 passed** across `ubuntu-latest`, `macos-latest`, and `windows-latest`.\n- Marketplace sync: dispatched to CodexHost Extensions Marketplace (`ext-stats.chost.dev/sync`).",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.3.0"
         },
         {
@@ -3331,7 +3331,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 1,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "workflow"
       ],
@@ -4006,7 +4006,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11126,
+      "downloads": 11129,
       "categories": [
         "interface",
         "workflow"
@@ -4303,7 +4303,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 21,
-      "downloads": 1182,
+      "downloads": 1183,
       "categories": [
         "workflow",
         "tools"
