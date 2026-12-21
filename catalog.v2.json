@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T01:32:04.837Z",
+  "generatedAt": "2026-12-21T01:36:56.733Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2327,7 +2327,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 9,
-      "downloads": 93,
+      "downloads": 94,
       "categories": [
         "tools",
         "workflow"
@@ -3385,7 +3385,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 14,
-      "downloads": 366,
+      "downloads": 367,
       "categories": [
         "workflow",
         "tools"
@@ -4303,7 +4303,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 21,
-      "downloads": 1181,
+      "downloads": 1182,
       "categories": [
         "workflow",
         "tools"
