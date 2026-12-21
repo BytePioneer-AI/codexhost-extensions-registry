@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T03:11:54.065Z",
+  "generatedAt": "2026-12-21T03:16:55.319Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2446,6 +2446,7 @@
       "author": "xzmcj",
       "repository": "https://github.com/xzmcj/codexhost-sidechat-tabs",
       "stars": 1,
+      "downloads": 1,
       "categories": [
         "workflow"
       ],
@@ -4136,7 +4137,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 19365,
+      "downloads": 19375,
       "categories": [
         "interface",
         "workflow"
