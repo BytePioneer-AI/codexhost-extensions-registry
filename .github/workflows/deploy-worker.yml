@@ -31,8 +31,9 @@ jobs:
           node --check worker/worker.js
           node --check worker/telemetry.js
           node --check worker/dashboard-html.js
+          node --check worker/relay-health.js
       - name: Run Worker unit tests
-        run: node --test worker/worker.test.mjs worker/telemetry.test.mjs
+        run: node --test worker/worker.test.mjs worker/telemetry.test.mjs worker/relay-health.test.mjs
 
   deploy:
     needs: test
