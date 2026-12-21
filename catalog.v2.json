@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T03:02:12.793Z",
+  "generatedAt": "2026-12-21T03:05:19.455Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2087,7 +2087,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
-      "stars": 8,
+      "stars": 9,
       "downloads": 144,
       "categories": [
         "workflow",
@@ -2165,7 +2165,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 33,
+      "stars": 34,
       "downloads": 892,
       "categories": [
         "workflow",
@@ -2425,6 +2425,55 @@
           "publishedAt": "2026-12-03T12:50:37Z",
           "notes": "## Codex 风格模型选择器 0.3.0\n\n把 CodexHost 外部 Harness（Claude Code 等）会话的模型菜单换成 Codex 原生样式的弹层：思考强度滑杆与模型列表在同一个弹层里切换。\n\n### 功能\n- 默认显示思考强度滑杆（从低到高排列，最高档紫色）；点模型名切换到模型列表，选中后回到滑杆。\n- 支持拖动、点刻度、方向键、Home/End、滚轮；键盘调整停顿约 320 ms 后只提交一次。\n- Fast 开关移入弹层，开启后触发按钮显示闪电。\n- 模型列表收藏置顶，超过 8 个模型显示搜索框，保留刷新按钮。\n- 纯前端扩展：读取 CodexHost 自带模型控件并点击其选项，选择、收藏与错误提示仍由 CodexHost 负责；原生 Codex 会话不受影响。\n\n### 安装\n- 插件市场上架后可直接在「设置 → 插件」安装；\n- 或下载下方 `intelligence-picker-0.3.0.zip`，在 Desktop「设置 → 插件 → 导入」或 Web「插件」工作区选择该 .zip 导入并启用。\n\n> 与 ThinkShift（model-tier-picker）会接管同一个按钮，请勿同时启用。\n\n---\n\n## Codex-style Model Picker 0.3.0\n\nReplaces the External Harness model menu with Codex's popover: a Thinking slider and a Model list in one place. Install it from the marketplace, or import `intelligence-picker-0.3.0.zip` from Settings → Extensions. Do not enable it together with ThinkShift (model-tier-picker).\n\nTested with CodexHost 0.33.0.",
           "url": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/tag/v0.3.0"
+        }
+      ]
+    },
+    {
+      "id": "local-sidechat-tabs",
+      "version": "1.2.1",
+      "name": {
+        "en": "Side Chat Tabs",
+        "zh-CN": "侧聊标签栏"
+      },
+      "description": {
+        "en": "Open side chats as tabs in CH Web. Pair with Codex Tabs to check background work and jump to a conversation.",
+        "zh-CN": "在主对话下新建和切换侧聊。配合「Codex 标签栏」查看其他任务进度，点击明细直接跳转。"
+      },
+      "details": {
+        "en": "For local sessions in CH Web desktop layout. Uses local activity and the side chat list for status. Rename, archive, restore or permanently delete with confirmation. A removable quote is added when you start typing. It can include excerpts from the active task and goes to the selected model with your first message.",
+        "zh-CN": "适用于 CH Web 桌面布局下的本机会话。支持原生模型选择、重命名、归档、恢复与确认后永久删除。读取本机近期活动与侧聊目录显示进度。首次输入时自动附上可移除的协作约定，主线运行中时可能包含主对话节选，随首条消息发给所选模型。"
+      },
+      "author": "xzmcj",
+      "repository": "https://github.com/xzmcj/codexhost-sidechat-tabs",
+      "stars": 1,
+      "categories": [
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/xzmcj/codexhost-sidechat-tabs/releases/download/v1.2.1/icon.png",
+      "screenshots": [
+        "https://github.com/xzmcj/codexhost-sidechat-tabs/releases/download/v1.2.1/status.png",
+        "https://github.com/xzmcj/codexhost-sidechat-tabs/releases/download/v1.2.1/sidechat.png"
+      ],
+      "downloadUrl": "https://github.com/xzmcj/codexhost-sidechat-tabs/releases/download/v1.2.1/local-sidechat-tabs-1.2.1.zip",
+      "sha256": "941125765770b783dcdee00988516246d8e2ada4f73f67a1514136d941b1fbb2",
+      "slots": [],
+      "publishedAt": "2026-12-21T02:14:30Z",
+      "updatedAt": "2026-12-21T02:14:30Z",
+      "format": "codexhost",
+      "targets": [
+        "web"
+      ],
+      "apis": {
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.2.1",
+          "publishedAt": "2026-12-21T02:14:30Z",
+          "notes": "首个社区发布版本，适用于 CodexHost 的 CH Web 桌面布局，界面为中文。\n\n- 主对话下点 ＋ 打开原生侧聊，独立选择模型，支持重命名、归档、恢复和确认后永久删除。\n- 配合 [Codex 标签栏](https://github.com/yuanruoyu515/chatgpt-codex-tabs) 可查看其他任务的侧聊进度，悬停看明细，点击直接跳转。\n- 由本机版 1.2.0 补齐作者、图标、截图和说明，前端与状态后端代码保持一致。\n\n请下载 **local-sidechat-tabs-1.2.1.zip** 在插件中心导入。使用前请阅读 [数据和权限](https://github.com/xzmcj/codexhost-sidechat-tabs#数据和权限)。新侧聊中自动附加的可移除引用可能含主线节选，发送时会交给所选模型。\n\nTested with simulated sessions in CodexHost 0.52.0 and Codex Tabs 1.9.0. Review the removable context quote before sending.\n\nSHA-256  `941125765770b783dcdee00988516246d8e2ada4f73f67a1514136d941b1fbb2`",
+          "url": "https://github.com/xzmcj/codexhost-sidechat-tabs/releases/tag/v1.2.1"
         }
       ]
     },
@@ -4005,7 +4054,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 47,
+      "stars": 48,
       "downloads": 11151,
       "categories": [
         "interface",
@@ -4087,7 +4136,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 19329,
+      "downloads": 19342,
       "categories": [
         "interface",
         "workflow"
@@ -4302,7 +4351,7 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 21,
+      "stars": 22,
       "downloads": 1186,
       "categories": [
         "workflow",
