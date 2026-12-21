@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T03:05:19.455Z",
+  "generatedAt": "2026-12-21T03:11:54.065Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -956,7 +956,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 16,
-      "downloads": 531,
+      "downloads": 532,
       "categories": [
         "appearance",
         "interface"
@@ -2088,7 +2088,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 9,
-      "downloads": 144,
+      "downloads": 145,
       "categories": [
         "workflow",
         "tools"
@@ -2166,7 +2166,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 34,
-      "downloads": 892,
+      "downloads": 893,
       "categories": [
         "workflow",
         "tools",
@@ -2648,7 +2648,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 12,
-      "downloads": 288,
+      "downloads": 289,
       "categories": [
         "integrations",
         "tools"
@@ -3433,8 +3433,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 14,
-      "downloads": 368,
+      "stars": 15,
+      "downloads": 370,
       "categories": [
         "workflow",
         "tools"
@@ -4055,7 +4055,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 48,
-      "downloads": 11151,
+      "downloads": 11153,
       "categories": [
         "interface",
         "workflow"
@@ -4136,7 +4136,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 19342,
+      "downloads": 19365,
       "categories": [
         "interface",
         "workflow"
@@ -4352,7 +4352,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 22,
-      "downloads": 1186,
+      "downloads": 1187,
       "categories": [
         "workflow",
         "tools"
