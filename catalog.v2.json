@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T04:07:38.361Z",
+  "generatedAt": "2026-12-21T04:12:01.265Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -203,7 +203,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 399,
+      "downloads": 400,
       "categories": [
         "workflow",
         "tools"
@@ -3301,7 +3301,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 12,
-      "downloads": 354,
+      "downloads": 355,
       "categories": [
         "appearance",
         "interface",
@@ -3917,7 +3917,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 15,
-      "downloads": 737,
+      "downloads": 738,
       "categories": [
         "workflow",
         "interface"
@@ -4062,7 +4062,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 48,
-      "downloads": 11158,
+      "downloads": 11159,
       "categories": [
         "interface",
         "workflow"
@@ -4143,7 +4143,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 20,
-      "downloads": 19542,
+      "downloads": 19544,
       "categories": [
         "interface",
         "workflow"
@@ -4359,7 +4359,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 22,
-      "downloads": 1188,
+      "downloads": 1189,
       "categories": [
         "workflow",
         "tools"
