@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T09:10:10.652Z",
+  "generatedAt": "2026-12-21T12:18:18.339Z",
   "extensions": [
     {
       "id": "a2a-mail",
-      "version": "1.2.3",
+      "version": "1.3.0",
       "name": {
         "en": "A2A Mail",
         "zh-CN": "外联信箱"
@@ -20,7 +20,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail",
       "stars": 1,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "integrations",
         "workflow",
@@ -28,16 +28,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.3/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.0/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.3/preview-light.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.3/preview-dark.png"
+        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.0/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.0/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.3/codexhost-a2a-mail-v1.2.3.zip",
-      "sha256": "751024f7e7237017b794a1f64ddfd5d4ffbc57d684addb537c45f6848c75660e",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.0/codexhost-a2a-mail-v1.3.0.zip",
+      "sha256": "4ff7230839033130a6017df4f1e57e781a74b3f2a2750a0c941b12d6a349b21f",
       "slots": [],
       "publishedAt": "2026-12-21T05:43:38Z",
-      "updatedAt": "2026-12-21T08:00:43Z",
+      "updatedAt": "2026-12-21T09:59:07Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -49,6 +49,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.3.0",
+          "publishedAt": "2026-12-21T09:59:07Z",
+          "notes": "## What's New\n- **Closed-loop CH Agent Handoff (zero manual copy)**:\n  - Automatically watches delegated CodexHost threads (`codexhost thread read`) in the background (and resumes watching across restarts).\n  - Parses structured `<A2A_REPLY_JSON>` output as well as Markdown `for_user` / `for_llm` code blocks and plain text.\n  - **Safe default (human-in-the-loop)**: Once the agent finishes, the reply is automatically pulled back into the reply composer with a green banner and **1-click 「一键发出」** button.\n  - **Opt-in auto-send**: Check **「助理答完后自动发回给对方」** per handoff to send the agent's answer directly over the relay when done (with automatic fallback to draft on relay error, full audit log in Activity).\n  - **Manual pull button**: Added **「拉取助理回答」** (`syncHandoffResult` RPC) so even previously handed-off threads can pull their replies in 1 click.",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.3.0"
+        },
         {
           "version": "1.2.3",
           "publishedAt": "2026-12-21T08:00:43Z",
@@ -72,12 +78,6 @@
           "publishedAt": "2026-12-21T05:43:38Z",
           "notes": "全面打磨 UI 质感、补齐高频交互闭环并优化后端打包产物的 **`v1.2.0`** 正式发布！\n\n### UI 与交互升级\n- **全套统一线性 SVG 图标体系**：替换顶栏、标签页、操作按钮与提示条中的所有杂乱 Emoji，视觉与 CodexHost 原生高度统一。\n- **全高弹性分栏 + 窄屏单屏切换**：大屏下左右独立滚动、底部回复框固定吸底（告别底部留白）；窄屏 / 手机 PWA 自动切换「列表 ↔ 详情」单屏模式。\n- **节点首字母头像 + 在线圆点**：按对端节点自动分配柔和色头像并实时叠加中继在线状态。\n- **三段式策略切换条 + 放行拦截审阅卡**：联系人策略由下拉框升级为 `先审后发 ｜ 自动只读 ｜ 拉黑拒收` 三段控制器；触发 `放行拦截` 的来信提供醒目审阅提示条与「填入参考草稿」按钮。\n- **折叠 `for_llm` 输入框 + 快捷键 + 二次确认防误删**：日常回复默认单行更清爽，按需展开 `for_llm`；回复/发信/转助理全面支持 `Cmd/Ctrl + Enter`；删除本地线程需二次确认。\n\n### 功能闭环增强\n- **信箱搜索与筛选**：支持按节点或正文关键词搜索，一键过滤 `全部 / 未读 / 待审草稿`。\n- **处理记录审计闭环**：支持按动作筛选（`放行拦截 / 自动回复 / 转交助理 / 异常`）、逐条展开审查 `for_llm` 原文，并可点击 **「查看会话 →」** 一键跳回信箱原线程。\n- **右侧栏补齐快速发信与隔离拟稿**：写代码时直接在右侧栏发起新邮件（含同中继节点在线点选）或一键隔离拟稿。\n- **Web 标签页未读微标**：接入官方 `api.tabIcon?.set()`，有未读外联来信时自动在浏览器标签页图标上显示未读红点，已读后自动恢复原图标。\n- **隔离引擎探测状态 + 单文件后端打包**：配置抽屉实时展示本机 `agy / claude / codex / opencode / local-http` 可用状态；发版 ZIP 内合并为单一 `backend/index.mjs`，彻底消除市场扫描器对多文件后端的误报。\n\n### 安装 / 更新\n- 从本页下载 `codexhost-a2a-mail-v1.2.0.zip` 导入 CodexHost，或在插件中心填入 `https://github.com/ABC-xiaoxuan/codexhost-a2a-mail` 更新。",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.2.0"
-        },
-        {
-          "version": "1.1.0",
-          "publishedAt": "2026-12-21T05:24:16Z",
-          "notes": "按 CodexHost 官方统一 Host 扩展规范（`manifestVersion: 2`）全面升级至 **`v1.1.0`**，正式打通 **Desktop + Web 双端独立页** 与 **无头后台自启动**。\n\n### 本版更新（v1.1.0）\n- **新增跨端独立页（`page`）**：支持在 CodexHost Desktop（「设置 → 插件页面」）与 Web（「插件」主工作区切页栏）直接打开完整 4 标签页外联信箱；与 `web` 入口共享 `shared/` 核心模块，零重复逻辑。\n- **Shadow DOM 主题与多语言自适应**：`page/style.css` 严格基于宿主 8 个标准 `--cx-page-*` CSS 变量，并实时订阅 `api.colorScheme` / `api.onColorSchemeChange` 与 `api.locale` / `api.onLocaleChange`。\n- **单实例后端原生配置读写**：接入 `ctx.readSettings()` / `ctx.writeSettings()`，共享 Host 启动即自动读取配置并连上独立 SAP/1 中继开始收信，不依赖任何前端窗口打开（兼容旧版 `v1.0.0` 缓存平滑迁移）。\n- **Web 宿主 API 细节完善**：异步解析 `api.assets.url()` 防止右侧栏图标兼容性问题；新建委托会话后支持通过 `api.navigate?.openThread(threadId)` 一键跳转查看。\n- **新增浅色 / 深色预览截图 & 完善分类**：补充 `assets/preview-light.png` / `assets/preview-dark.png`，`categories` 补充 `integrations`，通过全套官方清单与体积限制校验。\n\n### 安装 / 更新方式\n1. 下载本页附件 `codexhost-a2a-mail-v1.1.0.zip` 在 CodexHost 插件管理中导入；\n2. 或直接在 CodexHost 插件中心填入仓库地址 `https://github.com/ABC-xiaoxuan/codexhost-a2a-mail` 安装/更新。",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.1.0"
         }
       ]
     },
@@ -282,7 +282,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 400,
+      "downloads": 401,
       "categories": [
         "workflow",
         "tools"
@@ -441,7 +441,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 4,
-      "downloads": 19,
+      "downloads": 20,
       "categories": [
         "interface",
         "workflow"
@@ -629,7 +629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 16,
-      "downloads": 929,
+      "downloads": 930,
       "categories": [
         "analytics",
         "interface"
@@ -772,7 +772,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 12,
-      "downloads": 101,
+      "downloads": 103,
       "categories": [
         "tools",
         "workflow"
@@ -832,7 +832,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 972,
+      "downloads": 976,
       "categories": [
         "interface",
         "workflow"
@@ -965,7 +965,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 4,
-      "downloads": 64,
+      "downloads": 66,
       "categories": [
         "interface",
         "appearance"
@@ -1040,8 +1040,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 17,
-      "downloads": 535,
+      "stars": 18,
+      "downloads": 538,
       "categories": [
         "appearance",
         "interface"
@@ -1194,8 +1194,8 @@
       },
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
-      "stars": 1,
-      "downloads": 51,
+      "stars": 2,
+      "downloads": 52,
       "categories": [
         "appearance",
         "interface"
@@ -1458,14 +1458,14 @@
     },
     {
       "id": "daymark-calendar",
-      "version": "1.0.0",
+      "version": "1.0.5",
       "name": {
         "en": "Daymark · Google Calendar",
         "zh-CN": "此刻 · Google 日历"
       },
       "description": {
-        "en": "Current event, time left and what’s next, with local thread shortcuts. Read-only Google Calendar. Use a private iCal address or your own Desktop OAuth client.",
-        "zh-CN": "对话旁显示当前日程、剩余时间和下一项，可绑定本机会话与续接笔记。只读 Google 日历，支持 iCal 私密网址或桌面 OAuth。"
+        "en": "Read-only Google Calendar with automatic retries. Link the current local thread in one click or search recent thread titles.",
+        "zh-CN": "只读同步 Google 日历，显示当前日程、剩余时间和下一项。网络异常自动重试，可一键绑定当前会话或搜索近期会话标题。"
       },
       "details": {
         "en": "A movable agenda on Desktop and Web, not a chat bot. Connect on the Host computer. The local backend keeps credentials and shortcuts in a private file. Connected clients can see event titles, times and your optional notes. No transcript access.",
@@ -1479,11 +1479,11 @@
         "integrations"
       ],
       "trustTier": "community",
-      "downloadUrl": "https://github.com/World-controller/daymark-calendar/releases/download/v1.0.0/daymark-calendar-1.0.0.zip",
-      "sha256": "fd7be3d3c1d64c99f7ad5f565cbe29cbf61081995565b0b11646cb0d093833d8",
+      "downloadUrl": "https://github.com/World-controller/daymark-calendar/releases/download/v1.0.5/daymark-calendar-1.0.5.zip",
+      "sha256": "995769be98c668eba783e58dc29251ef4dfdb25ad113516b21db9433abb3c88c",
       "slots": [],
       "publishedAt": "2026-12-21T08:25:08Z",
-      "updatedAt": "2026-12-21T08:25:08Z",
+      "updatedAt": "2026-12-21T10:17:21Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1496,6 +1496,18 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.5",
+          "publishedAt": "2026-12-21T10:17:21Z",
+          "notes": "**安装或升级**：下载下方 **daymark-calendar-1.0.5.zip**，在 CodexHost 插件中心选择「导入插件」→「本地 ZIP」。直接更新即可保留现有连接和绑定，不要选择 GitHub 自动生成的 Source code。若市场尚未显示 1.0.5，请使用此安装包。\n\n- 慢请求在后台完成。断网时保留本次运行中上次成功同步的日程和时间，显示失败原因与下次重试时间。网络恢复后自动刷新。\n- 核对当前本机会话名后，一键绑定。宿主支持时可搜索近期会话标题；手填链接和进度备注均为选填。\n- 不会自动绑定，不读取会话正文。无需额外模型或付费 API。\n\n**English:** Import the packaged ZIP in CodexHost Plugins to update in place. Calendar refreshes no longer block the card during slow requests. Network errors retain the last in-memory data and show when Daymark will retry. Link the active local thread in one click or search recent titles where supported.\n\n[Setup](https://github.com/World-controller/daymark-calendar/blob/v1.0.5/README.md) · [Changes](https://github.com/World-controller/daymark-calendar/blob/v1.0.5/CHANGELOG.md) · [Privacy](https://github.com/World-controller/daymark-calendar/blob/v1.0.5/PRIVACY.md)",
+          "url": "https://github.com/World-controller/daymark-calendar/releases/tag/v1.0.5"
+        },
+        {
+          "version": "1.0.3",
+          "publishedAt": "2026-12-21T09:12:11Z",
+          "notes": "**安装**：在 CodexHost 插件中心搜索 Daymark，或下载下方 `daymark-calendar-1.0.3.zip` 导入。请勿选择 GitHub 自动生成的 Source code。\n\n- 连接页可直达 Google 日历设置，配有分步示意图和中英文切换；OAuth 选项默认折叠。\n- 修复浏览器提交时报“无效请求”的问题。误填公开网址、网页嵌入地址和会话过期分别提示。\n- iCal 连接支持可选的本机 HTTP 代理端口。仅在需要时填写受信任的本机代理，不改变系统设置。\n- 仅在本机表单填写非公开地址，不要发到聊天或 Issue。已连接的用户无需重新授权。\n\n**English**: Install via the CodexHost marketplace or import the packaged ZIP below. Guided bilingual setup, clearer link validation, browser form submission fix and optional per-feed local HTTP proxy support. Existing connections do not need reauthorization.\n\n[Setup](https://github.com/World-controller/daymark-calendar#readme) · [Privacy](https://github.com/World-controller/daymark-calendar/blob/main/PRIVACY.md)",
+          "url": "https://github.com/World-controller/daymark-calendar/releases/tag/v1.0.3"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-21T08:25:08Z",
@@ -1593,7 +1605,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 5,
-      "downloads": 63,
+      "downloads": 64,
       "categories": [
         "interface",
         "workflow"
@@ -1943,7 +1955,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 150,
+      "downloads": 151,
       "categories": [
         "appearance",
         "interface"
@@ -2148,8 +2160,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
-      "stars": 1,
-      "downloads": 16,
+      "stars": 3,
+      "downloads": 18,
       "categories": [
         "workflow",
         "tools",
@@ -2227,7 +2239,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 9,
-      "downloads": 148,
+      "downloads": 149,
       "categories": [
         "workflow",
         "tools"
@@ -2305,7 +2317,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 36,
-      "downloads": 907,
+      "downloads": 911,
       "categories": [
         "workflow",
         "tools",
@@ -2466,7 +2478,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 9,
-      "downloads": 95,
+      "downloads": 96,
       "categories": [
         "tools",
         "workflow"
@@ -2635,7 +2647,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 4,
-      "downloads": 62,
+      "downloads": 63,
       "categories": [
         "tools",
         "integrations"
@@ -2708,7 +2720,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 69,
+      "downloads": 70,
       "categories": [
         "integrations",
         "tools",
@@ -2864,8 +2876,8 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 16,
-      "downloads": 805,
+      "stars": 17,
+      "downloads": 807,
       "categories": [
         "integrations",
         "tools",
@@ -3010,7 +3022,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 13,
-      "downloads": 609,
+      "downloads": 626,
       "categories": [
         "interface"
       ],
@@ -3088,8 +3100,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
-      "stars": 3,
-      "downloads": 18,
+      "stars": 4,
+      "downloads": 21,
       "categories": [
         "workflow",
         "tools",
@@ -3434,7 +3446,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 12,
-      "downloads": 356,
+      "downloads": 358,
       "categories": [
         "appearance",
         "interface",
@@ -3519,8 +3531,8 @@
       },
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
-      "stars": 4,
-      "downloads": 14,
+      "stars": 6,
+      "downloads": 16,
       "categories": [
         "workflow"
       ],
@@ -3574,7 +3586,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 15,
-      "downloads": 371,
+      "downloads": 374,
       "categories": [
         "workflow",
         "tools"
@@ -3710,7 +3722,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 5,
-      "downloads": 335,
+      "downloads": 336,
       "categories": [
         "tools",
         "workflow"
@@ -3844,7 +3856,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 1,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "workflow"
       ],
@@ -4049,8 +4061,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
-      "stars": 15,
-      "downloads": 743,
+      "stars": 16,
+      "downloads": 747,
       "categories": [
         "workflow",
         "interface"
@@ -4113,6 +4125,52 @@
       ]
     },
     {
+      "id": "series-relay",
+      "version": "1.3.0",
+      "name": {
+        "en": "Series Relay",
+        "zh-CN": "系列接力交接"
+      },
+      "description": {
+        "en": "Full-auto and semi-auto handoff for series conversations: opt-in series-level auto-relay after 2 context compactions with 15s idle grace, rename-resilient policy tracking, smart standby vs auto-continue routing, and automatic sidebar pin handoff from predecessor to successor.",
+        "zh-CN": "系列对话全自动/半自动接力交接：支持按系列开启「满 2 次压缩 + 15 秒空闲缓冲」全自动收工并交接（支持改名自动跟随、小活待命/大项目自动续干、后续轮次自动继承），旧对话在置顶时自动退位让新对话接替置顶；兼容按钮、Ctrl+Shift+H、/交接、/全自动交接、右侧栏与 CLI。"
+      },
+      "details": {
+        "en": "Full-automatic (2x context compaction + 15s idle grace + rename-safe policy tracking + smart standby/continue routing, inherited across rounds) and semi-automatic series handoff workflow, with structured pre-handoff closeout and automatic sidebar pin transfer.",
+        "zh-CN": "专为长线迭代、系列攻坚对话打造的全自动 + 半自动接力工具：\n- **按系列全自动交接（自动继承 + 改名不丢）**：支持给指定系列开启「满 2 次上下文压缩全自动交接」，运行中绝不插嘴，当轮跑完留 15 秒空闲缓冲（打字自动顺延、半截步骤支持 `defer` 顺延下一轮）；小活干完新窗就位待命，大项目未完新窗自动继续推进；对话改名后策略自动迁移跟随。\n- **收尾核验 + 置顶顺延退位**：交接前引导 AI 完成当前代码提交/测试归档并输出结构化交接单；新对话建好后若旧对话处于置顶，自动将旧对话退下置顶、让新对话接替原置顶位置，旧对话保留在列表中由你自行决定何时归档。\n- **五种触发方式**：输入框「系列交接」按钮、快捷键 `Ctrl+Shift+H`、`/交接` / `/推交接` / `/全自动交接` 口令、右侧栏脉络看板与聊天 CLI。"
+      },
+      "author": "nisekoe",
+      "repository": "https://github.com/nisekoe/codexhost-ext-series-relay",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://raw.githubusercontent.com/nisekoe/codexhost-ext-series-relay/24347e7de889bb1f8cab02b8d5b88b383161a422/assets/icon.png",
+      "downloadUrl": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/download/v1.3.0/series-relay-v1.3.0.zip",
+      "sha256": "6f0c2416d77f6f94c83248fabc2cf51393e4f9811032d2b51e562028be01d8a0",
+      "slots": [],
+      "publishedAt": "2026-12-21T11:46:07Z",
+      "updatedAt": "2026-12-21T11:46:07Z",
+      "format": "codexhost",
+      "targets": [
+        "web"
+      ],
+      "apis": {
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.3.0",
+          "publishedAt": "2026-12-21T11:46:07Z",
+          "notes": "## Series Relay v1.3.0 — Initial Open-Source Release for CodexHost\n\nFull-automatic and semi-automatic series conversation handoff plugin (`manifestVersion: 2`, `web` + `backend`) for [CodexHost](https://github.com/BytePioneer-AI/codex-host).\n\n### Highlights\n- **Opt-in Full-Auto Series Relay**: Enable once per numbered series; automatically inherited by subsequent rounds. Triggers after 2 context compactions + 15s idle grace (auto-snoozes on typing/unsent draft; supports `defer` mid-step and blocker pause).\n- **Rename-Resilient Policy Tracking**: Binds thread IDs so renaming a thread seamlessly migrates its series auto-relay policy instead of unlinking it.\n- **Smart Successor Routing & Pin Transfer**: Routes completed small tasks to `standby` and ongoing multi-round projects to `auto-continue`; transfers sidebar pin slot from predecessor to successor without force-archiving the predecessor.\n- **5 Trigger Surfaces**: Composer toolbar button, `Ctrl+Shift+H`, `/交接` / `/推交接` / `/全自动交接`, right-sidebar lineage panel, and CLI (`tools/relay-cli.mjs`).\n\n### Installation\nDownload `series-relay-v1.3.0.zip` below and install via **CodexHost → Settings → Extensions → Install from ZIP**.",
+          "url": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/tag/v1.3.0"
+        }
+      ]
+    },
+    {
       "id": "sidebar-organizer",
       "version": "0.5.6",
       "name": {
@@ -4130,7 +4188,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 4,
-      "downloads": 55,
+      "downloads": 56,
       "categories": [
         "interface"
       ],
@@ -4195,7 +4253,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 48,
-      "downloads": 11191,
+      "downloads": 11204,
       "categories": [
         "interface",
         "workflow"
@@ -4276,7 +4334,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 20,
-      "downloads": 19754,
+      "downloads": 20017,
       "categories": [
         "interface",
         "workflow"
@@ -4406,7 +4464,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 662,
+      "downloads": 663,
       "categories": [
         "tools",
         "workflow"
@@ -4468,8 +4526,8 @@
       },
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
-      "stars": 0,
-      "downloads": 20,
+      "stars": 1,
+      "downloads": 22,
       "categories": [
         "workflow",
         "tools"
@@ -4548,8 +4606,8 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 22,
-      "downloads": 1193,
+      "stars": 23,
+      "downloads": 1196,
       "categories": [
         "workflow",
         "tools"
@@ -4772,7 +4830,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 4,
-      "downloads": 229,
+      "downloads": 230,
       "categories": [
         "appearance",
         "interface"
