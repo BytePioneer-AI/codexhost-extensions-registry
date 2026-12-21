@@ -1,5 +1,6 @@
 {
   "id": "series-relay",
   "repository": "https://github.com/nisekoe/codexhost-ext-series-relay",
-  "trustTier": "community"
+  "trustTier": "community",
+  "allowChildProcess": true
 }
