@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T02:27:23.211Z",
+  "generatedAt": "2026-12-21T02:32:11.105Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -753,7 +753,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 957,
+      "downloads": 958,
       "categories": [
         "interface",
         "workflow"
@@ -2166,7 +2166,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 33,
-      "downloads": 890,
+      "downloads": 891,
       "categories": [
         "workflow",
         "tools",
@@ -2676,7 +2676,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 16,
-      "downloads": 793,
+      "downloads": 794,
       "categories": [
         "integrations",
         "tools",
@@ -4006,7 +4006,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11140,
+      "downloads": 11143,
       "categories": [
         "interface",
         "workflow"
@@ -4087,7 +4087,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 19,
-      "downloads": 19250,
+      "downloads": 19280,
       "categories": [
         "interface",
         "workflow"
@@ -4160,7 +4160,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 643,
+      "downloads": 644,
       "categories": [
         "tools",
         "workflow"
@@ -4650,7 +4650,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 3,
-      "downloads": 90,
+      "downloads": 91,
       "categories": [
         "tools",
         "workflow"
@@ -4699,7 +4699,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 20,
+      "downloads": 21,
       "categories": [
         "appearance",
         "interface"
