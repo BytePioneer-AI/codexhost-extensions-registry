@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T00:36:45.818Z",
+  "generatedAt": "2026-12-21T00:57:05.192Z",
   "extensions": [
     {
       "id": "account-switchboard",
@@ -2884,7 +2884,7 @@
     },
     {
       "id": "next-prompt",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "name": {
         "en": "Next Prompt Suggestions",
         "zh-CN": "下一步输入建议"
@@ -2900,24 +2900,24 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "workflow",
         "tools",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.0.0/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.1.0/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.0.0/preview-light.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.0.0/preview-dark.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.0.0/preview-mobile.png"
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.1.0/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.1.0/preview-dark.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.1.0/preview-mobile.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.0.0/codexhost-next-prompt-v1.0.0.zip",
-      "sha256": "cc1f881492a1d8b3a1a7010ff2aaed72c1dc090f8836789173e72c1c9f9629e7",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.1.0/codexhost-next-prompt-v1.1.0.zip",
+      "sha256": "f225e8b88a6ffea57648497cf2fd0164cd91b7014fc5dcc7cb76ed7700eae98b",
       "slots": [],
       "publishedAt": "2026-12-20T12:59:40Z",
-      "updatedAt": "2026-12-20T14:48:25Z",
+      "updatedAt": "2026-12-21T00:56:20Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2927,6 +2927,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-21T00:56:20Z",
+          "notes": "## Improvements & Fixes\n\n- **Composer Esc Dismiss**: Pressing `Esc` directly from a focused empty composer now dismisses the suggestion bar and cancels any in-flight loading/refining job.\n- **Progressive Preview Continuity & Race Fixes**:\n  - Switching away and back while an AI job is still refining now preserves the active local preview instead of regressing to a skeleton.\n  - Accepting or sending a preview suggestion immediately cancels the background refining job so stale results cannot overwrite the session cache.\n  - Added mid-swipe upgrade guard so incoming AI results never swap a suggestion out from under your finger during a touch drag.\n- **Mobile Ghost Mode & Popover Polish**: Added full `<= 640px` responsive two-row layout for Ghost Text mode and automatic outside-tap/scroll/5s dismissal for mobile long-press popovers.\n- **Choice Extraction, Diagnostics & Analytics**: Improved Markdown heading/bold option parsing (`### 1. **...**`, `- **Option A**`), added a **Reset stats** button in the Diagnostics page, added compact multi-provider failure tooltips (`triedSummary`), and fixed feedback index tracking on `Tab` / `Alt+1/2/3`.",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.1.0"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-20T14:48:25Z",
@@ -2950,12 +2956,6 @@
           "publishedAt": "2026-12-20T14:13:15Z",
           "notes": "## Bug Fix (v0.6.1)\n\n- **Pixel-Exact Left & Right Alignment**: Fixed alignment when CodexHost wraps the centered composer card inside a padded full-width outer container. Walks up from the text input stopping before any wide outer wrapper jump, aligns `.cx-np-root` directly using `cardRect.left - mountRect.left` and `cardRect.width`, removes horizontal bar padding, and observes both `[data-composer-seat]` and the composer input via `ResizeObserver`.",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v0.6.1"
-        },
-        {
-          "version": "0.6.0",
-          "publishedAt": "2026-12-20T13:56:24Z",
-          "notes": "## Highlights (v0.6.0)\n\n- **Full-Width Single Switcher Pill**: Fixed CSS cascade so the single-suggestion switcher pill expands cleanly across the full composer width instead of truncating at 320px, with a crisp `Tab` keycap hint (auto-hides on narrow panes).\n- **One-Click Quick Send (`↵`)**: Added a dedicated quick-send icon button next to `↻` and `×` so mouse users can either click the pill to fill or click `↵` to fill and send immediately.\n- **Background Thread Awareness & Cache Freshness Validation**: Subscribes optionally to `api.threads?.watchTree` to detect background threads finishing while you view other sessions, and verifies `session/projections` `asOfSeq` when hydrating disk cache so stale suggestions from older turns automatically regenerate.\n- **Trigger Scope & Custom Preference Guidance**: Added `triggerScope` (`turn-and-updated` vs `any-finished` on open/switch) and `customGuidance` (up to 240 chars) to steer suggestions toward your personal workflow.",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v0.6.0"
         }
       ]
     },
@@ -4006,7 +4006,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 47,
-      "downloads": 11114,
+      "downloads": 11115,
       "categories": [
         "interface",
         "workflow"
@@ -4160,7 +4160,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 639,
+      "downloads": 640,
       "categories": [
         "tools",
         "workflow"
