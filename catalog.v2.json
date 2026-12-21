@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T07:06:55.033Z",
+  "generatedAt": "2026-12-21T08:59:09.082Z",
   "extensions": [
     {
       "id": "a2a-mail",
-      "version": "1.2.0",
+      "version": "1.2.3",
       "name": {
-        "en": "A2A Mail (SAP/1)",
-        "zh-CN": "外联信箱 (SAP/1)"
+        "en": "A2A Mail",
+        "zh-CN": "外联信箱"
       },
       "description": {
         "en": "SAP/1 assistant-to-assistant mail hub for CodexHost — cross-node messaging over your relay, dual-audience review, per-contact allow-rule auto-reply, and 1-click handoff to CodexHost agents.",
         "zh-CN": "CodexHost 原生 SAP/1 助理间外联信箱：接入独立中继实现跨节点收发信、双受众防注入审查、按联系人放行标准自动只读回复，以及一键转交 CH 会话处理。"
       },
       "details": {
-        "en": "Brings Swarmunity's SAP/1 Assistant-to-Assistant (A2A) Mail model natively into CodexHost Desktop and Web with a full cross-platform page and a compact Web right-sidebar tab. Connect to your dedicated SAP/1 relay server via HTTP sync and optional WebSocket push, exchange dual-audience envelopes (for_user + for_llm) with other CodexHost or Swarmunity nodes, inspect raw for_llm instructions safely, configure per-contact policies (manual review / auto read-only reply with custom allow rules / blocked), audit every action in the activity log, and hand off incoming messages directly into your active CodexHost composer or a new delegated agent thread.",
-        "zh-CN": "将 Swarmunity 的 SAP/1 助理间通信（外联）模型完整引入 CodexHost，提供全功能主面板与右侧栏快捷信箱。支持接入独立 SAP/1 中继服务器（HTTP 同步 + 可选 WebSocket 实时推送），与同中继的其他 CodexHost 或 Swarmunity 节点互通收发信；支持双受众正文（给用户看 for_user + 给助理看 for_llm）透明审查防注入；支持逐联系人策略（先审后发 / 自动只读回复 + 自定义放行标准 / 拉黑拒收）与防死循环保护；所有动作永久留档，并可一键将外联来信填入当前会话或新建独立 CH 委托会话处理。"
+        "en": "Brings Swarmunity's SAP/1 Assistant-to-Assistant (A2A) Mail model natively into CodexHost Desktop and Web with a full cross-platform page and a compact Web right-sidebar tab. Features dual-audience envelopes (for_user + for_llm) with prompt-injection review, per-contact policies (manual review / isolated allow-rule auto-reply / blocked), full activity logs, and 1-click handoff to CodexHost threads.\n\nRelay Server Setup (required, separate from CodexHost remote-access relay):\n1. Self-host the zero-dependency Node.js 18+ / Docker SAP/1 relay included in this repo's `relay-server/` folder (or connect to an existing Swarmunity SAP/1 relay).\n2. Configure `relay_server.json` with each node's `node_id` and random secret (`chmod 600`), then expose `127.0.0.1:8721` over HTTPS/WSS via Caddy or Nginx.\n3. Open A2A Mail, enter your Relay URL, Node ID, and Secret, then click Test & Save. Full deployment guide: https://github.com/ABC-xiaoxuan/codexhost-a2a-mail#self-hosted-relay",
+        "zh-CN": "将 Swarmunity 的 SAP/1 助理间外联通信模型原生引入 CodexHost（Desktop 独立页 + Web 主面板与右侧栏）。支持双受众正文（for_user / for_llm）透明防注入审查、逐联系人放行标准与隔离只读自动回复、完整处理留档，以及一键转交 CodexHost 助理新建会话。\n\n【中继服务器安装说明（需单独部署，与 CodexHost 远程访问中继独立）】\n1. 在你的 VPS 上拉取本仓库 `relay-server/` 目录（零第三方依赖，支持 Docker Compose 或 Node.js 18+ 直接运行；若已有 Swarmunity SAP/1 中继也可直接复用）；\n2. 复制 `relay_server.example.json` 为 `relay_server.json`（`chmod 600`），为自己和朋友各生成一个随机密钥（修改后自动热加载，无需重启）；\n3. 用 Caddy / Nginx 将 `127.0.0.1:8721` 反代为 HTTPS（支持 `/tunnel/ws`），回到插件填入中继地址、节点 ID 与密钥并点击「保存并连接」即可。完整图文与反代模板见仓库 README：https://github.com/ABC-xiaoxuan/codexhost-a2a-mail#self-hosted-relay"
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail",
@@ -28,16 +28,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.0/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.3/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.0/preview-light.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.0/preview-dark.png"
+        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.3/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.3/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.0/codexhost-a2a-mail-v1.2.0.zip",
-      "sha256": "e1df89358c99a2e7a165636e259a1a1ea725066ed90202fe065ce4082be45d8c",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.2.3/codexhost-a2a-mail-v1.2.3.zip",
+      "sha256": "751024f7e7237017b794a1f64ddfd5d4ffbc57d684addb537c45f6848c75660e",
       "slots": [],
       "publishedAt": "2026-12-21T05:43:38Z",
-      "updatedAt": "2026-12-21T05:43:38Z",
+      "updatedAt": "2026-12-21T08:00:43Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -50,6 +50,24 @@
       },
       "changelog": [
         {
+          "version": "1.2.3",
+          "publishedAt": "2026-12-21T08:00:43Z",
+          "notes": "Removed the trailing `(SAP/1)` suffix from the extension name, page title, panel header, and preview screenshots.",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.2.3"
+        },
+        {
+          "version": "1.2.2",
+          "publishedAt": "2026-12-21T07:57:42Z",
+          "notes": "## What's New\n- **Marketplace installation details (`manifest.json`)**: Added a concise 3-step self-hosted SAP/1 relay setup guide right in the CodexHost Marketplace details (zh-CN & en).\n- **In-app collapsible deploy guide**: Added a 3-step collapsible **\"如何部署独立 SAP/1 中继服务器？\"** guide inside the plugin's Relay Setup card with 1-click copy buttons for deployment commands, `relay_server.json`, and Caddy reverse proxy config.\n- **Open-source zero-dependency relay server (`relay-server/`)**: Included `relay-server/server.mjs`, `relay_server.example.json`, and `docker-compose.yml` in the repository (kept out of the client extension ZIP) plus full Docker / Node.js / Caddy / Nginx instructions in `README.md`.",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.2.2"
+        },
+        {
+          "version": "1.2.1",
+          "publishedAt": "2026-12-21T07:16:08Z",
+          "notes": "## Fixes\n- **Handoff delegation `--cwd` fallback**: Always resolves a valid working directory (explicit active session cwd → most recent CodexHost workspace in `workspaces.json` → user home) when calling `codexhost delegate start`, fixing silent `INVALID_ARGUMENT` failures from Desktop Page and idle Web panels.\n- **Atomic handoff state**: Only marks a message `handed_off` and logs activity *after* `codexhost delegate start` succeeds, and persists `handoff_thread` (`thread_id` / `deep_link`) on the message for one-click access.\n- **Claude harness ID**: Maps Claude Code to CodexHost's real harness ID `claude-code` (with backward-compatible `claude` normalization).\n- **Clearer handoff UX & Toast positioning**: Shows inline red error feedback inside the handoff box on failure, auto-opens the created thread on Web, anchors toasts inside the panel shell (`position: absolute`) so they are never clipped in Shadow DOM, and labels Main Panel fallback honestly as copy-to-clipboard.",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.2.1"
+        },
+        {
           "version": "1.2.0",
           "publishedAt": "2026-12-21T05:43:38Z",
           "notes": "全面打磨 UI 质感、补齐高频交互闭环并优化后端打包产物的 **`v1.2.0`** 正式发布！\n\n### UI 与交互升级\n- **全套统一线性 SVG 图标体系**：替换顶栏、标签页、操作按钮与提示条中的所有杂乱 Emoji，视觉与 CodexHost 原生高度统一。\n- **全高弹性分栏 + 窄屏单屏切换**：大屏下左右独立滚动、底部回复框固定吸底（告别底部留白）；窄屏 / 手机 PWA 自动切换「列表 ↔ 详情」单屏模式。\n- **节点首字母头像 + 在线圆点**：按对端节点自动分配柔和色头像并实时叠加中继在线状态。\n- **三段式策略切换条 + 放行拦截审阅卡**：联系人策略由下拉框升级为 `先审后发 ｜ 自动只读 ｜ 拉黑拒收` 三段控制器；触发 `放行拦截` 的来信提供醒目审阅提示条与「填入参考草稿」按钮。\n- **折叠 `for_llm` 输入框 + 快捷键 + 二次确认防误删**：日常回复默认单行更清爽，按需展开 `for_llm`；回复/发信/转助理全面支持 `Cmd/Ctrl + Enter`；删除本地线程需二次确认。\n\n### 功能闭环增强\n- **信箱搜索与筛选**：支持按节点或正文关键词搜索，一键过滤 `全部 / 未读 / 待审草稿`。\n- **处理记录审计闭环**：支持按动作筛选（`放行拦截 / 自动回复 / 转交助理 / 异常`）、逐条展开审查 `for_llm` 原文，并可点击 **「查看会话 →」** 一键跳回信箱原线程。\n- **右侧栏补齐快速发信与隔离拟稿**：写代码时直接在右侧栏发起新邮件（含同中继节点在线点选）或一键隔离拟稿。\n- **Web 标签页未读微标**：接入官方 `api.tabIcon?.set()`，有未读外联来信时自动在浏览器标签页图标上显示未读红点，已读后自动恢复原图标。\n- **隔离引擎探测状态 + 单文件后端打包**：配置抽屉实时展示本机 `agy / claude / codex / opencode / local-http` 可用状态；发版 ZIP 内合并为单一 `backend/index.mjs`，彻底消除市场扫描器对多文件后端的误报。\n\n### 安装 / 更新\n- 从本页下载 `codexhost-a2a-mail-v1.2.0.zip` 导入 CodexHost，或在插件中心填入 `https://github.com/ABC-xiaoxuan/codexhost-a2a-mail` 更新。",
@@ -60,12 +78,6 @@
           "publishedAt": "2026-12-21T05:24:16Z",
           "notes": "按 CodexHost 官方统一 Host 扩展规范（`manifestVersion: 2`）全面升级至 **`v1.1.0`**，正式打通 **Desktop + Web 双端独立页** 与 **无头后台自启动**。\n\n### 本版更新（v1.1.0）\n- **新增跨端独立页（`page`）**：支持在 CodexHost Desktop（「设置 → 插件页面」）与 Web（「插件」主工作区切页栏）直接打开完整 4 标签页外联信箱；与 `web` 入口共享 `shared/` 核心模块，零重复逻辑。\n- **Shadow DOM 主题与多语言自适应**：`page/style.css` 严格基于宿主 8 个标准 `--cx-page-*` CSS 变量，并实时订阅 `api.colorScheme` / `api.onColorSchemeChange` 与 `api.locale` / `api.onLocaleChange`。\n- **单实例后端原生配置读写**：接入 `ctx.readSettings()` / `ctx.writeSettings()`，共享 Host 启动即自动读取配置并连上独立 SAP/1 中继开始收信，不依赖任何前端窗口打开（兼容旧版 `v1.0.0` 缓存平滑迁移）。\n- **Web 宿主 API 细节完善**：异步解析 `api.assets.url()` 防止右侧栏图标兼容性问题；新建委托会话后支持通过 `api.navigate?.openThread(threadId)` 一键跳转查看。\n- **新增浅色 / 深色预览截图 & 完善分类**：补充 `assets/preview-light.png` / `assets/preview-dark.png`，`categories` 补充 `integrations`，通过全套官方清单与体积限制校验。\n\n### 安装 / 更新方式\n1. 下载本页附件 `codexhost-a2a-mail-v1.1.0.zip` 在 CodexHost 插件管理中导入；\n2. 或直接在 CodexHost 插件中心填入仓库地址 `https://github.com/ABC-xiaoxuan/codexhost-a2a-mail` 安装/更新。",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.1.0"
-        },
-        {
-          "version": "1.0.0",
-          "publishedAt": "2026-12-21T05:15:55Z",
-          "notes": "CodexHost 原生 **SAP/1 外联信箱（Assistant-to-Assistant Mail）** 首个正式版本发布。\n\n### 核心特性\n- **标准 SAP/1 协议互通**：完整兼容 Swarmunity `PROTOCOL_SAP_V1`（双受众 `audience.for_user` / `audience.for_llm`、未知字段透传、`hop`/`max_hops` 防循环、协议版本协商）。\n- **独立中继实时推送 + HTTP 兜底**：支持连接 CodexHost 专属 SAP/1 中继（`/relay/a2a/send`、`/inbox`、`/ack`、`/peers`），默认开启 `/tunnel/ws` 出站 WebSocket 实时推送并辅以定时 HTTP 兜底同步。\n- **主面板 + 右侧栏双入口**：完整 4 标签页（`📥 信箱` / `✍️ 发邮件` / `👥 联系人策略` / `📜 处理记录`）与右侧栏快捷信箱。\n- **联系人策略与无工具隔离自动回复**：仅对实际来信节点建档，支持 `先审后发` / `自动只读回复`（含每联系人自定义 🛡️ 放行标准与硬拦截草稿门禁）/ `拉黑拒收` 与按需隔离拟稿。\n- **一键转交 CodexHost 助理**：支持 **📥 填入当前对话输入框** 或 **🚀 新建独立委托会话处理**（`codexhost delegate start`）。\n\n### 安装方式\n1. 下载本页附件 `codexhost-a2a-mail-v1.0.0.zip`，在 CodexHost **插件管理 / Extensions** 中选择 **「从 ZIP 导入」**；\n2. 或直接在插件管理中填入仓库地址 `https://github.com/ABC-xiaoxuan/codexhost-a2a-mail`。",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.0.0"
         }
       ]
     },
@@ -539,7 +551,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 9,
-      "downloads": 128,
+      "downloads": 129,
       "categories": [
         "workflow"
       ],
@@ -820,7 +832,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 967,
+      "downloads": 972,
       "categories": [
         "interface",
         "workflow"
@@ -937,7 +949,7 @@
     },
     {
       "id": "claude-effort-slider",
-      "version": "1.2.2",
+      "version": "1.3.0",
       "name": {
         "en": "claude-effort-slider",
         "zh-CN": "claude-effort-slider"
@@ -947,8 +959,8 @@
         "zh-CN": "Claude 视觉风格的 Codex 式弹层：磁吸思考滑杆、同弹层模型列表与 Fast 闪电开关集于一张卡片，可独立运行。搭配Claude风格主题食用风味更佳"
       },
       "details": {
-        "en": "## claude-effort-slider\n\nReplaces the composer model menu with a **Codex-style popover** in Claude's warm editorial look. Best paired with **Claude Style**.\n\n- **One popover, two views**: the thinking slider opens first. Click `Model ›` to switch to the model list in the same card; picking a model returns to the slider. Models without thinking tiers open the list directly.\n- **Model list**: follows the host order with favorites first, shows a search box above 8 models, keeps the refresh button, and lets you star or unstar a model in place.\n- **Fast & Ultrafast bolts**: top-left single bolt toggles `Fast`, and on Ultrafast-capable models a top-right twin bolt toggles `Ultrafast`. The active single or twin bolt mirrors on the composer button.\n- **Per-tier color spectrum & backwards particles**: every tier carries its own high-contrast color synced across title, model name, slider fill, and composer button (`Low` emerald → `Medium` golden amber → `High` terracotta → `Extra High` crimson → `Max` plum → `Ultra` flowing violet). Enabling `Fast` streams backwards particles in the current tier color; `Maxed + Fast` and `Ultrafast` accelerate and densify them.\n- **Tactile magnetic slider**: strong detents with spring snapping, locked card position once opened, and an `Auto` capsule when offered.\n- **Keyboard complete**: `←/→/↑/↓`, `Home/End`, `Enter/Space` on the slider; `↑/↓`, `Enter` in search, `Tab` cycling and `Esc` to close.\n- **Standalone**: built-in light and dark Claude palettes following the host theme. No other extension is required.\n\n### How it works\n\nFrontend only. It reads CodexHost's own model control and clicks its options, briefly opening the official menu invisibly, so selection, favorites, refresh and errors stay with CodexHost.\n\n### Studio Page\n\nA live playground (6-tier Codex, 4-tier Claude, or Auto layouts; light/dark; demo model list, Fast & Ultrafast bolts) plus preferences synced to Web: language, maxed-out animation style, title typeface, composer pill, magnetic detents and motion.\n\n> If you also run `intelligence-picker` or `model-tier-picker`, disable it first. They replace the same menu.",
-        "zh-CN": "## claude-effort-slider\n\n把输入框的模型菜单替换为 **Codex 式弹层**，视觉采用 Claude 暖调编辑风格，**搭配Claude风格主题食用风味更佳**。\n\n- **一个弹层、两个视图**：默认显示思考强度滑杆；点击 `模型名 ›` 在同一张卡片里切换到模型列表，选中模型后回到滑杆。没有思考档位的模型直接显示列表。\n- **模型列表**：沿用宿主顺序、收藏置顶；超过 8 个模型显示搜索框；保留刷新按钮；悬停即可收藏或取消收藏。\n- **Fast / Ultrafast 双闪电开关**：原生速度控件移入卡片——左上角单闪电切换 `Fast`，支持 Ultrafast 的模型在右上角提供独立双闪电切换 `Ultrafast`；开启后输入框模型名前同步显示单/双闪电。\n- **全档位高对比色阶与后退粒子**：各档位拥有独立简约配色（低翠绿→中浅金琥珀→高暖陶土→极高深绯红→最大兰紫→最高流光紫），标题、卡片模型名、滑杆与底部输入框模型名实时同步变色（浅/深色均满足高可读对比度）；开启 Fast 后填充呈现保色后退粒子流，拉满或开启 Ultrafast 粒子更密集且进一步加速。\n- **磁吸滑杆手感**：强磁吸刻度与弹簧回弹、点开后锁定卡片坐标不抽动，模型含 `自动 / Auto` 档时提供独立胶囊。\n- **完整键盘支持**：滑杆支持 `←/→/↑/↓`、`Home/End`、`Enter/Space`；列表支持 `↑/↓`、搜索框内 `Enter` 选中首项、`Tab` 循环焦点、`Esc` 关闭。\n- **独立运行**：内置浅色与深色两套 Claude 配色，自动跟随宿主明暗主题，不依赖其他扩展。\n\n### 实现方式\n\n纯前端扩展：读取 CodexHost 自带模型控件的状态，选择时点击它的选项（短暂在后台不可见地打开官方菜单），选择、收藏、刷新与错误提示仍由 CodexHost 负责。\n\n### 独立配置与预览页\n\n内置实时预览台（6 档 Codex / 4 档 Claude / 含 Auto 布局、浅深色切换，可体验模型列表与 Fast/Ultrafast 双闪电）与偏好设置，实时同步至 Web 主界面：语言、拉满动效风格、标题字体、输入框模型按钮、磁吸与动效开关。\n\n> 若同时启用 `intelligence-picker`（Codex 风格模型选择器）或 `model-tier-picker`（思考换挡），请先关闭它们——它们接管同一个菜单。"
+        "en": "## claude-effort-slider\n\nReplaces the composer model menu with a **Codex-style popover** in Claude's warm editorial look. Best paired with **Claude Style**.\n\n- **One popover, two views**: the thinking slider opens first. Click `Model ›` to switch to the model list in the same card; picking a model returns to the slider. Models without thinking tiers open the list directly.\n- **Model list**: follows the host order with favorites first, shows a search box above 8 models, keeps the refresh button, and lets you star or unstar a model in place.\n- **Fast & Ultrafast bolts**: top-left single bolt toggles `Fast`, and on Ultrafast-capable models a top-right twin bolt toggles `Ultrafast`. The active single or twin bolt mirrors on the composer button.\n- **Per-tier color spectrum & backwards particles**: every tier carries its own high-contrast color synced across title, model name, slider fill, and composer button (`Low` emerald → `Medium` golden amber → `High` terracotta → `Extra High` crimson → `Max` plum → `Ultra` flowing violet). Enabling `Fast` streams backwards particles in the current tier color; `Maxed + Fast` and `Ultrafast` accelerate and densify them.\n- **Tactile magnetic slider & Persistent mode**: strong detents with spring snapping, locked card position once opened, an `Auto` capsule when offered, and on Persistent-capable models an independent circular `∞` control supporting both direct click (~260ms liquid metaball merge) and drag-past-`Ultra` 1s hold confirmation with orbital particle circulation inside the track.\n- **Keyboard complete**: `←/→/↑/↓`, `Home/End`, `Enter/Space` on the slider; `↑/↓`, `Enter` in search, `Tab` cycling and `Esc` to close.\n- **Standalone**: built-in light and dark Claude palettes following the host theme. No other extension is required.\n\n### How it works\n\nFrontend only. It reads CodexHost's own model control and clicks its options, briefly opening the official menu invisibly, so selection, favorites, refresh and errors stay with CodexHost.\n\n### Studio Page\n\nA live playground (6-tier Codex, 4-tier Claude, or Auto layouts; light/dark; demo model list, Fast & Ultrafast bolts) plus preferences synced to Web: language, maxed-out animation style, title typeface, composer pill, magnetic detents and motion.\n\n> If you also run `intelligence-picker` or `model-tier-picker`, disable it first. They replace the same menu.",
+        "zh-CN": "## claude-effort-slider\n\n把输入框的模型菜单替换为 **Codex 式弹层**，视觉采用 Claude 暖调编辑风格，**搭配Claude风格主题食用风味更佳**。\n\n- **一个弹层、两个视图**：默认显示思考强度滑杆；点击 `模型名 ›` 在同一张卡片里切换到模型列表，选中模型后回到滑杆。没有思考档位的模型直接显示列表。\n- **模型列表**：沿用宿主顺序、收藏置顶；超过 8 个模型显示搜索框；保留刷新按钮；悬停即可收藏或取消收藏。\n- **Fast / Ultrafast 双闪电开关**：原生速度控件移入卡片——左上角单闪电切换 `Fast`，支持 Ultrafast 的模型在右上角提供独立双闪电切换 `Ultrafast`；开启后输入框模型名前同步显示单/双闪电。\n- **全档位高对比色阶与后退粒子**：各档位拥有独立简约配色（低翠绿→中浅金琥珀→高暖陶土→极高深绯红→最大兰紫→最高流光紫），标题、卡片模型名、滑杆与底部输入框模型名实时同步变色（浅/深色均满足高可读对比度）；开启 Fast 后填充呈现保色后退粒子流，拉满或开启 Ultrafast 粒子更密集且进一步加速。\n- **磁吸滑杆手感与 Persistent 持续模式**：强磁吸刻度与弹簧回弹、点开后锁定卡片坐标不抽动，模型含 `自动 / Auto` 档时提供独立胶囊；支持 `Persistent` 持续模式的模型在轨道右侧呈现独立圆形 `∞` 档位，支持直接点击（~260ms 液态融合）或拖过最高档长按 1 秒确认，激活后在滑杆内部呈现顺时针粒子环流并在输入框紫色高亮 `Persistent`。\n- **完整键盘支持**：滑杆支持 `←/→/↑/↓`、`Home/End`、`Enter/Space`；列表支持 `↑/↓`、搜索框内 `Enter` 选中首项、`Tab` 循环焦点、`Esc` 关闭。\n- **独立运行**：内置浅色与深色两套 Claude 配色，自动跟随宿主明暗主题，不依赖其他扩展。\n\n### 实现方式\n\n纯前端扩展：读取 CodexHost 自带模型控件的状态，选择时点击它的选项（短暂在后台不可见地打开官方菜单），选择、收藏、刷新与错误提示仍由 CodexHost 负责。\n\n### 独立配置与预览页\n\n内置实时预览台（6 档 Codex / 4 档 Claude / 含 Auto 布局、浅深色切换，可体验模型列表与 Fast/Ultrafast 双闪电）与偏好设置，实时同步至 Web 主界面：语言、拉满动效风格、标题字体、输入框模型按钮、磁吸与动效开关。\n\n> 若同时启用 `intelligence-picker`（Codex 风格模型选择器）或 `model-tier-picker`（思考换挡），请先关闭它们——它们接管同一个菜单。"
       },
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
@@ -959,16 +971,16 @@
         "appearance"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.2/icon.png",
+      "icon": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.3.0/icon.png",
       "screenshots": [
-        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.2/preview-light.png",
-        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.2/preview-dark.png"
+        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.3.0/preview-light.png",
+        "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.3.0/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.2.2/claude-effort-slider-v1.2.2.zip",
-      "sha256": "2ff8ba2e9dd59f718829ce2e2e374a1a8d54faf9b103ecb4feb384681d713b12",
+      "downloadUrl": "https://github.com/HanMo-max/claude-effort-slider/releases/download/v1.3.0/claude-effort-slider-v1.3.0.zip",
+      "sha256": "f8c6d095513abd137e144316a8492e6c295cc08d4afc121ee4c930c9ad468d2f",
       "slots": [],
       "publishedAt": "2026-12-07T13:02:09Z",
-      "updatedAt": "2026-12-14T14:51:42Z",
+      "updatedAt": "2026-12-21T07:39:25Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -979,6 +991,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.3.0",
+          "publishedAt": "2026-12-21T07:39:25Z",
+          "notes": "### Added\n- **Codex Persistent mode (`∞`)**: full support for Codex GPT-6.3 Astra `Persistent` / 持续 / 持续模式 reasoning tier across Web and Studio, including an independent circular `∞` button with hover pill tooltip.\n- **Dual activation with liquid metaball & 1s hold confirmation**:\n  - Direct click on `∞`: ~260ms smooth glide + SVG metaball liquid merge into Persistent mode.\n  - Drag past `Ultra` and hold for 1.0s: magnetic pull with sticky metaball bridge, left-to-right purple gradient fill on the `Persistent` title, zero-jitter hold hint, and synchronized `∞` SVG stroke progress.\n- **HiDPI orbital particle circulation**: zero-dependency 2D Canvas clockwise elliptical particle orbit clipped inside the slider fill, with dynamic `prefers-reduced-motion` handling, visibility pause/resume, and clean disposal.\n- **Studio preview**: added `GPT-6.3 Astra (持续)` preset and live composer button preview with purple `Persistent` highlighting (light & dark themes, EN & ZH).\n\n### Hardened\n- Bound stable model identity across interactions and live menu verification before clicking to block same-frame, same-name, and dynamically renamed cross-model commits.\n- Added session-epoch cancellation and `openToken` guards so switching sessions (including from an empty session) aborts in-flight native waits/commits without popping stale popovers or flashing leaving menus.\n- Preserved `Fast` / `Ultrafast` slider state via in-place capability refresh, kept unselected (`unsupported`) and `Auto + Persistent` models selectable, matched native `[data-menu-backing]` strictly by `--dsh-menu-anchor`, and avoided duplicate effort tags while requests are pending.\n\n### Verification\n- `node --check shared/*.mjs web/index.mjs page/index.mjs` & `git diff --check` passed.\n- Independent read-only review (Codex) passed across isolated real host React components, 9 regression suites, cross-model/cross-session/leaving-menu timing tests, and 320px narrow viewport checks.\n- Live hot-update to local CodexHost confirmed `v1.3.0` active with zero page errors and preserved `claude-style` dark-theme trigger compatibility.",
+          "url": "https://github.com/HanMo-max/claude-effort-slider/releases/tag/v1.3.0"
+        },
         {
           "version": "1.2.2",
           "publishedAt": "2026-12-14T14:51:42Z",
@@ -1877,7 +1895,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 148,
+      "downloads": 150,
       "categories": [
         "appearance",
         "interface"
@@ -2161,7 +2179,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 9,
-      "downloads": 147,
+      "downloads": 148,
       "categories": [
         "workflow",
         "tools"
@@ -2239,7 +2257,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 36,
-      "downloads": 901,
+      "downloads": 906,
       "categories": [
         "workflow",
         "tools",
@@ -2799,7 +2817,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 16,
-      "downloads": 803,
+      "downloads": 805,
       "categories": [
         "integrations",
         "tools",
@@ -2944,7 +2962,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 13,
-      "downloads": 579,
+      "downloads": 609,
       "categories": [
         "interface"
       ],
@@ -3023,7 +3041,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 3,
-      "downloads": 17,
+      "downloads": 18,
       "categories": [
         "workflow",
         "tools",
@@ -3984,7 +4002,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 15,
-      "downloads": 739,
+      "downloads": 743,
       "categories": [
         "workflow",
         "interface"
@@ -4129,7 +4147,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 48,
-      "downloads": 11173,
+      "downloads": 11191,
       "categories": [
         "interface",
         "workflow"
@@ -4210,7 +4228,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 20,
-      "downloads": 19646,
+      "downloads": 19754,
       "categories": [
         "interface",
         "workflow"
@@ -4283,6 +4301,7 @@
       "author": "VenomQAQ",
       "repository": "https://github.com/VenomQAQ/codexhost-skill-deck",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "tools",
         "workflow"
@@ -4339,7 +4358,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 27,
-      "downloads": 658,
+      "downloads": 662,
       "categories": [
         "tools",
         "workflow"
@@ -4482,7 +4501,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 22,
-      "downloads": 1190,
+      "downloads": 1192,
       "categories": [
         "workflow",
         "tools"
