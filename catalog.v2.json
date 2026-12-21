@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T18:42:47.863Z",
+  "generatedAt": "2026-12-21T19:02:04.688Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1338,6 +1338,7 @@
       "author": "doubleauu",
       "repository": "https://github.com/doubleauu/codex-account-waker",
       "stars": 0,
+      "downloads": 2,
       "categories": [
         "workflow",
         "tools"
@@ -3603,7 +3604,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 7,
-      "downloads": 17,
+      "downloads": 18,
       "categories": [
         "workflow"
       ],
