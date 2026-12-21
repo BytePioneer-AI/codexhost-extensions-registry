@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T08:59:09.082Z",
+  "generatedAt": "2026-12-21T09:10:10.652Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1457,6 +1457,54 @@
       ]
     },
     {
+      "id": "daymark-calendar",
+      "version": "1.0.0",
+      "name": {
+        "en": "Daymark · Google Calendar",
+        "zh-CN": "此刻 · Google 日历"
+      },
+      "description": {
+        "en": "Current event, time left and what’s next, with local thread shortcuts. Read-only Google Calendar. Use a private iCal address or your own Desktop OAuth client.",
+        "zh-CN": "对话旁显示当前日程、剩余时间和下一项，可绑定本机会话与续接笔记。只读 Google 日历，支持 iCal 私密网址或桌面 OAuth。"
+      },
+      "details": {
+        "en": "A movable agenda on Desktop and Web, not a chat bot. Connect on the Host computer. The local backend keeps credentials and shortcuts in a private file. Connected clients can see event titles, times and your optional notes. No transcript access.",
+        "zh-CN": "桌面端和 Web 上的可移动日程卡。首次使用在 Host 电脑授权，也可先预览。凭据和绑定保存在 Host 私有文件；连接该 Host 的客户端可看到日程标题、时间与手填笔记。不读取聊天记录，不发送消息。"
+      },
+      "author": "Daymark contributors",
+      "repository": "https://github.com/World-controller/daymark-calendar",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "integrations"
+      ],
+      "trustTier": "community",
+      "downloadUrl": "https://github.com/World-controller/daymark-calendar/releases/download/v1.0.0/daymark-calendar-1.0.0.zip",
+      "sha256": "fd7be3d3c1d64c99f7ad5f565cbe29cbf61081995565b0b11646cb0d093833d8",
+      "slots": [],
+      "publishedAt": "2026-12-21T08:25:08Z",
+      "updatedAt": "2026-12-21T08:25:08Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "desktop": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-21T08:25:08Z",
+          "notes": "## 此刻 · Daymark Calendar\n\nDownload **daymark-calendar-1.0.0.zip** below and import it in CodexHost Plugins. No npm installation required. Tested against CodexHost 0.52.0.\n\n- See the current event, time left, upcoming work and idle gaps without chat notifications.\n- Connect on your own Host using a Google Calendar secret iCal address (no developer account needed), or a Desktop OAuth client with read-only event access.\n- Link a local thread and record where to resume. Credentials and mappings stay on the Host.\n\n下载下方插件 ZIP（不是 Source code），从 CodexHost 插件中心导入。可先点「看示例」。在运行 Host 的电脑上连接，只在临时本机表单填写日历私密网址，切勿发到聊天或 Issue。共享 Host 的已授权客户端可见日程与备注。\n\n[Setup](https://github.com/World-controller/daymark-calendar#readme) · [Privacy](https://github.com/World-controller/daymark-calendar/blob/main/PRIVACY.md)\n\nCommunity extension; not affiliated with Google. Original code MIT; bundled ical.js under MPL-2.0.",
+          "url": "https://github.com/World-controller/daymark-calendar/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
       "id": "dothings",
       "version": "1.3.3",
       "name": {
@@ -2257,7 +2305,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 36,
-      "downloads": 906,
+      "downloads": 907,
       "categories": [
         "workflow",
         "tools",
@@ -4501,7 +4549,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 22,
-      "downloads": 1192,
+      "downloads": 1193,
       "categories": [
         "workflow",
         "tools"
