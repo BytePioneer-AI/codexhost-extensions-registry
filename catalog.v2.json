@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T12:30:11.758Z",
+  "generatedAt": "2026-12-22T15:57:09.044Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -282,7 +282,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 406,
+      "downloads": 407,
       "categories": [
         "workflow",
         "tools"
@@ -551,7 +551,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 9,
-      "downloads": 133,
+      "downloads": 135,
       "categories": [
         "workflow"
       ],
@@ -629,7 +629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 942,
+      "downloads": 943,
       "categories": [
         "analytics",
         "interface"
@@ -832,7 +832,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 1000,
+      "downloads": 1004,
       "categories": [
         "interface",
         "workflow"
@@ -1039,7 +1039,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 18,
-      "downloads": 548,
+      "downloads": 549,
       "categories": [
         "appearance",
         "interface"
@@ -1193,7 +1193,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 2,
-      "downloads": 55,
+      "downloads": 56,
       "categories": [
         "appearance",
         "interface"
@@ -1962,7 +1962,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 9,
-      "downloads": 85,
+      "downloads": 86,
       "categories": [
         "tools",
         "workflow"
@@ -2310,7 +2310,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 9,
-      "downloads": 161,
+      "downloads": 162,
       "categories": [
         "workflow",
         "tools"
@@ -2372,7 +2372,7 @@
     },
     {
       "id": "group-task-board",
-      "version": "1.7.1",
+      "version": "1.8.0",
       "name": {
         "en": "Group Task Board (MCP)",
         "zh-CN": "群聊任务协同看板 (MCP)"
@@ -2388,24 +2388,24 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 36,
-      "downloads": 964,
+      "downloads": 989,
       "categories": [
         "workflow",
         "tools",
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.7.1/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.8.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.7.1/screenshot-sidebar.png",
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.7.1/screenshot-detail.png",
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.7.1/screenshot-page.png"
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.8.0/screenshot-sidebar.png",
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.8.0/screenshot-detail.png",
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.8.0/screenshot-page.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.7.1/group-task-board-v1.7.1.zip",
-      "sha256": "3233021c06ce4cfcf2deb791c6047a2f307260dd283a620df36f33eed946d265",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.8.0/group-task-board-v1.8.0.zip",
+      "sha256": "925e68b8baf3dacc05de51cb830c844d477048a5c7907e02959c7acce9772239",
       "slots": [],
       "publishedAt": "2026-12-05T17:24:29Z",
-      "updatedAt": "2026-12-22T08:41:09Z",
+      "updatedAt": "2026-12-22T14:42:36Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2417,6 +2417,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.8.0",
+          "publishedAt": "2026-12-22T14:42:36Z",
+          "notes": "## v1.8.0 — 对照 CodexHost v0.55.0 源码修正协作行为\n\n### 修正\n- **任务文字不再误唤醒他人**：标题、备注或派发留言中的成员链接和 `@!成员` 会转为普通文字，派单只唤醒目标成员。邮箱和 `@types/node` 这类包名保持原样。\n- **空闲判断**：刚完成一轮工作的成员现在会计为空闲，并出现在空闲候选人中；上一轮执行失败的成员会单独标出。\n- **待唤醒感知**：宿主不会把待唤醒队列写入群文件，v1.7.0 的读取始终为空。现改为根据尚未送达的群消息推断，避免向已在排队的成员重复派发。\n- **CH Web 页内跳转**：用手机或其他电脑打开管理页时，「过程 ↗」「打开群聊 ↗」在当前浏览器内跳转，不再到宿主电脑上弹出窗口。\n- **接力上限**：`relayHopLimit: 0` 按宿主语义视为不限次数。\n\n### 说明\n- 待唤醒状态为推断结果。某条唤醒刚被取消时，该成员最多会多显示 2 分钟忙碌。\n- 看板数据无需迁移。\n\n### 资产校验\n- 插件包：`group-task-board-v1.8.0.zip`（631041 bytes，SHA-256: `925e68b8baf3dacc05de51cb830c844d477048a5c7907e02959c7acce9772239`）\n- 38/38 单元测试通过，`npm run pack` 的 v0.55 Schema 门禁通过；打包产物已在隔离环境中用浏览器实测成员状态、派单与跳转。",
+          "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.8.0"
+        },
         {
           "version": "1.7.1",
           "publishedAt": "2026-12-22T08:41:09Z",
@@ -2440,12 +2446,6 @@
           "publishedAt": "2026-12-16T08:47:28Z",
           "notes": "## v1.5.0 — 适配最新版 CodexHost (v0.45–v0.48+) / Latest CodexHost Compatibility\n\n### 核心更新（中文）\n\n- **成员重置/重绑会话兼容（`formerThreadIds`）**：支持 CodexHost v0.40+ 群成员原地重置（`groups/member/reset`）与重绑（`groups/member/rebind`）后的四级优先级归属识别（活跃当前会话 → 活跃历史 `formerThreadIds` → 已移出当前会话 → 已移出历史 `formerThreadIds`），避免打开历史会话时掉出群看板；`GroupTaskDispatcher` 在检测到成员 `threadId` 变更时自动重置空闲稳定计时器，防止重置瞬间误派发。\n- **远端镜像群与远端 Peer 成员防碰撞隔离**：自动识别并过滤远端镜像群（`remote`）以及远端 Peer 成员（`hostId` / `remote`），在本机线程归属、实时活动态（`ctx.activity.read()`）与空闲候选人计算中跳过远端 `threadId`，杜绝跨机碰撞；同步兼容最高 `256 KiB` 共享群记忆上限与 `formerSeatHistoryVersion` 元数据。\n- **实时群聊快照推送（`api.threads.watchGroups`）**：CH Web 右侧栏接入 CodexHost v0.47.1+ `api.threads.watchGroups` 实时推送订阅（120ms 防抖静默刷新），建群、改名、增删成员、切换领队或重置成员会话即时生效，老版本宿主平滑降级。\n- **右侧栏直达定位（`context.params` / `context.onParamsChange`）**：支持通过 `api.rightSidebar.openTab(\"task-board\", { params: { roomId, taskId } })` 直达指定群聊或任务详情（兼容 UUID、`#shortId` 与 `group:<uuid>` 引用）；设置弹窗改动同步后即时静默刷新已挂载视图。\n- **跨端主题与深色表单同步（`api.colorScheme` / `api.onColorSchemeChange`）**：跨群管理页显式订阅宿主亮/暗主题与 `api.hostTarget`，同步 `data-color-scheme` 与 `color-scheme`（采用跨浏览器安全选择器），并在右侧栏与管理页补充原生表单 `color-scheme: inherit` 消除深色下拉框白底问题。\n- **发布级静态安全与契约校验门禁**：升级 `scripts/pack.mjs`，自动校验版本一致性（`manifest.json` / `package.json` / `SERVER_INFO.version`）、图片魔数与官方体积上限、运行时静态安全扫描与 CSS 约束。\n\n### Highlights (English)\n\n- **Member Reset / Rebind Support (`formerThreadIds`)**: 4-tier priority resolution for active/removed current and former thread IDs across backend RPCs and MCP tools, plus automatic idle-stability window reset in `GroupTaskDispatcher` when a member's `threadId` changes.\n- **Remote Room & Peer Isolation**: Excludes remote-mirrored rooms and skips remote Peer members (`hostId` / `remote`) during local thread matching, live activity lookup, and idle-candidate selection to prevent cross-host `threadId` collisions.\n- **Real-Time Group Sync (`api.threads.watchGroups`)**: Subscribes to CodexHost v0.47.1+ real-time group updates in the right sidebar with 120ms debounced silent refresh (graceful fallback on older hosts).\n- **Right-Sidebar Deep Linking (`context.params` / `context.onParamsChange`)**: Supports opening directly into a target `roomId`/`scopeId` and `taskId` (`#shortId` or UUID), plus silent refresh after settings sync.\n- **Explicit Cross-Platform Theme Sync (`api.colorScheme` / `api.onColorSchemeChange`)**: Syncs `data-color-scheme`, `color-scheme`, and `api.hostTarget` across Shadow DOM and sidebar views with cross-browser CSS selectors and dark-mode native form controls.\n- **Release-Grade Packaging Gate**: Enforces manifest/package/MCP version parity, official image & style size budgets, and static security checks during `npm run pack`.\n\n### 校验与资产（Verification & Assets）\n\n- **Tests**: `npm test` — 20/20 passed\n- **Package**: `group-task-board-v1.5.0.zip` (`617,578` bytes)\n- **SHA-256**: `d51fd52fcad2b7e528864db7ef8717858244e86cbccd49de0142e3cc083be187`\n- **License**: `LGPL-3.0-only`",
           "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.5.0"
-        },
-        {
-          "version": "1.4.0",
-          "publishedAt": "2026-12-15T03:23:52Z",
-          "notes": "## 本次更新\n\n- 群聊侧栏和单群指挥台支持按任务编号、负责人、多关键词、进展、详情及产物标签或路径搜索，兼容状态与成员筛选。\n- 「清理已结束」仅清理当前筛选结果中的已完成和已取消任务，加入数量提示、二次确认及看板版本校验。\n- 同一任务的多人编辑、删除、撤销和跨群快捷操作加入任务修订检查，冲突时保留可复制的详情草稿。\n- 本地 MCP 的 `group_task_list` 增加 `query`、`limit`、`offset` 和分页元数据，更新与删除兼容可选 `expectedRevision`。\n- 修复同名成员筛选、切群状态残留和损坏看板文件被覆盖的问题。\n\n## 许可与兼容\n\n- 自本版本起采用 **LGPL-3.0-only**，安装包包含完整 `LICENSE` 和 `licenses/COPYING.txt`。原作者版权和原 MIT 许可保留于 `licenses/LICENSE-MIT.txt`，既有 MIT 版本继续遵循原许可。\n- 旧任务的 `revision` 在读取时默认为 `0`，无需迁移。旧 MCP 调用可继续省略新参数，省略 `expectedRevision` 时不检查写入冲突。\n- 保持默认人工协作与按需自动派发设置，未增加权限或依赖。\n\n## 安装与验证\n\n在 CodexHost 插件中心刷新并更新「群聊任务协同看板 (MCP)」，或下载本页的 `group-task-board-v1.4.0.zip` 后本地导入。\n\n源码测试和实际 ZIP 内代码测试各 **16/16 通过**，涵盖搜索、筛选清理、编辑冲突、草稿保留、旧数据、损坏文件保护、MCP、群聊联动与派发。实际 ZIP 的 CRC、文件路径、许可文本及全部 25 个文件与源码逐字节核对通过。使用临时目录与模拟群聊完成验证，未在用户的真实 CodexHost 环境安装或操作群聊。\n\n安装包大小为 **613095 bytes**，SHA-256 为 `ca314f535563ee98f864c12e95ad417dd1484d14e871a8910abbda5dade10ad7`。\n\n## English\n\nSearch tasks by ID, owner and keywords in the sidebar, the room board and local MCP. Cleanup respects the visible filters and checks the board version. Task revisions protect concurrent edits, with copyable drafts after a conflict. MCP adds pagination and optional revision checks while preserving existing calls. Existing task files remain readable without migration.\n\nThis release uses **LGPL-3.0-only** and includes the complete LGPLv3 and GPLv3 texts. The prior MIT notice is preserved. Source and packaged-code tests each pass **16/16** in isolated temporary storage. No installation or live group operation was performed on the user's device.",
-          "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.4.0"
         }
       ],
       "featured": true,
@@ -2948,7 +2948,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 17,
-      "downloads": 833,
+      "downloads": 848,
       "categories": [
         "integrations",
         "tools",
@@ -3093,7 +3093,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 14,
-      "downloads": 689,
+      "downloads": 696,
       "categories": [
         "interface"
       ],
@@ -3156,7 +3156,7 @@
     },
     {
       "id": "next-prompt",
-      "version": "1.3.0",
+      "version": "1.5.0",
       "name": {
         "en": "Next Prompt Suggestions",
         "zh-CN": "下一步输入建议"
@@ -3166,8 +3166,8 @@
         "zh-CN": "每轮 AI 回复结束后自动基于上下文在输入框上方生成下一步输入建议（默认单条展示 + 1/3 切换，可切多胶囊），直接复用本机 CLI 工具。"
       },
       "details": {
-        "en": "Automatically observes when an AI turn completes while the Web composer is empty, reads recent conversation messages and tool activity via same-origin CodexHost session APIs, and generates 1–3 concise follow-up prompts using your existing local CLI tool (following the active session's harness across Antigravity (agy), Claude Code, Codex, and OpenCode with automatic fallback and optional local heuristic fallback). Defaults to a clean single-suggestion switcher (1/3) so the top suggestion shows in full without clutter—press Tab to accept, Shift+Tab or ‹/› to cycle through all 3, Cmd/Ctrl+Click to send immediately, or switch to multi-pill list mode in settings.",
-        "zh-CN": "当 AI 这一轮回复结束且输入框为空时，自动读取当前会话的近期对话与工具活动，复用本机已登录的 CLI 工具（默认跟随当前会话类型自动匹配 Antigravity (agy) / claude / codex / opencode，支持自动回退与可选离线/超时本地兜底）生成 1–3 条精炼的下一步追问建议。默认采用清爽的单条切换模式（先出第 1 条完整文案，不满意按 Shift+Tab 或点 ‹ 1/3 › 切换全部 3 条），空输入框按 Tab 一键采纳当前条、Cmd/Ctrl+单击直接发送，也可在设置里切回全部平铺展示。"
+        "en": "Automatically observes when an AI turn completes while the Web composer is empty, reads layered dialogue history, real read-only git workspace status, and key tool activity via same-origin CodexHost APIs, detects conversation scenes (code edits, debugging, planning, docs, Q&A) to eliminate boilerplate clichés, and generates 1–3 concise, context-anchored follow-up prompts using your existing local CLI tool (Antigravity agy / Claude Code / Codex / OpenCode / Gemini / Cursor Agent) or streaming local HTTP endpoint (first-pill instant display). Supports highlighted-excerpt follow-ups, partial-draft completion (Alt+G), one-off custom steering, batch undo history (Alt+Z), per-project pinned prompts & preference hints, scene-adaptive directed refresh, append chaining (Shift+Click / +), lazy background trigger, and usage diagnostics.",
+        "zh-CN": "当 AI 这一轮回复结束且输入框为空时，分层保留近期完整对话、真实只读 Git 工作区状态与关键工具活动，自动识别 6 类对话场景（报错排查 / 方案拍板 / 代码修改 / 架构规划 / 文档整理 / 日常问答）告别固定套话，复用本机已登录 CLI（Antigravity agy / claude / codex / opencode / gemini / cursor-agent）或流式本地 HTTP 端点（首条秒出）生成 1–3 条锚定上下文的下一步建议。支持划词定向追问、草稿半句续写（Option/Alt+G）、临时一句话定向换一批、换一批历史回退（Option/Alt+Z）、按项目隔离的固定指令与偏好规则、后台标签页懒触发省额度与引擎/场景用量看板。"
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
@@ -3179,17 +3179,17 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.3.0/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.0/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.3.0/preview-light.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.3.0/preview-dark.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.3.0/preview-mobile.png"
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.0/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.0/preview-dark.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.0/preview-mobile.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.3.0/codexhost-next-prompt-v1.3.0.zip",
-      "sha256": "dda17681443b7a5f052a34cd367d8d5b010b5458a5650382fdee4848b50c8e0e",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.0/codexhost-next-prompt-v1.5.0.zip",
+      "sha256": "388364c5c96235d39f827ca7a26fa4c65a6ddbd5987b39ef5d9580c6b5c8feff",
       "slots": [],
       "publishedAt": "2026-12-20T12:59:40Z",
-      "updatedAt": "2026-12-21T01:39:09Z",
+      "updatedAt": "2026-12-22T13:06:20Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -3199,6 +3199,18 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.5.0",
+          "publishedAt": "2026-12-22T13:06:20Z",
+          "notes": "## Highlights（核心亮点）\n\n- **划词定向追问（Selection-Aware Suggestions）**：在对话区选中 AI 回复中的任意 4~800 字片段，点击浮出的 **`✨ 追问`** 浮标（或按 **`Option/Alt + G`**），仅围绕选中内容生成 3 条精准追问/修改指令（带 `划词` 标识，不干扰复制、不覆盖整轮缓存）。\n- **真实 Git 工作区状态感知**：基于当前会话目录只读执行极速 `git status --porcelain=v1 -b`（350ms 兜底 + 8 秒短缓存），实时识别真实改动文件、合并冲突与未推送提交——工作区干净时绝不误推 `git commit`，有合并冲突时优先提示解冲突。\n- **本地 HTTP 流式“首条秒出”（Streaming First-Pill）**：`local-http` 默认开启 SSE / NDJSON 流式增量解析（不支持自动无感回退整包），第 1 条建议闭合即刻上屏，第 2、3 条后台静默补齐。\n- **「换一批」历史回退（`↶` / `Option/Alt + Z`）**：本轮保留最近 3 批生成记录，点完 `↻` 后悔时零成本秒切回上一批建议。\n- **临时“一句话定向换一批”（Quick Steer）**：在 `↻` 方向浮层底部输入临时方向（如「偏性能」「用英文」）回车即一次性定向重生成，用完即焚不污染设置。\n- **按项目/仓库隔离的固定指令 & 偏好规则**：`★` 抽屉分区展示「当前项目常用」与「全局通用」，支持按项目星标收藏与独立维护项目专属偏好提示。\n- **后台标签页懒触发 + 诊断用量看板**：新增可选 `lazyBackgroundTrigger` 后台懒触发省额度开关；诊断页升级展示**今日调用次数、各引擎成功率、各对话场景首条命中率**。\n- **Bug Fix**：显式选项与追问提取前统一剥离 Markdown 围栏代码块并收紧字母选项正则，根治 Mermaid 流程图等代码块内容被误识别为候选选项的问题。\n\n---\n\n## Verification\n- Automated tests: **32/32 passed** (`npm test`).\n- Marketplace sync: dispatched to CodexHost Extensions Marketplace (`ext-stats.chost.dev/sync`).",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.5.0"
+        },
+        {
+          "version": "1.4.0",
+          "publishedAt": "2026-12-22T12:39:13Z",
+          "notes": "## Highlights（核心亮点）\n\n- **分层上下文采样（告别工具调用挤掉对话）**：前后端优先保留最近多轮完整的「用户 ↔ AI」对话主线，再将关键工具调用与报错去重折叠穿插，彻底避免连续读改文件把用户的真实需求挤出上下文窗口。\n- **6 类对话场景自动识别 + 反套话锚定**：自动区分「报错排查 / 方案拍板 / 代码修改 / 架构规划 / 文档整理 / 日常问答」场景，非代码场景彻底屏蔽 `git commit` / 跑单测等无关套话；本地预览与兜底也会动态锚定具体改动文件名、报错关键词与 AI 末尾待办项。\n- **会话级排重 & 换一批提温 + 偏好学习净化**：点 `↻` 自动携带当前已展示建议作为排除项并提高采样多样性，跨轮也会避开刚被忽略的重复话术；本地兜底点击不再污染真实措辞样例，代码类偏好不再串味到非代码场景。\n- **草稿续写 / 半句补全（`Option/Alt + G` 或底栏高亮 `✨`）**：在输入框敲了半句话（≥ 2 字）时一键结合对话上下文补全/润色 1–3 条完整指令（带 `续写` 标识，按 `Tab` 一键替换草稿，继续打字或按 `Esc` 立即收起，不覆盖普通会话缓存）。\n- **场景化动态「定向换一批」菜单（悬停 / 右键 `↻`）**：\n  - 代码 / 排障场景：**🧪 偏向测试验证 / 🔍 偏向边界深挖 / 🚀 偏向提交收尾 / 💡 换个思路/替代方案**；\n  - 规划 / 文档 / 问答场景：**🔎 深挖细节与原理 / 💡 换个思路/替代方案 / 🧭 收敛定稿与落地 / 🔍 挑刺与风险审查**。\n\n---\n\n## Verification\n- Automated tests: **29/29 passed** (`npm test`).\n- Marketplace sync: dispatched to CodexHost Extensions Marketplace (`ext-stats.chost.dev/sync`).",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.4.0"
+        },
         {
           "version": "1.3.0",
           "publishedAt": "2026-12-21T01:39:09Z",
@@ -3216,18 +3228,6 @@
           "publishedAt": "2026-12-21T01:18:42Z",
           "notes": "## Fixes & Edge-Case Hardening\n\n- **Lexical selection sync & desktop focus retention**: Dispatches `selectionchange` after restoring the DOM range inside `contenteditable` before `paste`, and prevents desktop `mousedown` on pill/send buttons from blurring Lexical prior to click.\n- **Post-paste settle guard**: Adds a `180ms` settle window for async `contenteditable` editors so `Tab` `keyup` / `MutationObserver` never flash the bar back open before Lexical commits its microtask update (while clearing immediately on real user `input` events).\n- **Mobile & slow-React quick-send retry**: Retries clicking the enabled Send button across one extra frame after Lexical paste before falling back to keyboard submission (using `ctrlKey: true` on coarse-pointer mobile devices where plain `Enter` inserts a newline).",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.1.2"
-        },
-        {
-          "version": "1.1.1",
-          "publishedAt": "2026-12-21T01:16:16Z",
-          "notes": "## Bug Fix\n\n- **Eliminate duplicate text on `Tab` / click in CodexHost's Lexical composer**: Replaced the `execCommand` + synchronous `textContent` fallback (which caused Lexical to commit both its async `beforeinput` update and the direct DOM mutation) with CodexHost's native `ClipboardEvent(\"paste\")` plain-text insertion path (`PASTE_COMMAND`), strictly single-shot with `beforeinput` `defaultPrevented` guard and IME / key-repeat protection on `Tab`.",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.1.1"
-        },
-        {
-          "version": "1.1.0",
-          "publishedAt": "2026-12-21T00:56:20Z",
-          "notes": "## Improvements & Fixes\n\n- **Composer Esc Dismiss**: Pressing `Esc` directly from a focused empty composer now dismisses the suggestion bar and cancels any in-flight loading/refining job.\n- **Progressive Preview Continuity & Race Fixes**:\n  - Switching away and back while an AI job is still refining now preserves the active local preview instead of regressing to a skeleton.\n  - Accepting or sending a preview suggestion immediately cancels the background refining job so stale results cannot overwrite the session cache.\n  - Added mid-swipe upgrade guard so incoming AI results never swap a suggestion out from under your finger during a touch drag.\n- **Mobile Ghost Mode & Popover Polish**: Added full `<= 640px` responsive two-row layout for Ghost Text mode and automatic outside-tap/scroll/5s dismissal for mobile long-press popovers.\n- **Choice Extraction, Diagnostics & Analytics**: Improved Markdown heading/bold option parsing (`### 1. **...**`, `- **Option A**`), added a **Reset stats** button in the Diagnostics page, added compact multi-provider failure tooltips (`triedSummary`), and fixed feedback index tracking on `Tab` / `Alt+1/2/3`.",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.1.0"
         }
       ]
     },
@@ -3720,7 +3720,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 6,
-      "downloads": 211,
+      "downloads": 212,
       "categories": [
         "workflow",
         "tools"
@@ -4149,7 +4149,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 16,
-      "downloads": 764,
+      "downloads": 767,
       "categories": [
         "workflow",
         "interface"
@@ -4288,7 +4288,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 4,
-      "downloads": 56,
+      "downloads": 57,
       "categories": [
         "interface"
       ],
@@ -4353,7 +4353,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 49,
-      "downloads": 11284,
+      "downloads": 11289,
       "categories": [
         "interface",
         "workflow"
@@ -4434,7 +4434,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 21,
-      "downloads": 21406,
+      "downloads": 21745,
       "categories": [
         "interface",
         "workflow"
@@ -4566,7 +4566,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 28,
-      "downloads": 705,
+      "downloads": 710,
       "categories": [
         "tools",
         "workflow"
@@ -4613,18 +4613,18 @@
     },
     {
       "id": "smart-file-actions",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "name": {
         "en": "Smart File Actions & Path Copy",
         "zh-CN": "智能文件直开与路径复制"
       },
       "description": {
-        "en": "Customizable per-type click actions for chat file links (System Default / Reveal in Folder / Sidebar), a clean context menu (files: Open/Reveal, Copy Path, Copy File; web links: Open, Copy Link), and automatic path expansion on partial-selection copy.",
-        "zh-CN": "按文件类型自由定制点击行为（默认应用直开 / 定位到文件夹 / 侧栏预览），极简右键菜单（文件：打开或定位 / 复制路径 / 复制文件；网页：默认浏览器打开 / 复制链接），并在划选复制包含路径超链接的文字时自动展开完整本地路径。"
+        "en": "Customizable per-type click actions for chat file links (Images open in the built-in Lightbox & Annotator with automatic Default App fallback; Documents open in OS Default App; Code reveals in Folder), clean context menus, and automatic path expansion on copy.",
+        "zh-CN": "按文件类型自由定制点击行为（图片默认走客户端内置看图与标注弹窗、文档默认应用直开、代码定位文件夹），极简互补右键菜单，并在划选复制包含路径超链接的文字时自动展开完整本地路径。"
       },
       "details": {
-        "en": "Designed for desktop users who prefer OS-native file handling over narrow sidebars, with fully customizable per-category rules for sharing:\n- **Per-category click routing**: Independently choose Open with Default App, Reveal in Folder, or Native Sidebar for 14 categories plus custom extension overrides.\n- **Minimal complementary context menu**: Files show 3 actions (Open vs Reveal, Copy Path, Copy File); web links show 2 actions (Open in Default Browser, Copy Link).\n- **Smart copy path expansion**: Selecting even a single character of a path hyperlink automatically expands the full local path into the copied plain text.",
-        "zh-CN": "专为不喜欢右侧栏反复打断排版的桌面用户设计，同时保留全套可自由切换的分类规则供分享使用：\n- **按类型自由配置点击行为**：图片、音频、视频、文本/办公文档、HTML、可执行程序、批处理、安装包（APK 等）、脚本、代码/配置、3D 工程、压缩包、文件夹与网址均可独立选择「默认应用打开 / 定位到文件夹 / 原版侧栏预览」，并支持按后缀自定义覆盖（如 `.log=open, .md=reveal`）。\n- **极简互补右键菜单**：文件右键只留 3 项——自动与默认点击互补的「在默认应用中打开 / 定位到所在文件夹」、「复制路径」与「复制文件（写入系统文件剪贴板，可直接粘贴实体文件）」；网页右键只留「在默认浏览器打开」与「复制链接」。\n- **复制自动解析路径超链接**：划选正文时只要带上路径超链接里哪怕 1 个字，复制出来的纯文本会自动把完整本地路径解析进去（文件名直接展开为完整路径，中文描述则保留文字并附带完整路径）。\n- **脱离宿主进程作业组**：Windows 下启动 `.exe` / `.cmd` / `.bat` 与默认应用均脱离宿主进程树，重启客户端不误关已打开的程序。"
+        "en": "Designed for desktop users who prefer fast native workflows over narrow sidebars, with fully customizable per-category rules:\n- **Per-category click routing**: Images default to the built-in Lightbox & Annotator (with automatic OS Default App fallback on older hosts or unsupported formats like `.heic`/`.tiff`); 14 categories plus custom extension overrides.\n- **Clean complementary context menu**: Quick external open, folder reveal, Copy Path, and Copy File actions without clutter.\n- **Smart copy path expansion**: Selecting even a single character of a path hyperlink automatically expands the full local path into the copied plain text.",
+        "zh-CN": "专为不喜欢右侧栏反复打断排版的桌面用户设计，同时保留全套可自由切换的分类规则供分享使用：\n- **按类型自由配置点击行为**：图片默认秒开客户端「内置看图与标注」弹窗（可缩放、平移、圈画标注并按左右键翻看上下文；若旧版客户端不支持或遇 `.heic`/`.tiff` 等格式自动回退系统默认看图软件）；音频、视频、文档、本地 HTML、文件夹与 `.exe`/`.cmd`/`.bat` 默认直开或直启；安装包、脚本、代码、3D 工程、压缩包等默认定位到文件夹，并支持按后缀自定义覆盖（如 `.log=open, .png=open`）。\n- **极简互补右键菜单**：图片内置看图模式下右键提供「默认应用打开 / 定位文件夹 / 复制路径 / 复制文件」；其余文件只留 3 项互补操作；网页只留「默认浏览器打开 / 复制链接」。\n- **复制自动解析路径超链接**：划选正文时只要带上路径超链接里哪怕 1 个字，复制出来的纯文本会自动把完整本地路径解析进去（文件名直接展开为完整路径，中文描述则保留文字并附带完整路径）。\n- **脱离宿主进程作业组**：Windows 下启动 `.exe` / `.cmd` / `.bat` 与默认应用均脱离宿主进程树，重启客户端不误关已打开的程序。"
       },
       "author": "nisekoe",
       "repository": "https://github.com/nisekoe/codexhost-ext-smart-file-actions",
@@ -4635,12 +4635,12 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/nisekoe/codexhost-ext-smart-file-actions/83454842922ec3e291c0d0ddca4147357592d3ea/assets/icon.png",
-      "downloadUrl": "https://github.com/nisekoe/codexhost-ext-smart-file-actions/releases/download/v1.2.1/smart-file-actions-v1.2.1.zip",
-      "sha256": "c037dce276ff210018fcd9654927851dfbe852b2602ad7e5ffbf29fc175b0bbc",
+      "icon": "https://raw.githubusercontent.com/nisekoe/codexhost-ext-smart-file-actions/54b0cf031d79cc081b3da42f6b1eeadafeacedc3/assets/icon.png",
+      "downloadUrl": "https://github.com/nisekoe/codexhost-ext-smart-file-actions/releases/download/v1.3.0/smart-file-actions-v1.3.0.zip",
+      "sha256": "3ea4667bc3408bdf0414286caa1a5fe1e516cee9effa1bac665db633340f08b8",
       "slots": [],
       "publishedAt": "2026-12-21T13:08:17Z",
-      "updatedAt": "2026-12-22T09:27:35Z",
+      "updatedAt": "2026-12-22T13:55:53Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -4650,6 +4650,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.3.0",
+          "publishedAt": "2026-12-22T13:55:53Z",
+          "notes": "## Smart File Actions v1.3.0 — Built-in Lightbox & Annotator for Image Hyperlinks\n\nRoutes renderable local image hyperlinks in chat directly into CodexHost's built-in **Image Lightbox & Annotator** (with zoom, pan, vector annotation, and Left/Right conversation gallery navigation), while falling back automatically to the OS Default App on older hosts or unsupported formats.\n\n### Highlights\n- **Images Default to Built-in Lightbox (`cat_images: \"lightbox\"`)**: Clicking any renderable local image link (`.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`, `.bmp`, `.avif`, `.ico`, `.svg`) dispatches a scoped `dsh:open-image-lightbox` event to open it inside the host's native Lightbox & Annotator without touching inline rendered images.\n- **Automatic Default-App Fallback**: Automatically falls back to opening with the OS Default App when the host does not handle `dsh:open-image-lightbox` or when the target is an unsupported format (e.g., `.heic`, `.tiff`, `.psd`).\n- **Hover-Preview Fiber Path Resolution**: Resolves hover-preview image hyperlinks cleanly via React Fiber without interfering with inline rendered images or native UI controls.\n- **4-Item Complementary Context Menu for Lightbox Images**: Right-clicking a lightbox-routed image link shows **Open with Default App**, **Reveal in Folder**, **Copy Path**, and **Copy File**.\n\n### Verification\n- `node --test tests/smart-file-actions.test.mjs`: **8/8 passed**\n- Validated `smart-file-actions-v1.3.0.zip` (`30,855` bytes, 8 entries) with CodexHost `readExtensionZip` + `parseHostExtensionManifest` (`state: valid`)\n- SHA-256 (`smart-file-actions-v1.3.0.zip`): `3ea4667bc3408bdf0414286caa1a5fe1e516cee9effa1bac665db633340f08b8`",
+          "url": "https://github.com/nisekoe/codexhost-ext-smart-file-actions/releases/tag/v1.3.0"
+        },
         {
           "version": "1.2.1",
           "publishedAt": "2026-12-22T09:27:35Z",
@@ -4694,7 +4700,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 2,
-      "downloads": 27,
+      "downloads": 28,
       "categories": [
         "workflow",
         "tools"
@@ -4774,7 +4780,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 23,
-      "downloads": 1205,
+      "downloads": 1210,
       "categories": [
         "workflow",
         "tools"
@@ -5072,8 +5078,8 @@
       },
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
-      "stars": 2,
-      "downloads": 11,
+      "stars": 3,
+      "downloads": 12,
       "categories": [
         "tools",
         "integrations",
@@ -5122,8 +5128,8 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
-      "stars": 4,
-      "downloads": 95,
+      "stars": 5,
+      "downloads": 96,
       "categories": [
         "tools",
         "workflow"
