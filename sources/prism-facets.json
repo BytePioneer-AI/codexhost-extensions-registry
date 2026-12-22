@@ -1,7 +1,5 @@
 {
   "id": "prism-facets",
   "repository": "https://github.com/SgAlice/codexhost-prism-facets",
-  "trustTier": "community",
-  "featured": true,
-  "featuredOrder": 4
+  "trustTier": "community"
 }
