@@ -1,0 +1,6 @@
+{
+  "id": "git-workbench",
+  "repository": "https://github.com/Qiu30/codexhost-git-workbench",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
