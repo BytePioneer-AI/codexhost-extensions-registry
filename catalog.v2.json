@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T01:29:26.892Z",
+  "generatedAt": "2026-12-22T08:01:16.680Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -19,8 +19,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail",
-      "stars": 1,
-      "downloads": 4,
+      "stars": 2,
+      "downloads": 5,
       "categories": [
         "integrations",
         "workflow",
@@ -99,7 +99,7 @@
       "author": "jolchmo",
       "repository": "https://github.com/jolchmo/codexhost-ext-switchboard",
       "stars": 1,
-      "downloads": 8,
+      "downloads": 9,
       "categories": [
         "workflow",
         "tools"
@@ -167,7 +167,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 4,
-      "downloads": 29,
+      "downloads": 31,
       "categories": [
         "tools",
         "analytics"
@@ -218,7 +218,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 3,
-      "downloads": 45,
+      "downloads": 47,
       "categories": [
         "workflow",
         "tools",
@@ -282,7 +282,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 402,
+      "downloads": 405,
       "categories": [
         "workflow",
         "tools"
@@ -495,7 +495,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-text-generator",
       "stars": 1,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "tools",
         "workflow"
@@ -551,7 +551,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 9,
-      "downloads": 129,
+      "downloads": 130,
       "categories": [
         "workflow"
       ],
@@ -629,7 +629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 935,
+      "downloads": 940,
       "categories": [
         "analytics",
         "interface"
@@ -772,7 +772,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 12,
-      "downloads": 103,
+      "downloads": 105,
       "categories": [
         "tools",
         "workflow"
@@ -832,7 +832,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 986,
+      "downloads": 995,
       "categories": [
         "interface",
         "workflow"
@@ -913,7 +913,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 110,
+      "downloads": 111,
       "categories": [
         "appearance",
         "interface"
@@ -965,7 +965,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 4,
-      "downloads": 71,
+      "downloads": 73,
       "categories": [
         "interface",
         "appearance"
@@ -1041,7 +1041,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 18,
-      "downloads": 540,
+      "downloads": 546,
       "categories": [
         "appearance",
         "interface"
@@ -1195,7 +1195,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 2,
-      "downloads": 54,
+      "downloads": 55,
       "categories": [
         "appearance",
         "interface"
@@ -1337,8 +1337,8 @@
       },
       "author": "doubleauu",
       "repository": "https://github.com/doubleauu/codex-account-waker",
-      "stars": 0,
-      "downloads": 2,
+      "stars": 2,
+      "downloads": 4,
       "categories": [
         "workflow",
         "tools"
@@ -1410,7 +1410,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 188,
+      "downloads": 189,
       "categories": [
         "appearance",
         "interface"
@@ -1480,7 +1480,7 @@
       "author": "dachui",
       "repository": "https://github.com/ai-dachui/codexhost-prompt-enhancer",
       "stars": 4,
-      "downloads": 118,
+      "downloads": 120,
       "categories": [
         "tools",
         "workflow"
@@ -1545,7 +1545,8 @@
       },
       "author": "Daymark contributors",
       "repository": "https://github.com/World-controller/daymark-calendar",
-      "stars": 0,
+      "stars": 1,
+      "downloads": 1,
       "categories": [
         "workflow",
         "integrations"
@@ -1841,7 +1842,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 1,
-      "downloads": 89,
+      "downloads": 91,
       "categories": [
         "interface",
         "tools"
@@ -1892,7 +1893,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 10,
-      "downloads": 177,
+      "downloads": 180,
       "categories": [
         "tools",
         "workflow"
@@ -1963,7 +1964,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 9,
-      "downloads": 82,
+      "downloads": 84,
       "categories": [
         "tools",
         "workflow"
@@ -2027,7 +2028,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 155,
+      "downloads": 157,
       "categories": [
         "appearance",
         "interface"
@@ -2108,7 +2109,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 31,
+      "downloads": 33,
       "categories": [
         "integrations",
         "workflow",
@@ -2182,7 +2183,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 30,
+      "downloads": 32,
       "categories": [
         "analytics",
         "interface"
@@ -2233,7 +2234,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 3,
-      "downloads": 19,
+      "downloads": 22,
       "categories": [
         "workflow",
         "tools",
@@ -2311,7 +2312,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 9,
-      "downloads": 152,
+      "downloads": 159,
       "categories": [
         "workflow",
         "tools"
@@ -2373,7 +2374,7 @@
     },
     {
       "id": "group-task-board",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "name": {
         "en": "Group Task Board (MCP)",
         "zh-CN": "群聊任务协同看板 (MCP)"
@@ -2383,30 +2384,30 @@
         "zh-CN": "在 CodexHost 群聊和本地 MCP 中按编号、负责人或产物搜索任务。支持交付预览、多人编辑冲突提醒、按筛选结果清理。默认人工协作，可选空闲自动派发。"
       },
       "details": {
-        "en": "Decouples **CodexHost Multi-Harness Group Chat** discussion (message timeline) from live execution state (shared task board) across **Codex Desktop** and **CH Web** — fully adapted for **CodexHost v0.45–v0.49+** (2 MiB IPC payload guard & fast `<1s` shutdown, private whisper visibility isolation, `projectlessWorkspace` & `formerThreadIds`, bounded `harnesses.describe` concurrency, CH Web `data-cx-color-scheme` & capture-phase `Escape` protection), with an optional heavy auto-dispatch collaboration mode.\n\n## Key Features\n\n- **Latest CodexHost (v0.45–v0.49+) Deep Compatibility**: Guards every backend RPC with strict JSON sanitization and CodexHost's 2 MiB IPC frame limit (auto-degrading oversized previews/responses cleanly), bounds concurrent `ctx.harnesses.describe` calls below the 16-request IPC lane limit, guarantees `<1s` backend shutdown, enforces v0.49 private group whisper visibility (`visibleToMemberIds`) on MCP reads and auto-dispatch dedup, supports `projectlessWorkspace` path matching & artifact resolution, tracks `formerThreadIds` 4-tier member seat history, isolates remote rooms/peers, syncs CH Web `data-cx-color-scheme`/`--cx-page-*` themes and Desktop `--dsh-frame-top-clearance`, and captures inner `Escape` shortcuts so drawers/previews never dismiss v0.49 standalone main panels.\n- **Dual Collaboration Modes (Manual Default + One-Click Auto-Dispatch)**: Defaults to classic **Manual Collaboration** (`autoDispatchOnIdle: false`) with a clean UI, zero background auto-dispatching, and **8 core MCP tools**. Click the **Auto-Dispatch Collaboration** toggle at the top of either the Group Chat right sidebar or the cross-room command page (hot-switches without restarting MCP) to unlock heavy multi-agent orchestration (**10 MCP tools**).\n- **Opt-In Busy-Member Queue & Auto-Dispatch on Idle**: When Auto-Dispatch Collaboration is turned on and the leader assigns work to a teammate who is currently working (`running`) or waiting for approval (`waiting`), tasks safely park in the board's claimable queue (`dispatchState: queued`) instead of interrupting them or getting lost in chat. Once the member becomes stably idle and prerequisites are satisfied, the background dispatcher automatically sends a canonical `@mention` in Group Chat to wake them for claiming (with dedup & cooldown guards).\n- **Opt-In Atomic Claiming & Seamless Handoffs**: Turning on Auto-Dispatch Collaboration dynamically exposes `group_task_claim` (race-safe atomic claiming with prerequisite & ownership checks) and `group_task_dispatch` (`auto` / `queue` / `now` / `cancel`), surfaces `nextClaimableForActor` automatically when a member marks a task `done`, and lists currently idle teammates (`idleCandidates`) for instant reassignment.\n- **In-Place Right Sidebar & Cross-Room Command Page**: Pins a native **Task Board** tab in the Group Chat right sidebar with dynamic badge counts, smart room/thread session binding (with draft-session switch hints), quick-create from recent group messages (auto-stripping leading `@mentions` and pre-selecting mentioned teammates), inline quick-reassign with live workload labels, plus a cross-room overview page aggregating **Needs you**, **Active / Blocked**, and (when enabled) **Queued / Claimable** queues.\n- **Deep CodexHost Group & Leader Mode Integration**: Auto-detects room leaders, muted/removed states, relay pause status, and live member activity (`working` / `waiting` / `idle`) via official Host APIs. Defaults new tasks to the active leader when Leader Mode is enabled (configurable), supports one-click jump to any member's native Thread, and resolves slim `<codexhost_group>` room titles automatically.\n- **Prerequisites, Priorities & Deliverables with Built-In Previewer**: Manage priorities (`high` / `normal` / `low`), multi-row prerequisites (mixing `#shortId` links with custom conditions and automatic downstream unlock hints on completion), Markdown detail summaries with XSS-safe preview, and linked source group messages. Completed tasks now stay vivid with a green deliverable accent, direct clickable artifact chips, a prominent **View artifacts** CTA, a completed summary banner, featured deliverable lists in task detail, and a built-in read-only **Artifact Previewer** supporting Markdown (rendered/raw), code/text, image zoom, audio/video playback, directory drill-down, external links, and friendly missing/too-large/binary states.\n- **Refined Visual Craft, Interaction Continuity & Accessibility**: Clean whitespace-first grouping, hairline borders, concentric compact radii, restrained single-accent primary actions, semantic status dots with tabular numerals, and consistent light/dark contrast across the right sidebar and Shadow DOM overview page; includes scroll-position anchoring across refreshes, interactive **Undo Toast** for status/claim actions, empty-filter one-click reset, double-submit guards, layered `Escape` / arrow-key / `Cmd/Ctrl+Enter` shortcuts, container-query adaptation for narrow sidebars, and full ARIA + reduced-motion support.\n- **Two-Way Group Chat Actions & Zero-Wake Briefs**: One-click sync of mode-aware collaboration rules into shared group memory (`<roomId>.memory.md` with optimistic locking), direct `@follow-up` messages using native `group-member://` mentions, 0-token non-waking system notices, and strictly `@`-free status briefs that never accidentally ping teammates.\n- **Built-In Standard Local MCP Server**: Runs inside the single-instance Host backend on `127.0.0.1:39741` (hot-reconfigurable), exposing **Streamable HTTP (`/mcp`)**, **Legacy SSE (`/sse`)**, and an auto-generated zero-dependency **stdio bridge** (`mcp-stdio-bridge.mjs`).\n\n## Quick Start\n\n1. **Enable the extension** — the local MCP server starts automatically on `http://127.0.0.1:39741/mcp` in lightweight Manual Collaboration mode.\n2. **Connect your harnesses** — open the top **Group Task Board** page and copy the one-click setup snippet for **Codex CLI**, **Claude Code**, **Generic JSON**, or **Stdio Bridge**.\n3. **Sync group rules (and optionally enable Auto-Dispatch)** — inside any Group Chat's right-sidebar Task Board, use the top **Auto-Dispatch Collaboration** switch if you want busy-member queueing & auto-dispatch, then click **Sync to Memory** (or **Copy Rule**) so teammates follow the active collaboration workflow.\n\n## Exposed MCP Tools (8 Core + 2 Auto-Dispatch)\n\n- `group_rooms_list` — Discover local Group Chat rooms, Leader/Peer mode, live member activity, and task stats.\n- `group_room_context` — Fetch room rules, roster workload & live states, `@`-free brief, optional shared memory, and recent messages (plus queued/claimable tasks when Auto-Dispatch is on) in one call.\n- `group_task_list` / `group_task_get` — Query tasks by status, priority, assignee, or `needsHuman` (plus `dispatchState` / `claimableOnly` when Auto-Dispatch is on) with full dependency readiness and Markdown details.\n- `group_task_create` / `group_task_update` / `group_task_delete` — Maintain ownership, priorities, `blockedBy` prerequisites, progress notes, and atomic artifacts with downstream unlock hints (plus queueing & `nextClaimableForActor` handoffs when Auto-Dispatch is on).\n- `group_board_brief` — Generate a concise, `@`-free Markdown status brief safe to quote in Group Chat.\n- `group_task_claim` *(Auto-Dispatch mode only)* — Atomically claim a specific ready task or auto-claim your highest-priority queued/assigned ready task.\n- `group_task_dispatch` *(Auto-Dispatch mode only)* — Dispatch immediately when the assignee is idle, or safely park in the board queue for automatic `@dispatch` once idle.\n\n## Privacy & Security\n\n- **100% local & zero dependencies**: Built purely on Node built-in modules inside the Host backend with no third-party packages, no spawned subprocesses, and no telemetry.\n- **Loopback-hardened**: Binds strictly to `127.0.0.1` with `Host`/`Origin` DNS-rebinding checks and an optional `Bearer Token`.\n- **Isolated storage**: Reads group metadata read-only and stores all board data exclusively inside the extension's private data directory.",
-        "zh-CN": "将 **CodexHost 多 Agent 群聊**中的过程讨论（消息时间线）与实时执行态势（共享任务看板）彻底解耦，同时支持 **Codex Desktop** 与 **CH Web**——全面适配最新版 **CodexHost v0.45–v0.49+**（2 MiB IPC 载荷守卫与 `<1s` 快速关停、私聊密语可见性隔离、`projectlessWorkspace` 无项目群与 `formerThreadIds` 四级历史席位、有界并发 `harnesses.describe`、CH Web `data-cx-color-scheme` 亮暗同步与捕获阶段 `Escape` 防误关独立主面板），默认保持轻量人工协作，支持看板顶部一键开启「自动派发协作」重度多 Agent 编排模式。\n\n## 核心功能\n\n- **最新版 CodexHost (v0.45–v0.49+) 全面适配**：后端全面接入严格 JSON 清洗、2 MiB IPC 载荷保护（超限自动优雅降级与 1.31 MiB 安全媒体预览上限）、有界并发 `ctx.harnesses.describe`（防撞穿 16 并发车道）与 `<1s` 快速关停；严格遵守 v0.49 群私聊密语可见性（`visibleToMemberIds`）隔离，防止 MCP 与自动派发去重读取他人私密消息；支持无项目群 `projectlessWorkspace` 目录匹配与相对路径产物预览、`formerThreadIds` 四级历史席位反查与远端房间/Peer 隔离；前端适配 CH Web `data-cx-color-scheme`/`--cx-page-*` 亮暗主题同步、Desktop `--dsh-frame-top-clearance` 顶部安全区、`watchGroups` 实时推送与捕获阶段 `Escape` 防误关独立主面板。\n- **双协作模式（默认人工协作 + 一键开启自动派发）**：插件默认处于轻量**人工协作模式**（`autoDispatchOnIdle: false`），后台不主动自动派发、界面简洁无额外排队操作、MCP 仅暴露 **8 个核心工具**；随时可在群聊右侧栏或跨群指挥台顶部点击**「自动派发协作」**开关一键热切换（无需重启本地 MCP 服务），启用重度多 Agent 协同并动态开放全部 **10 个 MCP 工具**。\n- **按需启用忙碌成员看板排队 & 空闲自动唤醒派发**：开启「自动派发协作」后，当领队拆解任务分配给**正在工作中**（`running`）或**待审批**（`waiting`）的成员、导致对方无法立刻认领时，任务自动安全挂入群任务看板排队队列（`dispatchState: queued`），不再硬 `@` 打断或沉底失联；一旦后台检测到目标成员稳定空闲且前置依赖就绪，自动向群聊发送原生 `[@成员](group-member://...)` 派发通知唤醒认领（内置防抖、冷却与去重保护）。\n- **按需启用原子认领防抢单 & 完工无缝接力**：开启「自动派发协作」后动态暴露 `group_task_claim`（锁内校验归属与依赖就绪，支持不传参自动认领名下最高优就绪任务）与 `group_task_dispatch`（空闲即发、忙碌排队、强制派发、取消排队）；成员调用 `group_task_update(status: \"done\")` 完工时自动返回名下下一项挂起待认领任务（`nextClaimableForActor`），同时在派单遇忙时给出当前空闲队友列表（`idleCandidates`）供灵活改派。\n- **群聊右侧栏原地协同 + 跨群指挥台**：常驻群聊右侧工作区栏，增强对群 `roomId` / `group:` / 成员 `threadId` 的精准跟随与草稿会话切群提醒；支持顶部一键「从群消息」建单（自动去除标题前导 `@` 并预选被提及成员）、带实时忙闲负载标注的负责人选择与卡片快捷「改派」；开启自动派发协作后额外呈现卡片「接单开工 / 排队等空闲」与跨群「待认领 / 排队」汇总视图。\n- **深度适配领队模式与成员实时运行态**：自动识别领队模式、静音/移出状态与接力暂停态，接入宿主官方活动接口实时展示成员「运行中 / 待审批 / 空闲」状态，支持一键跳转成员原生 Thread 处理审批，并适配精简 `<codexhost_group>` 群名/工作目录智能定位，杜绝幽灵看板。\n- **多行前置依赖与已完成交付产物内联预览**：支持高/中/低优先级与多行混合前置依赖编辑器（`#任务号` 实时回显 + 自定义文字条件，前置完成时自动提示解锁下游任务）、Markdown 详情编辑与安全预览、关联群来源消息原文。已完成界面新增交付统计横幅、直达产物芯片与绿色「查看产物」主按钮，详情页产物区自动置顶高亮，并内置只读**产物预览器**（支持 Markdown 渲染/源码切换、代码与文本截断提示、图片缩放、音视频播放、目录逐级下钻浏览、外部链接与缺失/超大/二进制友好提示）。\n- **精致视觉工艺、交互连续性与无障碍升级**：遵循留白优先分组、去卡片套娃、极细描边、同心紧凑圆角、克制单强调色、语义状态点配等宽数字与双主题高对比规范；并内置刷新滚动锚定、状态流转/认领/标完工可**撤销（Undo）轻提示**、筛选零结果一键重置、连点防重与错误横幅反馈、分层 `Esc` / 方向键切产物 / `Cmd/Ctrl+Enter` 快捷键、窄栏容器查询自适应与完整 ARIA / 减弱动态效果支持。\n- **官方群聊双向联动 & 零误唤醒简报**：支持一键将贴合当前模式（人工协作 / 自动派发协作）的协作规范幂等写入群共享记忆（乐观锁保护、不覆盖已有内容）、一键直发带原生提及链接的 `@跟进`、发送 0-Token 不唤醒成员的系统公告；所有看板简报严格去除成员前导 `@`，直接引用进群也绝不误唤醒队友。\n- **内置标准本地 MCP 服务**：由共享 Host 单实例后端托管，默认监听 `127.0.0.1:39741`（支持热改端口与可选 Bearer Token），同时兼容 **Streamable HTTP (`/mcp`)**、**Legacy SSE (`/sse`)** 与自动生成的零依赖 **Stdio 桥接脚本**。\n\n## 快速上手\n\n1. **启用插件**：安装启用后，本地 MCP 服务即自动运行在 `http://127.0.0.1:39741/mcp`（默认处于轻量人工协作模式）。\n2. **一键接入 Agent**：打开顶部 **「群聊任务看板」** 页签，一键复制 **Codex CLI / Claude Code / 通用 JSON / Stdio 桥接** 配置。\n3. **按需切换模式并同步规则**：如需启用忙碌挂看板排队、空闲自动派发与原子认领，直接在右侧栏或跨群指挥台顶部打开 **「自动派发协作」** 开关，再点击 **「同步规则到群记忆」**（或复制规则）即可。\n\n## 已暴露的 MCP 工具（8 个基础核心 + 2 个自动派发扩展）\n\n- `group_rooms_list`：列出本机全部群聊房间、领队/自由模式、成员实时忙闲态与看板统计。\n- `group_room_context`：单次调用获取当前群领队规则、花名册忙闲负载、零 `@` 简报、可选共享记忆与最近消息（开启自动派发协作时额外返回你名下待认领任务与全群排队队列）。\n- `group_task_list` / `group_task_get`：按状态、优先级、负责人、待协助筛选任务（开启自动派发协作时支持 `dispatchState` 与 `claimableOnly`），读取完整依赖就绪状态与 Markdown 详情。\n- `group_task_create` / `group_task_update` / `group_task_delete`：维护任务归属、优先级、前置依赖 `blockedBy`、进展备注与原子增删产物，完成时自动提示解锁下游任务（开启自动派发协作时支持创建时排队/派发与 `nextClaimableForActor` 接力提示）。\n- `group_board_brief`：生成极简、绝对无 `@` 的 Markdown 态势简报。\n- `group_task_claim`（*仅开启「自动派发协作」后暴露*）：原子认领指定或名下最高优先级的就绪任务，杜绝多成员并发抢单。\n- `group_task_dispatch`（*仅开启「自动派发协作」后暴露*）：智能派发或挂起排队（目标空闲即发 `@` 唤醒，目标忙碌或等待依赖则挂看板排队等空闲自动派发）。\n\n## 隐私与安全\n\n- **纯本地、零第三方依赖**：全部基于 Node 内置模块实现，无外部依赖、不启动子进程、无任何遥测上报。\n- **回环安全加固**：严格绑定 `127.0.0.1`，内置 `Host`/`Origin` 防 DNS Rebinding 校验，并支持配置可选 `Bearer Token`。\n- **数据隔离存储**：仅只读读取本机群聊元数据，所有看板数据均独立保存在扩展私有数据目录中。"
+        "en": "Decouples **CodexHost Multi-Harness Group Chat** discussion (message timeline) from live execution state (shared task board) across **Codex Desktop** and **CH Web** — fully adapted for **CodexHost v0.45–v0.55+** (native subagent activity aggregation, interactive Q&A receipt excerpts, per-member worktree cwd matching & artifact preview fallback, Desktop Shell in-place route navigation via `ctx.windows.showHost`, inverted-theme CSS fix, mobile responsive layout, 2 MiB IPC guard & private whisper isolation), with an optional heavy auto-dispatch collaboration mode.\n\n## Key Features\n\n- **Latest CodexHost (v0.45–v0.55+) Deep Compatibility**: Aggregates native subagent sessions (`parentThreadId` / `agentNickname` / `agentRole`) onto parent group members so live busy/waiting states and auto-dispatch stay accurate while subagents run; respects room `pendingWakes` to avoid duplicate wakes; parses v0.50+ interactive question card receipts (`interactionAnswer`) into readable message excerpts; includes per-member `cwd` worktrees in room resolution and artifact preview fallbacks; enables standalone Desktop Shell in-place navigation (`/?session=...` & `/?room=...` via `ctx.windows.showHost`) from the overview page; enforces strict JSON sanitization, 2 MiB IPC payload guards, bounded `harnesses.describe` concurrency, `<1s` backend shutdown, and v0.49 private whisper isolation (`visibleToMemberIds`); fixes inverted OS/host light-mode nesting, trims duplicate CH Web page padding, and optimizes mobile responsive layouts.\n- **Dual Collaboration Modes (Manual Default + One-Click Auto-Dispatch)**: Defaults to classic **Manual Collaboration** (`autoDispatchOnIdle: false`) with a clean UI, zero background auto-dispatching, and **8 core MCP tools**. Click the **Auto-Dispatch Collaboration** toggle at the top of either the Group Chat right sidebar or the cross-room command page (hot-switches without restarting MCP) to unlock heavy multi-agent orchestration (**10 MCP tools**).\n- **Opt-In Busy-Member Queue & Auto-Dispatch on Idle**: When Auto-Dispatch Collaboration is turned on and the leader assigns work to a teammate who is currently working (`running`) or waiting for approval (`waiting`), tasks safely park in the board's claimable queue (`dispatchState: queued`) instead of interrupting them or getting lost in chat. Once the member becomes stably idle and prerequisites are satisfied, the background dispatcher automatically sends a canonical `@mention` in Group Chat to wake them for claiming (with dedup & cooldown guards).\n- **Opt-In Atomic Claiming & Seamless Handoffs**: Turning on Auto-Dispatch Collaboration dynamically exposes `group_task_claim` (race-safe atomic claiming with prerequisite & ownership checks) and `group_task_dispatch` (`auto` / `queue` / `now` / `cancel`), surfaces `nextClaimableForActor` automatically when a member marks a task `done`, and lists currently idle teammates (`idleCandidates`) for instant reassignment.\n- **In-Place Right Sidebar & Cross-Room Command Page**: Pins a native **Task Board** tab in the Group Chat right sidebar with dynamic badge counts, smart room/thread session binding (with draft-session switch hints), quick-create from recent group messages (auto-stripping leading `@mentions` and pre-selecting mentioned teammates), inline quick-reassign with live workload labels, plus a cross-room overview page aggregating **Needs you**, **Active / Blocked**, and (when enabled) **Queued / Claimable** queues.\n- **Deep CodexHost Group & Leader Mode Integration**: Auto-detects room leaders, muted/removed states, relay pause status, and live member activity (`working` / `waiting` / `idle`) via official Host APIs. Defaults new tasks to the active leader when Leader Mode is enabled (configurable), supports one-click jump to any member's native Thread, and resolves slim `<codexhost_group>` room titles automatically.\n- **Prerequisites, Priorities & Deliverables with Built-In Previewer**: Manage priorities (`high` / `normal` / `low`), multi-row prerequisites (mixing `#shortId` links with custom conditions and automatic downstream unlock hints on completion), Markdown detail summaries with XSS-safe preview, and linked source group messages. Completed tasks now stay vivid with a green deliverable accent, direct clickable artifact chips, a prominent **View artifacts** CTA, a completed summary banner, featured deliverable lists in task detail, and a built-in read-only **Artifact Previewer** supporting Markdown (rendered/raw), code/text, image zoom, audio/video playback, directory drill-down, external links, and friendly missing/too-large/binary states.\n- **Refined Visual Craft, Interaction Continuity & Accessibility**: Clean whitespace-first grouping, hairline borders, concentric compact radii, restrained single-accent primary actions, semantic status dots with tabular numerals, and consistent light/dark contrast across the right sidebar and Shadow DOM overview page; includes scroll-position anchoring across refreshes, interactive **Undo Toast** for status/claim actions, empty-filter one-click reset, double-submit guards, layered `Escape` / arrow-key / `Cmd/Ctrl+Enter` shortcuts, container-query adaptation for narrow sidebars, and full ARIA + reduced-motion support.\n- **Two-Way Group Chat Actions & Zero-Wake Briefs**: One-click sync of mode-aware collaboration rules into shared group memory (`<roomId>.memory.md` with optimistic locking), direct `@follow-up` messages using native `group-member://` mentions, 0-token non-waking system notices, and strictly `@`-free status briefs that never accidentally ping teammates.\n- **Built-In Standard Local MCP Server**: Runs inside the single-instance Host backend on `127.0.0.1:39741` (hot-reconfigurable), exposing **Streamable HTTP (`/mcp`)**, **Legacy SSE (`/sse`)**, and an auto-generated zero-dependency **stdio bridge** (`mcp-stdio-bridge.mjs`).\n\n## Quick Start\n\n1. **Enable the extension** — the local MCP server starts automatically on `http://127.0.0.1:39741/mcp` in lightweight Manual Collaboration mode.\n2. **Connect your harnesses** — open the top **Group Task Board** page and copy the one-click setup snippet for **Codex CLI**, **Claude Code**, **Generic JSON**, or **Stdio Bridge**.\n3. **Sync group rules (and optionally enable Auto-Dispatch)** — inside any Group Chat's right-sidebar Task Board, use the top **Auto-Dispatch Collaboration** switch if you want busy-member queueing & auto-dispatch, then click **Sync to Memory** (or **Copy Rule**) so teammates follow the active collaboration workflow.\n\n## Exposed MCP Tools (8 Core + 2 Auto-Dispatch)\n\n- `group_rooms_list` — Discover local Group Chat rooms, Leader/Peer mode, live member activity, and task stats.\n- `group_room_context` — Fetch room rules, roster workload & live states, `@`-free brief, optional shared memory, and recent messages (plus queued/claimable tasks when Auto-Dispatch is on) in one call.\n- `group_task_list` / `group_task_get` — Query tasks by status, priority, assignee, or `needsHuman` (plus `dispatchState` / `claimableOnly` when Auto-Dispatch is on) with full dependency readiness and Markdown details.\n- `group_task_create` / `group_task_update` / `group_task_delete` — Maintain ownership, priorities, `blockedBy` prerequisites, progress notes, and atomic artifacts with downstream unlock hints (plus queueing & `nextClaimableForActor` handoffs when Auto-Dispatch is on).\n- `group_board_brief` — Generate a concise, `@`-free Markdown status brief safe to quote in Group Chat.\n- `group_task_claim` *(Auto-Dispatch mode only)* — Atomically claim a specific ready task or auto-claim your highest-priority queued/assigned ready task.\n- `group_task_dispatch` *(Auto-Dispatch mode only)* — Dispatch immediately when the assignee is idle, or safely park in the board queue for automatic `@dispatch` once idle.\n\n## Privacy & Security\n\n- **100% local & zero dependencies**: Built purely on Node built-in modules inside the Host backend with no third-party packages, no spawned subprocesses, and no telemetry.\n- **Loopback-hardened**: Binds strictly to `127.0.0.1` with `Host`/`Origin` DNS-rebinding checks and an optional `Bearer Token`.\n- **Isolated storage**: Reads group metadata read-only and stores all board data exclusively inside the extension's private data directory.",
+        "zh-CN": "将 **CodexHost 多 Agent 群聊**中的过程讨论（消息时间线）与实时执行态势（共享任务看板）彻底解耦，同时支持 **Codex Desktop** 与 **CH Web**——全面适配最新版 **CodexHost v0.45–v0.55+**（原生子智能体运行态聚合、群聊交互式问答回执解析、成员独立 Worktree 目录匹配与产物预览回退、Desktop Shell 页内免刷新切换会话/群聊、系统反色主题修复与移动端响应式精修、2 MiB IPC 守卫与私聊密语隔离），默认保持轻量人工协作，支持看板顶部一键开启「自动派发协作」重度多 Agent 编排模式。\n\n## 核心功能\n\n- **最新版 CodexHost (v0.45–v0.55+) 全面适配**：接入 v0.52+ 原生子智能体身份聚合（`parentThreadId` / `agentNickname` / `agentRole`），成员有活跃子代理运行时准确保持忙/待审批态并展示子代理徽章，同时感知宿主 `pendingWakes` 防止自动派发撞车；解析 v0.50+ 群聊交互式问题卡片回执（`interactionAnswer`），避免来源消息摘录空白；将成员独立 `member.cwd` Worktree 纳入群聊定位与产物预览回退路径；在独立管理页接入 v0.55 `ctx.windows.showHost` 免刷新原地切会话/打开群聊；完整保持严格 JSON 清洗、2 MiB IPC 载荷守卫、有界 `harnesses.describe` 并发、`<1s` 快速关停、私聊密语隔离（`visibleToMemberIds`）、`projectlessWorkspace`、`formerThreadIds`、修复系统暗色+宿主亮色反色嵌套偏差、收敛 CH Web 独立页双重留白并优化窄屏/移动端布局。\n- **双协作模式（默认人工协作 + 一键开启自动派发）**：插件默认处于轻量**人工协作模式**（`autoDispatchOnIdle: false`），后台不主动自动派发、界面简洁无额外排队操作、MCP 仅暴露 **8 个核心工具**；随时可在群聊右侧栏或跨群指挥台顶部点击**「自动派发协作」**开关一键热切换（无需重启本地 MCP 服务），启用重度多 Agent 协同并动态开放全部 **10 个 MCP 工具**。\n- **按需启用忙碌成员看板排队 & 空闲自动唤醒派发**：开启「自动派发协作」后，当领队拆解任务分配给**正在工作中**（`running`）或**待审批**（`waiting`）的成员、导致对方无法立刻认领时，任务自动安全挂入群任务看板排队队列（`dispatchState: queued`），不再硬 `@` 打断或沉底失联；一旦后台检测到目标成员稳定空闲且前置依赖就绪，自动向群聊发送原生 `[@成员](group-member://...)` 派发通知唤醒认领（内置防抖、冷却与去重保护）。\n- **按需启用原子认领防抢单 & 完工无缝接力**：开启「自动派发协作」后动态暴露 `group_task_claim`（锁内校验归属与依赖就绪，支持不传参自动认领名下最高优就绪任务）与 `group_task_dispatch`（空闲即发、忙碌排队、强制派发、取消排队）；成员调用 `group_task_update(status: \"done\")` 完工时自动返回名下下一项挂起待认领任务（`nextClaimableForActor`），同时在派单遇忙时给出当前空闲队友列表（`idleCandidates`）供灵活改派。\n- **群聊右侧栏原地协同 + 跨群指挥台**：常驻群聊右侧工作区栏，增强对群 `roomId` / `group:` / 成员 `threadId` 的精准跟随与草稿会话切群提醒；支持顶部一键「从群消息」建单（自动去除标题前导 `@` 并预选被提及成员）、带实时忙闲负载标注的负责人选择与卡片快捷「改派」；开启自动派发协作后额外呈现卡片「接单开工 / 排队等空闲」与跨群「待认领 / 排队」汇总视图。\n- **深度适配领队模式与成员实时运行态**：自动识别领队模式、静音/移出状态与接力暂停态，接入宿主官方活动接口实时展示成员「运行中 / 待审批 / 空闲」状态，支持一键跳转成员原生 Thread 处理审批，并适配精简 `<codexhost_group>` 群名/工作目录智能定位，杜绝幽灵看板。\n- **多行前置依赖与已完成交付产物内联预览**：支持高/中/低优先级与多行混合前置依赖编辑器（`#任务号` 实时回显 + 自定义文字条件，前置完成时自动提示解锁下游任务）、Markdown 详情编辑与安全预览、关联群来源消息原文。已完成界面新增交付统计横幅、直达产物芯片与绿色「查看产物」主按钮，详情页产物区自动置顶高亮，并内置只读**产物预览器**（支持 Markdown 渲染/源码切换、代码与文本截断提示、图片缩放、音视频播放、目录逐级下钻浏览、外部链接与缺失/超大/二进制友好提示）。\n- **精致视觉工艺、交互连续性与无障碍升级**：遵循留白优先分组、去卡片套娃、极细描边、同心紧凑圆角、克制单强调色、语义状态点配等宽数字与双主题高对比规范；并内置刷新滚动锚定、状态流转/认领/标完工可**撤销（Undo）轻提示**、筛选零结果一键重置、连点防重与错误横幅反馈、分层 `Esc` / 方向键切产物 / `Cmd/Ctrl+Enter` 快捷键、窄栏容器查询自适应与完整 ARIA / 减弱动态效果支持。\n- **官方群聊双向联动 & 零误唤醒简报**：支持一键将贴合当前模式（人工协作 / 自动派发协作）的协作规范幂等写入群共享记忆（乐观锁保护、不覆盖已有内容）、一键直发带原生提及链接的 `@跟进`、发送 0-Token 不唤醒成员的系统公告；所有看板简报严格去除成员前导 `@`，直接引用进群也绝不误唤醒队友。\n- **内置标准本地 MCP 服务**：由共享 Host 单实例后端托管，默认监听 `127.0.0.1:39741`（支持热改端口与可选 Bearer Token），同时兼容 **Streamable HTTP (`/mcp`)**、**Legacy SSE (`/sse`)** 与自动生成的零依赖 **Stdio 桥接脚本**。\n\n## 快速上手\n\n1. **启用插件**：安装启用后，本地 MCP 服务即自动运行在 `http://127.0.0.1:39741/mcp`（默认处于轻量人工协作模式）。\n2. **一键接入 Agent**：打开顶部 **「群聊任务看板」** 页签，一键复制 **Codex CLI / Claude Code / 通用 JSON / Stdio 桥接** 配置。\n3. **按需切换模式并同步规则**：如需启用忙碌挂看板排队、空闲自动派发与原子认领，直接在右侧栏或跨群指挥台顶部打开 **「自动派发协作」** 开关，再点击 **「同步规则到群记忆」**（或复制规则）即可。\n\n## 已暴露的 MCP 工具（8 个基础核心 + 2 个自动派发扩展）\n\n- `group_rooms_list`：列出本机全部群聊房间、领队/自由模式、成员实时忙闲态与看板统计。\n- `group_room_context`：单次调用获取当前群领队规则、花名册忙闲负载、零 `@` 简报、可选共享记忆与最近消息（开启自动派发协作时额外返回你名下待认领任务与全群排队队列）。\n- `group_task_list` / `group_task_get`：按状态、优先级、负责人、待协助筛选任务（开启自动派发协作时支持 `dispatchState` 与 `claimableOnly`），读取完整依赖就绪状态与 Markdown 详情。\n- `group_task_create` / `group_task_update` / `group_task_delete`：维护任务归属、优先级、前置依赖 `blockedBy`、进展备注与原子增删产物，完成时自动提示解锁下游任务（开启自动派发协作时支持创建时排队/派发与 `nextClaimableForActor` 接力提示）。\n- `group_board_brief`：生成极简、绝对无 `@` 的 Markdown 态势简报。\n- `group_task_claim`（*仅开启「自动派发协作」后暴露*）：原子认领指定或名下最高优先级的就绪任务，杜绝多成员并发抢单。\n- `group_task_dispatch`（*仅开启「自动派发协作」后暴露*）：智能派发或挂起排队（目标空闲即发 `@` 唤醒，目标忙碌或等待依赖则挂看板排队等空闲自动派发）。\n\n## 隐私与安全\n\n- **纯本地、零第三方依赖**：全部基于 Node 内置模块实现，无外部依赖、不启动子进程、无任何遥测上报。\n- **回环安全加固**：严格绑定 `127.0.0.1`，内置 `Host`/`Origin` 防 DNS Rebinding 校验，并支持配置可选 `Bearer Token`。\n- **数据隔离存储**：仅只读读取本机群聊元数据，所有看板数据均独立保存在扩展私有数据目录中。"
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 36,
-      "downloads": 921,
+      "downloads": 934,
       "categories": [
         "workflow",
         "tools",
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.6.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.7.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.6.0/screenshot-sidebar.png",
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.6.0/screenshot-detail.png",
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.6.0/screenshot-page.png"
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.7.0/screenshot-sidebar.png",
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.7.0/screenshot-detail.png",
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.7.0/screenshot-page.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.6.0/group-task-board-v1.6.0.zip",
-      "sha256": "5b866ea49d116e71fd55e25409e0599ae116e30c4113f823800d9207e28d74d8",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.7.0/group-task-board-v1.7.0.zip",
+      "sha256": "63f2008557ef062d52c02f129b755d9bc05987a5b5605cb0687735f3bac049d6",
       "slots": [],
       "publishedAt": "2026-12-05T17:24:29Z",
-      "updatedAt": "2026-12-18T02:31:00Z",
+      "updatedAt": "2026-12-22T07:47:33Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2418,6 +2419,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.7.0",
+          "publishedAt": "2026-12-22T07:47:33Z",
+          "notes": "## v1.7.0 — 全面适配最新版 CodexHost (v0.50–v0.55.0，兼容 v0.45–v0.55+)\n\n### 核心更新\n- **原生子智能体（Subagent）活动态聚合与防过早派发**：\n  - 接入 CodexHost `v0.52+` `ctx.activity.read()` 新增的 `parentThreadId` / `agentNickname` / `agentRole` 身份信息，自动将成员派发出的活跃子智能体聚合到父成员运行态（`activeSubagents` / `activeSubagentCount`）。\n  - 父 Thread 暂为空闲但仍有子代理处于 `running` 或 `waiting` 时，成员有效运行态准确维持忙/待审批态；前端成员胶囊新增 `+N` 子代理徽章与悬停角色详情，MCP `group_room_context` 同步标注 `subagents:N`。\n  - 自动派发器新增感知宿主 `pendingWakes`，避免向已有宿主待唤醒队列的成员重复发 `@`。\n- **v0.50+ 群交互式问答回执与多 Worktree 工作区回退**：\n  - `readGroupMessages` 完整解析群聊交互式问题卡片回执（`interactionAnswer`），在正文为空时自动生成可读摘要（`[Q&A · <memberName>] ...`），避免「从群消息建单」和任务详情「来源群消息」出现空白；同步保留 `avatar`、`pendingWakes`、`steeredSeqs`、`triggerSeq`、`mentionAll`、`threadCreatedByRoom`。\n  - `cwd` 群聊定位与 `artifact.preview` 相对路径预览自动纳入任务负责人及活跃本地成员的独立 `member.cwd`（Worktree / `cwdPinned`）。\n- **Desktop Shell 原地免刷新导航（`ctx.windows.showHost`）**：\n  - 后端新增 `host.navigate` RPC 与安全路由构造器（严格限定根相对路径 `/?session=...` / `/?room=...`），在独立管理页（`page`）自动作为成员「过程 ↗」与群看板「打开群聊 ↗」的页内免刷新跳转能力，并探测暴露 `hasWatchUnreadApi` / `hasNotificationsApi` / `canOpenHostRoute`。\n- **反色主题嵌套修复与 CH Web / 移动端布局精修**：\n  - 彻底修复操作系统暗色 + CodexHost 显式亮色（`data-cx-color-scheme=\"light\"` / `data-color-scheme=\"light\"`）时内部 `.gtb-shell` 被误覆写为暗色的 CSS 优先级缺陷。\n  - 收敛 CH Web 独立管理页（`data-host-target=\"web\"`）外层 padding，避免与宿主 `HostExtensionPageView` 产生双重留白；强化 `<780px` 单列堆叠与触控设备（`pointer: coarse`）交互尺寸。\n  - `scripts/pack.mjs` 打包门禁同步对齐 CodexHost `v0.55.0` 官方 `hostExtensionManifestV2Schema`（支持可选 `permissions` 校验；本包保持不声明 `permissions` 以兼容 v0.45–v0.49 老宿主）。\n\n### 资产校验\n- 插件包：`group-task-board-v1.7.0.zip`（`626,656 bytes`，SHA-256: `63f2008557ef062d52c02f129b755d9bc05987a5b5605cb0687735f3bac049d6`）\n- 验证状态：30/30 单元测试通过，`npm run pack` v0.55 Schema 门禁通过，真实浏览器（系统暗色反色亮灯、子代理徽章、问答回执、Desktop 原地导航、CH Web 紧凑留白与 `390×844` 移动端视口）全链路实测零报错通过。",
+          "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.7.0"
+        },
         {
           "version": "1.6.0",
           "publishedAt": "2026-12-18T02:31:00Z",
@@ -2441,12 +2448,6 @@
           "publishedAt": "2026-12-11T03:35:30Z",
           "notes": "## 亮点更新\n\n### 1. 界面视觉秩序与排版工艺精修\n- **留白优先与去卡片套娃**：收敛冗余边框与内层嵌套盒子，优先使用清晰留白建立信息分组，仅在必要分隔处使用极细描边（hairline border）。\n- **统一紧凑同心圆角与克制配色**：全站收紧为 `8px / 6px / 4px` 同心圆角规范；把高饱和强调色收敛给唯一主操作，次要标签改用同色明暗阶浅底配深字与三层清晰对比度。\n- **语义状态点与细节排版**：统一以语义状态小圆点搭配中性文字替代刺眼的彩色胶囊；数值全面启用等宽数字（`tabular-nums`）、基线对齐与标题平衡断行（`text-wrap: balance`），禁用态统一退为扁平浅灰去投影。\n- **右侧栏与跨群总览页视觉一致**：同步重塑群聊右侧工作区栏（`web/style.css`）与独立 Shadow DOM 总览页（`page/style.css`）在浅色与深色主题下的视觉层次。\n\n### 2. 交互连续性、撤销反馈与容错加固\n- **滚动锚定不跳动**：数据轮询或局部操作重绘时，自动保持任务列表、任务详情、产物预览器与跨群总览区的滚动位置。\n- **可撤销（Undo）轻提示**：状态流转、认领任务及跨群总览页快捷完成/解除待协助操作均支持带「撤销」按钮的交互式轻提示（`role=\"status\" aria-live=\"polite\"`），误点可一键回退。\n- **零结果救援与防误操作**：筛选无匹配项时显示「查看全部任务」一键重置入口；操作按钮增加提交中禁用防连点、异常 `try/catch` 错误横幅反馈，并修复成员对象缺少 `handle` 时的筛选空值异常。\n\n### 3. 键盘快捷键、窄栏容器自适应与无障碍增强\n- **分层键盘导航**：支持分层 `Escape`（依次关闭更多菜单并归还焦点 → 产物预览器返回上级/退出 → 取消改派 → 详情返回列表）、预览器 `←` / `→` 切换多产物及 `Cmd/Ctrl + Enter` 详情快捷提交。\n- **容器查询与无障碍**：引入 `@container` 窄栏自适应布局（`<= 400px` / `<= 300px`）、`overscroll-behavior: contain` 防滚动穿透、统一 `:focus-visible` 键盘焦点环、`aria-pressed` / `aria-current` 状态语义及 `prefers-reduced-motion` 降级动画。\n\n## 安装与校验\n\n- **插件市场安装**：在 CodexHost 插件中心搜索「群聊任务协同看板 (MCP)」一键升级或安装。\n- **手动导入**：下载本 Release 附带的 `group-task-board-v1.3.1.zip` 后在插件中心导入即可。\n- **SHA-256**：`1eb2ce19718673dd0d5bcf3bda7dab89f4393cda3e9b0892db770305c17f6e97`",
           "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.3.1"
-        },
-        {
-          "version": "1.3.0",
-          "publishedAt": "2026-12-10T13:00:48Z",
-          "notes": "## v1.3.0 更新日志\n\n### 已完成界面交付产物直达与内置只读预览器\n\n- **已完成卡片强化交付入口**：取消已完成卡片原有的整体灰暗淡化，改为绿色语义左边框；卡片内直接呈现带类型图标的**产物芯片**（最多 3 个 + `+N 项` 快捷芯片）以及绿色渐变主按钮 **「查看产物」/「查看产物 (N)」**，并自动隐藏已完成态不再需要的「需人工介入」与派发按钮；「已取消」任务保留独立删除线区分。\n- **已完成筛选统计横幅**：切换至「已完成」标签时顶部展示已完成任务数与交付产物总数汇总横幅，方便快速验收全部成果。\n- **任务详情页产物置顶高亮**：已完成/已取消任务详情页自动将「交付产物（点击可直接预览）」以绿色高亮卡片置顶，支持单键预览、新窗打开外链、复制路径与移除。\n- **新增后端安全只读 `artifact.preview` RPC 与内联产物预览器**：\n  - 支持基于群聊 `defaultCwd` 解析相对路径，兼容 `~/` 与 `file://`；\n  - 支持 **Markdown（渲染/源码一键切换）、代码与纯文本（256 KiB 截断提示）、图片（点击原图/适应缩放）、音频/视频播放、目录浏览（支持逐级下钻与返回上层）、外部 HTTP(S) 链接**，以及缺失文件、超大文件（> 8 MiB）与二进制文件友好提示；SVG 按纯文本安全展示避免脚本执行风险；\n  - 支持多产物标签页与上一项/下一项分页器连续浏览，可一键复制路径或跳转对应任务详情。\n\n### 右侧栏整体美观度优化与跨群总览页样式统一\n\n- **顶部工具栏减负**：将「复制协作规则」「复制简报」收拢进右上角 **「更多工具」** 下拉菜单（附说明文案，兼容 Shadow DOM 点击外部自动关闭），刷新按钮改为精致图标按钮。\n- **状态筛选与卡片层次升级**：筛选胶囊补齐「待办」与「已完成」计数徽章；全面优化卡片圆角、边框、轻阴影以及浅色/深色双主题对比度，并保持右侧栏（`web/style.css`）与独立跨群总览页（`page/style.css`）样式一致。\n\n### 资产校验\n\n- `group-task-board-v1.3.0.zip` SHA-256: `cf7947eae38836ee18469cd0c47ef6134aa4b7ea037ce0d3b983f6cc3cbde346`",
-          "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.3.0"
         }
       ],
       "featured": true,
@@ -2550,7 +2551,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 9,
-      "downloads": 96,
+      "downloads": 97,
       "categories": [
         "tools",
         "workflow"
@@ -2668,8 +2669,8 @@
       },
       "author": "xzmcj",
       "repository": "https://github.com/xzmcj/codexhost-sidechat-tabs",
-      "stars": 1,
-      "downloads": 1,
+      "stars": 2,
+      "downloads": 2,
       "categories": [
         "workflow"
       ],
@@ -2719,7 +2720,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 5,
-      "downloads": 65,
+      "downloads": 70,
       "categories": [
         "tools",
         "integrations"
@@ -2792,7 +2793,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 71,
+      "downloads": 73,
       "categories": [
         "integrations",
         "tools",
@@ -2872,7 +2873,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 13,
-      "downloads": 290,
+      "downloads": 291,
       "categories": [
         "integrations",
         "tools"
@@ -2949,7 +2950,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 17,
-      "downloads": 816,
+      "downloads": 826,
       "categories": [
         "integrations",
         "tools",
@@ -3093,8 +3094,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 13,
-      "downloads": 652,
+      "stars": 14,
+      "downloads": 677,
       "categories": [
         "interface"
       ],
@@ -3173,7 +3174,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 4,
-      "downloads": 26,
+      "downloads": 32,
       "categories": [
         "workflow",
         "tools",
@@ -3250,7 +3251,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/openconnector",
       "stars": 1,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "tools",
         "integrations"
@@ -3380,7 +3381,7 @@
       "author": "Paiven · dooublemai-boop",
       "repository": "https://github.com/paiwoo/codexhost-task-pet",
       "stars": 1,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "appearance",
         "workflow",
@@ -3518,7 +3519,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 12,
-      "downloads": 361,
+      "downloads": 366,
       "categories": [
         "appearance",
         "interface",
@@ -3604,7 +3605,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 7,
-      "downloads": 20,
+      "downloads": 29,
       "categories": [
         "workflow"
       ],
@@ -3664,7 +3665,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 15,
-      "downloads": 374,
+      "downloads": 376,
       "categories": [
         "workflow",
         "tools"
@@ -3723,7 +3724,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 6,
-      "downloads": 210,
+      "downloads": 211,
       "categories": [
         "workflow",
         "tools"
@@ -3800,7 +3801,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 5,
-      "downloads": 336,
+      "downloads": 337,
       "categories": [
         "tools",
         "workflow"
@@ -3875,8 +3876,8 @@
       },
       "author": "Deky0827",
       "repository": "https://github.com/Deky0827/codexhost-quota-waker",
-      "stars": 0,
-      "downloads": 4,
+      "stars": 1,
+      "downloads": 6,
       "categories": [
         "tools",
         "workflow"
@@ -3918,7 +3919,7 @@
     },
     {
       "id": "relay-baton",
-      "version": "0.3.0",
+      "version": "0.3.2",
       "name": {
         "en": "Relay Baton",
         "zh-CN": "接力棒"
@@ -3933,24 +3934,24 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
-      "stars": 1,
-      "downloads": 4,
+      "stars": 2,
+      "downloads": 8,
       "categories": [
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.0/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.2/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.0/chains-zh-dark.png",
-        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.0/ask-custom-en-light.png",
-        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.0/records-zh-light.png",
-        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.0/settings-en-dark.png"
+        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.2/chains-zh-dark.png",
+        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.2/ask-custom-en-light.png",
+        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.2/records-zh-light.png",
+        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.2/settings-en-dark.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.0/relay-baton-0.3.0.zip",
-      "sha256": "39e71172987e6591a1ce92d18f51f57ca7f3a7c8b0f9e7cc2a39eeb72ce03844",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.2/relay-baton-0.3.2.zip",
+      "sha256": "f2f229b5d71a2bf594070343889756f6ae568be3f7c1a93ffe4bee3940ccb152",
       "slots": [],
       "publishedAt": "2026-12-20T08:47:38Z",
-      "updatedAt": "2026-12-20T08:47:38Z",
+      "updatedAt": "2026-12-22T03:53:43Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3963,6 +3964,18 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.3.2",
+          "publishedAt": "2026-12-22T03:53:43Z",
+          "notes": "修复一个显示问题：接力棒更新或重启后，侧栏里一次接力前后的两个会话会拆成两行，一两分钟后才重新连成一条链。\n\n**中文**\n\n- **更新或重启后，接力前后的会话不再拆开。** 接力棒会告诉页面哪个会话接着哪个会话做，侧栏委派树（Sidebar Thread Tree）靠这个把一次接力显示成一条链。以前接力棒每次更新或重启，都会把这些连线清空一两分钟，原会话和接手的会话就显示成两行。现在：\n  - 连线存进插件的数据目录（`links.json`），启动时直接恢复；\n  - 新的一次接力一开始就连上；\n  - 页面开着时插件重新启动，页面立刻补发上次的连线。\n- 从 0.3.1 或更早的版本升到 0.3.2 的那一次，链还可能断开一次，因为旧版本没有存连线。\n\n安装或升级：在插件中心选「导入插件」，导入下面的 `relay-baton-0.3.2.zip`。已经装了旧版的，先卸载接力棒并保留数据，再导入。插件市场收录新版本后，也可以从市场安装。\n\n用法、隐私说明和已知限制见 [README](https://github.com/sduhantao-maker/codexhost-relay-baton/blob/main/README.zh-CN.md)。第三方说明见 [NOTICE.md](https://github.com/sduhantao-maker/codexhost-relay-baton/blob/main/NOTICE.md)。\n\n**English**\n\nFixes a display problem: after Relay Baton updated or restarted, the two conversations of a relay could show as separate rows in the sidebar for a minute or two before they joined into one chain again.\n\n- **Relayed conversations stay linked across updates and restarts.** Relay Baton tells the page which conversation continues which, and Sidebar Thread Tree uses this to show a relay as one chain. Each update or restart of Relay Baton used to clear these links for a minute or two, so the original conversation and the one that took over showed as two rows. Now:\n  - the links are saved in the plugin's data folder (`links.json`) and restored at start-up;\n  - a new relay is linked as soon as it starts;\n  - when the plugin restarts while a page is open, the page gets the last links again at once.\n- The update from 0.3.1 or earlier to 0.3.2 can still split a chain once, because older versions saved no links.\n\nInstall or upgrade: in the plugin center choose \"Import\", and import `relay-baton-0.3.2.zip` below. If an older version is installed, uninstall Relay Baton first and keep its data. Once the extension market lists the new version, you can also install it from there.\n\nSee the [README](https://github.com/sduhantao-maker/codexhost-relay-baton/blob/main/README.md) for usage, privacy and known limitations, and [NOTICE.md](https://github.com/sduhantao-maker/codexhost-relay-baton/blob/main/NOTICE.md) for third-party notices.",
+          "url": "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/tag/v0.3.2"
+        },
+        {
+          "version": "0.3.1",
+          "publishedAt": "2026-12-22T01:55:06Z",
+          "notes": "修复一个误报：CodexHost 在后台待过一会儿再切回来时（比如在手机上），右下角可能显示「接力棒监视已停。」，其实监视一直在运行。\n\n**中文**\n\n- **不再误报「监视已停」。** 窗口右下角的提示和插件页面拿不到新状态时，会拿旧状态和现在的时间比。在后台待过 90 秒再回来，只要第一次请求失败，就会误报。现在按请求发出的时刻判断状态是否过期，请求失败不改变提示。连续失败 3 次仍会显示「接力棒的后端没有响应」；后端真的停了，仍会显示「监视已停」。\n- 后端没有改动。\n\n安装或升级：在插件中心选「导入插件」，导入下面的 `relay-baton-0.3.1.zip`。已经装了旧版的，先卸载接力棒并保留数据，再导入。插件市场收录新版本后，也可以从市场安装。\n\n用法、隐私说明和已知限制见 [README](https://github.com/sduhantao-maker/codexhost-relay-baton/blob/main/README.zh-CN.md)。第三方说明见 [NOTICE.md](https://github.com/sduhantao-maker/codexhost-relay-baton/blob/main/NOTICE.md)。\n\n**English**\n\nFixes a false alarm: after CodexHost had been in the background for a while, for example on a phone, the notice at the bottom right could say \"Relay Baton monitoring has stopped.\" while monitoring was running.\n\n- **No false \"monitoring has stopped\" notice.** When the notice at the bottom right of the CodexHost window or the plugin page could not fetch a new status reading, it compared the old reading with the current time. After more than 90 seconds in the background, one failed request was enough for a false alarm. Now the age of a reading is measured at the moment it was requested, and a failed request does not change the notice. Three failed requests in a row still show that the backend is not responding, and a backend that has really stopped is still reported.\n- The backend is unchanged.\n\nInstall or upgrade: in the plugin center choose \"Import\", and import `relay-baton-0.3.1.zip` below. If an older version is installed, uninstall Relay Baton first and keep its data. Once the extension market lists the new version, you can also install it from there.\n\nSee the [README](https://github.com/sduhantao-maker/codexhost-relay-baton/blob/main/README.md) for usage, privacy and known limitations, and [NOTICE.md](https://github.com/sduhantao-maker/codexhost-relay-baton/blob/main/NOTICE.md) for third-party notices.",
+          "url": "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/tag/v0.3.1"
+        },
         {
           "version": "0.3.0",
           "publishedAt": "2026-12-20T08:47:38Z",
@@ -4140,7 +4153,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 16,
-      "downloads": 752,
+      "downloads": 760,
       "categories": [
         "workflow",
         "interface"
@@ -4204,18 +4217,18 @@
     },
     {
       "id": "series-relay",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "name": {
         "en": "Series Relay",
-        "zh-CN": "系列接力交接"
+        "zh-CN": "系列交接"
       },
       "description": {
-        "en": "Full-auto and semi-auto handoff for series conversations: opt-in series-level auto-relay after 2 context compactions with 15s idle grace, rename-resilient policy tracking, smart standby vs auto-continue routing, and automatic sidebar pin handoff from predecessor to successor.",
-        "zh-CN": "系列对话全自动/半自动接力交接：支持按系列开启「满 2 次压缩 + 15 秒空闲缓冲」全自动收工并交接（支持改名自动跟随、小活待命/大项目自动续干、后续轮次自动继承），旧对话在置顶时自动退位让新对话接替置顶；兼容按钮、Ctrl+Shift+H、/交接、/全自动交接、右侧栏与 CLI。"
+        "en": "Instant-open on-demand and full-auto handoff for series conversations: direct Host RPC workspace scanning, opt-in series-level auto-relay after 2 context compactions with 15s idle grace, rename-resilient policy tracking, smart standby vs auto-continue routing, and automatic sidebar pin handoff from predecessor to successor.",
+        "zh-CN": "系列对话按需与全自动接力交接：直连本机 Host RPC 毫秒级秒开，支持按系列开启「满 2 次压缩 + 15 秒空闲缓冲」全自动收工并交接（支持改名自动跟随、小活待命/大项目自动续干、后续轮次自动继承），旧对话在置顶时自动退位让新对话接替置顶；兼容按钮、Ctrl+Shift+H、/交接、/全自动交接、右侧栏与 CLI。"
       },
       "details": {
-        "en": "Full-automatic (2x context compaction + 15s idle grace + rename-safe policy tracking + smart standby/continue routing, inherited across rounds) and semi-automatic series handoff workflow, with structured pre-handoff closeout and automatic sidebar pin transfer.",
-        "zh-CN": "专为长线迭代、系列攻坚对话打造的全自动 + 半自动接力工具：\n- **按系列全自动交接（自动继承 + 改名不丢）**：支持给指定系列开启「满 2 次上下文压缩全自动交接」，运行中绝不插嘴，当轮跑完留 15 秒空闲缓冲（打字自动顺延、半截步骤支持 `defer` 顺延下一轮）；小活干完新窗就位待命，大项目未完新窗自动继续推进；对话改名后策略自动迁移跟随。\n- **收尾核验 + 置顶顺延退位**：交接前引导 AI 完成当前代码提交/测试归档并输出结构化交接单；新对话建好后若旧对话处于置顶，自动将旧对话退下置顶、让新对话接替原置顶位置，旧对话保留在列表中由你自行决定何时归档。\n- **五种触发方式**：输入框「系列交接」按钮、快捷键 `Ctrl+Shift+H`、`/交接` / `/推交接` / `/全自动交接` 口令、右侧栏脉络看板与聊天 CLI。"
+        "en": "Instant-open on-demand and full-automatic (2x context compaction + 15s idle grace + rename-safe policy tracking + smart standby/continue routing, inherited across rounds) series handoff workflow, with direct Host RPC lookup, structured pre-handoff closeout, and automatic sidebar pin transfer.",
+        "zh-CN": "专为长线迭代、系列攻坚对话打造的系列交接与全自动接力工具：\n- **秒开体验**：直连本机 Host 控制通道按工作区检索活跃与归档轮次，点击即开表单无需等待全库翻页，引擎与角色目录按需懒加载。\n- **按系列全自动交接（自动继承 + 改名不丢）**：支持给指定系列开启「满 2 次上下文压缩全自动交接」，运行中绝不插嘴，当轮跑完留 15 秒空闲缓冲（打字自动顺延、半截步骤支持 `defer` 顺延下一轮）；小活干完新窗就位待命，大项目未完新窗自动继续推进；对话改名后策略自动迁移跟随。\n- **收尾核验 + 置顶顺延退位**：交接前引导 AI 完成当前代码提交/测试存档并输出结构化交接单；新对话建好后若旧对话处于置顶，自动将旧对话退下置顶、让新对话接替原置顶位置，旧对话保留在列表中由你自行决定何时归档。\n- **五种触发方式**：输入框「系列交接」按钮、快捷键 `Ctrl+Shift+H`、`/交接` / `/推交接` / `/全自动交接` 口令、右侧栏脉络看板与聊天 CLI。"
       },
       "author": "nisekoe",
       "repository": "https://github.com/nisekoe/codexhost-ext-series-relay",
@@ -4226,12 +4239,12 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/nisekoe/codexhost-ext-series-relay/24347e7de889bb1f8cab02b8d5b88b383161a422/assets/icon.png",
-      "downloadUrl": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/download/v1.3.0/series-relay-v1.3.0.zip",
-      "sha256": "6f0c2416d77f6f94c83248fabc2cf51393e4f9811032d2b51e562028be01d8a0",
+      "icon": "https://raw.githubusercontent.com/nisekoe/codexhost-ext-series-relay/b79a7a8af3905095ccd450677b76bb33d5e1b308/assets/icon.png",
+      "downloadUrl": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/download/v1.4.0/series-relay-v1.4.0.zip",
+      "sha256": "1703d1d099554d5f361d59eb2905fe995589de6a25c029b632f5dc90aeac95bf",
       "slots": [],
       "publishedAt": "2026-12-21T11:46:07Z",
-      "updatedAt": "2026-12-21T11:46:07Z",
+      "updatedAt": "2026-12-22T06:15:36Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -4241,6 +4254,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.4.0",
+          "publishedAt": "2026-12-22T06:15:36Z",
+          "notes": "## Series Relay v1.4.0 — Instant-Open Direct Host RPC & Unified Naming\n\nPerformance overhaul and naming cleanup for the Series Relay extension (`manifestVersion: 2`, `web` + `backend`) for [CodexHost](https://github.com/BytePioneer-AI/codex-host).\n\n### Highlights\n- **Direct Host RPC Workspace Lookup (~30× Faster)**: Queries active and archived threads scoped to the current workspace `cwd` directly over the local Host client channel (`listWorkspaceThreads`, `inspectThread`, `listRoles`), caching the channel descriptor with automatic stale-token retry and reusing preloaded snapshots for compaction counting. Eliminates cross-workspace pagination and CLI cold starts when opening the dialog or right-sidebar panel.\n- **0ms Optimistic Dialog Opening & Lazy Catalog Loading**: Renders the relay form immediately using cached workspace state while silently hydrating archive verification, compaction count, and sibling metadata in the background (preserving focus, cursor selection, scroll offset, and user-edited titles). Harness and role catalogs are lazy-loaded only when unchecking \"Inherit current harness & model\".\n- **Non-Blocking Handoff Finalization & Orphan Recovery**: Runs cold-start successor creation asynchronously (`asyncFinalize`) so backend RPC handlers never hit Host timeouts, with automatic `creating_next` orphan recovery in the poller.\n- **Unified Naming**: Removed legacy \"semi-auto / 半自动\" labels across manifest, UI dialog, sidebar (`手动触发`), protocol prompts, and CLI help.\n- **Portable CLI Data-Dir Discovery**: `tools/relay-cli.mjs` now resolves `CODEXHOST_DATA_DIR`, `~/.codexhost`, and standard Windows CodexHost paths cleanly out of the box.\n\n### Verification\n- `node --test tests/series-relay.test.mjs tests/read-only.test.mjs`: **29/29 passed**\n- Validated `series-relay-v1.4.0.zip` (`82,988` bytes) with CodexHost `readExtensionZip` + `parseHostExtensionManifest` (`state: valid`)\n- SHA-256 (`series-relay-v1.4.0.zip`): `1703d1d099554d5f361d59eb2905fe995589de6a25c029b632f5dc90aeac95bf`\n\n### Installation\nDownload `series-relay-v1.4.0.zip` below and install via **CodexHost → Settings → Extensions → Install from ZIP**, or update directly from the CodexHost Extensions Registry.",
+          "url": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/tag/v1.4.0"
+        },
         {
           "version": "1.3.0",
           "publishedAt": "2026-12-21T11:46:07Z",
@@ -4332,7 +4351,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 49,
-      "downloads": 11241,
+      "downloads": 11269,
       "categories": [
         "interface",
         "workflow"
@@ -4412,8 +4431,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 20,
-      "downloads": 20577,
+      "stars": 21,
+      "downloads": 21303,
       "categories": [
         "interface",
         "workflow"
@@ -4485,8 +4504,8 @@
       },
       "author": "VenomQAQ",
       "repository": "https://github.com/VenomQAQ/codexhost-skill-deck",
-      "stars": 0,
-      "downloads": 1,
+      "stars": 1,
+      "downloads": 2,
       "categories": [
         "tools",
         "workflow"
@@ -4543,7 +4562,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 28,
-      "downloads": 676,
+      "downloads": 697,
       "categories": [
         "tools",
         "workflow"
@@ -4590,7 +4609,7 @@
     },
     {
       "id": "smart-file-actions",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "name": {
         "en": "Smart File Actions & Path Copy",
         "zh-CN": "智能文件直开与路径复制"
@@ -4605,18 +4624,19 @@
       },
       "author": "nisekoe",
       "repository": "https://github.com/nisekoe/codexhost-ext-smart-file-actions",
-      "stars": 0,
+      "stars": 1,
+      "downloads": 1,
       "categories": [
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/nisekoe/codexhost-ext-smart-file-actions/2de591c6c604e5302574c9bebfa00e3187579b35/assets/icon.png",
-      "downloadUrl": "https://github.com/nisekoe/codexhost-ext-smart-file-actions/releases/download/v1.1.1/smart-file-actions-v1.1.1.zip",
-      "sha256": "cbf13e7fbd565c7cbd81f1d0463d7c59d64e78ea21766d8e1a353ef83c13cc91",
+      "icon": "https://raw.githubusercontent.com/nisekoe/codexhost-ext-smart-file-actions/0c4301edc262548de0bc0c3f25f0ce5cf6a10b46/assets/icon.png",
+      "downloadUrl": "https://github.com/nisekoe/codexhost-ext-smart-file-actions/releases/download/v1.2.0/smart-file-actions-v1.2.0.zip",
+      "sha256": "fb6ce6e75fbf970451f9ca6d6ed21f39bb5e9f804d7fcce03422d20150f7bc4d",
       "slots": [],
       "publishedAt": "2026-12-21T13:08:17Z",
-      "updatedAt": "2026-12-21T13:08:17Z",
+      "updatedAt": "2026-12-22T06:01:49Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -4626,6 +4646,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-12-22T06:01:49Z",
+          "notes": "## Smart File Actions v1.2.0\n\n### Highlights\n- **Native Windows Shell Integration**: Replaced WMI `Win32_Process.Create` and `SwitchToThisWindow` with native Windows Shell APIs (`SHOpenFolderAndSelectItems`, `Shell.Application.Open`, `Shell.Application.ShellExecute`), fixing an issue where Windows Explorer `/factory` windows could flash and drop `WS_VISIBLE`.\n- **Precompiled Helper DLL Cache**: Compiles the tiny P/Invoke helper once into `ctx.dataDir` on startup (`SfaWin32-<hash>.dll`), avoiding repeated runtime C# compilation on every file/folder click.\n- **Native Desktop-Shell Foreground Handoff**: Integrates cleanly with `window.__codexhostWindows.allowForeground()` when available (with automatic fallback) so newly opened documents and folders reliably take foreground focus.\n- **Structured Missing-File & Error Feedback**: Returns structured `{ ok: false, code, error, target }` responses instead of opaque backend IPC errors when a target file no longer exists or cannot be opened.",
+          "url": "https://github.com/nisekoe/codexhost-ext-smart-file-actions/releases/tag/v1.2.0"
+        },
         {
           "version": "1.1.1",
           "publishedAt": "2026-12-21T13:08:17Z",
@@ -4658,7 +4684,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 2,
-      "downloads": 25,
+      "downloads": 27,
       "categories": [
         "workflow",
         "tools"
@@ -4738,7 +4764,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 23,
-      "downloads": 1199,
+      "downloads": 1205,
       "categories": [
         "workflow",
         "tools"
@@ -4814,7 +4840,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
       "stars": 1,
-      "downloads": 20,
+      "downloads": 22,
       "categories": [
         "workflow",
         "tools"
@@ -4880,7 +4906,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 2,
-      "downloads": 37,
+      "downloads": 39,
       "categories": [
         "workflow",
         "tools"
@@ -5034,8 +5060,8 @@
       },
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
-      "stars": 1,
-      "downloads": 8,
+      "stars": 2,
+      "downloads": 11,
       "categories": [
         "tools",
         "integrations",
@@ -5084,8 +5110,8 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
-      "stars": 3,
-      "downloads": 92,
+      "stars": 4,
+      "downloads": 95,
       "categories": [
         "tools",
         "workflow"
