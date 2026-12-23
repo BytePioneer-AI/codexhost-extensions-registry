@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T21:31:14.417Z",
+  "generatedAt": "2026-12-23T00:48:45.406Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -832,7 +832,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 1005,
+      "downloads": 1006,
       "categories": [
         "interface",
         "workflow"
@@ -1039,7 +1039,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 18,
-      "downloads": 549,
+      "downloads": 550,
       "categories": [
         "appearance",
         "interface"
@@ -1408,7 +1408,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 190,
+      "downloads": 191,
       "categories": [
         "appearance",
         "interface"
@@ -1725,7 +1725,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-focus-pomodoro",
       "stars": 6,
-      "downloads": 246,
+      "downloads": 247,
       "categories": [
         "tools"
       ],
@@ -2005,6 +2005,75 @@
           "publishedAt": "2026-12-01T03:04:57Z",
           "notes": "## Git Chopsticks (`git-chopsticks` / Git 筷子) v1.0.0\n\nFork-inspired Git commit graph, inline commit diff, working tree changes, Submodules/Worktrees navigation, and Composer Git status pill for CodexHost (`manifestVersion: 2`).\n\n### Highlights\n- **Composer Status Pill & Recent 10 Commits Popover (Web)**: VS Code-style `[branch* ↓↑]` status pill beside the Composer dock with right-click Copy Hash / Commit Info menu and one-click jump to the right sidebar Git tree.\n- **Fork-Inspired Three-Pane Layout (Desktop & Web)**: Resizable sidebar with Worktrees, collapsible Branches/Remotes trees (`Pin / Filter / Hide`), Tags, Stashes, Submodules; compact multi-lane commit graph; inline expandable commit diffs with `Expand All`.\n- **VS Code Dark+ / Light+ Palette**: Classic VS Code interface theme with vivid 8-color branch graph lanes.\n- **Multi-Repo Discovery & Read-Only Safety**: Auto-discovers child Git repositories in multi-repo workspaces; zero external runtime dependencies; read-only `execFile(\"git\", ...)` only.\n\n### Checksum\n- `git-chopsticks-1.0.0.zip` SHA-256: `0b269b653da54d0f3000d46d338282eff587d3f22192e219bc5df7c64386a241`",
           "url": "https://github.com/biground/codexhost-plugin-git-chopsticks/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "git-workbench",
+      "version": "1.0.0",
+      "name": {
+        "en": "Git Workbench",
+        "zh-CN": "Git 工作台"
+      },
+      "description": {
+        "en": "Review AI edits, local changes and commit history in one bottom panel. Compare both sides of a diff and jump from a line to its commit with Git Blame.",
+        "zh-CN": "在底部面板查看 AI 改动、本地变更和提交历史。并排比较代码，点击两侧的 Blame 标注即可追溯到对应提交。"
+      },
+      "details": {
+        "en": "Open a file from a conversation’s changes card to review that turn in a local or remote session. In a local repository, explore branches and the commit graph, compare staged and unstaged changes, or open Blame on both sides of a diff. Create and switch branches, fetch, pull with fast-forward only, and preview outgoing commits before pushing. Local Git operations use the Git executable on the host.",
+        "zh-CN": "点击会话改动卡片中的文件，即可按轮次查看本地或远程会话的 AI 改动。在本地仓库中，可以浏览分支树与提交关系图，分别查看已暂存和未暂存的差异，或在并排视图中开启双侧 Blame。支持创建和切换分支、Fetch、仅快进的 Pull，以及推送前预览提交。本地仓库操作会调用 Host 所在机器的 Git。"
+      },
+      "author": "Qiu30",
+      "repository": "https://github.com/Qiu30/codexhost-git-workbench",
+      "stars": 2,
+      "categories": [
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.0/icon.png",
+      "screenshots": [
+        "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.0/history.png",
+        "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.0/changes.png",
+        "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.0/blame.png",
+        "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.0/ai-diff.png"
+      ],
+      "downloadUrl": "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.0/git-workbench-1.0.0.zip",
+      "sha256": "fa851ef11efd346ebb0259fe15ab4dd3d597164388665b0a458e8e7f99020fb3",
+      "slots": [],
+      "publishedAt": "2026-12-22T15:33:24Z",
+      "updatedAt": "2026-12-22T15:33:24Z",
+      "format": "codexhost",
+      "targets": [
+        "web"
+      ],
+      "apis": {
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-22T15:33:24Z",
+          "notes": "在 CodexHost 的 CH Web 底部面板查看 Git 历史、本地变更与每轮 AI 改动。点击并排 Diff 两侧的 Blame 标注，可以跳转到对应提交。\n\n**安装**　从下方下载 `git-workbench-1.0.0.zip`，在插件中心选择「导入插件」。也可以选择 GitHub，输入 `Qiu30/codexhost-git-workbench`。请跳过 GitHub 自动生成的 Source code 压缩包。\n\n**本版变化**　新增图标、四张界面截图和中英文使用说明，补齐作者、仓库地址及插件详情。Git 操作与 Diff 功能沿用 v0.7.0。\n\n**适用范围**　本地仓库功能依赖 Host 所在机器的 Git，需要支持 `git cat-file --batch-command -z`。远程会话仅支持查看该轮 AI 改动。\n\n[查看界面与操作说明](https://github.com/Qiu30/codexhost-git-workbench/blob/v1.0.0/README.md) · [比较 v0.7.0 与 v1.0.0](https://github.com/Qiu30/codexhost-git-workbench/compare/v0.7.0...v1.0.0)\n\n---\n\nReview Git history, local changes and per-turn AI edits in CH Web. Click a Blame annotation on either side of a diff to open its commit.\n\nImport the packaged ZIP or enter `Qiu30/codexhost-git-workbench` in the CodexHost plugin center. This release adds an icon, four screenshots, bilingual documentation and plugin metadata. The Git and diff behavior is unchanged from v0.7.0. Local repository features require Git on the host. Remote sessions support per-turn AI edits only.\n\nZIP SHA-256 `fa851ef11efd346ebb0259fe15ab4dd3d597164388665b0a458e8e7f99020fb3`",
+          "url": "https://github.com/Qiu30/codexhost-git-workbench/releases/tag/v1.0.0"
+        },
+        {
+          "version": "0.7.0",
+          "publishedAt": "2026-12-22T15:08:20Z",
+          "notes": "在 CodexHost 插件中心通过 GitHub 导入 `Qiu30/codexhost-git-workbench`，或下载下方的 `git-workbench-0.7.0.zip` 本地安装。请勿使用 GitHub 自动生成的 Source code 压缩包。\n\n### 本次更新\n\n- 点击会话改动卡片里的文件名或打开按钮，即可在底部工作台按轮次查看 AI 改动。可在工作台设置里选择是否自动展开或最大化。\n- 远程会话也能查看本轮 AI 改动。提交历史、本地变更和 Blame 仍只适用于本地仓库。\n- 在本地变更或历史提交的并排 Diff 中开启 Blame，可同时查看两侧的作者和日期。悬停查看提交摘要，点击标注可跳转到对应提交。\n- 加快 Diff 切换，减少窗口重新获得焦点时的重复刷新。内容未变时保留当前预览和 Blame，长提交列表与文件树滚动时复用已有行。\n\n本地 Git 预览需要支持 `git cat-file --batch-command -z` 的 Git 版本。\n\nSHA-256 `caeb096ec325e1b1434631b3caec0e059a9e6328c9eaa8300368a3005b7406d7`",
+          "url": "https://github.com/Qiu30/codexhost-git-workbench/releases/tag/v0.7.0"
+        },
+        {
+          "version": "0.5.0",
+          "publishedAt": "2026-12-22T11:29:39Z",
+          "notes": "在 CodexHost 插件中心通过 GitHub 导入 Qiu30/codexhost-git-workbench，或下载下方的 git-workbench-0.5.0.zip 进行本地安装。请勿使用 Source code 压缩包。\n\n- 在底部工具栏或分支右键菜单中创建、切换分支，支持检出远程跟踪分支。\n- 支持 Fetch、仅快进的 Pull、Push 和首次发布分支。点击 ↑ / ↓ 可筛选待推送和待拉取的提交。\n- 推送前可逐条查看提交及变更文件。分支已分叉时停止快进，不自动合并或变基。\n- 提交历史、本地变更和 Diff 共用紧凑文件树，窄栏自动缩略长路径，悬停可查看完整路径。\n\nSHA-256 `9ffc3df6aa894c2ce29fd27aa845df78dae1e94ff85e5b93899c1d27d4552684`",
+          "url": "https://github.com/Qiu30/codexhost-git-workbench/releases/tag/v0.5.0"
+        },
+        {
+          "version": "0.4.1",
+          "publishedAt": "2026-12-22T08:25:49Z",
+          "notes": "在 CodexHost 插件中心通过 GitHub 导入 Qiu30/codexhost-git-workbench，或下载下方的 git-workbench-0.4.1.zip 进行本地安装。请勿使用 Source code 压缩包。\n\n- 双击提交文件或本地变更，在底部面板查看 Diff，保留聊天区域。\n- 支持调整文件树宽度、手动放大和鼠标侧键前进后退。\n- 按 Esc 恢复原布局。\n\nSHA-256: 7F1558749EA74AFDFA6CECCCBCFBFA6A6170107B81785201CAEBD5350129046C",
+          "url": "https://github.com/Qiu30/codexhost-git-workbench/releases/tag/v0.4.1"
         }
       ]
     },
@@ -2388,7 +2457,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 36,
-      "downloads": 998,
+      "downloads": 1002,
       "categories": [
         "workflow",
         "tools",
@@ -2948,7 +3017,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 17,
-      "downloads": 854,
+      "downloads": 858,
       "categories": [
         "integrations",
         "tools",
@@ -3093,7 +3162,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 15,
-      "downloads": 700,
+      "downloads": 701,
       "categories": [
         "interface"
       ],
@@ -3172,7 +3241,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 5,
-      "downloads": 36,
+      "downloads": 38,
       "categories": [
         "workflow",
         "tools",
@@ -3661,7 +3730,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 15,
-      "downloads": 378,
+      "downloads": 379,
       "categories": [
         "workflow",
         "tools"
@@ -3931,7 +4000,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 2,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "workflow"
       ],
@@ -4149,7 +4218,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 16,
-      "downloads": 768,
+      "downloads": 769,
       "categories": [
         "workflow",
         "interface"
@@ -4359,7 +4428,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 49,
-      "downloads": 11292,
+      "downloads": 11293,
       "categories": [
         "interface",
         "workflow"
@@ -4440,7 +4509,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 22,
-      "downloads": 21900,
+      "downloads": 21927,
       "categories": [
         "interface",
         "workflow"
@@ -4572,7 +4641,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 28,
-      "downloads": 713,
+      "downloads": 714,
       "categories": [
         "tools",
         "workflow"
@@ -4706,7 +4775,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 2,
-      "downloads": 30,
+      "downloads": 31,
       "categories": [
         "workflow",
         "tools"
@@ -4786,7 +4855,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 23,
-      "downloads": 1211,
+      "downloads": 1212,
       "categories": [
         "workflow",
         "tools"
