@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T01:48:08.872Z",
+  "generatedAt": "2026-12-23T07:56:47.088Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -166,8 +166,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
-      "stars": 4,
-      "downloads": 31,
+      "stars": 5,
+      "downloads": 33,
       "categories": [
         "tools",
         "analytics"
@@ -218,7 +218,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 3,
-      "downloads": 48,
+      "downloads": 51,
       "categories": [
         "workflow",
         "tools",
@@ -282,7 +282,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 407,
+      "downloads": 408,
       "categories": [
         "workflow",
         "tools"
@@ -494,8 +494,8 @@
       },
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-text-generator",
-      "stars": 1,
-      "downloads": 5,
+      "stars": 2,
+      "downloads": 6,
       "categories": [
         "tools",
         "workflow"
@@ -551,7 +551,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 9,
-      "downloads": 135,
+      "downloads": 136,
       "categories": [
         "workflow"
       ],
@@ -629,7 +629,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 944,
+      "downloads": 949,
       "categories": [
         "analytics",
         "interface"
@@ -832,7 +832,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 1007,
+      "downloads": 1015,
       "categories": [
         "interface",
         "workflow"
@@ -963,7 +963,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 4,
-      "downloads": 75,
+      "downloads": 77,
       "categories": [
         "interface",
         "appearance"
@@ -1039,7 +1039,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 18,
-      "downloads": 550,
+      "downloads": 552,
       "categories": [
         "appearance",
         "interface"
@@ -1408,7 +1408,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 191,
+      "downloads": 193,
       "categories": [
         "appearance",
         "interface"
@@ -1604,8 +1604,8 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
-      "stars": 2,
-      "downloads": 83,
+      "stars": 3,
+      "downloads": 84,
       "categories": [
         "workflow",
         "tools"
@@ -1676,7 +1676,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 5,
-      "downloads": 64,
+      "downloads": 65,
       "categories": [
         "interface",
         "workflow"
@@ -1839,8 +1839,8 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
-      "stars": 1,
-      "downloads": 91,
+      "stars": 2,
+      "downloads": 92,
       "categories": [
         "interface",
         "tools"
@@ -1891,7 +1891,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 10,
-      "downloads": 181,
+      "downloads": 184,
       "categories": [
         "tools",
         "workflow"
@@ -2286,7 +2286,7 @@
     },
     {
       "id": "group-knowledge-base",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "name": {
         "en": "External Brain Knowledge Base (MCP)",
         "zh-CN": "外脑知识库 (MCP)"
@@ -2301,24 +2301,24 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
-      "stars": 3,
-      "downloads": 22,
+      "stars": 4,
+      "downloads": 24,
       "categories": [
         "workflow",
         "tools",
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.4.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.5.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.4.0/screenshot-main.png",
-        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.4.0/screenshot-hittest.png"
+        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.5.0/screenshot-main.png",
+        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.5.0/screenshot-hittest.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.4.0/group-knowledge-base-v1.4.0.zip",
-      "sha256": "23f0409e7309915735770bb212c11b4bb9d86809aaaa98aef9ec161341fb44e4",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.5.0/group-knowledge-base-v1.5.0.zip",
+      "sha256": "0963dd3b57d888fcaeeabef339e879f29bef7c0b64cf2ee6b4cba4ac584c6fb1",
       "slots": [],
       "publishedAt": "2026-12-16T09:21:59Z",
-      "updatedAt": "2026-12-18T02:08:15Z",
+      "updatedAt": "2026-12-23T02:01:10Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2330,6 +2330,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.5.0",
+          "publishedAt": "2026-12-23T02:01:10Z",
+          "notes": "## v1.5.0 — 适配 CodexHost v0.50–v0.56.0\n\n仍兼容更早版本的 CodexHost。\n\n- **沉淀的交付物不再随 worktree 清理丢失**：CodexHost v0.56 支持一键清理托管 Git worktree。任务产物若位于托管 worktree 中，沉淀时会拷贝一份存入外脑；目录和超过 50 MiB 的文件仍为路径引用，并在卡片备注中提示。Agent 通过 `kb_upsert_index` 登记 worktree 内的路径时会收到提醒。\n- **相对路径产物可以定位**：按负责人、群、其他成员的工作目录依次查找，找不到时原样保留。\n- **会话协助会提示待答问题**：会话向你提问时，管理台显示问题和选项，并可打开该会话作答。等待期间不计入 10 分钟超时，总时长上限为 60 分钟。\n- **「在 CodexHost 中打开会话」支持更多入口**：CH Web 在当前浏览器内跳转，桌面端由 CodexHost 独立客户端打开。\n- **派单与建单文案不再误唤醒群成员**：`@!成员`、全角 `＠成员` 和成员链接也会转为普通文字；邮箱和 `@types/node` 这类包名保持原样。\n- **主题跟随宿主**：CH Web 主面板和右侧栏现在使用宿主当前的背景、文字和边框颜色。\n- **补齐 Harness 名称**：CodeBuddy、Command Code、Devin、Qoder CN、DeepSeek Harness。",
+          "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.5.0"
+        },
         {
           "version": "1.4.0",
           "publishedAt": "2026-12-18T02:08:15Z",
@@ -2353,18 +2359,12 @@
           "publishedAt": "2026-12-17T03:21:43Z",
           "notes": "## v1.3.0 — 群聊任务看板友好协同 & 按群临时协作暂存区\n\n同时安装姐妹插件 [`codexhost-group-task-board`](https://github.com/lonehsigle/codexhost-group-task-board) 时自动激活完整提效闭环；**仅安装本插件时 100% 无损降级**（零创建暂存目录/暂存库、MCP 仅暴露原 9 工具、所有任务看板 UI 零占位、零额外 IO 开销）。\n\n### 新增亮点\n\n1. **按群懒创建临时协作暂存区（`kb_task_staging` 动态第 10 个 MCP 工具）**\n   - 物理与逻辑双隔离：独立暂存目录 `staging/task-board/<roomId>/`（`0o700`/`0o600` 权限、单文件 2 MiB / 单群 50 MiB 配额、防路径穿越）与 `is_staging = 1` 暂存库，仅在双装且首次写入时按群懒创建，绝不污染正式 `vault/` 与知识缺口雷达；\n   - 支持覆写/追加写入、全文自动分块供同群 `kb_search` / 命中测试通过独立 `stagingHits`（WIP）分层召回（不挤占正式 Top-K、不抑制缺口雷达、严格禁止跨群读取与 `kb_upsert_index` 篡改）；\n   - 支持一键**独立拷贝转正**至正式外脑库（保留 `staging-origin:` 溯源，支持 `resolveGapId` 自动闭环缺口），以及按已完成任务一键安全清理并自动回收空目录（不影响已转正的正式资产）。\n\n2. **任务交付产物一键沉淀（严格只读）**\n   - 自动探测同机 `group-task-board` 看板（绝不修改原看板文件），管理台顶栏抽屉（「已完成交付沉淀 / 临时协作暂存区」双子标签）与 CH Web 群聊右侧栏支持一键零复制建卡（`file_ref`/`url`），并生成含 `[[wikilinks]]` 双向互链的任务总结卡与自动去重跳过。\n\n3. **同群任务只读联查（严格隔离、无 `@` 误唤醒）**\n   - `kb_search`、`POST /query`、命中测试与右侧栏检索自动附带同群相关进行中/已完成任务与交付路径，自动剥离负责人和正文前导 `@` 避免误唤醒群成员，支持 `includeTaskBoard: false` / `includeStaging: false` 显式关闭。\n\n4. **知识缺口一键派发看板任务**\n   - 管理台「知识缺口雷达」与右侧栏支持通过 `group-task-board` 官方本地 MCP（`group_task_create`）一键创建补档任务；当看板 MCP 离线或开启 Bearer Token 保护时自动降级复制无 `@` 委派文案。\n\n5. **三方群共享记忆无冲突共存 & 右侧栏深链联动**\n   - 外脑导航卡与 `group-memory`、`group-task-board` 标记段逐字节互不覆盖；右侧栏支持点击任务直达 `task-board` 标签及 `onParamsChange` 跨插件联动检索，并修复右侧栏刷新期间搜索输入框异步重绘丢字问题。\n\n### 质量校验\n\n- 自动化单测：`npm test` **24/24 全绿**（覆盖单装零创建、双装暂存区全链路、跨群硬隔离、独立拷贝转正与逐群精准清理）\n- 真机浏览器端到端实测（桌面端 + 移动端 + 暗黑模式）：零未捕获异常、零横向溢出\n- 安装包：`group-knowledge-base-v1.3.0.zip`（SHA-256: `0246446f43ace2a397b6734e060fed9f0d3fe9d18663b92f1bed75fe02bcfb34`）",
           "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.3.0"
-        },
-        {
-          "version": "1.2.1",
-          "publishedAt": "2026-12-17T02:14:31Z",
-          "notes": "## 外脑知识库 (MCP) v1.2.1 — 安全加固、性能跃升与体验全面打磨\n\n本次迭代基于全量源码深度审计与真实浏览器端到端实测，针对解包安全、大规模批量入库性能、MCP 作用域硬隔离、群记忆精准协同及前端交互/暗黑视觉进行了系统性修复与优化（**100% 向下兼容 `v1.0.0` / `v1.1.0` / `v1.2.0` 数据与接口，零第三方运行时依赖**）。\n\n### 安全与解包加固\n- **POSIX PAX 多字节中文路径无损解包**：修复 `backend/archive.mjs` 中 `parsePaxHeaders` 按字符长度而非 UTF-8 字节长度切片导致超长中文路径 `.tar.gz`/`.tar` 截断错位的问题，并补齐全局 PAX 头（`g`）与 PAX `size` 覆盖支持。\n- **Zip Bomb 防护加固**：按实际解压后的 `data.byteLength` 累计总量、动态收紧 `zlib.inflateRawSync` 的 `maxOutputLength`，并对解压后真实体积做压缩比二次校验，彻底阻断伪造小 `uncompSize` 绕过。\n- **ZIP 目录位兼容与重复路径去重**：仅在 DOS/NTFS/VFAT 平台上识别 DOS 目录属性位（`extAttr & 0x10`）；同压缩包内重复 `relPath` 自动后项覆盖去重。\n- **MCP 端点硬隔离与容错**：为 `kb_feedback`、`resources/read`（`kb/<slug>/index`、`room/<roomId>/catalog`）补齐 `/mcp/room/<roomId>` 与 `/mcp/kb/<slug>` 作用域强校验；畸形百分比编码路由返回 `400 Bad Request` 而非 `500`；补齐 `POST /query/kb/<slug>` 与 `GET /sse/kb/<slug>`；`mcp.stop()` 完整清理 SSE 心跳定时器并主动释放长连接。\n\n### 性能与数据一致性\n- **消除批量导入 `O(N²)` 与列表查询 N+1**：重构 `listDocuments` / `listDocumentsByFolderSource` 为批量聚合查询；批量导入/同步/删除仅在结束时原子重写一次 `INDEX.md`；新增 `idx_documents_folder_source` 复合索引与 `PRAGMA busy_timeout = 5000`。\n- **增量同步与清理闭环**：本机目录增量同步在文件变更时自动重建 `parsed_chunks` 文本分段，并将原已向量化文档准确标记为 `stale`；删除 MOC 文档自动清理悬空 `folder_sources.moc_doc_id`；删除知识库同步清理 `vault/<slug>` 托管目录；入库前预检 `MAX_DOCS_PER_KB` 容量上限与 `shortId` 唯一性查重。\n- **代码后缀全链路对齐**：补齐 `.kt/.swift/.c/.cc/.cpp/.h/.hpp/.cs/.rb/.php/.bash/.zsh/.scss/.vue/.svelte/.proto/.graphql/.tf` 等 18 种代码文件在文本直读（`kb_read_content`）、智能分段与前端详情页中的一致支持。\n- **外部模型与宿主通信健壮性**：模型客户端新增流式字节上限读取、对 `429/502/503/504` 的退避重试（尊重 `Retry-After`）以及 `Float32Array` `NaN`/`Infinity` 向量校验；群共享记忆 RPC 补齐 `15s` 超时中止。\n\n### 群记忆三层脑协同与检索精度\n- **跨项目群记忆隔离**：带 `roomId` 联查 `group-memory` 时默认不再串扰无关 `project:*` 记忆，仅精准匹配当前群、全局规则及该群绑定的 `defaultCwd` 项目路径。\n- **导航卡标记防注入与 4 KiB 自适应压缩**：清洗知识库/文档标题中的 `<!--`、`-->` 与换行符；新增 `buildAdaptiveKbNavCard`，按群共享记忆剩余字节预算自动在 `full → compact → minimal` 三档之间逐级自适应压缩，显著提高与 `group-memory` 共存成功率。\n- **Rerank Logit 归一化与缺失文档降权**：对 `[0, 1]` 区间外的交叉编码器原始 logit 自动执行 Sigmoid 归一化；源文件 `missing` 文档检索得分乘 `0.55` 降权并在 MCP 结果中显式标注 `[FILE MISSING]`。\n\n### 前端管理台、群聊右侧栏与打包规范\n- **核心交互修复**：彻底修复快速新建抽屉切换来源/探测路径时表单草稿丢失、详情页编辑切子 Tab 草稿丢失，以及手动输入 Room ID 勾选共享库在刷新后回弹/跳回默认房间的问题；浏览器文件夹导入完整过滤忽略目录与后缀、实时响应「包含代码文件」开关、增加前端体积预检并在提交成功后释放大数据缓存。\n- **检索筛选、容错与视觉打磨**：文档工具栏支持动态扩展名下拉、状态/类型筛选（MOC / 需关注 / 已分段 / 已向量化）与一键清除搜索；群聊右侧栏全部异步事件补齐 `try/catch` 错误横幅展示；修复暗黑模式主按钮与激活子标签文字对比度（`#042f2e`），优化长标题换行与移动端响应式布局。\n- **打包校验对齐官方注册表**：`scripts/pack.mjs` 新增 `manifest.json`（≤ 128 KiB）、脚本入口（≤ 2 MiB）、样式文件（≤ 256 KiB）与 ZIP（≤ 64 MiB）体积强校验；自动化测试扩充至 **17 项全绿**。",
-          "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.2.1"
         }
       ]
     },
     {
       "id": "group-memory",
-      "version": "1.4.1",
+      "version": "1.5.0",
       "name": {
         "en": "Memory Library",
         "zh-CN": "增强记忆库"
@@ -2374,30 +2374,30 @@
         "zh-CN": "支持相关性搜索、凭据防泄露、记忆健康体检、版本对比与按需群发布的本机记忆库。"
       },
       "details": {
-        "en": "A local, versioned memory library for CodexHost Desktop and Web.\n\n## Features\n\n- Global, project, agent and per-group libraries with up to 500 entries each. Cross-library search blends Unicode NFKC lexical relevance with memory salience and supports copying memories across libraries.\n- Six memory types with feedback and time decay. Feedback and pin/archive toggles preserve content age, while low-weight memories can be explicitly confirmed valid or batch-archived in one reversible snapshot.\n- Secret guard detects possible API keys, tokens, private keys and credential URLs in editors, pasted imports and group previews, with one-click explicit redaction and publish confirmation.\n- Learning inbox filters match summaries, pattern keys, sources and review notes within the selected library. Review labeled lines from public group messages, local threads or pasted Markdown notes on demand.\n- Filter any non-empty library by type, health status or keywords, and copy visible memories as Markdown.\n- Editing conflicts keep page-local drafts with explicit copy and discard-and-refresh actions.\n- Keep the last 50 local versions with structured diffs between snapshots. Restoring creates a new version.\n- Preview shared group memory before publishing. Only the plugin's marked section changes.\n\n## Boundaries\n\nLearning evidence stays local and is excluded from cross-library search, memory exports and group previews. Data stays in this Host's extension data directory (SQLite WAL). Regular chats are never scanned or modified automatically. Nothing is sent to third-party memory services. Asking a member to reflect posts a public request and can use model credits. Thread review and Desktop group access use the local `codexhost` CLI.",
-        "zh-CN": "运行在 CodexHost Desktop 与 Web 的本机记忆库，带版本历史与变更对比。\n\n## 功能\n\n- 全局、项目、Agent 与群聊库，每库最多 500 条。跨库搜索融合 Unicode NFKC 词法相关度与记忆显著度排序，并支持将记忆复制到其他库。\n- 六类记忆结合反馈与时间衰减排序，反馈、置顶和归档保留内容年龄；支持查看库健康概览、对衰减条目「确认仍有效」或二次确认一键归档低权项。\n- 敏感凭据防泄露护栏：在编辑、学习录入、候选提取与群发布预览中主动识别常见 API Key、Token、私钥与凭据链接，提供显式一键脱敏与发布二次确认，绝不静默改写原文。\n- 学习记录可按类型和关键词匹配本库摘要、关联键、来源与备注；除群消息与本机会话外，支持直接粘贴笔记或 Markdown 在本地提取候选。\n- 列表支持按类型、健康状态与关键词筛选（Esc 快速清空），一键复制可见记忆为 Markdown。\n- 编辑冲突时保留页面内草稿，支持复制草稿或主动放弃并刷新。\n- 保留最近 50 个本地版本并展示与上一版本的增删改对比，恢复会生成新版本。\n- 先预览再发布群共享记忆，只维护插件标记的段落并保留原有笔记；同步适配宿主亮/暗主题与实时群聊变化。\n\n## 边界\n\n学习依据只保存在本机，不进入跨库搜索、记忆导出或群发布预览。数据位于当前 Host 的扩展数据目录（SQLite WAL 模式）。不自动扫描或改写普通会话，不向第三方记忆服务发送内容。邀请成员复盘会发送公开消息，可能消耗模型额度。会话提炼与 Desktop 群聊读写依赖本机 `codexhost` CLI。"
+        "en": "A local, versioned memory library for CodexHost Desktop and Web.\n\n## Features\n\n- Global, project, agent and per-group libraries with up to 500 entries each. Cross-library search blends Unicode NFKC lexical relevance with memory salience and supports copying memories across libraries.\n- Six memory types with feedback and time decay. Feedback and pin/archive toggles preserve content age, while low-weight memories can be explicitly confirmed valid or batch-archived in one reversible snapshot.\n- Secret guard detects possible API keys, tokens, private keys and credential URLs in editors, pasted imports and group previews, with one-click explicit redaction and publish confirmation.\n- Learning inbox filters match summaries, pattern keys, sources and review notes within the selected library. Review labeled lines from public group messages, local threads or pasted Markdown notes on demand, plus your answers to group members' questions.\n- Filter any non-empty library by type, health status or keywords, and copy visible memories as Markdown.\n- Editing conflicts keep page-local drafts with explicit copy and discard-and-refresh actions.\n- Keep the last 50 local versions with structured diffs between snapshots. Restoring creates a new version.\n- Preview shared group memory before publishing. Only the plugin's marked section changes.\n\n## Boundaries\n\nLearning evidence stays local and is excluded from cross-library search, memory exports and group previews. Data stays in this Host's extension data directory (SQLite WAL). Regular chats are never scanned or modified automatically. Nothing is sent to third-party memory services. Asking a member to reflect posts a public request and can use model credits. Thread review and Desktop group access use the local `codexhost` CLI.",
+        "zh-CN": "运行在 CodexHost Desktop 与 Web 的本机记忆库，带版本历史与变更对比。\n\n## 功能\n\n- 全局、项目、Agent 与群聊库，每库最多 500 条。跨库搜索融合 Unicode NFKC 词法相关度与记忆显著度排序，并支持将记忆复制到其他库。\n- 六类记忆结合反馈与时间衰减排序，反馈、置顶和归档保留内容年龄；支持查看库健康概览、对衰减条目「确认仍有效」或二次确认一键归档低权项。\n- 敏感凭据防泄露护栏：在编辑、学习录入、候选提取与群发布预览中主动识别常见 API Key、Token、私钥与凭据链接，提供显式一键脱敏与发布二次确认，绝不静默改写原文。\n- 学习记录可按类型和关键词匹配本库摘要、关联键、来源与备注；除群消息与本机会话外，支持直接粘贴笔记或 Markdown 在本地提取候选，并可提炼你在群里对成员提问的回答。\n- 列表支持按类型、健康状态与关键词筛选（Esc 快速清空），一键复制可见记忆为 Markdown。\n- 编辑冲突时保留页面内草稿，支持复制草稿或主动放弃并刷新。\n- 保留最近 50 个本地版本并展示与上一版本的增删改对比，恢复会生成新版本。\n- 先预览再发布群共享记忆，只维护插件标记的段落并保留原有笔记；同步适配宿主亮/暗主题，回到页面时更新群聊列表。\n\n## 边界\n\n学习依据只保存在本机，不进入跨库搜索、记忆导出或群发布预览。数据位于当前 Host 的扩展数据目录（SQLite WAL 模式）。不自动扫描或改写普通会话，不向第三方记忆服务发送内容。邀请成员复盘会发送公开消息，可能消耗模型额度。会话提炼与 Desktop 群聊读写依赖本机 `codexhost` CLI。"
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
-      "stars": 9,
-      "downloads": 162,
+      "stars": 10,
+      "downloads": 170,
       "categories": [
         "workflow",
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.1/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.5.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.1/screenshot-library.png",
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.1/screenshot-review.png",
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.1/screenshot-publish.png",
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.1/screenshot-dark-en.png"
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.5.0/screenshot-library.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.5.0/screenshot-review.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.5.0/screenshot-publish.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.5.0/screenshot-dark-en.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.4.1/group-memory.zip",
-      "sha256": "c4b78805eecd03ca437508ee2b7b9270d76f1f8646fe60777f2a7675c581dbc1",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.5.0/group-memory.zip",
+      "sha256": "e99d0cd742993517af03b2cddd385565b65d276c002de6db638c89bf570509f6",
       "slots": [],
       "publishedAt": "2026-12-12T15:09:13Z",
-      "updatedAt": "2026-12-18T01:57:31Z",
+      "updatedAt": "2026-12-23T02:10:43Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2408,6 +2408,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.5.0",
+          "publishedAt": "2026-12-23T02:10:43Z",
+          "notes": "## 1.5.0 更新（适配 CodexHost v0.56.1）\n\n1.5.0 对照 CodexHost v0.49.0 至 v0.56.1 的扩展、群聊与 CLI 契约做适配。旧数据库无需迁移，也不提高最低宿主版本。\n\n- **修复群成员会话泄漏私聊**：群成员的会话里有宿主注入的群聊上下文，包含群记忆、花名册、他人消息和私聊。旧版从这类会话提炼时，会把其中的私聊和已发布的群记忆列为候选。现在跳过注入内容，并跳过含私聊的整轮对话。\n- **提炼你对成员提问的回答**：新版宿主会把你回答成员提问的结果写入群消息（`interactionAnswer`）。提炼时将「问题 → 回答」列为决策候选，勾选后才保存。被跳过的问题、私聊回答不会列出，过长的问题会截短，答案不截短。\n- **支持编码后的会话链接**：新版宿主生成的 `codex://threads/…` 与 `thread://…` 链接会对会话 ID 做百分号编码，旧版会拒绝或读错。远端会话仍不支持。\n- **CLI 跟随当前宿主**：宿主启动扩展后端时不传入 `CODEXHOST_CLI_PATH`，旧版在非默认安装位置会调用别处的 CLI 或找不到。现在根据运行后端的宿主自带 Node 定位同一安装包内的 CLI。\n- **群聊列表自动更新**：独立页面 API 不提供 `watchGroups`，1.4.0 所述的静默刷新实际没有生效。改为回到页面时刷新群名和新群，有变化才重绘，不打断搜索输入。\n- **其他**：按宿主实际格式剥离消息引用块；「请输入密码 → …」这类回答会标为疑似凭据。\n\n### 1.5.0 Summary\n\nVersion 1.5.0 adapts to CodexHost v0.49.0–v0.56.1. Reviewing a group member's thread no longer surfaces whispers or already published shared memory from the injected group context. Your answers to member questions (`interactionAnswer`) are offered as decision candidates. Percent-encoded thread links are decoded, the CLI is resolved from the running Host's own bundle, and group names refresh when you return to the page. Existing databases need no migration.\n\n### 安装 / Install\n\n下载 `group-memory.zip`，在 CodexHost Desktop「设置 → 插件」或 Web「插件 → 插件中心」选择「导入插件」上传即可。",
+          "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.5.0"
+        },
         {
           "version": "1.4.1",
           "publishedAt": "2026-12-18T01:57:31Z",
@@ -2431,12 +2437,6 @@
           "publishedAt": "2026-12-13T12:56:21Z",
           "notes": "## 更新内容\n\n- **学习记录**。在每个库里手动记录纠错、错误、改进建议和经验，也可以粘贴 self-improvement 条目预览，或按需从会话中勾选带标签的内容。插件不会自动读取 `.learnings/` 目录。\n- **分组复核**。同类记录按关联键或摘要归组，重复导入同一来源不重复计数。复核后可忽略整组待处理项，或将确认的结论保存为新记忆、更新关联记忆。新来源需要重新复核。\n- **查看依据**。从记忆追溯来源、处理备注、时间和版本。待复核记录不进入记忆搜索、Markdown 导出或群发布预览。群聊共享仍需另行预览并确认，来源和备注不会自动发布。\n- **升级与保留**。兼容 v1.1.0 的本机记忆和历史快照。学习记录与处理历史单独保存在本机数据库中。删除记忆、恢复快照或旧版本过期都会保留这些记录。卸载时选择删除扩展数据会将它们一并删除。\n\n## What's new\n\n- **Learning inbox**. Log corrections, errors, suggestions and lessons in each library. Preview pasted self-improvement entries or pick labeled lines from a chat on demand. The plugin never scans `.learnings/`.\n- **Review recurring findings**. Group findings by category and pattern key or summary. Each source counts once. Ignore pending findings, create a local memory or update the linked one. New sources require another review.\n- **View sources**. Trace a memory to its sources, review notes, timestamps and versions. Pending entries stay out of search, Markdown exports and group previews. Group sharing still requires a separate preview and confirmation. Sources and notes stay local.\n- **Upgrade and retention**. Existing v1.1.0 memories and snapshots remain usable. The local database keeps findings and review history separately, even after a memory is deleted, a snapshot is restored or an old version expires. Removing extension data during uninstall also clears those records.\n\n在 CodexHost 插件中心刷新后更新，或下载 `group-memory.zip`，选择「插件 → 导入插件」。  \nRefresh the CodexHost Plugin Center to update, or import `group-memory.zip` from Plugins.  \n`LGPL-3.0-only` · SHA-256 `c1e8f29d254ab3db9cc20ef013e7668a62cf31c7db4c278455e13fa3b4637526`",
           "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.2.0"
-        },
-        {
-          "version": "1.1.0",
-          "publishedAt": "2026-12-13T07:15:11Z",
-          "notes": "## 更新内容\n\n- **库内筛选**：记忆超过 5 条时，可按类型或关键词筛选当前库。\n- **复制为 Markdown**：一键复制当前可见的记忆条目。\n- **候选全选**：提炼出的候选记忆支持全选，保存按钮显示已选数量。\n- **编辑体验**：自动聚焦、字数计数，`⌘/Ctrl + Enter` 保存、`Esc` 取消；新建记忆库可直接回车。\n- **更稳的界面**：切换语言不再清空正在编辑的内容；全局搜索词在刷新后保留。\n- 新增插件图标与界面截图；补充单元测试与打包校验脚本。数据格式不变，可直接升级。\n\n## What's new\n\n- Filter a library by type or keyword once it has more than five entries.\n- Copy the visible entries as Markdown.\n- Select all review candidates; the save button shows the selection count.\n- Editor autofocus, character count, `⌘/Ctrl + Enter` to save and `Esc` to cancel.\n- Switching language no longer clears an open form; the search query is kept.\n- New icon and screenshots, unit tests and a pack script. Storage format is unchanged.\n\n下载 `group-memory.zip`，在 CodexHost「插件 → 导入插件」安装，或在插件中心直接更新。许可证：`LGPL-3.0-only`。",
-          "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.1.0"
         }
       ]
     },
@@ -2458,7 +2458,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 36,
-      "downloads": 1010,
+      "downloads": 1043,
       "categories": [
         "workflow",
         "tools",
@@ -2674,7 +2674,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 1,
-      "downloads": 35,
+      "downloads": 36,
       "categories": [
         "interface"
       ],
@@ -2788,7 +2788,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 5,
-      "downloads": 71,
+      "downloads": 72,
       "categories": [
         "tools",
         "integrations"
@@ -2861,7 +2861,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 73,
+      "downloads": 75,
       "categories": [
         "integrations",
         "tools",
@@ -3018,7 +3018,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 17,
-      "downloads": 865,
+      "downloads": 905,
       "categories": [
         "integrations",
         "tools",
@@ -3163,7 +3163,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 15,
-      "downloads": 704,
+      "downloads": 719,
       "categories": [
         "interface"
       ],
@@ -3241,8 +3241,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
-      "stars": 5,
-      "downloads": 40,
+      "stars": 6,
+      "downloads": 49,
       "categories": [
         "workflow",
         "tools",
@@ -3368,7 +3368,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 5,
-      "downloads": 129,
+      "downloads": 131,
       "categories": [
         "appearance",
         "workflow",
@@ -3449,7 +3449,7 @@
       "author": "Paiven · dooublemai-boop",
       "repository": "https://github.com/paiwoo/codexhost-task-pet",
       "stars": 1,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "appearance",
         "workflow",
@@ -3587,7 +3587,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 12,
-      "downloads": 369,
+      "downloads": 373,
       "categories": [
         "appearance",
         "interface",
@@ -3671,7 +3671,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 7,
-      "downloads": 32,
+      "downloads": 38,
       "categories": [
         "workflow"
       ],
@@ -3731,7 +3731,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 15,
-      "downloads": 379,
+      "downloads": 381,
       "categories": [
         "workflow",
         "tools"
@@ -3790,7 +3790,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 6,
-      "downloads": 212,
+      "downloads": 213,
       "categories": [
         "workflow",
         "tools"
@@ -3867,7 +3867,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 5,
-      "downloads": 337,
+      "downloads": 338,
       "categories": [
         "tools",
         "workflow"
@@ -4001,7 +4001,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 2,
-      "downloads": 12,
+      "downloads": 19,
       "categories": [
         "workflow"
       ],
@@ -4148,8 +4148,8 @@
       },
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-extension-script-runner",
-      "stars": 3,
-      "downloads": 11,
+      "stars": 4,
+      "downloads": 12,
       "categories": [
         "tools",
         "workflow"
@@ -4218,8 +4218,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
-      "stars": 16,
-      "downloads": 769,
+      "stars": 17,
+      "downloads": 774,
       "categories": [
         "workflow",
         "interface"
@@ -4298,8 +4298,8 @@
       },
       "author": "nisekoe",
       "repository": "https://github.com/nisekoe/codexhost-ext-series-relay",
-      "stars": 1,
-      "downloads": 1,
+      "stars": 2,
+      "downloads": 3,
       "categories": [
         "workflow",
         "tools"
@@ -4364,7 +4364,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 4,
-      "downloads": 57,
+      "downloads": 58,
       "categories": [
         "interface"
       ],
@@ -4428,8 +4428,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 49,
-      "downloads": 11297,
+      "stars": 51,
+      "downloads": 11317,
       "categories": [
         "interface",
         "workflow"
@@ -4509,8 +4509,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 22,
-      "downloads": 22155,
+      "stars": 23,
+      "downloads": 22592,
       "categories": [
         "interface",
         "workflow"
@@ -4584,8 +4584,8 @@
       },
       "author": "VenomQAQ",
       "repository": "https://github.com/VenomQAQ/codexhost-skill-deck",
-      "stars": 1,
-      "downloads": 4,
+      "stars": 2,
+      "downloads": 6,
       "categories": [
         "tools",
         "workflow"
@@ -4642,7 +4642,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 28,
-      "downloads": 714,
+      "downloads": 720,
       "categories": [
         "tools",
         "workflow"
@@ -4705,7 +4705,7 @@
       "author": "nisekoe",
       "repository": "https://github.com/nisekoe/codexhost-ext-smart-file-actions",
       "stars": 1,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "tools",
         "workflow"
@@ -4776,7 +4776,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 2,
-      "downloads": 31,
+      "downloads": 32,
       "categories": [
         "workflow",
         "tools"
@@ -4856,7 +4856,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 23,
-      "downloads": 1212,
+      "downloads": 1221,
       "categories": [
         "workflow",
         "tools"
@@ -4933,8 +4933,8 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
-      "stars": 1,
-      "downloads": 22,
+      "stars": 2,
+      "downloads": 23,
       "categories": [
         "workflow",
         "tools"
@@ -4999,8 +4999,8 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
-      "stars": 2,
-      "downloads": 39,
+      "stars": 3,
+      "downloads": 40,
       "categories": [
         "workflow",
         "tools"
@@ -5154,8 +5154,8 @@
       },
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
-      "stars": 3,
-      "downloads": 12,
+      "stars": 4,
+      "downloads": 14,
       "categories": [
         "tools",
         "integrations",
@@ -5204,8 +5204,8 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
-      "stars": 5,
-      "downloads": 96,
+      "stars": 6,
+      "downloads": 97,
       "categories": [
         "tools",
         "workflow"
