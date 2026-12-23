@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T07:56:47.088Z",
+  "generatedAt": "2026-12-23T15:52:29.805Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -99,7 +99,7 @@
       "author": "jolchmo",
       "repository": "https://github.com/jolchmo/codexhost-ext-switchboard",
       "stars": 1,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "workflow",
         "tools"
@@ -479,18 +479,18 @@
     },
     {
       "id": "better-text-generator",
-      "version": "1.0",
+      "version": "1.1.0",
       "name": {
         "en": "Better Text Generator",
         "zh-CN": "更好的文本生成器"
       },
       "description": {
-        "en": "Configure OpenAI-compatible/Anthropic API providers or reuse CodexHost models to generate session titles, Git commit messages, PR descriptions, branch names, and clean voice transcripts across Desktop and Web.",
-        "zh-CN": "更好的文本生成插件：通过配置自定义 API（OpenAI 兼容 / Anthropic）或直接复用 CodexHost 当前模型，跨 Desktop 与 Web 快速生成会话标题、Git 提交信息、PR 描述、分支名称并整理语音转写文本；支持单会话 AI/原生标题即时切换与可选生成工作台（Beta）。"
+        "en": "Configure OpenAI-compatible/Anthropic/Gemini API providers or reuse CodexHost models to generate session titles, Git commit messages, PR descriptions, branch names, and clean voice transcripts across Desktop and Web.",
+        "zh-CN": "更好的文本生成插件：通过配置自定义 API（OpenAI 兼容 / Anthropic / Gemini）或直接复用 CodexHost 当前模型，跨 Desktop 与 Web 快速生成会话标题、Git 提交信息、PR 描述、分支名称并整理语音转写文本；支持事件驱动自动命名、AI/人工来源徽标保护与无叠盖内联按键。"
       },
       "details": {
-        "en": "## Better Text Generator for CodexHost\n\nGenerate short operational texts—**session titles**, **Git commit messages / PR descriptions / branch names**, **voice transcription cleanup**, and **quick short texts**—without spinning up a full coding agent.\n\n### Highlights\n\n- **Bring Your Own API or Reuse CodexHost Models**: Connect any OpenAI-compatible (`/v1/models`, `/v1/chat/completions`) or Anthropic (`/v1/messages`) endpoint (including local relays such as `http://localhost:11434/v1`), or route directly to models already connected in **CodexHost**.\n- **Global & Per-Session AI / Native Title Controls**: Switch globally between **Auto-First AI + Manual**, **Manual AI**, and **Native** titles, and toggle any session between custom AI and CodexHost native titles in its `...` More menu with automatic title snapshot & restore.\n- **Hideable Inline Controls**: Minimal `✦` buttons in session rows (auto-hide after first AI title), session `...` More menu (between Archive and Delete), chat composer toolbar, and Git commit boxes—all toggleable.\n- **Optional Generation Workbench (Beta)**: Disabled by default; enable in Settings to unlock the Workbench tab plus its draggable edge-tucked floating widget and keyboard shortcut.\n\n### Privacy & Credential Storage\n\n- API keys are persisted only in `$CODEXHOST_DATA_DIR/host-extension-data/better-text-generator/provider-credentials.json` with `0600` permissions and are never written to `settings.json` or returned to frontend views.",
-        "zh-CN": "## 更好的文本生成器（Better Text Generator）\n\n无需启动完整的编程智能体，即可快速生成日常开发中的轻量短文本：**会话标题**、**Git 提交信息 / Pull Request 描述 / 分支名称**、**语音转写文本整理**与**自由短文本**。\n\n### 核心特性\n\n- **自定义 API 与 CodexHost 当前模型双轨支持**：支持任意 OpenAI 兼容接口（含 `http://localhost:11434/v1` 等本地模型服务、Ollama、DeepSeek、OpenRouter 等）与 Anthropic 接口，也可直接选用当前 **CodexHost** 已接入的原生与 Harness 模型。\n- **总开关 + 单会话 AI / 原生真实切换**：全局自由切换「新会话自动生成 + 手动生成」「仅手动 AI 生成」或「使用原生标题」；在任意会话「更多 (`...`)」菜单中可在自定义 AI 标题与 CodexHost 原生标题间真实切换并自动保留/还原原标题。\n- **可隐藏的多处内联按键**：支持在会话行前（首次生成标题后自动隐藏）、会话「更多」菜单（归档与删除之间）、聊天输入框工具栏与 Git 提交框旁一键触发生成，随时可一键隐藏。\n- **可选生成工作台（Beta）**：默认关闭，按需在设置中开启后解锁顶部工作台标签页，以及可拖动贴边半隐藏的右下角悬浮挂件与快捷键。\n\n### 隐私与凭据安全\n\n- 所有 API 密钥仅保存在 `$CODEXHOST_DATA_DIR/host-extension-data/better-text-generator/provider-credentials.json`（`0600` 权限），绝不写入 `settings.json`，也不会以明文形式下发到前端页面。"
+        "en": "## Better Text Generator for CodexHost\n\nGenerate short operational texts—**session titles**, **Git commit messages / PR descriptions / branch names**, **voice transcription cleanup**, and **quick short texts**—without spinning up a full coding agent.\n\n### Highlights\n\n- **Bring Your Own API or Reuse CodexHost Models**: Connect OpenAI-compatible (`/v1/models`, `/v1/chat/completions`), Anthropic (`/v1/messages`), or Gemini (`/v1beta/models`) endpoints (including local relays such as `http://localhost:11434/v1`), with origin-change API key protection and strict SSE integrity checks, or route directly to models already connected in **CodexHost**.\n- **Event-Driven Auto-Title & Provenance Badges**: Subscribes to CodexHost client-channel events with full-catalog fail-safe seeding, first-turn/subagent guards, and rename-before-persist safety; sidebar displays read-only purple `✦` (AI) and amber `✎` (manual) provenance badges.\n- **Anti-Overlap Inline Controls (Desktop & Web)**: Top-level indented rows use the left gutter while pinned/flat/nested rows mount in trailing actions—never overlapping agent icons; session `...` More menu, composer toolbar, and Git commit boxes remain toggleable.\n- **Optional Generation Workbench (Beta)**: Disabled by default; enable in Settings to unlock the Workbench tab plus its draggable edge-tucked floating widget and keyboard shortcut.\n\n### Privacy & Credential Storage\n\n- API keys are persisted only in `$CODEXHOST_DATA_DIR/host-extension-data/better-text-generator/provider-credentials.json` with `0600` permissions, automatically cleared if an edited provider changes URL origin without explicit reuse confirmation, and are never written to `settings.json` or returned to frontend views.",
+        "zh-CN": "## 更好的文本生成器（Better Text Generator）\n\n无需启动完整的编程智能体，即可快速生成日常开发中的轻量短文本：**会话标题**、**Git 提交信息 / Pull Request 描述 / 分支名称**、**语音转写文本整理**与**自由短文本**。\n\n### 核心特性\n\n- **自定义 API 与 CodexHost 当前模型双轨支持**：支持 OpenAI 兼容（含 `http://localhost:11434/v1`、Ollama、DeepSeek、OpenRouter 等）、Anthropic 与 Gemini 原生接口，带端点 Origin 变更密钥解绑保护与 SSE 流完整性校验，也可直接复用当前 **CodexHost** 已接入的原生与 Harness 模型。\n- **事件驱动自动命名与 AI / 人工来源徽标**：订阅 CodexHost 客户端通道事件，具备全量目录 fail-safe 盘点、首轮/子智能体门禁与改名成功再落盘保护；侧栏以只读紫色 `✦`（AI 生成）与琥珀色 `✎`（人工锁定）区分来源，防止误覆盖。\n- **无叠盖多端内联按键（Desktop & Web）**：顶层缩进行使用左侧留白槽，置顶/平铺/子会话行迁至行尾操作区，彻底不遮挡智能体图标；会话「更多」菜单、输入框工具栏与 Git 提交框均可一键隐藏。\n- **可选生成工作台（Beta）**：默认关闭，按需在设置中开启后解锁顶部工作台标签页，以及可拖动贴边半隐藏的右下角悬浮挂件与快捷键。\n\n### 隐私与凭据安全\n\n- 所有 API 密钥仅保存在 `$CODEXHOST_DATA_DIR/host-extension-data/better-text-generator/provider-credentials.json`（`0600` 权限）；修改已有提供方端点 Origin 时默认自动解绑旧密钥，绝不写入 `settings.json` 或明文下发前端。"
       },
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-text-generator",
@@ -501,17 +501,17 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/Star-Ring/better-text-generator/releases/download/v1.0/icon.png",
+      "icon": "https://github.com/Star-Ring/better-text-generator/releases/download/v1.1.0/icon.png",
       "screenshots": [
-        "https://github.com/Star-Ring/better-text-generator/releases/download/v1.0/screenshot-page.png",
-        "https://github.com/Star-Ring/better-text-generator/releases/download/v1.0/screenshot-wizard.png",
-        "https://github.com/Star-Ring/better-text-generator/releases/download/v1.0/screenshot-workbench.png"
+        "https://github.com/Star-Ring/better-text-generator/releases/download/v1.1.0/screenshot-page.png",
+        "https://github.com/Star-Ring/better-text-generator/releases/download/v1.1.0/screenshot-wizard.png",
+        "https://github.com/Star-Ring/better-text-generator/releases/download/v1.1.0/screenshot-workbench.png"
       ],
-      "downloadUrl": "https://github.com/Star-Ring/better-text-generator/releases/download/v1.0/better-text-generator-1.0.zip",
-      "sha256": "b1161eaaa6a9b7544646c70564ec83680c7b768f81470e33c206be95d0c4b5a7",
+      "downloadUrl": "https://github.com/Star-Ring/better-text-generator/releases/download/v1.1.0/better-text-generator-1.1.0.zip",
+      "sha256": "cb0b2195fb429030f91d5a3186d1ef20a25b3a305f0fa738ba100fbd6327f4a0",
       "slots": [],
       "publishedAt": "2026-12-11T11:45:43Z",
-      "updatedAt": "2026-12-11T11:45:43Z",
+      "updatedAt": "2026-12-23T08:42:15Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -526,6 +526,12 @@
       },
       "changelog": [
         {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-23T08:42:15Z",
+          "notes": "## 更好的文本生成器（Better Text Generator）v1.1.0\n\n面向 **CodexHost（Codex Desktop & CH Web）** 的统一 Host 插件（`manifestVersion: 2`）。\n\n### 核心更新\n- **事件驱动自动标题与防误覆盖**：订阅 CodexHost 客户端通道 `/v1/events`（替代轮询），新增全量目录 fail-safe 盘点（不再截断 40 条）、首轮与子智能体门禁、改名成功后再落盘偏好，以及 `manualTitle` 人工锁定保护。\n- **双端侧栏去叠盖与只读来源徽标（Desktop & Web）**：顶层缩进行使用左侧 `gutter` 槽，置顶/平铺/子会话行迁至行尾 `trailing`，彻底不遮挡智能体图标；以紫色 `✦`（AI 生成）和琥珀色 `✎`（人工锁定）区分标题来源；修复群聊展开时会话「更多」菜单不注入的问题。\n- **安全与协议加固**：\n  - 新增 **Gemini 原生协议**（`/v1beta/models` + `:streamGenerateContent`）支持；\n  - 修改已有提供方端点 Origin 时默认自动解绑旧 API Key，并在向导提供显式确认复用护栏；\n  - 强化 OpenAI / Anthropic / Gemini SSE 终态与截断校验、过滤思考/推理过程块；\n  - 统一槽位兼容性校验（阻止 `codexhost/auto-title` 误用于 `vcs`/`voice`）；\n  - 补齐 Git 检查 `AbortSignal` 取消、CodexHost 临时会话启动取消迟到清理，以及业务错误可读解包（401/403 自动置错）。\n- **本地开发热更新脚本**：新增 `scripts/install-local.mjs`，支持一键构建干净 `./dist` 并热更新到本机运行的 CodexHost。\n\n### 安装与更新\n- **GitHub 直接导入 / 一键更新（推荐）**：在 CodexHost 插件中心导入 `Star-Ring/better-text-generator`，或对已安装插件点击 **「更新」**。\n- **离线 ZIP 导入**：下载下方 `better-text-generator-1.1.0.zip`（SHA-256: `cb0b2195fb429030f91d5a3186d1ef20a25b3a305f0fa738ba100fbd6327f4a0`）。",
+          "url": "https://github.com/Star-Ring/better-text-generator/releases/tag/v1.1.0"
+        },
+        {
           "version": "1.0",
           "publishedAt": "2026-12-11T11:45:43Z",
           "notes": "## 更好的文本生成器（Better Text Generator）v1.0\n\n面向 **CodexHost（Codex Desktop & CH Web）** 的统一 Host 插件（`manifestVersion: 2`），无需启动完整编程智能体即可通过自定义 API 或复用 CodexHost 当前模型完成轻量短文本生成。\n\n### 核心功能\n- **双轨模型来源**：支持任意 OpenAI 兼容（`/v1/models`, `/v1/chat/completions`）或 Anthropic（`/v1/messages`）接口，也可直接复用 CodexHost 当前已接入模型；两步式连接与用途分配向导。\n- **全局与单会话 AI / 原生标题控制**：默认支持「新会话自动生成 + 手动生成」，也可切换为仅手动或原生模式；在任意会话 `...` 菜单中可在自定义 AI 标题与 CodexHost 原生标题间真实切换并自动保留/还原原标题。\n- **可隐藏的多处快捷按键**：侧栏会话行前 `✦`（首次生成后可自动隐藏）、会话「更多」菜单、输入框工具栏与 Git 提交框内联按钮。\n- **可选生成工作台（Beta）**：默认关闭，在设置中手动开启后解锁「生成工作台」标签页（支持会话标题、Commit/PR/分支名、语音转写整理、自由短文本与段落级流式输出）及其右下角可拖动贴边悬浮窗与快捷键。\n- **隐私与安全**：API 密钥仅保存在本机 `$CODEXHOST_DATA_DIR/host-extension-data/better-text-generator/provider-credentials.json`（`0600` 权限），绝不写入 `settings.json` 或回传前端。\n\n### 安装与自动更新\n- **GitHub 直接导入（推荐，支持后续一键拉取更新）**：在 CodexHost 插件中心选择「导入插件 → GitHub」，填入 `Star-Ring/better-text-generator` 或 `https://github.com/Star-Ring/better-text-generator`。\n- **离线 ZIP 导入**：下载下方资产 `better-text-generator-1.0.zip`（SHA-256: `b1161eaaa6a9b7544646c70564ec83680c7b768f81470e33c206be95d0c4b5a7`）并在插件中心导入启用。",
@@ -535,7 +541,7 @@
     },
     {
       "id": "big-feature-panel",
-      "version": "1.4.4",
+      "version": "1.6.0",
       "name": {
         "en": "Crew",
         "zh-CN": "Crew"
@@ -556,18 +562,18 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.4/crew-icon.png",
+      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.0/crew-icon.png",
       "screenshots": [
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.4/crew-launch.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.4/crew-roles.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.4/crew-stages.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.4/crew-progress.png"
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.0/crew-launch.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.0/crew-roles.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.0/crew-stages.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.0/crew-progress.png"
       ],
-      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.4.4/crew.zip",
-      "sha256": "e301c52370ca96cdeec0fa5b77efb3ef82cc8a1126356f82d616651eebafcf1d",
+      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.0/crew.zip",
+      "sha256": "c8b9d527ce09227c817b70d15d6912bdb8b2853e21d04ba5cf2538437d4470d5",
       "slots": [],
       "publishedAt": "2026-12-04T08:09:37Z",
-      "updatedAt": "2026-12-17T08:57:00Z",
+      "updatedAt": "2026-12-23T14:54:46Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -579,6 +585,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.6.0",
+          "publishedAt": "2026-12-23T14:54:46Z",
+          "notes": "- **Configurable coordinator model (inherited by subfeature coordinators).** **Team** now includes a **Coordinator** provider, model, and reasoning selector—pre-filled from the open chat or composer when launched via **Crew**, saved in presets and **Same as last run**, and inherited automatically by all subfeature and nested coordinators launched via `dispatch` instead of hardcoding Codex.\n- **Shared on-demand roles.** Mark any role in **Edit roles** as a **Shared on-demand role** to run a single chat shared across the whole run. Shared roles appear in their own block in **Team** with an explanation that all coordinators receive them automatically, can be enabled without assigning a stage, and can be called directly via `call-shared` with mailbox queuing—while stage executors are automatically instructed to request shared resources through their coordinator.\n- **Nested subfeature coordinators.** A subfeature coordinator can split a heavy subfeature into nested subfeatures (up to 3 levels deep, such as `4.1` and `4.2`), each with its own coordinator, isolated executors, iteration limit, and optional architect-approved parallel waves. The Crew panel renders the nested tree.\n- **Escalation-only subfeature reporting and concise summaries.** Subfeature coordinators launch without a parent watch and stay silent during routine `running` progress, notifying their direct parent coordinator through `part-progress` only on explicit escalations (`waiting` with a reason) or terminal handoffs (`done`/`stopped`). Completed subfeatures use short plain-language summaries, and long summaries in the Crew panel collapse to two lines with a toggle.\n- **Coordinator anti-drift safeguards.** Stricter coordinator boundaries and helper reminders keep long-running coordinators delegating to roles and updating Crew progress instead of editing project code or running builds directly.",
+          "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.6.0"
+        },
         {
           "version": "1.4.4",
           "publishedAt": "2026-12-17T08:57:00Z",
@@ -602,12 +614,6 @@
           "publishedAt": "2026-12-11T18:00:58Z",
           "notes": "Crew follows CodexHost's light, dark, system, and custom color themes. The launcher, role and stage editors, and progress panel update when the Host theme changes.\n\n[Full changelog](https://github.com/merfmerfeg/codexhost-crew/compare/v1.4.0...v1.4.1)",
           "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.4.1"
-        },
-        {
-          "version": "1.4.0",
-          "publishedAt": "2026-12-10T19:20:02Z",
-          "notes": "- **Native right sidebar tab.** Crew opens after launch or on the first visit to a chat with a saved run, including finished runs. CodexHost remembers the sidebar layout per chat when you close the tab or collapse the sidebar.\n- **Shorter follow-up assignments.** The full role and initial stage prompts are sent once when the executor chat starts. Later assignments carry the current task and the context needed to resume.\n- **Automatic context compaction.** A new assignment in an existing executor chat runs `/compact` before dispatch on Codex, OpenCode, Claude Code and Antigravity. This applies to rework and subfeature assignments. First assignments and informational messages go straight to the executor.\n- **Executor reuse.** Crew keeps the same chat for each role and returns the saved receipt when an initial launch is retried exactly. A busy executor or unresolved compaction defers the new assignment.\n\nOn CodexHost 0.42.0, Crew checks that a native Codex chat is idle again immediately before submitting `/compact`. The Host cannot perform that check atomically with the command, so a turn started from another client at that instant can still be interrupted. Start a new Crew run to use the updated coordinator helper.\n\n[Full changelog](https://github.com/merfmerfeg/codexhost-crew/blob/v1.4.0/docs/release-notes.md)",
-          "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.4.0"
         }
       ]
     },
@@ -629,7 +635,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 949,
+      "downloads": 951,
       "categories": [
         "analytics",
         "interface"
@@ -772,7 +778,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 13,
-      "downloads": 107,
+      "downloads": 109,
       "categories": [
         "tools",
         "workflow"
@@ -832,7 +838,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 1015,
+      "downloads": 1025,
       "categories": [
         "interface",
         "workflow"
@@ -1039,7 +1045,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 18,
-      "downloads": 552,
+      "downloads": 554,
       "categories": [
         "appearance",
         "interface"
@@ -1840,7 +1846,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 92,
+      "downloads": 93,
       "categories": [
         "interface",
         "tools"
@@ -2010,7 +2016,7 @@
     },
     {
       "id": "git-workbench",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "en": "Git Workbench",
         "zh-CN": "Git 工作台"
@@ -2031,18 +2037,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.0/icon.png",
+      "icon": "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/3d29312b506738dbe466b67ce594c70b1a928c7a/assets/icon.png",
       "screenshots": [
-        "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.0/history.png",
-        "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.0/changes.png",
-        "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.0/blame.png",
-        "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.0/ai-diff.png"
+        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/3d29312b506738dbe466b67ce594c70b1a928c7a/assets/history.png",
+        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/3d29312b506738dbe466b67ce594c70b1a928c7a/assets/changes.png",
+        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/3d29312b506738dbe466b67ce594c70b1a928c7a/assets/blame.png",
+        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/3d29312b506738dbe466b67ce594c70b1a928c7a/assets/ai-diff.png"
       ],
-      "downloadUrl": "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.0/git-workbench-1.0.0.zip",
-      "sha256": "fa851ef11efd346ebb0259fe15ab4dd3d597164388665b0a458e8e7f99020fb3",
+      "downloadUrl": "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.1/git-workbench-1.0.1.zip",
+      "sha256": "0cf28165b4fd351cd3f23c7ce32f45aa34099c8342b9df05b617d2875f3b05c6",
       "slots": [],
       "publishedAt": "2026-12-22T15:33:24Z",
-      "updatedAt": "2026-12-22T15:33:24Z",
+      "updatedAt": "2026-12-23T11:19:57Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2052,6 +2058,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.1",
+          "publishedAt": "2026-12-23T11:19:57Z",
+          "notes": "### 移动端与窄屏适配\n- 工作台宽度小于 600px 时自动切换单栏布局，面板较矮时收纳工具栏。\n- 点击提交即可原地展开文件列表，单击文件查看 Diff。支持下拉文件名或在正文顶部下拉关闭，保留列表位置。\n- 宽屏继续使用多栏布局和双击打开文件的交互。\n\n### 工作台操作\n- 支持点击整行展开工作台，使用居中按钮收起，或按 Ctrl+Alt+J 切换。\n\n### 安装\n在 CodexHost 插件中心导入下方的 `git-workbench-1.0.1.zip`。",
+          "url": "https://github.com/Qiu30/codexhost-git-workbench/releases/tag/v1.0.1"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-22T15:33:24Z",
@@ -2096,7 +2108,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 0,
-      "downloads": 157,
+      "downloads": 158,
       "categories": [
         "appearance",
         "interface"
@@ -2177,7 +2189,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 35,
+      "downloads": 36,
       "categories": [
         "integrations",
         "workflow",
@@ -2302,7 +2314,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "workflow",
         "tools",
@@ -2380,7 +2392,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 10,
-      "downloads": 170,
+      "downloads": 178,
       "categories": [
         "workflow",
         "tools"
@@ -2458,7 +2470,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 36,
-      "downloads": 1043,
+      "downloads": 1066,
       "categories": [
         "workflow",
         "tools",
@@ -2788,7 +2800,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 5,
-      "downloads": 72,
+      "downloads": 75,
       "categories": [
         "tools",
         "integrations"
@@ -2861,7 +2873,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 75,
+      "downloads": 77,
       "categories": [
         "integrations",
         "tools",
@@ -3002,7 +3014,7 @@
     },
     {
       "id": "mcp-sync-hub",
-      "version": "2.10.1",
+      "version": "2.10.2",
       "name": {
         "en": "MCP Sync Hub",
         "zh-CN": "MCP 统一中心"
@@ -3012,31 +3024,31 @@
         "zh-CN": "面向 24 个内置本机 AI 目标的 MCP 统一管理中心：支持 stdio / HTTP / SSE 网关托管、共享 / 分服务 Code Mode 编排、结果压缩、原生配置编辑、多账户 OAuth 登录与实时同步。"
       },
       "details": {
-        "en": "## Overview\n\n**MCP Sync Hub** provides a unified, persistent Model Context Protocol (MCP) management console across CodexHost Desktop and Web.\n\n### Key Features\n\n- **Local Multi-Protocol MCP Gateway**: Hosts local `stdio` servers and proxies remote Streamable HTTP / Legacy SSE services behind a loopback (`127.0.0.1`) Streamable HTTP gateway with Bearer authentication. Multiple AIs share local service processes; remote services do not count as local upstream processes. Supports on-demand cold start, idle auto-sleep (15 min default, configurable 5m/15m/30m/1h/never), built-in auto-start or standalone CLI daemon mode, per-server, unified or Code Mode routing, a slide-over settings drawer with draft Save/Cancel, and a searchable cached tools drawer.\n- **Code Mode & On-Demand Tools**: Search tools with compact parameter signatures, then orchestrate MCP calls and filter intermediate results using short JavaScript. Optionally wrap each per-server endpoint with scoped Code Mode (`tools.*`, compact signatures for up to 20 tools within a 2,400-character budget). Per-server wrapping and the shared `/mcp/code` coexistence entry are mutually exclusive. Keep a separate Code entry point alongside unwrapped normal routing, or enable optional unified tool lazy-loading without JavaScript. Code Mode offers cancellation, execution diagnostics and an optional best-effort read-only guard; its Node execution process is not an OS security sandbox.\n- **Output Compression & Retrieval**: Optional 16K / 32K / 64K character budgets reduce final results returned to the AI, with locally retained overflow searchable or pageable through `hub_read_overflow`.\n- **Auto-Discovery (24 Built-in AI Targets)**: Scans and syncs native MCP configs for Codex, Pi, Oh My Pi (`omp`), Claude Code, Claude Desktop, Antigravity, Grok, Cursor, Copilot CLI, CodeBuddy, OpenCode, Qwen Code, Gemini CLI, Kiro CLI, Kimi Code, WorkBuddy, Qoder, Qoder CN, ZCode (`mcp.servers`), Hermes (`~/.hermes/config.yaml`), Devin CLI (`mcp_config.json`), DeepSeek Desktop & Web (`cordis.patch.yml`), and VS Code (`User/mcp.json` JSONC + `.vscode/mcp.json`) — plus custom JSON targets and native config editing.\n- **Native Config Editing & Confirmed Sync**: Edit JSON/JSONC, TOML, or YAML in place. Save the current AI first, then select other AIs to sync compatible MCP changes. Local-only edits preserve other AI configurations; revision checks, account isolation, and automatic backups protect every save.\n- **Portable VS Code Paths**: Writes file paths under the current home as `${userHome}` in VS Code, and expands the variable to this Host machine's home for other AI clients.\n- **MCP Directory Links**: Open the official MCP Registry or MCP.so (Chinese or English) from the JSON import dialog without losing your draft.\n- **Built-in OAuth 2.1 & Multi-Account Isolation**: Pure-Node PKCE browser sign-in (RFC 9728 / 8414 / 7591), one-time cached 401 detection, post-login AI target sync modal, background token renewal while the plugin backend runs, request-time renewal for hosted remote services when a valid refresh token is available, and grouped single-card switching for multiple accounts on the same MCP URL.\n- **Real-Time Auto-Sync**: Watches local AI config files with Bidirectional or Primary-Source modes, existing-only vs broadcast update scope, per-MCP filtering, mass-wipe/syntax circuit breakers, and persistent activity logs.\n- **Connectivity & Tool Discovery**: Inspects Streamable HTTP (JSON/SSE) `tools/list` with a slide-over tool + description drawer, and verifies local `stdio` executables and script paths.\n- **Surgical Safe Sync & Auto-Backups**: Preserves TOML/YAML comments, unrelated settings, DeepSeek Cordis plugin rows, Hermes `timeout`/`tools`/`auth` options, VS Code `inputs`/`sandbox`/`gallery`/`version` metadata, Copilot `tools` allowlists, vendor built-in MCPs, and unmanaged entries. Automatically backs up every target file before writing with one-click restore.\n- **Persistent Native Configs**: Native configuration files persist after CodexHost closes. Gateway-backed entries still require a running gateway; the standalone daemon can run separately. Upgrades preserve saved routing choices and authorization records.",
-        "zh-CN": "## 功能简介\n\n**MCP 统一中心（MCP Sync Hub）** 为 CodexHost Desktop 与 Web 提供跨端统一的 MCP 配置管理、本地多协议网关、Code Mode 与结果压缩、多账户 OAuth 授权与多 AI 实时同步界面。\n\n### 核心能力\n\n- **本地多协议 MCP 网关**：通过仅监听本机回环（`127.0.0.1`）且强制校验 Bearer 令牌的 Streamable HTTP 网关共享本地 `stdio` 进程，并代理远程 HTTP / SSE 服务。多个 AI 共用本地进程，减少重复启动与内存占用；远程服务不计为本地上游子进程。支持首次调用按需拉起、闲置自动休眠（默认 15 分钟，支持 5 分/15 分/30 分/1 小时/不休眠）、内置自动启动与独立命令行守护进程双模式、分服务 / 统一入口 / Code Mode 三种路由、右侧运行配置抽屉（草稿态取消/保存）及点击工具数展开的缓存工具搜索抽屉。\n- **Code Mode 与工具按需加载**：通过工具搜索与紧凑参数签名发现工具，再用短 JavaScript 编排多个 MCP、在本地筛选中间结果；可选分服务 Code 包装（`tools.*` 单服务调用；不超过 20 个工具且签名块不超过 2,400 字符时内联）；分服务包装与共享 `/mcp/code` 共存入口互斥。支持独立 Code 入口与未包装原路由共存，也可单独开启无需 JavaScript 的统一入口工具懒加载。提供取消、执行诊断与可选的尽力只读保护；Node 执行进程不等同于 OS 级安全隔离。\n- **长结果压缩与回读**：可选 16K / 32K / 64K 字符预算压缩最终返回 AI 的内容，通过 `hub_read_overflow` 搜索或分页读取本地保留结果。\n- **自动扫描 24 个内置 AI 目标**：自动识别 Codex、Pi、Oh My Pi (`omp`)、Claude Code、Claude Desktop、Antigravity、Grok、Cursor、Copilot CLI、CodeBuddy、OpenCode、Qwen Code、Gemini CLI、Kiro CLI、Kimi Code、WorkBuddy、Qoder、Qoder CN、ZCode (`mcp.servers`)、Hermes (`~/.hermes/config.yaml`)、Devin CLI (`mcp_config.json`)、DeepSeek Desktop / Web (`cordis.patch.yml`) 以及 VS Code（全局 `User/mcp.json` JSONC 与项目级 `.vscode/mcp.json`）原生配置，支持原生配置编辑、自定义路径与自定义 JSON 目标。\n- **编辑原生配置并确认同步**：直接编辑 JSON/JSONC、TOML 或 YAML；先保存当前 AI，再选择其他 AI 同步兼容的 MCP 变更。仅保存当前 AI 时保留其他 AI 原配置，支持版本冲突检测、同名账户隔离与写入前备份。\n- **VS Code 路径可移植**：写入 VS Code 时，将当前用户目录下的文件路径转换为 `${userHome}`；同步至其他 AI 时展开为本机 Host 用户目录。\n- **MCP 目录入口**：在 JSON 导入弹窗打开官方 MCP Registry 或 MCP.so 中英文社区，保留当前输入。\n- **内置 OAuth 2.1 与多账户隔离**：纯 Node 实现浏览器 PKCE 统一登录（RFC 9728 / 8414 / 7591），首次自动识别需鉴权 MCP 并持久化缓存（后续零重复请求）；支持登录后弹窗写入所选 AI、插件后端运行时后台续期、远程托管请求时按需续期（均依赖有效刷新令牌），以及同 URL 多账户聚合单卡切换。\n- **实时自动同步**：监听本机 AI 配置文件变化，支持「双向同步 / 主源单向」、修改扩散范围（「仅更新已有」或「广播全部」）、按 MCP 过滤、整文件清空/语法损坏熔断与持久化同步日志。\n- **连通测试与工具清单发现**：探测 Streamable HTTP（JSON/SSE）的 `tools/list` 并在右侧抽屉展示全部工具名与描述；支持校验 `stdio` 可执行文件及本地脚本路径。\n- **安全增量写入 + 自动备份**：保留 TOML / YAML 注释、模型设置、DeepSeek Cordis 插件块、Hermes 扩展参数、VS Code `inputs`/`sandbox`/`gallery`/`version` 元数据、Copilot `tools` 白名单、官方内置 MCP 与非托管项；每次写入前自动备份并支持一键恢复。\n- **原生配置持久化**：关闭 CodexHost 后原生配置文件依然保留；指向网关的配置仍需网关在线，独立命令行网关可单独运行。升级保留已保存的路由选择与授权记录。"
+        "en": "## Overview\n\n**MCP Sync Hub** provides a unified, persistent Model Context Protocol (MCP) management console across CodexHost Desktop and Web.\n\n### Key Features\n\n- **Local Multi-Protocol MCP Gateway**: Hosts local `stdio` servers and proxies remote Streamable HTTP / Legacy SSE services behind a loopback (`127.0.0.1`) Streamable HTTP gateway with Bearer authentication. Multiple AIs share local service processes; remote services do not count as local upstream processes. Supports on-demand cold start, idle auto-sleep (15 min default, configurable 5m/15m/30m/1h/never), built-in auto-start or standalone CLI daemon mode, per-server, unified or Code Mode routing, a slide-over settings drawer with draft Save/Cancel, and a searchable cached tools drawer.\n- **Code Mode & On-Demand Tools**: Search tools with compact input and `outputSchema` return signatures (supporting exact `tools[]` batch lookup, stemming/IDF ranking, and 3 detail tiers), then orchestrate MCP calls and filter intermediate results using JS or TypeScript (auto-normalized & type-stripped on Node 22.13+/24+) with `mapLimit`, `sleep(ms)`, and native multimodal `returnContent(r.content)` passthrough. Optionally wrap per-server endpoints with scoped Code Mode (`tools.*`, 4,000-char 4-tier budget fallback, plus per-server Code/Direct overrides in the Cached Tools drawer). `initialize` advertises `tools.listChanged` and returns mode-aware/upstream `instructions`. Per-server wrapping and `/mcp/code` coexistence are mutually exclusive. Provides cancellation, execution diagnostics, and an optional best-effort read-only guard; its Node execution process is not an OS security sandbox.\n- **Output Compression & Retrieval**: Optional 16K / 32K / 64K character budgets reduce final results returned to the AI, with locally retained overflow searchable or pageable through `hub_read_overflow`.\n- **Auto-Discovery (24 Built-in AI Targets)**: Scans and syncs native MCP configs for Codex, Pi, Oh My Pi (`omp`), Claude Code, Claude Desktop, Antigravity, Grok, Cursor, Copilot CLI, CodeBuddy, OpenCode, Qwen Code, Gemini CLI, Kiro CLI, Kimi Code, WorkBuddy, Qoder, Qoder CN, ZCode (`mcp.servers`), Hermes (`~/.hermes/config.yaml`), Devin CLI (`mcp_config.json`), DeepSeek Desktop & Web (`cordis.patch.yml`), and VS Code (`User/mcp.json` JSONC + `.vscode/mcp.json`) — plus custom JSON targets and native config editing.\n- **Native Config Editing & Confirmed Sync**: Edit JSON/JSONC, TOML, or YAML in place. Save the current AI first, then select other AIs to sync compatible MCP changes. Local-only edits preserve other AI configurations; revision checks, account isolation, and automatic backups protect every save.\n- **Portable VS Code Paths**: Writes file paths under the current home as `${userHome}` in VS Code, and expands the variable to this Host machine's home for other AI clients.\n- **MCP Directory Links**: Open the official MCP Registry or MCP.so (Chinese or English) from the JSON import dialog without losing your draft.\n- **Built-in OAuth 2.1 & Multi-Account Isolation**: Pure-Node PKCE browser sign-in (RFC 9728 / 8414 / 7591), one-time cached 401 detection, post-login AI target sync modal, background token renewal while the plugin backend runs, request-time renewal for hosted remote services when a valid refresh token is available, and grouped single-card switching for multiple accounts on the same MCP URL.\n- **Real-Time Auto-Sync**: Watches local AI config files with Bidirectional or Primary-Source modes, existing-only vs broadcast update scope, per-MCP filtering, mass-wipe/syntax circuit breakers, and persistent activity logs.\n- **Connectivity & Tool Discovery**: Inspects Streamable HTTP (JSON/SSE) `tools/list` with a slide-over tool + description drawer, and verifies local `stdio` executables and script paths.\n- **Surgical Safe Sync & Auto-Backups**: Preserves TOML/YAML comments, unrelated settings, DeepSeek Cordis plugin rows, Hermes `timeout`/`tools`/`auth` options, VS Code `inputs`/`sandbox`/`gallery`/`version` metadata, Copilot `tools` allowlists, vendor built-in MCPs, and unmanaged entries. Automatically backs up every target file before writing with one-click restore.\n- **Persistent Native Configs**: Native configuration files persist after CodexHost closes. Gateway-backed entries still require a running gateway; the standalone daemon can run separately. Upgrades preserve saved routing choices and authorization records.",
+        "zh-CN": "## 功能简介\n\n**MCP 统一中心（MCP Sync Hub）** 为 CodexHost Desktop 与 Web 提供跨端统一的 MCP 配置管理、本地多协议网关、Code Mode 与结果压缩、多账户 OAuth 授权与多 AI 实时同步界面。\n\n### 核心能力\n\n- **本地多协议 MCP 网关**：通过仅监听本机回环（`127.0.0.1`）且强制校验 Bearer 令牌的 Streamable HTTP 网关共享本地 `stdio` 进程，并代理远程 HTTP / SSE 服务。多个 AI 共用本地进程，减少重复启动与内存占用；远程服务不计为本地上游子进程。支持首次调用按需拉起、闲置自动休眠（默认 15 分钟，支持 5 分/15 分/30 分/1 小时/不休眠）、内置自动启动与独立命令行守护进程双模式、分服务 / 统一入口 / Code Mode 三种路由、右侧运行配置抽屉（草稿态取消/保存）及点击工具数展开的缓存工具搜索抽屉。\n- **Code Mode 与工具按需加载**：通过工具搜索、紧凑参数与 `outputSchema` 返回类型签名发现工具（支持 `tools[]` 批量精确查名、词干/IDF 排序与 3 档详细度），再用 JS / TypeScript（Node 22.13+/24+ 零依赖自动剥离类型并规范化围栏/箭头函数）编排多个 MCP、本地筛选中间结果，支持 `mapLimit`、`sleep(ms)` 与原生多模态 `returnContent(r.content)` 透传。可选分服务 Code 包装（`tools.*`，4,000 字符四档降级，并支持在工具抽屉按单服务覆盖或豁免直通）；`initialize` 声明 `tools.listChanged` 并返回分模式/上游 `instructions`。分服务包装与 `/mcp/code` 共存入口互斥。提供取消、执行诊断与可选的尽力只读保护；Node 执行进程不等同于 OS 级安全隔离。\n- **长结果压缩与回读**：可选 16K / 32K / 64K 字符预算压缩最终返回 AI 的内容，通过 `hub_read_overflow` 搜索或分页读取本地保留结果。\n- **自动扫描 24 个内置 AI 目标**：自动识别 Codex、Pi、Oh My Pi (`omp`)、Claude Code、Claude Desktop、Antigravity、Grok、Cursor、Copilot CLI、CodeBuddy、OpenCode、Qwen Code、Gemini CLI、Kiro CLI、Kimi Code、WorkBuddy、Qoder、Qoder CN、ZCode (`mcp.servers`)、Hermes (`~/.hermes/config.yaml`)、Devin CLI (`mcp_config.json`)、DeepSeek Desktop / Web (`cordis.patch.yml`) 以及 VS Code（全局 `User/mcp.json` JSONC 与项目级 `.vscode/mcp.json`）原生配置，支持原生配置编辑、自定义路径与自定义 JSON 目标。\n- **编辑原生配置并确认同步**：直接编辑 JSON/JSONC、TOML 或 YAML；先保存当前 AI，再选择其他 AI 同步兼容的 MCP 变更。仅保存当前 AI 时保留其他 AI 原配置，支持版本冲突检测、同名账户隔离与写入前备份。\n- **VS Code 路径可移植**：写入 VS Code 时，将当前用户目录下的文件路径转换为 `${userHome}`；同步至其他 AI 时展开为本机 Host 用户目录。\n- **MCP 目录入口**：在 JSON 导入弹窗打开官方 MCP Registry 或 MCP.so 中英文社区，保留当前输入。\n- **内置 OAuth 2.1 与多账户隔离**：纯 Node 实现浏览器 PKCE 统一登录（RFC 9728 / 8414 / 7591），首次自动识别需鉴权 MCP 并持久化缓存（后续零重复请求）；支持登录后弹窗写入所选 AI、插件后端运行时后台续期、远程托管请求时按需续期（均依赖有效刷新令牌），以及同 URL 多账户聚合单卡切换。\n- **实时自动同步**：监听本机 AI 配置文件变化，支持「双向同步 / 主源单向」、修改扩散范围（「仅更新已有」或「广播全部」）、按 MCP 过滤、整文件清空/语法损坏熔断与持久化同步日志。\n- **连通测试与工具清单发现**：探测 Streamable HTTP（JSON/SSE）的 `tools/list` 并在右侧抽屉展示全部工具名与描述；支持校验 `stdio` 可执行文件及本地脚本路径。\n- **安全增量写入 + 自动备份**：保留 TOML / YAML 注释、模型设置、DeepSeek Cordis 插件块、Hermes 扩展参数、VS Code `inputs`/`sandbox`/`gallery`/`version` 元数据、Copilot `tools` 白名单、官方内置 MCP 与非托管项；每次写入前自动备份并支持一键恢复。\n- **原生配置持久化**：关闭 CodexHost 后原生配置文件依然保留；指向网关的配置仍需网关在线，独立命令行网关可单独运行。升级保留已保存的路由选择与授权记录。"
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 17,
-      "downloads": 905,
+      "downloads": 918,
       "categories": [
         "integrations",
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.1/icon.png",
+      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.2/icon.png",
       "screenshots": [
-        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.1/preview.png",
-        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/6952014ee755e11e771877a0af33bc058ec6f2a3/assets/preview-gateway.png",
-        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/6952014ee755e11e771877a0af33bc058ec6f2a3/assets/preview-targets.png",
-        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/6952014ee755e11e771877a0af33bc058ec6f2a3/assets/preview-autosync.png"
+        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.2/preview.png",
+        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/0f49b2cc58677d1343bb0086df459762020af020/assets/preview-gateway.png",
+        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/0f49b2cc58677d1343bb0086df459762020af020/assets/preview-targets.png",
+        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/0f49b2cc58677d1343bb0086df459762020af020/assets/preview-autosync.png"
       ],
-      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.1/mcp-sync-hub-2.10.1.zip",
-      "sha256": "1c34a35c38b2135492e176c508c49821cad699a9b2eb9a5ec6e6cfe5fda0d528",
+      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.2/mcp-sync-hub-2.10.2.zip",
+      "sha256": "cbe14ae15fa575e62302cb2b8f64011c910446cca99814c7555ba456724b8c74",
       "slots": [],
       "publishedAt": "2026-11-26T07:44:25Z",
-      "updatedAt": "2026-12-23T01:39:52Z",
+      "updatedAt": "2026-12-23T15:21:27Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3048,6 +3060,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "2.10.2",
+          "publishedAt": "2026-12-23T15:21:27Z",
+          "notes": "### ✨ Code Mode、搜索与协议体验升级\n- **分服务描述字符预算与四档自适应降级**：`perServerCodeMode` 新增可配置描述字符预算（默认 `4,000` 字符，对齐 Claude Code `4,096` 截断线；UI 预设 `2K / 4K / 8K / 16K`，配置支持 `1,024–16,384`），按 `签名+短描述 → 纯紧凑签名 → 全量工具名 → 前缀分组计数` 四档降级，并优先附带 `outputSchema` 紧凑返回类型而不挤占输入签名。\n- **按服务粒度 Code 覆盖 / 豁免**：支持在「缓存工具列表」抽屉按单个托管服务随时切换 Code 包装或豁免直通（`gateway.perServerCodeOverrides`），同步联动服务列表路由提示与删除清理。\n- **代码规范化、零依赖 TS 剥离与原生多模态透传**：`code_execute` 自动剥离 Markdown 围栏与 `export default`、自动调用独立 `async () => {}` 函数与裸单表达式，并在 Node 22.13+/24+ 下零依赖自动剥离 TypeScript 类型注解；新增 `await sleep(ms)`、`returnContent(r.content)` 原生多模态（`image`/`audio`/`resource`/`resource_link`）透传与 MCP `2025-06-18` 严格内容块校验（VM / runner / gateway 三层同源）。\n- **高召回搜索与 `initialize` 协议引导**：`code_search_tools` / `hub_search_tools` 默认上限调整为 20，新增 `brief` / `detailed` / `full` 三档详细度、命中 ≤ 3 自动展开 4,000 字符完整描述、`tools: [...]` 批量精确查名、英文词干与 IDF 权重排序、`outputSchema` 返回签名与截断提示；`initialize` 声明 `tools.listChanged: true` 并返回分模式 `instructions`（冷启动分服务在受限超时内透传上游 `instructions`，已有缓存继续保持 0 spawn）；`code_execute` 报错附带拼写建议或紧凑签名提示。\n\n### 🛡️ 沙箱隔离加固、文档重构与测试\n- **VM-realm 隔离与 Web API 兼容加固**：将 `URL`、`URLSearchParams`、`TextEncoder`、`TextDecoder`、`structuredClone` 全部收口至 VM-realm 包装与 no-throw 宿主桥接边界，封堵宿主构造函数与宿主异常泄露，并补齐流式 UTF-8 解码、自有 `__proto__` 数据保留、共享引用、USVString、Symbol 校验与实时迭代等原生一致行为。\n- **双语 README 与全套最新预览图**：按主流开源规范重构中英文双语文档（`README.md` 英文 + `README.zh-CN.md` 简体中文互跳），刷新全部 10 张 1280×984 真实界面预览图并同步更新 `manifest.json` 双语介绍。\n- **稳定性与回归覆盖**：稳定文件监听 CI 时序测试，自动化测试扩展至 **334 项**（含多模态、沙箱对抗与原生差分测试）。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.10.1...v2.10.2",
+          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.10.2"
+        },
         {
           "version": "2.10.1",
           "publishedAt": "2026-12-23T01:39:52Z",
@@ -3071,12 +3089,6 @@
           "publishedAt": "2026-12-19T02:17:34Z",
           "notes": "### 🎨 按钮排版与视觉居中精修\n- **修复 Windows 下按钮文字垂直偏下问题（`page/style.css`、`web/style.css`）**：为 `.mh-btn`、`.mh-gw-btn` 及其文本子元素补充 `text-box: trim-both cap alphabetic`，消除微软雅黑在 `line-height: 1` 下的文字下沉偏差，使图标与中英文文字严格垂直居中。\n- **统一中英文混排按钮字重**：将 `.mh-btn`、`.mh-header-actions .mh-btn` 与 `.mh-gw-btn` 统一为 `font-weight: 400`，避免 Windows 下 `Segoe UI`（英文如 `MCP`）与 `Microsoft YaHei`（中文）字重不一致。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.8.2...v2.8.3",
           "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.8.3"
-        },
-        {
-          "version": "2.8.2",
-          "publishedAt": "2026-12-19T02:05:52Z",
-          "notes": "### 🛠️ 多配置分组「更多」菜单修复\n- **隔离分组父行与首条子配置的菜单状态（`page/tabs/servers.mjs`）**：修复展开多配置 MCP 分组后，点击第一条子配置（或父分组行）的「更多（`···`）」按钮时因共享首条子配置 `id` 导致两份下拉菜单同时展开并重叠的问题；同步修正子行按钮 `aria-label` 与父分组行 `.is-checked` 选中高亮逻辑（仅在全部子配置均选中时高亮）。\n- 新增对应回归测试，全套自动化测试扩展至 **231 项全部通过**。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.8.1...v2.8.2",
-          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.8.2"
         }
       ],
       "featured": true,
@@ -3163,7 +3175,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 15,
-      "downloads": 719,
+      "downloads": 727,
       "categories": [
         "interface"
       ],
@@ -3242,7 +3254,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 6,
-      "downloads": 49,
+      "downloads": 54,
       "categories": [
         "workflow",
         "tools",
@@ -3368,7 +3380,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 5,
-      "downloads": 131,
+      "downloads": 133,
       "categories": [
         "appearance",
         "workflow",
@@ -3587,7 +3599,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 12,
-      "downloads": 373,
+      "downloads": 374,
       "categories": [
         "appearance",
         "interface",
@@ -3671,7 +3683,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 7,
-      "downloads": 38,
+      "downloads": 40,
       "categories": [
         "workflow"
       ],
@@ -3731,7 +3743,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 15,
-      "downloads": 381,
+      "downloads": 383,
       "categories": [
         "workflow",
         "tools"
@@ -4001,7 +4013,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 2,
-      "downloads": 19,
+      "downloads": 21,
       "categories": [
         "workflow"
       ],
@@ -4219,7 +4231,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 17,
-      "downloads": 774,
+      "downloads": 778,
       "categories": [
         "workflow",
         "interface"
@@ -4429,7 +4441,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 51,
-      "downloads": 11317,
+      "downloads": 11331,
       "categories": [
         "interface",
         "workflow"
@@ -4510,7 +4522,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 23,
-      "downloads": 22592,
+      "downloads": 23117,
       "categories": [
         "interface",
         "workflow"
@@ -4642,7 +4654,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 28,
-      "downloads": 720,
+      "downloads": 725,
       "categories": [
         "tools",
         "workflow"
@@ -4856,7 +4868,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 23,
-      "downloads": 1221,
+      "downloads": 1231,
       "categories": [
         "workflow",
         "tools"
@@ -5081,7 +5093,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 4,
-      "downloads": 231,
+      "downloads": 232,
       "categories": [
         "appearance",
         "interface"
@@ -5155,7 +5167,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 4,
-      "downloads": 14,
+      "downloads": 15,
       "categories": [
         "tools",
         "integrations",
