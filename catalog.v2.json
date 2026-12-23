@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T00:48:45.406Z",
+  "generatedAt": "2026-12-23T01:48:08.872Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -772,7 +772,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 13,
-      "downloads": 106,
+      "downloads": 107,
       "categories": [
         "tools",
         "workflow"
@@ -832,7 +832,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 1006,
+      "downloads": 1007,
       "categories": [
         "interface",
         "workflow"
@@ -2026,6 +2026,7 @@
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
       "stars": 2,
+      "downloads": 1,
       "categories": [
         "tools"
       ],
@@ -2457,7 +2458,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 36,
-      "downloads": 1002,
+      "downloads": 1010,
       "categories": [
         "workflow",
         "tools",
@@ -2787,7 +2788,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 5,
-      "downloads": 70,
+      "downloads": 71,
       "categories": [
         "tools",
         "integrations"
@@ -3001,7 +3002,7 @@
     },
     {
       "id": "mcp-sync-hub",
-      "version": "2.10.0",
+      "version": "2.10.1",
       "name": {
         "en": "MCP Sync Hub",
         "zh-CN": "MCP 统一中心"
@@ -3017,25 +3018,25 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 17,
-      "downloads": 858,
+      "downloads": 865,
       "categories": [
         "integrations",
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.0/icon.png",
+      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.1/icon.png",
       "screenshots": [
-        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.0/preview.png",
-        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/b7861fb9d132ae2d27bf0e8da1df18adcf9a535a/assets/preview-gateway.png",
-        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/b7861fb9d132ae2d27bf0e8da1df18adcf9a535a/assets/preview-targets.png",
-        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/b7861fb9d132ae2d27bf0e8da1df18adcf9a535a/assets/preview-autosync.png"
+        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.1/preview.png",
+        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/6952014ee755e11e771877a0af33bc058ec6f2a3/assets/preview-gateway.png",
+        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/6952014ee755e11e771877a0af33bc058ec6f2a3/assets/preview-targets.png",
+        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/6952014ee755e11e771877a0af33bc058ec6f2a3/assets/preview-autosync.png"
       ],
-      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.0/mcp-sync-hub-2.10.0.zip",
-      "sha256": "20e2e1c037df01834e322013ee71ce75a1fec59bde00f708bb0c8952c5d81096",
+      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.1/mcp-sync-hub-2.10.1.zip",
+      "sha256": "1c34a35c38b2135492e176c508c49821cad699a9b2eb9a5ec6e6cfe5fda0d528",
       "slots": [],
       "publishedAt": "2026-11-26T07:44:25Z",
-      "updatedAt": "2026-12-22T17:01:12Z",
+      "updatedAt": "2026-12-23T01:39:52Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3047,6 +3048,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "2.10.1",
+          "publishedAt": "2026-12-23T01:39:52Z",
+          "notes": "### 问题修复\n- 修复网关托管模式下 `servers/probe` 与 `gateway/probe-upstream` 未限制探测超时，导致单个慢服务触发 CodexHost 10 秒 IPC 硬超时并强杀后端进程（`Backend exited (1)`）的问题。\n- `probeUpstreamTools` 支持显式 `timeoutMs` 预算（含并发复用 `probeInFlight` 场景、启动初始化与目录持久化等待）及 `deferSleep` 异步回收；后端 IPC 探测默认限制为 6.5 秒（最大 7 秒），避免 `sleepAfterProbe` 同步等待 `taskkill` 拖超宿主超时线。\n- `gatewayClient.probeUpstream` 与 `/admin/probe` 透传超时与 `deferSleep` 参数，守护进程模式保持一致。\n- 为 `servers/probe` 与 `gateway/probe-upstream` IPC 入口补充结构化错误返回，并在网关页同步检查 `res.ok === false`，避免真实错误被宿主屏蔽为 `Extension backend could not complete the call`。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.10.0...v2.10.1",
+          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.10.1"
+        },
         {
           "version": "2.10.0",
           "publishedAt": "2026-12-22T17:01:12Z",
@@ -3070,12 +3077,6 @@
           "publishedAt": "2026-12-19T02:05:52Z",
           "notes": "### 🛠️ 多配置分组「更多」菜单修复\n- **隔离分组父行与首条子配置的菜单状态（`page/tabs/servers.mjs`）**：修复展开多配置 MCP 分组后，点击第一条子配置（或父分组行）的「更多（`···`）」按钮时因共享首条子配置 `id` 导致两份下拉菜单同时展开并重叠的问题；同步修正子行按钮 `aria-label` 与父分组行 `.is-checked` 选中高亮逻辑（仅在全部子配置均选中时高亮）。\n- 新增对应回归测试，全套自动化测试扩展至 **231 项全部通过**。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.8.1...v2.8.2",
           "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.8.2"
-        },
-        {
-          "version": "2.8.1",
-          "publishedAt": "2026-12-19T01:52:52Z",
-          "notes": "### 🛠️ 本地网关、后台任务与配置解析稳定性修复\n- **本地网关进程生命周期加固（`backend/gateway-core.mjs`）**：修复探测工具失败时未回收专为探测冷启动的上游子进程的问题；同时避免覆盖启动失败状态（`error` / `lastError`），并消除与并发启动/在途调用之间的竞态休眠。\n- **OAuth 自动刷新容错与销毁守卫（`backend/oauth.mjs`、`page/index.mjs`）**：捕获自动刷新读盘失败异常以防止未处理 Promise 拒绝，补充 `dispose()` 后的异步刷新与定时器重启守卫；`startOAuthLogin` 在页面已卸载或信号已中止时不再弹出浏览器窗口。\n- **配置编辑、JSONC 与特殊键名修复（`backend/config-edit.mjs`、`backend/adapters.mjs`、`backend/index.mjs`、`backend/target-paths.mjs`）**：\n  - `diffConfigServers` 与 `planConfigEditTarget` 仅读取自有属性，防止 `constructor` / `toString` / `__proto__` 等特殊 MCP 名称误命中原型属性；\n  - JSONC 块注释改为空白替换，防止删除块注释后将相邻 token 错误拼接；\n  - 统一原生配置编辑、Auto-Sync 与导入的同名变体自动别名逻辑，引入幂等 `normalizeServerAlias` 严格约束 64 字符上限、去首尾空白并避免截断碰撞，且为无别名旧卡回填唯一别名；\n  - 删除自定义 AI 目标时同步清理 `gatewayMembersByTarget` 残留映射；`~` 路径展开改用回调避免 `$` 替换模式误展开。\n- **HTTP 探测请求头合并修复（`backend/probe.mjs`）**：改用 `Headers` 大小写不敏感构建与复用请求头，避免不同大小写 `Authorization` / `Content-Type` 重复拼接导致鉴权或 SSE 回退失败。\n- **界面交互与元数据修复（`page/index.mjs`、`page/modals.mjs`、`page/tabs/gateway.mjs`、`page/tabs/targets.mjs`、`manifest.json`）**：\n  - 修复切换标签页及关闭/切换网关配置抽屉时中文输入法组合态（IME）残留导致轮询与筛选停滞的问题；\n  - 原生配置编辑器弹窗补判 `supportsJsonc` 显示为 `JSONC`；AI 配置页关闭 MCP 时排除已停用目标；\n  - 限制 `manifest.json` 预览图为 4 张并统一头部按钮字重。\n\n### ✅ 测试与 CI 矩阵加固\n- 修复 Windows 短路径（`RUNNER~1`）命令引号测试与 Linux 下全局定时器 mock 干扰 HTTP 连接池句柄的问题，新增 18 项回归用例，全套自动化测试扩展至 **230 项全部通过**（Windows / Ubuntu × Node 22 / 24）。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.8.0...v2.8.1",
-          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.8.1"
         }
       ],
       "featured": true,
@@ -3162,7 +3163,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 15,
-      "downloads": 701,
+      "downloads": 704,
       "categories": [
         "interface"
       ],
@@ -3241,7 +3242,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 5,
-      "downloads": 38,
+      "downloads": 40,
       "categories": [
         "workflow",
         "tools",
@@ -3670,7 +3671,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 7,
-      "downloads": 31,
+      "downloads": 32,
       "categories": [
         "workflow"
       ],
@@ -4428,7 +4429,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 49,
-      "downloads": 11293,
+      "downloads": 11297,
       "categories": [
         "interface",
         "workflow"
@@ -4509,7 +4510,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 22,
-      "downloads": 21927,
+      "downloads": 22155,
       "categories": [
         "interface",
         "workflow"
