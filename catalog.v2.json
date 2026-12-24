@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T16:01:40.922Z",
+  "generatedAt": "2026-12-24T16:34:41.225Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -557,7 +557,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 9,
-      "downloads": 148,
+      "downloads": 150,
       "categories": [
         "workflow"
       ],
@@ -1748,7 +1748,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 95,
+      "downloads": 98,
       "categories": [
         "interface",
         "tools"
@@ -2940,7 +2940,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 19,
-      "downloads": 990,
+      "downloads": 991,
       "categories": [
         "integrations",
         "tools",
@@ -4410,7 +4410,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 51,
-      "downloads": 11371,
+      "downloads": 11377,
       "categories": [
         "interface",
         "workflow"
@@ -4491,7 +4491,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 25,
-      "downloads": 23672,
+      "downloads": 23723,
       "categories": [
         "interface",
         "workflow"
@@ -4699,7 +4699,7 @@
       },
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
-      "stars": 2,
+      "stars": 3,
       "downloads": 34,
       "categories": [
         "workflow",
