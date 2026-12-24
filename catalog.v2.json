@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T14:26:13.147Z",
+  "generatedAt": "2026-12-24T16:01:40.922Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -769,7 +769,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 27,
-      "downloads": 1037,
+      "downloads": 1040,
       "categories": [
         "interface",
         "workflow"
@@ -1320,6 +1320,55 @@
       ]
     },
     {
+      "id": "codexhost-infinite-canvas",
+      "version": "0.7.10",
+      "name": {
+        "en": "Infinite Canvas",
+        "zh-CN": "无限画布"
+      },
+      "description": {
+        "en": "Codeg-style infinite spatial canvas for CodexHost: switch between free 2D canvas and customizable split-screen grids (custom rows/cols + draggable pane splitters).",
+        "zh-CN": "仿 Codeg 的 CodexHost 无限画布插件：支持「自由画布」与「可调分屏网格（自定义行列数 + 拖动分隔条调比例）」无重载秒级切换，并行管理多个实时 Agent 会话。"
+      },
+      "details": {
+        "en": "Integrates natively into CodexHost Web's sidebar panel list (no duplicate sidebar entry) plus session `...` menu & drag-and-drop, and Codex Desktop's navigation rail.\n\n- **Customizable Split-Screen Grid**: Choose presets (`2×2` / `2×3` / `3×3`) or any `1–4 × 1–5` custom rows & columns via hover matrix/steppers, and drag column/row splitters smoothly to resize pane proportions (double-click to reset equal sizes) with zero iframe reload.\n- **Real Live Embedded Sessions on Web**: Conversation and New Chat cards embed real live CodexHost Web sessions, cleanly isolated and unloaded when leaving Canvas.\n- **Regions, Collections, Sticky Notes & Read-only File Previews** persisted safely in your CodexHost extension data directory.",
+        "zh-CN": "原生融入 **CodexHost Web** 左侧面板导航（统一单入口，同时支持会话 `...` 菜单「放入无限画布」、`Alt+点击` 或拖入画布），并在 **Codex Desktop** 左栏提供同款入口。\n\n- **自由画布 + 可调分屏网格**：支持「自由」与「分屏」无重载切换；除 `2×2` / `2×3` / `3×3` 快捷预设外，还可通过矩阵/步进器自定义 `1–4 行 × 1–5 列`（如 `1×2`、`1×3`、`2×4` 等），直接拖动窗格缝隙分隔条实时调整宽窄与上下比例（双击恢复均分），超出单屏支持多屏横向滚动。\n- **真实实时流式会话窗（Web 端）**：对话卡与「新建对话」卡直接内嵌真实 CodexHost 会话视图，离开画布时彻底卸载清理，绝不干扰原对话窗口选模型。\n- **完整空间编排**：支持目录自动分组、Agent 自动分组、自定义集合、多色便签与代码/Markdown/图片只读预览。"
+      },
+      "author": "linxbxxh",
+      "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
+      "stars": 0,
+      "categories": [
+        "interface",
+        "workflow",
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/linxbxxh/codexhost-infinite-canvas/releases/download/v0.7.10/icon.png",
+      "downloadUrl": "https://github.com/linxbxxh/codexhost-infinite-canvas/releases/download/v0.7.10/codexhost-infinite-canvas-0.7.10.zip",
+      "sha256": "b90cb445c6ab5e3c12db0755c64e8fb46a215736e02c62a14104052b38011a80",
+      "slots": [],
+      "publishedAt": "2026-12-24T15:51:42Z",
+      "updatedAt": "2026-12-24T15:51:42Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "desktop": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.7.10",
+          "publishedAt": "2026-12-24T15:51:42Z",
+          "notes": "Initial public GitHub release of **CodexHost Infinite Canvas (无限画布)** v0.7.10.\n\n### Highlights\n- Free 2D Infinite Canvas + customizable Split-Screen Grid (presets & custom 1–4 × 1–5 grids with draggable splitters and multi-page horizontal scroll).\n- Live embedded CodexHost sessions with shared bottom/floating composer dock, focus isolation, independent unsent drafts, and native menu/model-picker stacking.\n- Temporary side-by-side file reading view, quick session jump popover, adjustable font size (Aa), and mobile responsive layout.\n- Regions, Collections, Sticky Notes, read-only File Preview cards, delegation edges, minimap, PNG export, and configurable warm-pool / staggered-boot controls.\n\n### Install\n- In CodexHost **Extensions / 插件中心**, choose **Install from GitHub** and enter \\linxbxxh/codexhost-infinite-canvas\\, or import \\codexhost-infinite-canvas-0.7.10.zip\\ directly.",
+          "url": "https://github.com/linxbxxh/codexhost-infinite-canvas/releases/tag/v0.7.10"
+        }
+      ]
+    },
+    {
       "id": "codexhost-prompt-enhancer",
       "version": "1.4.1",
       "name": {
@@ -1683,18 +1732,18 @@
     },
     {
       "id": "genui",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "name": {
         "en": "GenUI",
         "zh-CN": "交互组件"
       },
       "description": {
-        "en": "Interactive tables, charts and forms inside Web replies.",
-        "zh-CN": "在 Web 回复中显示可交互的表格、图表和表单。"
+        "en": "Interactive tables, charts and forms in Desktop and Web replies.",
+        "zh-CN": "在桌面端和 Web 的回复中显示可交互的表格、图表和表单。"
       },
       "details": {
-        "en": "Render codex-ui JSON fences in assistant replies. Sort and filter tables locally, view bar and line charts, and fill form results into the current chat draft. Nothing is sent automatically. Includes an Agent guide; no backend or external scripts. Web only. The pale green panel-and-pointer icon follows the Zhangzhang design specification.",
-        "zh-CN": "将助手回复中的 codex-ui JSON 代码块显示为交互组件。支持表格排序筛选、柱状图和折线图、表单与选择项，将操作结果填入当前聊天草稿，由你检查后发送。附 Agent 使用说明，无后台进程，不加载外部脚本。仅支持 Web。图标采用张张设计规范的浅绿底、白色面板和品牌绿线条。"
+        "en": "Render codex-ui JSON fences in assistant replies. Sort and filter tables locally, view bar and line charts, and fill form results into the current chat draft. Nothing is sent automatically. Includes an Agent guide; no backend or external scripts. Works in Codex Desktop and Web. The pale green panel-and-pointer icon follows the Zhangzhang design specification.",
+        "zh-CN": "将助手回复中的 codex-ui JSON 代码块显示为交互组件。支持表格排序筛选、柱状图和折线图、表单与选择项，将操作结果填入当前聊天草稿，由你检查后发送。附 Agent 使用说明，无后台进程，不加载外部脚本。支持 Codex 桌面端和 Web。图标采用张张设计规范的浅绿底、白色面板和品牌绿线条。"
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
@@ -1705,25 +1754,33 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/zxd-666/codexhost-genui/releases/download/v0.1.2/icon.png",
+      "icon": "https://github.com/zxd-666/codexhost-genui/releases/download/v0.2.0/icon.png",
       "screenshots": [
-        "https://github.com/zxd-666/codexhost-genui/releases/download/v0.1.2/preview-light.png",
-        "https://github.com/zxd-666/codexhost-genui/releases/download/v0.1.2/preview-dark.png",
-        "https://github.com/zxd-666/codexhost-genui/releases/download/v0.1.2/preview-mobile.png"
+        "https://github.com/zxd-666/codexhost-genui/releases/download/v0.2.0/preview-light.png",
+        "https://github.com/zxd-666/codexhost-genui/releases/download/v0.2.0/preview-dark.png",
+        "https://github.com/zxd-666/codexhost-genui/releases/download/v0.2.0/preview-mobile.png"
       ],
-      "downloadUrl": "https://github.com/zxd-666/codexhost-genui/releases/download/v0.1.2/genui-0.1.2.zip",
-      "sha256": "6b4edef9e2d2a96a7f62a1953a720d432bd9038b9236fd744c1376e56bd35f4b",
+      "downloadUrl": "https://github.com/zxd-666/codexhost-genui/releases/download/v0.2.0/genui-0.2.0.zip",
+      "sha256": "aa866462ca58b070dc77e460f16ef40a3264b30b74ed1db9e4b5a5c339fc85de",
       "slots": [],
       "publishedAt": "2026-11-29T06:20:01Z",
-      "updatedAt": "2026-11-29T06:20:01Z",
+      "updatedAt": "2026-12-24T14:54:32Z",
       "format": "codexhost",
       "targets": [
+        "desktop",
         "web"
       ],
       "apis": {
+        "desktop": 1,
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.2.0",
+          "publishedAt": "2026-12-24T14:54:32Z",
+          "notes": "交互组件现已支持 Codex Desktop 和 CH Web。连接同一个 Host 时，只需在插件中心更新一次。\n\n- 在助手最终回复中查看图表、排序和筛选表格、填写表单，也可以随时查看原始内容。\n- 表单结果只填入当前会话的空草稿，检查后由你发送。检测到已有草稿、附件或多个可见输入框时会停止回填。\n- 改进多行内容的回填校验，避免编辑器改变段落间距后误报失败。\n\n已在 codexhost 0.59.0 隔离 Web 实例验证。桌面端已通过模拟测试，尚未在真实客户端验收。\n\nGenUI now supports Codex Desktop and CH Web in one package. Sort and filter tables, view charts, and fill an empty draft for manual review. Web was tested on an isolated Host. Desktop checks used simulated messages and an editor fixture. Native Desktop verification is pending.",
+          "url": "https://github.com/zxd-666/codexhost-genui/releases/tag/v0.2.0"
+        },
         {
           "version": "0.1.2",
           "publishedAt": "2026-11-29T06:20:01Z",
@@ -1821,7 +1878,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 9,
-      "downloads": 86,
+      "downloads": 87,
       "categories": [
         "tools",
         "workflow"
@@ -2323,7 +2380,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 38,
-      "downloads": 1119,
+      "downloads": 1122,
       "categories": [
         "workflow",
         "tools",
@@ -2883,7 +2940,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 19,
-      "downloads": 987,
+      "downloads": 990,
       "categories": [
         "integrations",
         "tools",
@@ -3028,7 +3085,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 16,
-      "downloads": 751,
+      "downloads": 754,
       "categories": [
         "interface"
       ],
@@ -3866,7 +3923,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "workflow"
       ],
@@ -4148,7 +4205,7 @@
     },
     {
       "id": "series-relay",
-      "version": "1.5.6",
+      "version": "1.5.8",
       "name": {
         "en": "Series Relay",
         "zh-CN": "系列交接"
@@ -4170,12 +4227,12 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/nisekoe/codexhost-ext-series-relay/041c068155b14f892779894e9fd3d6e87e82be03/assets/icon.png",
-      "downloadUrl": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/download/v1.5.6/series-relay-v1.5.6.zip",
-      "sha256": "ba4fadfc6f51b0a2b5dd735e0d037685e877871c8bba94aaa5efc45d65a9ffbb",
+      "icon": "https://raw.githubusercontent.com/nisekoe/codexhost-ext-series-relay/4e84e85afd687f22038147872c16b548709e9aca/assets/icon.png",
+      "downloadUrl": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/download/v1.5.8/series-relay-v1.5.8.zip",
+      "sha256": "234f6d068561148754b160808c372e6a948806afa4b92bfdc82124050e08bf2f",
       "slots": [],
       "publishedAt": "2026-12-21T11:46:07Z",
-      "updatedAt": "2026-12-24T03:36:04Z",
+      "updatedAt": "2026-12-24T15:15:39Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -4185,6 +4242,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.5.8",
+          "publishedAt": "2026-12-24T15:15:39Z",
+          "notes": "## What's Changed in v1.5.8\n\n### Backend Watchdog & Process Resilience\n- Enforce a 7.5s internal deadline (`safeHandle`) on every Host Extension backend handler before the Host's 10s extension-invoke watchdog terminates the backend process.\n- Return cached `lastThreadStates` / `lastGroupStates` (or clean `timedOut: true` fallbacks) on transient host pressure so UI polling never hangs or kills the extension backend.\n- Add rotating `backend-errors.log` (256 KiB rotation) and strict Node v26 `unhandledRejection` / `uncaughtException` protection plus detached promise `.catch()` guards in `core/group-relay.mjs` and `core/host-rpc.mjs`.\n\n### RPC, CLI & Compaction Accuracy\n- Share `seenItemIds` across paginated turns in `countCompactionsInTurns` (`core/host-rpc.mjs`) to prevent double-counting `contextCompaction` items when turn pages overlap.\n- Tighten read-only Host RPC and CLI timeouts to 6s with bounded retries so total request latency stays safely inside the 7.5s handler budget.\n- Parse both numeric epoch and ISO-8601 string timestamps for `updatedAt` / `recencyAt`.\n- Cache resolved CLI binary paths with a 30s TTL, Windows PID liveness checks, and automatic cache invalidation on invocation errors.\n\n### Verification\n- 41/41 unit tests passing (`tests/series-relay.test.mjs`, `tests/group-relay.test.mjs`, `tests/read-only.test.mjs`, `tests/v158-reliability.test.mjs`).\n- Official `readExtensionZip` + `parseHostExtensionManifest` validation passing (`state: valid`, 17 entries, `122,224` bytes, SHA-256 `234f6d068561148754b160808c372e6a948806afa4b92bfdc82124050e08bf2f`).",
+          "url": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/tag/v1.5.8"
+        },
         {
           "version": "1.5.6",
           "publishedAt": "2026-12-24T03:36:04Z",
@@ -4208,12 +4271,6 @@
           "publishedAt": "2026-12-22T09:12:46Z",
           "notes": "## Series Relay v1.5.0 — Group Chat Series Relay (Clone Next-Round Group & In-Place Full-Member Refresh)\n\nAdds full Group Chat series handoff and auto-relay alongside the existing 1:1 thread workflows (`manifestVersion: 2`, `web` + `backend`) for [CodexHost](https://github.com/BytePioneer-AI/codex-host).\n\n### Highlights\n- **Clone Next-Round Group (Default Group Mode)**: Increments numbered group series titles (e.g. `Project 1 → Project 2`), clones all active members (roles, harnesses, models, thinking options, permissions, pinned per-member `cwd`, and member notes), preserves group avatar, leader mode, and routing rules (`unmentionedPolicy`, `allowAgentMentions`, `maxAgentHops`), copies shared `memory.md`, restores muted members, transfers sidebar pin slot, and inherits the group auto-relay policy.\n- **In-Place Full-Member Refresh**: Keeps the existing group room and shared `memory.md`, saves a handover snapshot, resets all members' context via `codexhost/groups/members/reset`, invalidates compaction caches, and posts a structured handover kickoff.\n- **Group Full-Auto Series Relay**: Opt-in per group series after 2 context compactions + all-members-idle 15s grace period (leader mode tracks the leader's compaction count; free mode tracks the highest-compaction member), with typing snooze, `defer: \"next_turn\"` mid-step deferral, and automatic inheritance across cloned rounds.\n- **Unified Trigger Surfaces in Group Chats**: Composer toolbar button right next to the private-chat button, `Ctrl+Shift+H` shortcut, `/交接` / `/全自动交接` slash prompts, and right-sidebar group lineage panel.\n- **Backward-Compatible Store**: Preserves legacy `v1.4.0` state files seamlessly alongside `groupJobs` and `groupAutoPolicies`.\n\n### Verification\n- `node --test tests/series-relay.test.mjs tests/group-relay.test.mjs tests/read-only.test.mjs`: **37/37 passed**\n- Validated `series-relay-v1.5.0.zip` (`110,089` bytes, 17 entries) with CodexHost `readExtensionZip` + `parseHostExtensionManifest` (`state: valid`)\n- SHA-256 (`series-relay-v1.5.0.zip`): `e4847c3e336d7835eba9ded4aae685838fb0a18a255e6cb481b615a8c8733c8a`\n\n### Installation\nDownload `series-relay-v1.5.0.zip` below and install via **CodexHost → Settings → Extensions → Install from ZIP**, or update directly from the CodexHost Extensions Registry.",
           "url": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/tag/v1.5.0"
-        },
-        {
-          "version": "1.4.0",
-          "publishedAt": "2026-12-22T06:15:36Z",
-          "notes": "## Series Relay v1.4.0 — Instant-Open Direct Host RPC & Unified Naming\n\nPerformance overhaul and naming cleanup for the Series Relay extension (`manifestVersion: 2`, `web` + `backend`) for [CodexHost](https://github.com/BytePioneer-AI/codex-host).\n\n### Highlights\n- **Direct Host RPC Workspace Lookup (~30× Faster)**: Queries active and archived threads scoped to the current workspace `cwd` directly over the local Host client channel (`listWorkspaceThreads`, `inspectThread`, `listRoles`), caching the channel descriptor with automatic stale-token retry and reusing preloaded snapshots for compaction counting. Eliminates cross-workspace pagination and CLI cold starts when opening the dialog or right-sidebar panel.\n- **0ms Optimistic Dialog Opening & Lazy Catalog Loading**: Renders the relay form immediately using cached workspace state while silently hydrating archive verification, compaction count, and sibling metadata in the background (preserving focus, cursor selection, scroll offset, and user-edited titles). Harness and role catalogs are lazy-loaded only when unchecking \"Inherit current harness & model\".\n- **Non-Blocking Handoff Finalization & Orphan Recovery**: Runs cold-start successor creation asynchronously (`asyncFinalize`) so backend RPC handlers never hit Host timeouts, with automatic `creating_next` orphan recovery in the poller.\n- **Unified Naming**: Removed legacy \"semi-auto / 半自动\" labels across manifest, UI dialog, sidebar (`手动触发`), protocol prompts, and CLI help.\n- **Portable CLI Data-Dir Discovery**: `tools/relay-cli.mjs` now resolves `CODEXHOST_DATA_DIR`, `~/.codexhost`, and standard Windows CodexHost paths cleanly out of the box.\n\n### Verification\n- `node --test tests/series-relay.test.mjs tests/read-only.test.mjs`: **29/29 passed**\n- Validated `series-relay-v1.4.0.zip` (`82,988` bytes) with CodexHost `readExtensionZip` + `parseHostExtensionManifest` (`state: valid`)\n- SHA-256 (`series-relay-v1.4.0.zip`): `1703d1d099554d5f361d59eb2905fe995589de6a25c029b632f5dc90aeac95bf`\n\n### Installation\nDownload `series-relay-v1.4.0.zip` below and install via **CodexHost → Settings → Extensions → Install from ZIP**, or update directly from the CodexHost Extensions Registry.",
-          "url": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/tag/v1.4.0"
         }
       ]
     },
@@ -4235,6 +4292,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 0,
+      "downloads": 2,
       "categories": [
         "appearance",
         "interface"
@@ -4336,7 +4394,7 @@
     },
     {
       "id": "sidebar-thread-tree",
-      "version": "0.6.12",
+      "version": "0.6.13",
       "name": {
         "en": "Sidebar Thread Tree",
         "zh-CN": "侧栏委派树"
@@ -4352,27 +4410,27 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 51,
-      "downloads": 11367,
+      "downloads": 11371,
       "categories": [
         "interface",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.12/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.13/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.12/expanded.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.12/handoff.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.12/collapsed.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.12/dark.png"
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.13/expanded.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.13/handoff.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.13/collapsed.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.13/dark.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.12/sidebar-thread-tree.zip",
-      "sha256": "81a3ff1abf2a3d2ccbf95ee9dd87a65bfb44b441491f080f1f3210c1b4668d70",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.13/sidebar-thread-tree.zip",
+      "sha256": "c21f9b71fc70daa0f47ad77cbb7670cbd5c47097fddf434e3370592a89e6dcc0",
       "slots": [
         "sidebar.thread-badge",
         "sidebar.thread-layout"
       ],
       "publishedAt": "2026-11-20T16:00:04Z",
-      "updatedAt": "2026-12-20T09:43:21Z",
+      "updatedAt": "2026-12-24T14:59:13Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -4383,6 +4441,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.6.13",
+          "publishedAt": "2026-12-24T14:59:13Z",
+          "notes": "- **改进（桌面端）：运行图标滚出侧栏可视区域后暂停旋转，滚回来继续转。** 侧栏里运行中的会话，状态图标滚到侧栏可视区域外时停转，滚回视野里接着转，少做看不见的动画；视野里的图标照常转，系统开了「减少动态效果」时照旧不转。感谢 @YanYunCY 的贡献（#15）。\n- **开发：** 路径颜色测试改用文件 URL 读源码，Windows 上也能跑 `npm run check`（#15）。\n- 网页端和其他功能与 0.6.12 相同。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同；codexhost 自己画的群聊（「最近」「群聊」「置顶」）里的连线颜色需要 0.48.0 或更高版本。\n\n---\n\n- **Improved (Desktop): running icons that scroll out of the sidebar stop spinning, and spin again once they scroll back.** The status icon of a running session stops while it is outside the sidebar's visible area and starts again when it comes back into view, so no animation runs where nobody can see it. Icons in view spin as before, and with Reduce Motion on they stay still as before. Thanks to @YanYunCY for the contribution (#15).\n- **Development:** the path color test reads source files through file URLs, so `npm run check` also runs on Windows (#15).\n- Web and everything else are as in 0.6.12.\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before; inside a group chat that codexhost draws (Recent, Group chats, Pinned), these colors need codexhost 0.48.0 or later.",
+          "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.13"
+        },
         {
           "version": "0.6.12",
           "publishedAt": "2026-12-20T09:43:21Z",
@@ -4406,12 +4470,6 @@
           "publishedAt": "2026-12-17T01:49:43Z",
           "notes": "- **修复（网页端）：群里的旧会话或它们的子会话在跑时，群聊行也看得出来。** 小结里运行中、待处理的数也算上旧会话和它们的子会话；这时 codexhost 的状态点看不出来，插件就补一个。\n- **修复（网页端）：活动视图里，旧会话收进它的群。** 它放在座位的「N 个已转接会话」里，自动展开，不再单独显示成一条交接链；这个座位现在的会话即使没有动静，也会列出来。\n- **改进（网页端）：展开群后，「N 个已转接会话」这一行也写出下面子会话里运行中、待处理的个数，例如「1 个已转接会话 · 子会话 1 运行中」。**\n- **已在 codexhost 0.48.0 上核对。**\n- 其他功能和 0.6.8 相同。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同。\n\n---\n\n- **Fixed (Web): a group row now shows when its earlier Threads, or their children, are running.** The summary's running and waiting counts include earlier Threads and their children; when only those are busy, codexhost's status dot does not show it, so the extension adds one.\n- **Fixed (Web): in the Activity view, earlier Threads fold into their group.** They sit on their seat's \"N handed-off sessions\" line, expanded, rather than as a separate handoff chain; the seat's current Thread is listed even when idle.\n- **Improved (Web): expanded, the \"N handed-off sessions\" line also counts what is running or waiting among the children below, such as \"1 handed-off session · children: 1 running\".**\n- **Verified on codexhost 0.48.0.**\n- Everything else is as in 0.6.8.\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before.",
           "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.9"
-        },
-        {
-          "version": "0.6.8",
-          "publishedAt": "2026-12-16T08:11:34Z",
-          "notes": "- **修复（网页端）：配合 codexhost 0.48 的群展开。** 0.6.7 在 codexhost 0.48 上会把旧会话藏起来却不显示；现在每个座位当前的会话下面都有「N 个已转接会话」，嵌在别的成员下面的座位也一样。插件认不出 codexhost 的群展开时，不藏任何会话。\n- **新功能（网页端）：点群聊头像就能展开或收起，不会打开群聊。**\n- **新功能（网页端）：codexhost 0.48 起，成员行没有角色标签时，标题前补上座位名。**\n- **改进（网页端）：拿不到标题的旧会话显示成「一个旧会话（暂时拿不到标题）」，点它照样能打开。**\n- **新功能（网页端）：群聊行收起时多一行小结，例如「4 个成员会话 · 1 运行中」，运行中的数和状态点提示一致；点它就能展开。**\n- **修复（网页端）：插件代画的群聊行（比如活动视图里那一行）改用记下的群头像，不再是方框里的 Agent 图标。**\n- **已在 codexhost 0.48.0 上核对。**\n- 其他功能和 0.6.7 相同。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同。\n\n---\n\n- **Fixed (Web): works with codexhost 0.48's group expansion.** On codexhost 0.48, 0.6.7 hid earlier Threads without showing them anywhere; now every seat's current Thread gets its \"N handed-off sessions\" line, nested seats included. When the extension does not recognize codexhost's group expansion, it hides nothing.\n- **New (Web): clicking the group's avatars expands or collapses the group without opening the group chat.**\n- **New (Web): from codexhost 0.48 on, a member row without a Role badge shows the seat's name before its title.**\n- **Improved (Web): an earlier Thread whose title is not available yet shows as \"An earlier session (title not available yet)\" and still opens.**\n- **New (Web): a collapsed group row shows a summary line such as \"4 member sessions · 1 running\", with the same running count as its status dot; clicking it expands the group.**\n- **Fixed (Web): group rows the extension draws, such as the one in the Activity view, use the group's remembered avatars instead of a boxed Agent icon.**\n- **Verified on codexhost 0.48.0.**\n- Everything else is as in 0.6.7.\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before.",
-          "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.8"
         }
       ]
     },
@@ -4433,7 +4491,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 25,
-      "downloads": 23627,
+      "downloads": 23672,
       "categories": [
         "interface",
         "workflow"
@@ -4508,7 +4566,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 29,
-      "downloads": 743,
+      "downloads": 746,
       "categories": [
         "tools",
         "workflow"
@@ -4722,7 +4780,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 24,
-      "downloads": 1252,
+      "downloads": 1253,
       "categories": [
         "workflow",
         "tools"
