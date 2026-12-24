@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T01:58:48.596Z",
+  "generatedAt": "2026-12-24T05:05:41.852Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -218,7 +218,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 3,
-      "downloads": 51,
+      "downloads": 52,
       "categories": [
         "workflow",
         "tools",
@@ -282,7 +282,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 408,
+      "downloads": 409,
       "categories": [
         "workflow",
         "tools"
@@ -557,7 +557,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 9,
-      "downloads": 139,
+      "downloads": 141,
       "categories": [
         "workflow"
       ],
@@ -635,7 +635,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 951,
+      "downloads": 952,
       "categories": [
         "analytics",
         "interface"
@@ -708,8 +708,8 @@
       },
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
-      "stars": 13,
-      "downloads": 109,
+      "stars": 14,
+      "downloads": 111,
       "categories": [
         "tools",
         "workflow"
@@ -769,7 +769,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 26,
-      "downloads": 1026,
+      "downloads": 1028,
       "categories": [
         "interface",
         "workflow"
@@ -975,8 +975,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 18,
-      "downloads": 557,
+      "stars": 19,
+      "downloads": 560,
       "categories": [
         "appearance",
         "interface"
@@ -1052,7 +1052,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 2,
-      "downloads": 56,
+      "downloads": 57,
       "categories": [
         "appearance",
         "interface"
@@ -2042,7 +2042,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 36,
+      "downloads": 37,
       "categories": [
         "integrations",
         "workflow",
@@ -2116,7 +2116,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 32,
+      "downloads": 34,
       "categories": [
         "analytics",
         "interface"
@@ -2244,8 +2244,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
-      "stars": 10,
-      "downloads": 185,
+      "stars": 11,
+      "downloads": 191,
       "categories": [
         "workflow",
         "tools"
@@ -2322,8 +2322,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 36,
-      "downloads": 1087,
+      "stars": 38,
+      "downloads": 1098,
       "categories": [
         "workflow",
         "tools",
@@ -2484,7 +2484,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 10,
-      "downloads": 98,
+      "downloads": 100,
       "categories": [
         "tools",
         "workflow"
@@ -2652,8 +2652,8 @@
       },
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
-      "stars": 5,
-      "downloads": 77,
+      "stars": 6,
+      "downloads": 78,
       "categories": [
         "tools",
         "integrations"
@@ -2883,7 +2883,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 17,
-      "downloads": 951,
+      "downloads": 960,
       "categories": [
         "integrations",
         "tools",
@@ -3027,8 +3027,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 15,
-      "downloads": 735,
+      "stars": 16,
+      "downloads": 737,
       "categories": [
         "interface"
       ],
@@ -3091,7 +3091,7 @@
     },
     {
       "id": "next-prompt",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "name": {
         "en": "Next Prompt Suggestions",
         "zh-CN": "下一步输入建议"
@@ -3107,24 +3107,24 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 6,
-      "downloads": 57,
+      "downloads": 58,
       "categories": [
         "workflow",
         "tools",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.0/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.1/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.0/preview-light.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.0/preview-dark.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.0/preview-mobile.png"
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.1/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.1/preview-dark.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.1/preview-mobile.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.0/codexhost-next-prompt-v1.5.0.zip",
-      "sha256": "388364c5c96235d39f827ca7a26fa4c65a6ddbd5987b39ef5d9580c6b5c8feff",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.1/codexhost-next-prompt-v1.5.1.zip",
+      "sha256": "88e14b1b14b560f93e951ab446ccb6d2ba10332600e75624917e0726a5d3a231",
       "slots": [],
       "publishedAt": "2026-12-20T12:59:40Z",
-      "updatedAt": "2026-12-22T13:06:20Z",
+      "updatedAt": "2026-12-24T02:11:19Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -3134,6 +3134,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.5.1",
+          "publishedAt": "2026-12-24T02:11:19Z",
+          "notes": "## Highlights（核心优化与修复）\n\n- **多引擎总超时预算控制**：`follow` 模式增加总超时预算（`timeoutMs + 6s`），避免多个 CLI 串行叠加超时突破前端等待上限；当前端超时时同步取消后端残留任务。\n- **前端轮询容错与平滑降级**：`pollSuggest` 容忍连续 2 次瞬时 IPC/网络抖动自动重试；遇到最终超时或轮询中断时，优先保留已流式输出的真实建议，或自动降级展示本地兜底建议（`fallbackToHeuristics` 开启时），显著减少偶发红字失败。\n- **更宽容的非严格输出解析**：`extractSuggestionsFromText` 新增兼容裸 JSON 数组、`prompts/replies/options` 字段、被 `max_tokens` 截断的半截 JSON 与纯文本编号/列表（严格过滤错误日志、鉴权报错、CLI 帮助与堆栈），并将 `local-http` 的 `max_tokens` 提高至 `420`。\n- **鉴权报错识别收紧**：新增 `isAuthErrorText()`，避免包含 `login`/`auth` 词组的普通报错误判为 `no_credential` 触发 5 分钟引擎冷却。\n- **场景与交互状态修复**：\n  - 在读取本地偏好画像前先结合 `gitStatus` 修正对话场景；\n  - 划词追问模式下点击 `↻`、按 `Alt+R`、错误重试或定向换一批时保留原选区（`selectionSource`）；\n  - 切会话再切回进行中的流式任务时，直接恢复已吐出的 `partialSuggestions` 与场景上下文。\n\n---\n\n## Verification\n- Automated tests: **37/37 passed** (`npm test`).\n- Packaged archive: `codexhost-next-prompt-v1.5.1.zip` (357,161 bytes, 10 files).",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.5.1"
+        },
         {
           "version": "1.5.0",
           "publishedAt": "2026-12-22T13:06:20Z",
@@ -3157,12 +3163,6 @@
           "publishedAt": "2026-12-21T01:26:25Z",
           "notes": "## Highlights\n\n- **Smarter Context Signals**:\n  - Detects already-completed milestones (`alreadyTested`, `alreadyCommitted`, `alreadyReleased`, `alreadySummarized`) from both tool history and the assistant's reply so suggestions never repeat actions that were just finished.\n  - Filters out completed changelog/summary numbered lists from `extractExplicitChoices` so only genuine pending decision choices are extracted.\n  - Extracts trailing direct questions (`extractTrailingQuestion`) and explicit assistant offers (`extractPendingOffers`) to anchor slot #1 directly on what the assistant just asked or offered.\n- **Workspace-Aware Local Preference Learning (Zero Upload)**:\n  - Classifies feedback into 7 intents (`verify`, `implement`, `commit_release`, `review_edge`, `explain_doc`, `select_choice`, `general`), weights same-workspace history 1.5×, and retains up to 3 secret-sanitized phrasing exemplars.\n  - Re-ranks instant local previews using learned intent weights and injects concise learned style hints into AI prompts.\n  - Added `enablePreferenceLearning` toggle in settings (default on) and displays the learned profile summary right in the Diagnostics settings page (with one-click **Reset stats**).",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.2.0"
-        },
-        {
-          "version": "1.1.2",
-          "publishedAt": "2026-12-21T01:18:42Z",
-          "notes": "## Fixes & Edge-Case Hardening\n\n- **Lexical selection sync & desktop focus retention**: Dispatches `selectionchange` after restoring the DOM range inside `contenteditable` before `paste`, and prevents desktop `mousedown` on pill/send buttons from blurring Lexical prior to click.\n- **Post-paste settle guard**: Adds a `180ms` settle window for async `contenteditable` editors so `Tab` `keyup` / `MutationObserver` never flash the bar back open before Lexical commits its microtask update (while clearing immediately on real user `input` events).\n- **Mobile & slow-React quick-send retry**: Retries clicking the enabled Send button across one extra frame after Lexical paste before falling back to keyboard submission (using `ctrlKey: true` on coarse-pointer mobile devices where plain `Enter` inserts a newline).",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.1.2"
         }
       ]
     },
@@ -3232,8 +3232,8 @@
       },
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
-      "stars": 5,
-      "downloads": 133,
+      "stars": 6,
+      "downloads": 134,
       "categories": [
         "appearance",
         "workflow",
@@ -3451,8 +3451,8 @@
       },
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
-      "stars": 12,
-      "downloads": 374,
+      "stars": 13,
+      "downloads": 376,
       "categories": [
         "appearance",
         "interface",
@@ -3536,7 +3536,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 7,
-      "downloads": 41,
+      "downloads": 43,
       "categories": [
         "workflow"
       ],
@@ -3596,7 +3596,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 15,
-      "downloads": 387,
+      "downloads": 388,
       "categories": [
         "workflow",
         "tools"
@@ -3808,7 +3808,7 @@
       "author": "Deky0827",
       "repository": "https://github.com/Deky0827/codexhost-quota-waker",
       "stars": 2,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "tools",
         "workflow"
@@ -3866,7 +3866,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 2,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "workflow"
       ],
@@ -4148,7 +4148,7 @@
     },
     {
       "id": "series-relay",
-      "version": "1.5.1",
+      "version": "1.5.6",
       "name": {
         "en": "Series Relay",
         "zh-CN": "系列交接"
@@ -4170,12 +4170,12 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/nisekoe/codexhost-ext-series-relay/be5324fec610747243411d6176ee99207ba12587/assets/icon.png",
-      "downloadUrl": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/download/v1.5.1/series-relay-v1.5.1.zip",
-      "sha256": "170d88aa984442b0a9e348b6e8a6b02f9e725c1d0c80d594dc1c0489298c816b",
+      "icon": "https://raw.githubusercontent.com/nisekoe/codexhost-ext-series-relay/041c068155b14f892779894e9fd3d6e87e82be03/assets/icon.png",
+      "downloadUrl": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/download/v1.5.6/series-relay-v1.5.6.zip",
+      "sha256": "ba4fadfc6f51b0a2b5dd735e0d037685e877871c8bba94aaa5efc45d65a9ffbb",
       "slots": [],
       "publishedAt": "2026-12-21T11:46:07Z",
-      "updatedAt": "2026-12-22T16:03:08Z",
+      "updatedAt": "2026-12-24T03:36:04Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -4185,6 +4185,18 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.5.6",
+          "publishedAt": "2026-12-24T03:36:04Z",
+          "notes": "## What's New in v1.5.6\n\n- **Structured Auto-Policy Error Handling**: \\setAutoPolicy\\ and \\setGroupAutoPolicy\\ return structured \\{ ok: false, error }\\ payloads and surface warning toasts instead of throwing unhandled RPC errors.\n- **Clearer Group-Owned Switch State**: Disables the 1:1 auto-relay toggle in both the dialog and right sidebar (with explanatory tooltip) whenever a thread is managed by a Group Chat.\n- **UI Async Race Guards**: Guards dialog \\inherit\\ / \\\nole\\ / \\harness\\ dropdown fetches with \\dialogOpenSeq\\ and sidebar session list refreshes with \\sideLoadSeq\\ + \\cwd\\ checks so stale responses never overwrite newer state.\n- **Safer Slash Command Mode**: Automatically switches \\handoff-now\\ slash invocations to \\\finish-and-handoff\\ with an info toast when the active conversation is currently running.\n\n### Asset\n- \\series-relay-v1.5.6.zip\\ (120,304 bytes, 17 entries, SHA-256: \\\ba4fadfc6f51b0a2b5dd735e0d037685e877871c8bba94aaa5efc45d65a9ffbb\\)",
+          "url": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/tag/v1.5.6"
+        },
+        {
+          "version": "1.5.4",
+          "publishedAt": "2026-12-24T03:01:20Z",
+          "notes": "## What's New in v1.5.4\n\n### Group-First Coordination (No Duplicate 1:1 + Group Handoffs)\n- **Permanent 1:1 Retirement on Group Membership**: Pulling a thread into a local Group Chat immediately cancels pending 1:1 auto-relay countdowns and active \u0007uto-compaction jobs, removes the thread from 1:1 \u0007utoPolicies[].threadIds, and marks it permanently superseded (\neason: \"joined_group\") so it never resurrects after leaving or deleting the room.\n- **Fail-Closed & Pre-Spawn Race Guards**: Both scanEnabledAutoPolicies and RelayEngine re-verify group ownership right before snapshot prep and delegateStart, while passive UI reads use read-only policy lookup (\findAutoPolicyReadOnly) and surface clear conflict callouts. Explicit manual standalone branches remain available.\n\n### Strict Group Receipts & Idempotent Recovery\n- **Designated Writer Verification**: Auto-compaction group relays accept receipts only from the designated active writer (verifying writerThreadId stability, matching jobId, \neady: true, and workArchived: true), ignore bystander replies, and pause if a human posts new instructions after the receipt.\n- **Lost-Receipt Recovery**: Recovers newly created rooms after createGroupRoom timeouts instead of creating duplicate rooms, persists \targetRoomId before memory/pin/kickoff steps, never strips model/permission settings on network timeouts, verifies memory.md via read-back, and checks kickoff delivery idempotently by jobId.\n- **Countdown Expiry Stability**: Re-validates lastSeq, leaderMemberId, leaderThreadId, \nosterVersion, and thresholds when the 15s grace timer expires rather than bypassing checks.\n\n### Asset\n- `series-relay-v1.5.4.zip` (119,883 bytes, 17 entries, SHA-256: `6cd9b00b7ab2fda3a970cbddab8a3d5304ab5632815f5bf72bb473e148019746`)",
+          "url": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/tag/v1.5.4"
+        },
         {
           "version": "1.5.1",
           "publishedAt": "2026-12-22T16:03:08Z",
@@ -4202,12 +4214,6 @@
           "publishedAt": "2026-12-22T06:15:36Z",
           "notes": "## Series Relay v1.4.0 — Instant-Open Direct Host RPC & Unified Naming\n\nPerformance overhaul and naming cleanup for the Series Relay extension (`manifestVersion: 2`, `web` + `backend`) for [CodexHost](https://github.com/BytePioneer-AI/codex-host).\n\n### Highlights\n- **Direct Host RPC Workspace Lookup (~30× Faster)**: Queries active and archived threads scoped to the current workspace `cwd` directly over the local Host client channel (`listWorkspaceThreads`, `inspectThread`, `listRoles`), caching the channel descriptor with automatic stale-token retry and reusing preloaded snapshots for compaction counting. Eliminates cross-workspace pagination and CLI cold starts when opening the dialog or right-sidebar panel.\n- **0ms Optimistic Dialog Opening & Lazy Catalog Loading**: Renders the relay form immediately using cached workspace state while silently hydrating archive verification, compaction count, and sibling metadata in the background (preserving focus, cursor selection, scroll offset, and user-edited titles). Harness and role catalogs are lazy-loaded only when unchecking \"Inherit current harness & model\".\n- **Non-Blocking Handoff Finalization & Orphan Recovery**: Runs cold-start successor creation asynchronously (`asyncFinalize`) so backend RPC handlers never hit Host timeouts, with automatic `creating_next` orphan recovery in the poller.\n- **Unified Naming**: Removed legacy \"semi-auto / 半自动\" labels across manifest, UI dialog, sidebar (`手动触发`), protocol prompts, and CLI help.\n- **Portable CLI Data-Dir Discovery**: `tools/relay-cli.mjs` now resolves `CODEXHOST_DATA_DIR`, `~/.codexhost`, and standard Windows CodexHost paths cleanly out of the box.\n\n### Verification\n- `node --test tests/series-relay.test.mjs tests/read-only.test.mjs`: **29/29 passed**\n- Validated `series-relay-v1.4.0.zip` (`82,988` bytes) with CodexHost `readExtensionZip` + `parseHostExtensionManifest` (`state: valid`)\n- SHA-256 (`series-relay-v1.4.0.zip`): `1703d1d099554d5f361d59eb2905fe995589de6a25c029b632f5dc90aeac95bf`\n\n### Installation\nDownload `series-relay-v1.4.0.zip` below and install via **CodexHost → Settings → Extensions → Install from ZIP**, or update directly from the CodexHost Extensions Registry.",
           "url": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/tag/v1.4.0"
-        },
-        {
-          "version": "1.3.0",
-          "publishedAt": "2026-12-21T11:46:07Z",
-          "notes": "## Series Relay v1.3.0 — Initial Open-Source Release for CodexHost\n\nFull-automatic and semi-automatic series conversation handoff plugin (`manifestVersion: 2`, `web` + `backend`) for [CodexHost](https://github.com/BytePioneer-AI/codex-host).\n\n### Highlights\n- **Opt-in Full-Auto Series Relay**: Enable once per numbered series; automatically inherited by subsequent rounds. Triggers after 2 context compactions + 15s idle grace (auto-snoozes on typing/unsent draft; supports `defer` mid-step and blocker pause).\n- **Rename-Resilient Policy Tracking**: Binds thread IDs so renaming a thread seamlessly migrates its series auto-relay policy instead of unlinking it.\n- **Smart Successor Routing & Pin Transfer**: Routes completed small tasks to `standby` and ongoing multi-round projects to `auto-continue`; transfers sidebar pin slot from predecessor to successor without force-archiving the predecessor.\n- **5 Trigger Surfaces**: Composer toolbar button, `Ctrl+Shift+H`, `/交接` / `/推交接` / `/全自动交接`, right-sidebar lineage panel, and CLI (`tools/relay-cli.mjs`).\n\n### Installation\nDownload `series-relay-v1.3.0.zip` below and install via **CodexHost → Settings → Extensions → Install from ZIP**.",
-          "url": "https://github.com/nisekoe/codexhost-ext-series-relay/releases/tag/v1.3.0"
         }
       ]
     },
@@ -4294,7 +4300,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 51,
-      "downloads": 11338,
+      "downloads": 11344,
       "categories": [
         "interface",
         "workflow"
@@ -4374,8 +4380,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 23,
-      "downloads": 23264,
+      "stars": 24,
+      "downloads": 23320,
       "categories": [
         "interface",
         "workflow"
@@ -4449,8 +4455,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 28,
-      "downloads": 729,
+      "stars": 29,
+      "downloads": 733,
       "categories": [
         "tools",
         "workflow"
@@ -4513,7 +4519,7 @@
       "author": "nisekoe",
       "repository": "https://github.com/nisekoe/codexhost-ext-smart-file-actions",
       "stars": 1,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "tools",
         "workflow"
@@ -4663,8 +4669,8 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 23,
-      "downloads": 1236,
+      "stars": 24,
+      "downloads": 1241,
       "categories": [
         "workflow",
         "tools"
@@ -4889,7 +4895,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 4,
-      "downloads": 233,
+      "downloads": 234,
       "categories": [
         "appearance",
         "interface"
@@ -5013,7 +5019,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 6,
-      "downloads": 97,
+      "downloads": 98,
       "categories": [
         "tools",
         "workflow"
@@ -5062,7 +5068,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "appearance",
         "interface"
