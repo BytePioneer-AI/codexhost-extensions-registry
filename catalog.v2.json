@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T08:55:43.024Z",
+  "generatedAt": "2026-12-24T14:26:13.147Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -99,7 +99,7 @@
       "author": "jolchmo",
       "repository": "https://github.com/jolchmo/codexhost-ext-switchboard",
       "stars": 1,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "workflow",
         "tools"
@@ -218,7 +218,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 3,
-      "downloads": 52,
+      "downloads": 54,
       "categories": [
         "workflow",
         "tools",
@@ -282,7 +282,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 409,
+      "downloads": 410,
       "categories": [
         "workflow",
         "tools"
@@ -495,7 +495,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-text-generator",
       "stars": 2,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "tools",
         "workflow"
@@ -541,7 +541,7 @@
     },
     {
       "id": "big-feature-panel",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "name": {
         "en": "Crew",
         "zh-CN": "Crew"
@@ -557,23 +557,23 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 9,
-      "downloads": 143,
+      "downloads": 148,
       "categories": [
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.0/crew-icon.png",
+      "icon": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.1/crew-icon.png",
       "screenshots": [
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.0/crew-launch.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.0/crew-roles.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.0/crew-stages.png",
-        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.0/crew-progress.png"
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.1/crew-launch.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.1/crew-roles.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.1/crew-stages.png",
+        "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.1/crew-progress.png"
       ],
-      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.0/crew.zip",
-      "sha256": "c8b9d527ce09227c817b70d15d6912bdb8b2853e21d04ba5cf2538437d4470d5",
+      "downloadUrl": "https://github.com/merfmerfeg/codexhost-crew/releases/download/v1.6.1/crew.zip",
+      "sha256": "a6645171b1c750feeb7235c6f0c944366360b0868adad1ef2a17cb2ce50540ab",
       "slots": [],
       "publishedAt": "2026-12-04T08:09:37Z",
-      "updatedAt": "2026-12-23T14:54:46Z",
+      "updatedAt": "2026-12-24T09:18:28Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -585,6 +585,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.6.1",
+          "publishedAt": "2026-12-24T09:18:28Z",
+          "notes": "- **Shared resources with separate rules for other agents.** Shared roles in **Edit roles** now have two dedicated text fields: **Rules for other agents** (automatically sent to all coordinators and stage executors, including after compaction, without forcing a built-in prohibition on direct access) and **Resource owner prompt** (sent only to the resource owner's chat). This supports both slot/lease dispatchers and strict single-operator resources without repeating stand rules in every task description.\n- **Windows workspace path fix during compaction.** Executor workspace verification now normalizes Windows drive casing, slashes, and extended path prefixes so reusing an executor across stages such as Cleanup does not fail with a false workspace mismatch.",
+          "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.6.1"
+        },
         {
           "version": "1.6.0",
           "publishedAt": "2026-12-23T14:54:46Z",
@@ -608,12 +614,6 @@
           "publishedAt": "2026-12-13T07:21:40Z",
           "notes": "- Crew opens the coordinator chat with a local title and generates a refined title in the background. A slow Host response no longer holds the launch RPC open.\n- The launcher shows its working directory and provider icons. **Save as preset** replaces an existing preset with the same name.\n- The progress bar uses green for completed work and blue for active work across themes. Review feedback appears beside the stage that sent work back.",
           "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.4.2"
-        },
-        {
-          "version": "1.4.1",
-          "publishedAt": "2026-12-11T18:00:58Z",
-          "notes": "Crew follows CodexHost's light, dark, system, and custom color themes. The launcher, role and stage editors, and progress panel update when the Host theme changes.\n\n[Full changelog](https://github.com/merfmerfeg/codexhost-crew/compare/v1.4.0...v1.4.1)",
-          "url": "https://github.com/merfmerfeg/codexhost-crew/releases/tag/v1.4.1"
         }
       ]
     },
@@ -635,7 +635,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 954,
+      "downloads": 958,
       "categories": [
         "analytics",
         "interface"
@@ -708,8 +708,8 @@
       },
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
-      "stars": 14,
-      "downloads": 111,
+      "stars": 15,
+      "downloads": 112,
       "categories": [
         "tools",
         "workflow"
@@ -769,7 +769,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 27,
-      "downloads": 1031,
+      "downloads": 1037,
       "categories": [
         "interface",
         "workflow"
@@ -899,8 +899,8 @@
       },
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
-      "stars": 4,
-      "downloads": 77,
+      "stars": 5,
+      "downloads": 78,
       "categories": [
         "interface",
         "appearance"
@@ -975,8 +975,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 19,
-      "downloads": 563,
+      "stars": 20,
+      "downloads": 570,
       "categories": [
         "appearance",
         "interface"
@@ -1052,7 +1052,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 2,
-      "downloads": 58,
+      "downloads": 60,
       "categories": [
         "appearance",
         "interface"
@@ -1267,7 +1267,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 194,
+      "downloads": 195,
       "categories": [
         "appearance",
         "interface"
@@ -1885,7 +1885,7 @@
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
       "stars": 2,
-      "downloads": 2,
+      "downloads": 4,
       "categories": [
         "tools"
       ],
@@ -2042,7 +2042,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 37,
+      "downloads": 38,
       "categories": [
         "integrations",
         "workflow",
@@ -2116,7 +2116,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 2,
-      "downloads": 35,
+      "downloads": 36,
       "categories": [
         "analytics",
         "interface"
@@ -2167,7 +2167,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 29,
+      "downloads": 31,
       "categories": [
         "workflow",
         "tools",
@@ -2245,7 +2245,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 11,
-      "downloads": 199,
+      "downloads": 204,
       "categories": [
         "workflow",
         "tools"
@@ -2323,7 +2323,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 38,
-      "downloads": 1109,
+      "downloads": 1119,
       "categories": [
         "workflow",
         "tools",
@@ -2404,7 +2404,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 163,
+      "downloads": 164,
       "categories": [
         "appearance",
         "interface",
@@ -2653,7 +2653,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 6,
-      "downloads": 78,
+      "downloads": 79,
       "categories": [
         "tools",
         "integrations"
@@ -2726,7 +2726,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 77,
+      "downloads": 79,
       "categories": [
         "integrations",
         "tools",
@@ -2883,7 +2883,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 19,
-      "downloads": 974,
+      "downloads": 987,
       "categories": [
         "integrations",
         "tools",
@@ -3028,7 +3028,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 16,
-      "downloads": 742,
+      "downloads": 751,
       "categories": [
         "interface"
       ],
@@ -3107,7 +3107,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 6,
-      "downloads": 67,
+      "downloads": 72,
       "categories": [
         "workflow",
         "tools",
@@ -3233,7 +3233,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 6,
-      "downloads": 134,
+      "downloads": 135,
       "categories": [
         "appearance",
         "workflow",
@@ -3314,7 +3314,7 @@
       "author": "Paiven · dooublemai-boop",
       "repository": "https://github.com/paiwoo/codexhost-task-pet",
       "stars": 1,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "appearance",
         "workflow",
@@ -3452,7 +3452,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 13,
-      "downloads": 377,
+      "downloads": 381,
       "categories": [
         "appearance",
         "interface",
@@ -3535,8 +3535,8 @@
       },
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
-      "stars": 8,
-      "downloads": 46,
+      "stars": 9,
+      "downloads": 48,
       "categories": [
         "workflow"
       ],
@@ -3596,7 +3596,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 15,
-      "downloads": 388,
+      "downloads": 390,
       "categories": [
         "workflow",
         "tools"
@@ -3655,7 +3655,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 6,
-      "downloads": 213,
+      "downloads": 214,
       "categories": [
         "workflow",
         "tools"
@@ -3865,8 +3865,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
-      "stars": 2,
-      "downloads": 27,
+      "stars": 3,
+      "downloads": 28,
       "categories": [
         "workflow"
       ],
@@ -4084,7 +4084,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 17,
-      "downloads": 783,
+      "downloads": 788,
       "categories": [
         "workflow",
         "interface"
@@ -4218,6 +4218,58 @@
       ]
     },
     {
+      "id": "session-status-plus",
+      "version": "1.0.3",
+      "name": {
+        "en": "Session Status Plus",
+        "zh-CN": "会话状态增强"
+      },
+      "description": {
+        "en": "Highlight running, pending and unread conversations in the sidebar with three styles.",
+        "zh-CN": "在侧栏突出运行中、待确认和未读会话，支持三种提示样式。"
+      },
+      "details": {
+        "en": "Choose **A Icons**, **B Icons + tint** (default) or **C Text labels** in plugin settings. Web and Desktop share this preference on the same Host.\n\nA blue ring means work is in progress. An orange exclamation mark calls for approval, plan review or an answer. A green dot marks unread conversations, including those marked manually. Read items return to normal.\n\nFollows the host theme and reduced motion preference. No backend or access to message content is needed.",
+        "zh-CN": "在插件设置里选择 **A 强化图标**、**B 图标 + 浅色背景**（默认）或 **C 文字标签**。连接同一 Host 的 Web 和 Desktop 共用设置。\n\n蓝色进度环表示正在运行。橙色感叹号表示需要你批准操作、审阅计划或回答问题。绿色圆点表示未读，也包括手动标为未读的会话。读完后恢复原样。\n\n跟随宿主深浅色，支持减少动态效果。无需后端，不读取对话正文。"
+      },
+      "author": "zxd-666",
+      "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
+      "stars": 0,
+      "categories": [
+        "appearance",
+        "interface"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.3/icon.png",
+      "screenshots": [
+        "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.3/themes.png",
+        "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.3/styles.png",
+        "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.3/settings.png"
+      ],
+      "downloadUrl": "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.3/SessionStatusPlus-v1.0.3.zip",
+      "sha256": "215534b76d65b2863cdd20d8ba565210fd7a26341c5d3704da89e34ef12bca4e",
+      "slots": [],
+      "publishedAt": "2026-12-24T14:22:00Z",
+      "updatedAt": "2026-12-24T14:22:00Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "desktop": 1,
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.3",
+          "publishedAt": "2026-12-24T14:22:00Z",
+          "notes": "在 CodexHost 侧栏查看会话状态。蓝色进度环表示运行中，橙色感叹号表示需要你处理，绿色圆点表示未读。\n\n- 默认使用图标和浅色背景，也可选择只强化图标或显示文字标签。\n- 图标统一居中，进度环固定圆心。支持浅色、深色和减少动态效果。\n- 在插件设置中切换样式。连接同一 Host 的 CH Web 和 Codex Desktop 共用选择。\n\n下载 **SessionStatusPlus-v1.0.3.zip**，通过「插件中心 → 导入插件 → 本地 .zip」安装。已在 CodexHost 0.59.0 的 CH Web 验证，Desktop 通过模拟接口测试，尚未实机验证。\n\n![三种侧栏样式](https://raw.githubusercontent.com/zxd-666/codexhost-session-status-plus/v1.0.3/assets/styles.png)",
+          "url": "https://github.com/zxd-666/codexhost-session-status-plus/releases/tag/v1.0.3"
+        }
+      ]
+    },
+    {
       "id": "sidebar-organizer",
       "version": "0.5.6",
       "name": {
@@ -4235,7 +4287,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 4,
-      "downloads": 60,
+      "downloads": 61,
       "categories": [
         "interface"
       ],
@@ -4300,7 +4352,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 51,
-      "downloads": 11353,
+      "downloads": 11367,
       "categories": [
         "interface",
         "workflow"
@@ -4380,8 +4432,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 24,
-      "downloads": 23411,
+      "stars": 25,
+      "downloads": 23627,
       "categories": [
         "interface",
         "workflow"
@@ -4456,7 +4508,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 29,
-      "downloads": 738,
+      "downloads": 743,
       "categories": [
         "tools",
         "workflow"
@@ -4519,7 +4571,7 @@
       "author": "nisekoe",
       "repository": "https://github.com/nisekoe/codexhost-ext-smart-file-actions",
       "stars": 1,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "tools",
         "workflow"
@@ -4670,7 +4722,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 24,
-      "downloads": 1247,
+      "downloads": 1252,
       "categories": [
         "workflow",
         "tools"
@@ -4814,7 +4866,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 3,
-      "downloads": 40,
+      "downloads": 41,
       "categories": [
         "workflow",
         "tools"
@@ -4894,8 +4946,8 @@
       },
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
-      "stars": 4,
-      "downloads": 234,
+      "stars": 6,
+      "downloads": 237,
       "categories": [
         "appearance",
         "interface"
@@ -4969,7 +5021,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 4,
-      "downloads": 18,
+      "downloads": 19,
       "categories": [
         "tools",
         "integrations",
