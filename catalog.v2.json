@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T09:03:52.230Z",
+  "generatedAt": "2026-12-25T16:39:33.712Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1012,38 +1012,38 @@
     },
     {
       "id": "claude-style",
-      "version": "1.9.11",
+      "version": "1.9.16",
       "name": {
         "en": "Claude Style",
         "zh-CN": "Claude 风格主题"
       },
       "description": {
-        "en": "Editorial Claude-style CodexHost Web theme with a native model and effort picker, glass sidebar, animated companions and workspace tools.",
-        "zh-CN": "Claude 编辑风 CodexHost Web 主题：原生模型与思考强度菜单美化、玻璃侧栏、像素宠物和工作区工具。"
+        "en": "Claude-style visual parity with dsh-claude-style 0.23.5 for CodexHost Web: pure white canvas, blue prose links, neutral markdown, 18px composer, model/effort polish, pixel mascots, host-native wallpaper and quick search.",
+        "zh-CN": "为 CodexHost Web 对齐 dsh-claude-style 0.23.5 视觉：Claude 纯白画布、蓝色正文链接、中性 Markdown、18px 输入框，并保留模型/思考强度美化、像素宠物、宿主原生壁纸与快捷搜索。"
       },
       "details": {
-        "en": "### Claude Style (`v1.9.11` — CodexHost Web Only)\n\nA `manifestVersion: 2` appearance & companion extension built exclusively for **CodexHost Web** (not enabled on Codex Desktop).\n\n- **Editorial Palettes, Custom Schemes & Claude Brand**: 6 presets + Host Native + custom multi-scheme manager with WCAG contrast check, 8 typography presets & font weight, ambient backgrounds, frosted/liquid glass sidebar, and top-left Claude logo replacement.\n- **Original Pixel-Art Animated Mascots**: Ships Clawd Crab, Deepy Whale, and Whale Girl sprite sheets with poke, tickle, drag, waking & idle extras.\n- **Chat UX & Composer Enhancements**: Streaming reveal, send flight/grow, reasoning stepped/collapsed modes, smooth caret, live Markdown/Math preview, waiting timer & mobile polish.\n- **Peakrate, Context Meter, Studio Dashboard & Quick Search**: Off-peak countdown, ring/pie context meter, live TTFT/tok/s/cost bar, home heatmap dashboard, active sessions bell & `Cmd/Ctrl+K` quick search.\n- **Native Model & Effort Picker Polish**: Claude-themed host-native model/thinking menu, tier-colored magnetic slider, searchable/favorited model list, native refresh and speed controls, keyboard accessibility and reduced-motion support.\n- **Safe Workspace Dock**: Movable quick dock with saved, viewport-clamped position below chat headers.\n\nOpen the **Claude Style** Studio page for all settings.",
-        "zh-CN": "### Claude 风格主题（`v1.9.11` · 仅限 CodexHost Web）\n\n专为 **CodexHost Web** 打造的 `manifestVersion: 2` 编辑风主题与伴侣插件（不注入 Codex Desktop）。\n\n- **编辑风配色、玻璃侧栏与 Claude 标志**：内置 6 套预设 + 自定义多方案与 WCAG 对比度检测、8 套字体预设与字重调节、氛围背景/自定义壁纸、磨砂与液态玻璃侧栏及 Claude 标志。\n- **像素帧动画小宠物**：Clawd 蟹、Deepy 鲸鱼和鲸娘，支持戳一戳、挠痒、拖拽与唤醒动画。\n- **对话与输入框增强**：流式淡入、发送动效、思考显示模式、光标、Markdown/公式预览、等待计时和移动端优化。\n- **工作区工具**：峰谷计费、上下文统计、仪表盘、活跃会话铃铛与 `Cmd/Ctrl+K` 快捷搜索，以及可拖动、记忆位置并避开聊天头部的 dock。\n- **原生模型与思考强度菜单美化**：Claude 风格模型/思考双视图、档位着色与磁吸刻度；保留宿主搜索、收藏、刷新、速度切换和键盘操作，并支持减少动态效果。\n\n可在 **Claude Style** 工作台中配置外观、菜单刻度与动效。"
+        "en": "### Claude Style (`v1.9.16` — CodexHost Web Only)\n\nA `manifestVersion: 2` appearance & companion extension built exclusively for **CodexHost Web** (not enabled on Codex Desktop).\n\n- **dsh-claude-style visual parity (0.23.5 tokens)**: pure white Claude canvas, `#FAFAFA` sidebar, blue prose links, neutral blockquotes / code frames / table frames, 18px composer, neutral focus rings, 13px / 28px sidebar rows, `#141414` dark composer surface, and bundled Latin + Cyrillic fonts.\n- **Palettes & customization**: 6 presets + Host Native + custom schemes with WCAG contrast, 8 typography presets & font weight, ambient backgrounds, frosted / liquid glass sidebar, and Claude logo replacement.\n- **Pixel-art companions**: Clawd Crab, Deepy Whale, and Whale Girl with poke, tickle, drag, waking & idle animations.\n- **Chat & composer UX**: streaming reveal, reasoning stepped / collapsed modes, smooth caret, live Markdown / Math preview, CJK bold fallback, and mobile polish.\n- **Native model & effort picker polish**: Claude-themed model / thinking menu, tier-colored magnetic effort slider, searchable / favorited model list, native refresh and speed controls, keyboard and reduced-motion support.\n- **Quick search & active sessions**: movable `Cmd/Ctrl+K` / active-session dock, active-first ordering, and local search across loaded sessions and the current conversation.\n- **Host-native wallpaper & desktop-safe dock**: uses the existing CodexHost wallpaper by default without replacing its image; dock placement is saved and clamped to the viewport. A persistent Theme Background card always shows the entry, with a clear hint when CodexHost wallpaper is active.\n- **Host-managed zoom**: removed the extension's internal page zoom so CodexHost's native window zoom is the single source of truth and never stacks with a plugin scale.\n- **CodexHost 0.61 compatibility**: handles the Electron desktop shell (`data-codexhost-shell`), Windows caption bar safe area, host-native wallpaper layers, `assistant-step` chat rows and non-chat full pages without overlay bleed.\n- **Event-driven runtime**: dirty-flag refresh scheduling, cached host probes, incremental conversation outline updates and coalesced Studio saves eliminate idle polling and scroll-time DOM scans.\n\nOpen the **Claude Style** Studio page for all available settings.",
+        "zh-CN": "### Claude 风格主题（`v1.9.16` · 仅限 CodexHost Web）\n\n专为 **CodexHost Web** 打造的 `manifestVersion: 2` 外观与伴侣插件（不注入 Codex Desktop）。\n\n- **对齐 dsh-claude-style 0.23.5 视觉令牌**：Claude 纯白画布、`#FAFAFA` 侧栏、蓝色正文链接、中性引用 / 代码块 / 表格边框、18px 输入框、中性焦点环、13px / 28px 侧栏行、`#141414` 深色输入框表面，以及内置 Latin + Cyrillic 字体。\n- **配色与自定义**：6 套预设 + Host Native + 自定义方案与 WCAG 对比度检测、8 套字体预设与字重调节、内置氛围背景、磨砂 / 液态玻璃侧栏，以及 Claude 标志替换。\n- **像素风伙伴**：Clawd 像素蟹、Deepy 小鲸鱼、鲸娘，支持戳一戳、挠痒痒、拖拽、唤醒与待机动画。\n- **对话流与输入区体验**：流式逐字淡入、思考步进 / 保持折叠、丝滑光标、输入框 Markdown / 公式实时预览、中文标点加粗兜底与手机端排版优化。\n- **原生模型与思考强度菜单美化**：Claude 风格模型 / 思考双视图、档位着色与磁吸刻度；保留宿主搜索、收藏、刷新、速度切换和键盘操作，并支持减少动态效果。\n- **快捷搜索与活跃会话**：可拖动的 `Cmd/Ctrl+K` / 活跃会话 dock、活跃优先排序，以及加载中会话与当前对话的本地搜索。\n- **原生壁纸与跨桌面安全定位**：默认沿用 CodexHost 已设置的壁纸，不替换图片；dock 位置可保存并限制在屏幕范围内。Studio 中常驻「主题背景」入口，沿用宿主壁纸时会给出明确提示。\n- **缩放交由宿主管理**：移除插件内置的页面整体缩放，统一使用 CodexHost 原生窗口缩放，避免与宿主缩放叠加导致布局错位。\n- **CodexHost 0.61 兼容**：适配 Electron 桌面壳（`data-codexhost-shell`）、Windows 标题栏安全区、宿主原生壁纸层、`assistant-step` 对话行与非聊天全屏页，避免浮层穿透。\n- **事件驱动性能管线**：脏标记刷新调度、宿主探测缓存、增量对话大纲更新与 Studio 保存合并，消除空闲轮询和滚动期间的 DOM 全量扫描。\n\n可在 **Claude 风格** 工作台页面中配置全部可用选项。"
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 20,
+      "stars": 21,
       "downloads": 575,
       "categories": [
         "appearance",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/e86dc0b80a7f61842957605075865b5602bbae53/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/4ab29a659216b1b060fbd6754c9198d252dd90f5/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/e86dc0b80a7f61842957605075865b5602bbae53/assets/preview-light.png",
-        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/e86dc0b80a7f61842957605075865b5602bbae53/assets/preview-dark.png"
+        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/4ab29a659216b1b060fbd6754c9198d252dd90f5/assets/preview-light.png",
+        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/4ab29a659216b1b060fbd6754c9198d252dd90f5/assets/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.9.11/claude-style-1.9.11-process-mask-fix-20261213.zip",
-      "sha256": "c9ec1c301862565c8fb93019225661292a35be45ac3b1640d7bedbf25c0dc7ab",
+      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.9.16/claude-style-1.9.16.zip",
+      "sha256": "4f9aa6873b8f633667f25788d107b0dad591ae0f0162f9318b34eb0b2f206fbe",
       "slots": [],
       "publishedAt": "2026-11-27T14:52:11Z",
-      "updatedAt": "2026-12-13T08:19:07Z",
+      "updatedAt": "2026-12-25T15:13:13Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1054,6 +1054,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.9.16",
+          "publishedAt": "2026-12-25T15:13:13Z",
+          "notes": "## Claude Style v1.9.16\n\nVisual parity with `dsh-claude-style 0.23.5` for **CodexHost Web**.\n\n### Highlights\n\n- Claude pure white canvas (`#FFFFFF`), `#FAFAFA` sidebar, `#F4F2F3` user bubble, and `#141414` dark composer surface.\n- Blue prose links (`#184F95` / `#8AB4F8`), hidden host link icons, neutral blockquotes, framed `.md-code-block` containers, rounded table scroll frames, and 4px inline-code chips.\n- Claude heading rhythm: `h2` 700 / 18px / 26px, `h3` 700 / 16px / 24px, `h4` 600 / 14px / 21px, CJK letter-spacing resets, and 23px code-block line height.\n- 18px composer with neutral focus border and 7px send button; 28px relaxed / 24px compact sidebar rows with neutral selected plates.\n- Bundled Cyrillic Inter and Noto Serif cuts; refreshed light and dark marketplace previews.\n- Removed the obsolete Desktop build output so the repository and package stay Web-only.\n\n### Verification\n\n- `97` static checks passed\n- `9` headless Chrome browser checks passed\n- Market baseline + CodexHost 0.61 compatibility checks passed\n- Release ZIP re-verified after extraction\n\n### Notes\n\nThis release focuses on visual parity and CodexHost Web compatibility. Upstream Home Studio / dashboard and Session Panel remain follow-up functional work.\n\n附件为 CodexHost Web 插件包。",
+          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.16"
+        },
         {
           "version": "1.9.11",
           "publishedAt": "2026-12-13T08:19:07Z",
@@ -1077,12 +1083,6 @@
           "publishedAt": "2026-12-05T09:42:22Z",
           "notes": "## v1.9.8（基于 v1.9.7 修复）\n- **修复中文标点后 `**加粗**` 漏渲染问题**：针对 CommonMark 解析器在 `**样本：**46` 等中文标点紧接数字/汉字时无法闭合加粗的边界情况，新增非流式纯 DOM `<strong>` 兜底渲染（严格跳过 `code/pre/textarea` 与用户输入）。",
           "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.8"
-        },
-        {
-          "version": "1.9.7",
-          "publishedAt": "2026-12-03T12:43:43Z",
-          "notes": "## v1.9.7\n- **整合 PR #2（感谢 @HanMo-max）**：优先精准匹配 CodexHost 官方品牌标记 `[data-codexhost-mark], [data-codexhost-wordmark]` 并立即短路返回，同时额外排除 `[data-row-key]`、`[data-group-room-id]`、`[role=\"option\"]`、`[role=\"menuitem\"]` 等列表行节点。",
-          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.7"
         }
       ]
     },
@@ -1859,7 +1859,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
-      "stars": 10,
+      "stars": 11,
       "downloads": 186,
       "categories": [
         "tools",
@@ -2070,7 +2070,7 @@
       },
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
-      "stars": 0,
+      "stars": 1,
       "downloads": 160,
       "categories": [
         "appearance",
@@ -2354,7 +2354,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
-      "stars": 11,
+      "stars": 12,
       "downloads": 217,
       "categories": [
         "workflow",
@@ -2432,7 +2432,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 38,
+      "stars": 40,
       "downloads": 1142,
       "categories": [
         "workflow",
@@ -2992,7 +2992,7 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 20,
+      "stars": 21,
       "downloads": 1015,
       "categories": [
         "integrations",
@@ -3137,7 +3137,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 16,
+      "stars": 17,
       "downloads": 765,
       "categories": [
         "interface"
@@ -3559,7 +3559,7 @@
       },
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
-      "stars": 13,
+      "stars": 15,
       "downloads": 384,
       "categories": [
         "appearance",
@@ -3703,7 +3703,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 15,
+      "stars": 16,
       "downloads": 393,
       "categories": [
         "workflow",
@@ -4376,7 +4376,7 @@
     },
     {
       "id": "sidebar-thread-tree",
-      "version": "0.6.13",
+      "version": "0.6.14",
       "name": {
         "en": "Sidebar Thread Tree",
         "zh-CN": "侧栏委派树"
@@ -4391,28 +4391,28 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 51,
+      "stars": 53,
       "downloads": 11500,
       "categories": [
         "interface",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.13/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.14/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.13/expanded.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.13/handoff.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.13/collapsed.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.13/dark.png"
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.14/expanded.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.14/handoff.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.14/collapsed.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.14/dark.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.13/sidebar-thread-tree.zip",
-      "sha256": "c21f9b71fc70daa0f47ad77cbb7670cbd5c47097fddf434e3370592a89e6dcc0",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.14/sidebar-thread-tree.zip",
+      "sha256": "302c3014ca265121eb407e09427eff6b22b2c515484a140ba41699f25d3227e1",
       "slots": [
         "sidebar.thread-badge",
         "sidebar.thread-layout"
       ],
       "publishedAt": "2026-11-20T16:00:04Z",
-      "updatedAt": "2026-12-24T14:59:13Z",
+      "updatedAt": "2026-12-25T12:09:35Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -4423,6 +4423,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.6.14",
+          "publishedAt": "2026-12-25T12:09:35Z",
+          "notes": "- **修复（网页端）：打开子会话后，它左边的树连线不再断开。** 行被选中或打开右键菜单时，底色会盖住旁边的连线。现在连线始终画在行上面，委派树、交接和群聊里都一样。\n- 桌面端和其他功能与 0.6.13 相同。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同；codexhost 自己画的群聊（「最近」「群聊」「置顶」）里的连线颜色需要 0.48.0 或更高版本。\n\n---\n\n- **Fixed (Web): the tree line beside an open child session no longer breaks.** The background of an open row, or of a row with its context menu open, covered the line on that row. Lines now always stand above the rows, in delegation trees, handoffs and group chats alike.\n- Desktop and everything else are as in 0.6.13.\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before; inside a group chat that codexhost draws (Recent, Group chats, Pinned), these colors need codexhost 0.48.0 or later.",
+          "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.14"
+        },
         {
           "version": "0.6.13",
           "publishedAt": "2026-12-24T14:59:13Z",
@@ -4446,12 +4452,6 @@
           "publishedAt": "2026-12-19T03:20:55Z",
           "notes": "- **改进（网页端）：嵌套的座位排成同一层。** 别的成员委派出来的座位，不再缩在委派者下面，而是按群里的座位顺序和其他成员排在同一层，带着自己的子会话、「N 个已转接会话」和座位名标签；委派者的「N 个子会话」只算还留在它下面的会话。委派者收起时，这些座位是插件画的行，点击能打开会话，但没有右键菜单。\n- **新功能（网页端）：插件画的群聊行也有状态点。** 活动视图、项目文件夹、自定义分区里的群聊行，有会话在运行或待处理时，收起、展开都显示状态点。\n- **修复（网页端）：复制过来的会话分支，子会话的连线对齐了。** 例如「已转接」里的旧会话展开后，连线之前偏左 2px，弯线够不到子会话图标。\n- **已在 codexhost 0.49.1 上核对，包括顶层分区换了顺序的情况。**\n- 其他功能和 0.6.9 相同。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同。\n\n---\n\n- **Improved (Web): nested seats sit at one level.** A seat another member delegated no longer sits under its delegator: it stands with the other members in seat order, with its own children, \"N handed-off sessions\" line and seat-name badge, and the delegator's \"N child sessions\" counts only the Threads still under it. While the delegator is collapsed, such a seat is a drawn row: selecting it opens the Thread, but it has no right-click menu.\n- **New (Web): group rows the extension draws show a status dot.** In the Activity view, project folders and custom sections, a group row shows the dot while a session is running or waiting, collapsed or expanded.\n- **Fixed (Web): guides under copied branches line up.** For example, under an earlier Thread in a \"handed-off\" list, the guides sat 2px to the left and the curves missed the child icons.\n- **Verified on codexhost 0.49.1, including reordered top-level sections.**\n- Everything else is as in 0.6.9.\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before.",
           "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.10"
-        },
-        {
-          "version": "0.6.9",
-          "publishedAt": "2026-12-17T01:49:43Z",
-          "notes": "- **修复（网页端）：群里的旧会话或它们的子会话在跑时，群聊行也看得出来。** 小结里运行中、待处理的数也算上旧会话和它们的子会话；这时 codexhost 的状态点看不出来，插件就补一个。\n- **修复（网页端）：活动视图里，旧会话收进它的群。** 它放在座位的「N 个已转接会话」里，自动展开，不再单独显示成一条交接链；这个座位现在的会话即使没有动静，也会列出来。\n- **改进（网页端）：展开群后，「N 个已转接会话」这一行也写出下面子会话里运行中、待处理的个数，例如「1 个已转接会话 · 子会话 1 运行中」。**\n- **已在 codexhost 0.48.0 上核对。**\n- 其他功能和 0.6.8 相同。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同。\n\n---\n\n- **Fixed (Web): a group row now shows when its earlier Threads, or their children, are running.** The summary's running and waiting counts include earlier Threads and their children; when only those are busy, codexhost's status dot does not show it, so the extension adds one.\n- **Fixed (Web): in the Activity view, earlier Threads fold into their group.** They sit on their seat's \"N handed-off sessions\" line, expanded, rather than as a separate handoff chain; the seat's current Thread is listed even when idle.\n- **Improved (Web): expanded, the \"N handed-off sessions\" line also counts what is running or waiting among the children below, such as \"1 handed-off session · children: 1 running\".**\n- **Verified on codexhost 0.48.0.**\n- Everything else is as in 0.6.8.\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before.",
-          "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.9"
         }
       ],
       "featured": true,
@@ -4474,7 +4474,7 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 26,
+      "stars": 27,
       "downloads": 24218,
       "categories": [
         "interface",
