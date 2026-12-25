@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T01:54:27.952Z",
+  "generatedAt": "2026-12-25T08:53:53.087Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -99,7 +99,7 @@
       "author": "jolchmo",
       "repository": "https://github.com/jolchmo/codexhost-ext-switchboard",
       "stars": 1,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "workflow",
         "tools"
@@ -334,7 +334,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 9,
-      "downloads": 411,
+      "downloads": 413,
       "categories": [
         "workflow",
         "tools"
@@ -609,7 +609,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 9,
-      "downloads": 153,
+      "downloads": 156,
       "categories": [
         "workflow"
       ],
@@ -687,7 +687,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 959,
+      "downloads": 961,
       "categories": [
         "analytics",
         "interface"
@@ -761,7 +761,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 15,
-      "downloads": 112,
+      "downloads": 115,
       "categories": [
         "tools",
         "workflow"
@@ -821,7 +821,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 27,
-      "downloads": 1041,
+      "downloads": 1045,
       "categories": [
         "interface",
         "workflow"
@@ -900,7 +900,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 111,
+      "downloads": 112,
       "categories": [
         "appearance",
         "interface"
@@ -952,7 +952,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 5,
-      "downloads": 79,
+      "downloads": 80,
       "categories": [
         "interface",
         "appearance"
@@ -1028,7 +1028,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 20,
-      "downloads": 572,
+      "downloads": 575,
       "categories": [
         "appearance",
         "interface"
@@ -1104,7 +1104,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 2,
-      "downloads": 60,
+      "downloads": 63,
       "categories": [
         "appearance",
         "interface"
@@ -1247,7 +1247,7 @@
       "author": "doubleauu",
       "repository": "https://github.com/doubleauu/codex-account-waker",
       "stars": 2,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "workflow",
         "tools"
@@ -1389,6 +1389,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "interface",
         "workflow",
@@ -1565,7 +1566,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 4,
-      "downloads": 85,
+      "downloads": 86,
       "categories": [
         "workflow",
         "tools"
@@ -1800,7 +1801,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 104,
+      "downloads": 112,
       "categories": [
         "interface",
         "tools"
@@ -1859,7 +1860,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 10,
-      "downloads": 185,
+      "downloads": 186,
       "categories": [
         "tools",
         "workflow"
@@ -1994,7 +1995,7 @@
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
       "stars": 2,
-      "downloads": 5,
+      "downloads": 7,
       "categories": [
         "tools"
       ],
@@ -2276,7 +2277,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 31,
+      "downloads": 32,
       "categories": [
         "workflow",
         "tools",
@@ -2354,7 +2355,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 11,
-      "downloads": 211,
+      "downloads": 217,
       "categories": [
         "workflow",
         "tools"
@@ -2432,7 +2433,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 38,
-      "downloads": 1128,
+      "downloads": 1140,
       "categories": [
         "workflow",
         "tools",
@@ -2513,7 +2514,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 164,
+      "downloads": 165,
       "categories": [
         "appearance",
         "interface",
@@ -2592,8 +2593,8 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
-      "stars": 10,
-      "downloads": 100,
+      "stars": 11,
+      "downloads": 102,
       "categories": [
         "tools",
         "workflow"
@@ -2762,7 +2763,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 6,
-      "downloads": 80,
+      "downloads": 83,
       "categories": [
         "tools",
         "integrations"
@@ -2915,7 +2916,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 13,
-      "downloads": 293,
+      "downloads": 294,
       "categories": [
         "integrations",
         "tools"
@@ -2992,7 +2993,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 20,
-      "downloads": 998,
+      "downloads": 1014,
       "categories": [
         "integrations",
         "tools",
@@ -3137,7 +3138,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 16,
-      "downloads": 758,
+      "downloads": 764,
       "categories": [
         "interface"
       ],
@@ -3194,9 +3195,7 @@
           "notes": "## 思考换挡 0.2.2\n\n- 修复手机上输入框的档位徽标被挤成半个字母的问题（例如 Max 只剩一截 M）。模型按钮放不下时，现在先缩短模型名，档位徽标保持完整。以 Claude Code 的 Max 为例，宽 384 点及以上的屏幕都能完整显示。更窄的屏幕上，徽标在按钮内加省略号，不会压到旁边的 Harness 按钮。\n- 手机上的模型名改为显示具体型号。插件去掉提供方路径和开头的厂商名，例如 claude-opus-5-5 显示为 opus-5-5，GPT-6.2-Astra 显示为 6.2-Astra。放不下时从末尾省略，型号的开头始终可见。宽 440 点的屏幕能完整显示 opus-5-5 和 Max。\n- 电脑上仍显示完整的模型名，按钮的悬停提示和无障碍名称不变。\n\n## ThinkShift 0.2.2\n\n- Fixed the composer tier badge being squeezed to a sliver on phones, with Max showing only part of the M. When the model button runs out of room, the model name now shortens first and the tier badge stays whole. With Claude Code's Max, screens 384 points wide and up show it in full. On narrower screens the badge ellipsizes inside the button instead of running into the Harness button.\n- On phones the model name now shows the specific model. The provider path and a leading vendor name are dropped, so claude-opus-5-5 reads opus-5-5 and GPT-6.2-Astra reads 6.2-Astra. When even that does not fit, it is cut from the end, so the start of the model name stays visible. A 440-point screen shows opus-5-5 and Max in full.\n- Desktop keeps the full model name, and the button's tooltip and accessible name are unchanged.",
           "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.2"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 3
+      ]
     },
     {
       "id": "next-prompt",
@@ -3215,8 +3214,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
-      "stars": 6,
-      "downloads": 74,
+      "stars": 7,
+      "downloads": 81,
       "categories": [
         "workflow",
         "tools",
@@ -3342,7 +3341,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 6,
-      "downloads": 135,
+      "downloads": 136,
       "categories": [
         "appearance",
         "workflow",
@@ -3645,7 +3644,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 9,
-      "downloads": 48,
+      "downloads": 51,
       "categories": [
         "workflow"
       ],
@@ -3705,7 +3704,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 15,
-      "downloads": 392,
+      "downloads": 393,
       "categories": [
         "workflow",
         "tools"
@@ -3744,7 +3743,9 @@
           "notes": "Cross-platform Prompt Enhancement extension (Manifest v2) for Codex Desktop and CH Web, powered by your own OpenAI-compatible or Anthropic API.",
           "url": "https://github.com/Solren-zhen/codexhost-prompt-enhancement/releases/tag/v2.0.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 5
     },
     {
       "id": "prompt-templates",
@@ -3975,7 +3976,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 29,
+      "downloads": 30,
       "categories": [
         "workflow"
       ],
@@ -4193,7 +4194,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 17,
-      "downloads": 789,
+      "downloads": 791,
       "categories": [
         "workflow",
         "interface"
@@ -4326,7 +4327,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 5,
-      "downloads": 63,
+      "downloads": 64,
       "categories": [
         "interface"
       ],
@@ -4391,7 +4392,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 51,
-      "downloads": 11430,
+      "downloads": 11498,
       "categories": [
         "interface",
         "workflow"
@@ -4452,7 +4453,9 @@
           "notes": "- **修复（网页端）：群里的旧会话或它们的子会话在跑时，群聊行也看得出来。** 小结里运行中、待处理的数也算上旧会话和它们的子会话；这时 codexhost 的状态点看不出来，插件就补一个。\n- **修复（网页端）：活动视图里，旧会话收进它的群。** 它放在座位的「N 个已转接会话」里，自动展开，不再单独显示成一条交接链；这个座位现在的会话即使没有动静，也会列出来。\n- **改进（网页端）：展开群后，「N 个已转接会话」这一行也写出下面子会话里运行中、待处理的个数，例如「1 个已转接会话 · 子会话 1 运行中」。**\n- **已在 codexhost 0.48.0 上核对。**\n- 其他功能和 0.6.8 相同。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同。\n\n---\n\n- **Fixed (Web): a group row now shows when its earlier Threads, or their children, are running.** The summary's running and waiting counts include earlier Threads and their children; when only those are busy, codexhost's status dot does not show it, so the extension adds one.\n- **Fixed (Web): in the Activity view, earlier Threads fold into their group.** They sit on their seat's \"N handed-off sessions\" line, expanded, rather than as a separate handoff chain; the seat's current Thread is listed even when idle.\n- **Improved (Web): expanded, the \"N handed-off sessions\" line also counts what is running or waiting among the children below, such as \"1 handed-off session · children: 1 running\".**\n- **Verified on codexhost 0.48.0.**\n- Everything else is as in 0.6.8.\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before.",
           "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.9"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 3
     },
     {
       "id": "sidebar-thread-tree-lite",
@@ -4471,8 +4474,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 25,
-      "downloads": 23817,
+      "stars": 26,
+      "downloads": 24217,
       "categories": [
         "interface",
         "workflow"
@@ -4547,7 +4550,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 29,
-      "downloads": 750,
+      "downloads": 761,
       "categories": [
         "tools",
         "workflow"
@@ -4681,7 +4684,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 3,
-      "downloads": 35,
+      "downloads": 37,
       "categories": [
         "workflow",
         "tools"
@@ -4761,7 +4764,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 24,
-      "downloads": 1254,
+      "downloads": 1261,
       "categories": [
         "workflow",
         "tools"
@@ -4821,9 +4824,7 @@
           "notes": "### Highlights in v1.7.1\n\n- **Inline Final Report & Clean Expert Roster**:\n  - Removed raw delegated run logs (`<Runs>`) from **Final reports** and **Expert roster**, and removed the duplicate Reports card from Expert roster.\n  - **Final reports** now fetches and renders the primary report inline via CSP-safe `<Markdown />` (CJK bold, scrollable tables, Mermaid SVG diagrams, `#anchor` jumps) while keeping the full-screen `ReportReader` dialog button.\n  - Upgraded `<Runs>` into a collapsible drawer that formats localized phases and renders Markdown summaries instead of dumping raw truncated JSON / Markdown source.\n- **Collapsible Historical Failure Trace**:\n  - Historical or already-recovered failures (when the council/sub-agenda has continued to a later round, switched seats, completed, or synthesized) no longer show a prominent top red alert banner; instead they collapse cleanly into an expandable audit drawer at the bottom of Overview.\n- **Eliminate Sub-Agent Thread Proliferation (1 Main + N Expert Threads)**:\n  - Reuses each expert seat's persistent child thread across **all rounds and all sub-agendas**, and reuses the single main `council_thread_id` for all moderator turns (`plan`, `synthesis`, `agenda_conclusion`, `report`) — cutting a full multi-agenda council from 50–92 threads down to 1 + N seats, with automatic fallback if a reused thread is deleted (`404`) or hits context limits.\n- **Unnamed `codex` Sub-Agent Recovery & Default-Read State**:\n  - Added batched `codexhost/thread-titles` RPC (`thread/read`) + pure CSS fallback naming (`data-althing-fallback-title`) with zero mutation to Host React DOM children, restoring readable titles for unnamed native `codex` child threads and enriching new `taskName`s.\n  - Continuation sends use `watch: false`, and Desktop marks all council child thread rows read by default (`data-althing-council-subthread=\"true\"` + optional host `markRead`).",
           "url": "https://github.com/mythezone/codexhost-ext-the-althing/releases/tag/v1.7.1"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 5
+      ]
     },
     {
       "id": "the-folio",
@@ -4986,7 +4987,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 6,
-      "downloads": 237,
+      "downloads": 238,
       "categories": [
         "appearance",
         "interface"
@@ -5060,7 +5061,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 4,
-      "downloads": 19,
+      "downloads": 20,
       "categories": [
         "tools",
         "integrations",
