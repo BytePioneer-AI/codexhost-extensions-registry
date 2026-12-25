@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T16:39:33.712Z",
+  "generatedAt": "2026-12-25T21:40:52.354Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -151,7 +151,7 @@
     },
     {
       "id": "agent-doctor",
-      "version": "0.6.1",
+      "version": "0.8.0",
       "name": {
         "en": "Agent Doctor",
         "zh-CN": "运行诊断"
@@ -161,8 +161,8 @@
         "zh-CN": "集中查看多个 Agent 的运行状态。遇到待审批、断线、连续重试或长时间无进展时收到提醒，查看执行时间线并复制恢复上下文。"
       },
       "details": {
-        "en": "Which task needs approval? Did the file edit finish before the model started retrying? Agent Doctor helps you check progress before deciding what to run again.\n\n### Monitor several agents\nOpen Run Monitor in the sidebar. Select Waiting for questions and approvals or Issues for reported problems. Search by title and combine folder, agent and duration filters. Select a row to reopen the conversation. An inactive session does not prove delivery.\n\n### Get proactive alerts\nAlerts are on by default even with the panel closed. Cards flag pending input, three consecutive model retries or a disconnect or reconnect lasting 30 seconds during an active turn. Inactivity requires two checks beyond 90 seconds for general activity, three minutes for tools or ten minutes for terminal commands. Planned waits are excluded. Disable alerts in the installed plugin settings.\n\n### Inspect the latest turn\nClick the pulse icon below the composer to see the connection, elapsed time, tool calls, results and retries. Select the error count to filter the timeline. The diagnostic summary omits messages, commands, paths and raw errors.\n\n### Prepare a handoff\nChoose View snapshot from a card or the drawer. Check returned, failed and pending tools. Optionally include the request and filenames, edit sensitive text and copy the handoff. Verify the original task and artifacts before continuing. The plugin never resubmits tasks, changes models or restarts services.\n\n### Compatibility and privacy\nFor the standalone CodexHost app and CH Web. No official Codex Desktop injection. Reads session state and relevant latest turns from the current Host. No separate backend or third-party uploads. Snapshots stay in window memory. Local deduplication keys are used for up to 24 hours. Background banners use existing app permissions. Hidden tabs, closed apps and sleeping devices can miss alerts. Screenshots use simulated tasks.",
-        "zh-CN": "同时跑着几个任务，哪一个在等你确认？周报已经写入文件，模型却开始重试，还需要从头再做吗？运行诊断帮你找到需要介入的会话，核对最后一步，再决定如何继续。\n\n### 在侧栏看所有任务\n打开「运行监控」，点「待处理」找出需要审批或回答的会话，点「异常」查看断线、交互失败或 Agent 不可用的会话。可以搜索标题，按目录、Agent 和运行时长组合筛选。点一行回到原会话。「未运行」不代表交付完成。\n\n### 需要你时主动提醒\n默认开启，关闭监控面板后仍会检查。待审批、待回答、模型连续重试至少 3 次，或运行中断线、重连持续 30 秒时，窗口内会出现提醒卡片。普通任务 90 秒、一般工具 3 分钟、终端命令 10 分钟没有可见进展，连续两次检查确认后才提醒。计划休眠不触发这类提醒。可在「插件 → 已安装 → 运行诊断」关闭主动提醒。\n\n### 查清最后一步\n在会话输入框下方点脉搏图标。按时间倒序查看最近一轮的工具调用、返回、重试和连接状态，点异常次数筛选失败记录。遇到限流等明确错误时可查看建议。复制诊断摘要会省略消息正文、命令、路径和原始报错。\n\n### 从中断处继续\n点提醒或诊断抽屉里的「查看现场」，核对最近正常返回、异常和仍未返回的操作。可选择「补入本轮需求和文件名」，在本地编辑、删去敏感内容，再点「复制恢复上下文」。先确认原任务是否还在运行，核对文件和发布回执，避免重复执行。插件不会替你重发任务、切换模型或重启服务。\n\n### 适用范围与隐私\n支持独立 CodexHost 客户端和 CH Web，无官方 Codex Desktop 注入入口。通过当前 Host 读取会话状态和所需的最近一轮记录，无独立后端，不向第三方上传。异常现场仅存于当前窗口内存，提醒去重标识在本机最多使用 24 小时。客户端后台横幅沿用已有通知权限，浏览器标签页隐藏、应用退出或设备休眠时无法保证提醒。截图使用模拟任务。"
+        "en": "Which task needs approval? Did the file edit finish before the model started retrying? Agent Doctor helps you check progress before deciding what to run again.\n\n### Monitor several agents\nOpen Run Monitor in the sidebar. Select Waiting for questions and approvals or Issues for reported problems. Search by title and combine folder, agent and duration filters. Select a row to open the conversation and its diagnostic drawer. An inactive session does not prove delivery.\n\n### Get proactive alerts\nAlerts are on by default even with the panel closed. Cards flag pending input, three consecutive model retries or a disconnect or reconnect lasting 30 seconds during an active turn. Inactivity requires two checks beyond 90 seconds for general activity, three minutes for tools or ten minutes for terminal commands. Planned waits are excluded. Disable alerts in the installed plugin settings.\n\n### Inspect the latest turn\nClick the pulse icon below the composer to see the connection, elapsed time, tool calls, results and retries. Filter colored events by system context, user input, tools, AI output or run events. Expand multiple entries independently or toggle all matching details. Preview Markdown and inspect both tool input and output from either entry when available. Shell commands, working directories and output appear separately. Code retains indentation and line breaks. In Codex, System context shows available local instructions, project rules, environment and turn configuration. Session-start entries are labeled separately. Undisclosed server prompts are unavailable. Select the error count for tool issues. The diagnostic summary omits messages, commands, paths and raw errors.\n\n### Prepare a handoff\nChoose View snapshot from a card or the drawer. Check returned, failed and pending tools. Optionally include the request and filenames, edit sensitive text and copy the handoff. Verify the original task and artifacts before continuing. The plugin never resubmits tasks, changes models or restarts services.\n\n### Compatibility and privacy\nFor the standalone CodexHost app and CH Web. No official Codex Desktop injection. Reads session state and relevant latest turns from the current Host. While the drawer is open, a read-only plugin backend checks the matching local Codex log. No third-party uploads. Snapshots stay in window memory. Local deduplication keys are used for up to 24 hours. Background banners use existing app permissions. Hidden tabs, closed apps and sleeping devices can miss alerts. Screenshots use simulated tasks.",
+        "zh-CN": "同时跑着几个任务，哪一个在等你确认？周报已经写入文件，模型却开始重试，还需要从头再做吗？运行诊断帮你找到需要介入的会话，核对最后一步，再决定如何继续。\n\n### 在侧栏看所有任务\n打开「运行监控」，点「待处理」找出需要审批或回答的会话，点「异常」查看断线、交互失败或 Agent 不可用的会话。可以搜索标题，按目录、Agent 和运行时长组合筛选。点一行进入原会话并自动打开运行诊断。「未运行」不代表交付完成。\n\n### 需要你时主动提醒\n默认开启，关闭监控面板后仍会检查。待审批、待回答、模型连续重试至少 3 次，或运行中断线、重连持续 30 秒时，窗口内会出现提醒卡片。普通任务 90 秒、一般工具 3 分钟、终端命令 10 分钟没有可见进展，连续两次检查确认后才提醒。计划休眠不触发这类提醒。可在「插件 → 已安装 → 运行诊断」关闭主动提醒。\n\n### 查清最后一步\n在会话输入框下方点脉搏图标。按颜色筛选最近一轮的系统注入、用户输入、工具调用、AI 输出和运行事件。节点默认收起，可同时展开多条，或一键展开、收起当前筛选的详情。点调用或返回都能查看工具输入和输出。正文支持 Markdown 预览。终端命令、工作目录和输出分开展示，代码保留缩进和换行。在 Codex 会话中点「系统注入」，可核对本机记录的基础指令、开发者指令、项目规则、环境信息和本轮运行配置。会话开始时的记录单独标注，服务端未公开的提示词无法查看。点异常次数可筛选失败记录。遇到限流等明确错误时可查看建议。复制诊断摘要会省略消息正文、命令、路径和原始报错。\n\n### 从中断处继续\n点提醒或诊断抽屉里的「查看现场」，核对最近正常返回、异常和仍未返回的操作。可选择「补入本轮需求和文件名」，在本地编辑、删去敏感内容，再点「复制恢复上下文」。先确认原任务是否还在运行，核对文件和发布回执，避免重复执行。插件不会替你重发任务、切换模型或重启服务。\n\n### 适用范围与隐私\n支持独立 CodexHost 客户端和 CH Web，无官方 Codex Desktop 注入入口。通过当前 Host 读取会话状态和最近一轮记录。打开诊断抽屉时，插件后端只读核对本机对应的 Codex 会话，不向第三方上传。异常现场仅存于当前窗口内存，提醒去重标识在本机最多使用 24 小时。客户端后台横幅沿用已有通知权限，浏览器标签页隐藏、应用退出或设备休眠时无法保证提醒。截图使用模拟任务。"
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
@@ -173,26 +173,33 @@
         "analytics"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.6.1/icon.png",
+      "icon": "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.8.0/icon.png",
       "screenshots": [
-        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.6.1/monitor.png",
-        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.6.1/alert.png",
-        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.6.1/diagnosis.png",
-        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.6.1/recovery.png"
+        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.8.0/monitor.png",
+        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.8.0/alert.png",
+        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.8.0/diagnosis.png",
+        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.8.0/recovery.png"
       ],
-      "downloadUrl": "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.6.1/agent-doctor-v0.6.1.zip",
-      "sha256": "25b499d3af52f583e406d5d8bd62f8e2811808dd4dfc63fcb9c696a901febdc0",
+      "downloadUrl": "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.8.0/agent-doctor-v0.8.0.zip",
+      "sha256": "ac32fd1d7209ced6662dc7371b2dc4b68858f712b7e227544b0a022bdd057b70",
       "slots": [],
       "publishedAt": "2026-12-24T16:51:18Z",
-      "updatedAt": "2026-12-24T16:51:18Z",
+      "updatedAt": "2026-12-25T18:05:34Z",
       "format": "codexhost",
       "targets": [
         "web"
       ],
       "apis": {
-        "web": 1
+        "web": 1,
+        "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.8.0",
+          "publishedAt": "2026-12-25T18:05:34Z",
+          "notes": "从「运行监控」点选会话，会直接打开对应的运行诊断抽屉。适用于独立 CodexHost 客户端和 CH Web。\n\n- **执行时间线**　按颜色筛选系统注入、用户输入、工具调用、AI 输出和运行事件。详情默认收起，可同时展开多个节点，也能一键展开或收起筛选结果。\n- **系统注入**　区分会话初始指令和本轮更新，查看本机记录的基础指令、开发者指令、项目规则、环境信息和运行配置。终端状态通知合并展示。\n- **内容预览**　支持 Markdown、代码高亮和 JSON 格式化。点工具调用或返回都可查看对应的输入和可用结果。终端命令、目录和输出分开展示。\n- **移动端**　调整关闭和返回按钮的位置，扩大触控区域。\n\n**隐私说明**　此版新增本机只读后端，仅在打开诊断抽屉时核对对应的 Codex 会话记录。全局扫描和提醒不读取这些指令，诊断摘要不包含指令正文。服务端未公开的提示词无法查看。分享截图前请检查敏感信息。\n\n可在插件市场更新，或下载 `agent-doctor-v0.8.0.zip` 后在插件中心导入。[使用说明](https://github.com/zxd-666/codexhost-agent-doctor#readme)",
+          "url": "https://github.com/zxd-666/codexhost-agent-doctor/releases/tag/v0.8.0"
+        },
         {
           "version": "0.6.1",
           "publishedAt": "2026-12-24T16:51:18Z",
@@ -333,7 +340,7 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
-      "stars": 9,
+      "stars": 10,
       "downloads": 413,
       "categories": [
         "workflow",
@@ -608,7 +615,7 @@
       },
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
-      "stars": 9,
+      "stars": 10,
       "downloads": 156,
       "categories": [
         "workflow"
@@ -3137,7 +3144,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 17,
+      "stars": 18,
       "downloads": 765,
       "categories": [
         "interface"
@@ -4549,7 +4556,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 29,
+      "stars": 30,
       "downloads": 761,
       "categories": [
         "tools",
