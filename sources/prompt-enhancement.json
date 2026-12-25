@@ -1,5 +1,7 @@
 {
   "id": "prompt-enhancement",
   "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-  "trustTier": "community"
+  "trustTier": "community",
+  "featured": true,
+  "featuredOrder": 5
 }
