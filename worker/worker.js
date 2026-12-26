@@ -76,6 +76,7 @@ const githubReleasesListBaseUrl =
 const githubReleasesMaxPages = 10;
 const npmDownloadsPackage = "@codexhost/cli";
 const npmDownloadsStartDate = "2025-01-01";
+const npmmirrorDownloadsStartYear = 2026;
 const installScriptCacheControl = "public, max-age=300, s-maxage=300";
 const releaseUpstreamTimeoutMs = 4500;
 const githubLatestReleaseUrl =
@@ -1032,6 +1033,64 @@ async function fetchNpmLifetimeDownloads(nowMs = Date.now()) {
   }
 }
 
+async function fetchNpmmirrorLifetimeDownloads(nowMs = Date.now()) {
+  const endDate = utcDayString(nowMs);
+  const endYear = Number(endDate.slice(0, 4));
+  if (!Number.isFinite(endYear) || endYear < npmmirrorDownloadsStartYear) {
+    return 0;
+  }
+
+  // npmmirror caps a single /downloads/range query to 1 year, so aggregate by calendar year.
+  const ranges = [];
+  for (let year = npmmirrorDownloadsStartYear; year <= endYear; year += 1) {
+    const start = `${year}-01-01`;
+    const end = year === endYear ? endDate : `${year}-12-31`;
+    ranges.push({ start, end });
+  }
+
+  try {
+    const totals = await Promise.all(
+      ranges.map(async ({ start, end }) => {
+        const endpoint = `https://registry.npmmirror.com/downloads/range/${start}:${end}/${npmDownloadsPackage}`;
+        const response = await fetchWithTimeout(
+          endpoint,
+          {
+            headers: {
+              Accept: "application/json",
+              "User-Agent": "codexhost-extensions-registry-worker",
+            },
+            redirect: "follow",
+          },
+          releaseUpstreamTimeoutMs,
+        );
+        if (!response.ok) {
+          await response.body?.cancel?.().catch(() => {});
+          return null;
+        }
+        const payload = await response.json();
+        if (!Array.isArray(payload?.downloads)) {
+          return null;
+        }
+        let yearTotal = 0;
+        for (const entry of payload.downloads) {
+          const count = Number(entry?.downloads);
+          if (Number.isFinite(count) && count > 0) {
+            yearTotal += Math.floor(count);
+          }
+        }
+        return yearTotal;
+      }),
+    );
+
+    if (totals.some((value) => value === null)) {
+      return null;
+    }
+    return totals.reduce((sum, value) => sum + value, 0);
+  } catch {
+    return null;
+  }
+}
+
 async function resolveDownloadsBadgeResponse(origin, env = {}, ctx) {
   const cache = getDefaultCache();
   const cacheKey = new Request(`${origin}/badges/downloads.json`, { method: "GET" });
@@ -1046,9 +1105,10 @@ async function resolveDownloadsBadgeResponse(origin, env = {}, ctx) {
 
   const token = env.GITHUB_TOKEN?.trim();
   const db = env.STATS_DB ?? null;
-  const [githubLive, npmLive, mirrorLive, stored] = await Promise.all([
+  const [githubLive, npmLive, npmmirrorLive, mirrorLive, stored] = await Promise.all([
     fetchGitHubTotalReleaseDownloads(token),
     fetchNpmLifetimeDownloads(),
+    fetchNpmmirrorLifetimeDownloads(),
     readMirrorReleaseDownloadsTotalD1(db),
     db ? readWorkerMetaD1(db, downloadsBadgeMetaKey) : Promise.resolve(null),
   ]);
@@ -1061,20 +1121,28 @@ async function resolveDownloadsBadgeResponse(origin, env = {}, ctx) {
     typeof stored?.npm === "number" && Number.isFinite(stored.npm) && stored.npm >= 0
       ? Math.floor(stored.npm)
       : 0;
+  const prevNpmmirror =
+    typeof stored?.npmmirror === "number" &&
+    Number.isFinite(stored.npmmirror) &&
+    stored.npmmirror >= 0
+      ? Math.floor(stored.npmmirror)
+      : 0;
   const prevMirror =
     typeof stored?.mirror === "number" && Number.isFinite(stored.mirror) && stored.mirror >= 0
       ? Math.floor(stored.mirror)
       : 0;
 
-  const hasAnyLive = githubLive !== null || npmLive !== null || mirrorLive !== null;
-  const hasStored = prevGithub + prevNpm + prevMirror > 0;
+  const hasAnyLive =
+    githubLive !== null || npmLive !== null || npmmirrorLive !== null || mirrorLive !== null;
+  const hasStored = prevGithub + prevNpm + prevNpmmirror + prevMirror > 0;
 
   const github = githubLive !== null ? Math.max(githubLive, prevGithub) : prevGithub;
   const npm = npmLive !== null ? Math.max(npmLive, prevNpm) : prevNpm;
+  const npmmirror = npmmirrorLive !== null ? Math.max(npmmirrorLive, prevNpmmirror) : prevNpmmirror;
   const mirror = mirrorLive !== null ? Math.max(mirrorLive, prevMirror) : prevMirror;
-  const rawTotal = github + npm + mirror;
+  const rawTotal = github + npm + npmmirror + mirror;
   const total = hasAnyLive || hasStored ? rawTotal : downloadsBadgeFallbackFloor;
-  const isFresh = githubLive !== null && npmLive !== null;
+  const isFresh = githubLive !== null && npmLive !== null && npmmirrorLive !== null;
 
   const badgePayload = {
     schemaVersion: 1,
@@ -1102,6 +1170,7 @@ async function resolveDownloadsBadgeResponse(origin, env = {}, ctx) {
       schemaVersion: 1,
       github,
       npm,
+      npmmirror,
       mirror,
       total,
       updatedAt: new Date().toISOString(),

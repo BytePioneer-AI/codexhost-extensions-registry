@@ -1492,11 +1492,12 @@ function createBadgeMockD1({ mirrorDownloads = 0, initialMeta = null } = {}) {
   };
 }
 
-test("GET /badges/downloads.json aggregates paginated GitHub Releases, npm, and non-GitHub D1 mirror downloads with caching and fallback", async () => {
+test("GET /badges/downloads.json aggregates paginated GitHub Releases, npm, npmmirror, and non-GitHub D1 mirror downloads with caching and fallback", async () => {
   const edgeCache = createMockEdgeCache();
   const db = createBadgeMockD1({ mirrorDownloads: 24500 });
   let githubCalls = 0;
   let npmCalls = 0;
+  let npmmirrorCalls = 0;
 
   await withMockedGlobals(
     {
@@ -1518,6 +1519,19 @@ test("GET /badges/downloads.json aggregates paginated GitHub Releases, npm, and 
           npmCalls += 1;
           return Response.json({ downloads: 42120 });
         }
+        if (target.startsWith("https://registry.npmmirror.com/downloads/range/2026-01-01:")) {
+          npmmirrorCalls += 1;
+          return Response.json({
+            downloads: [
+              { day: "2026-08-04", downloads: 4000 },
+              { day: "2026-12-26", downloads: 5520 },
+            ],
+          });
+        }
+        if (target.startsWith("https://registry.npmmirror.com/downloads/range/")) {
+          npmmirrorCalls += 1;
+          return Response.json({ downloads: [] });
+        }
         throw new Error(`Unexpected fetch: ${target}`);
       },
     },
@@ -1534,24 +1548,27 @@ test("GET /badges/downloads.json aggregates paginated GitHub Releases, npm, and 
       assert.equal(res1.headers.get("Cache-Control"), "public, max-age=1800, s-maxage=1800");
       assert.equal(res1.headers.get("Access-Control-Allow-Origin"), "*");
       const body1 = await res1.json();
-      // 114,000 (GitHub) + 42,120 (npm) + 24,500 (mirror) = 180,620 -> "180k"
+      // 114,000 (GitHub) + 42,120 (npm) + 9,520 (npmmirror) + 24,500 (mirror) = 190,140 -> "190k"
       assert.deepEqual(body1, {
         schemaVersion: 1,
         label: "downloads",
-        message: "180k",
+        message: "190k",
         color: "444c56",
         cacheSeconds: 1800,
       });
       assert.equal(githubCalls, 2);
       assert.equal(npmCalls, 1);
+      assert.ok(npmmirrorCalls >= 1);
 
       const saved = JSON.parse(db.meta.get("downloads-badge-snapshot"));
       assert.equal(saved.github, 114000);
       assert.equal(saved.npm, 42120);
+      assert.equal(saved.npmmirror, 9520);
       assert.equal(saved.mirror, 24500);
-      assert.equal(saved.total, 180620);
+      assert.equal(saved.total, 190140);
 
       // Second request hits Edge Cache with zero upstream calls.
+      const prevNpmmirrorCalls = npmmirrorCalls;
       const res2 = await worker.fetch(
         new Request("https://ext-stats.chost.dev/badges/downloads.json"),
         env,
@@ -1560,10 +1577,11 @@ test("GET /badges/downloads.json aggregates paginated GitHub Releases, npm, and 
       assert.deepEqual(await res2.json(), body1);
       assert.equal(githubCalls, 2);
       assert.equal(npmCalls, 1);
+      assert.equal(npmmirrorCalls, prevNpmmirrorCalls);
     },
   );
 
-  // When GitHub and npm fail later, falls back to persisted D1 snapshot cleanly without dropping total.
+  // When GitHub, npm, and npmmirror fail later, falls back to persisted D1 snapshot cleanly without dropping total.
   const freshCache = createMockEdgeCache();
   await withMockedGlobals(
     {
@@ -1578,7 +1596,7 @@ test("GET /badges/downloads.json aggregates paginated GitHub Releases, npm, and 
       assert.equal(res.status, 200);
       assert.equal(res.headers.get("Cache-Control"), "public, max-age=120, s-maxage=120");
       const body = await res.json();
-      assert.equal(body.message, "180k");
+      assert.equal(body.message, "190k");
     },
   );
 });
