@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T08:42:46.015Z",
+  "generatedAt": "2026-12-26T14:11:33.780Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -167,7 +167,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
       "stars": 1,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "tools",
         "analytics"
@@ -283,7 +283,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 3,
-      "downloads": 54,
+      "downloads": 56,
       "categories": [
         "workflow",
         "tools",
@@ -560,7 +560,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-text-generator",
       "stars": 2,
-      "downloads": 9,
+      "downloads": 10,
       "categories": [
         "tools",
         "workflow"
@@ -622,7 +622,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 10,
-      "downloads": 158,
+      "downloads": 159,
       "categories": [
         "workflow"
       ],
@@ -700,7 +700,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 967,
+      "downloads": 970,
       "categories": [
         "analytics",
         "interface"
@@ -833,8 +833,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
-      "stars": 27,
-      "downloads": 1055,
+      "stars": 28,
+      "downloads": 1061,
       "categories": [
         "interface",
         "workflow"
@@ -913,7 +913,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 1,
-      "downloads": 114,
+      "downloads": 115,
       "categories": [
         "appearance",
         "interface"
@@ -1025,38 +1025,38 @@
     },
     {
       "id": "claude-style",
-      "version": "1.9.16",
+      "version": "2.0.0",
       "name": {
         "en": "Claude Style",
         "zh-CN": "Claude 风格主题"
       },
       "description": {
-        "en": "Claude-style visual parity with dsh-claude-style 0.23.5 for CodexHost Web: pure white canvas, blue prose links, neutral markdown, 18px composer, model/effort polish, pixel mascots, host-native wallpaper and quick search.",
-        "zh-CN": "为 CodexHost Web 对齐 dsh-claude-style 0.23.5 视觉：Claude 纯白画布、蓝色正文链接、中性 Markdown、18px 输入框，并保留模型/思考强度美化、像素宠物、宿主原生壁纸与快捷搜索。"
+        "en": "Claude-style visual parity with dsh-claude-style 0.23.5 for CodexHost Web with bundled Anthropic Sans / Serif / Mono typefaces: pure white canvas, blue prose links, neutral markdown, 18px composer, model/effort polish, pixel mascots, host-native wallpaper and quick search.",
+        "zh-CN": "为 CodexHost Web 对齐 dsh-claude-style 0.23.5 视觉（内置 Anthropic Sans / Serif / Mono 原版字体）：Claude 纯白画布、蓝色正文链接、中性 Markdown、18px 输入框，并保留模型/思考强度美化、像素宠物、宿主原生壁纸与快捷搜索。"
       },
       "details": {
-        "en": "### Claude Style (`v1.9.16` — CodexHost Web Only)\n\nA `manifestVersion: 2` appearance & companion extension built exclusively for **CodexHost Web** (not enabled on Codex Desktop).\n\n- **dsh-claude-style visual parity (0.23.5 tokens)**: pure white Claude canvas, `#FAFAFA` sidebar, blue prose links, neutral blockquotes / code frames / table frames, 18px composer, neutral focus rings, 13px / 28px sidebar rows, `#141414` dark composer surface, and bundled Latin + Cyrillic fonts.\n- **Palettes & customization**: 6 presets + Host Native + custom schemes with WCAG contrast, 8 typography presets & font weight, ambient backgrounds, frosted / liquid glass sidebar, and Claude logo replacement.\n- **Pixel-art companions**: Clawd Crab, Deepy Whale, and Whale Girl with poke, tickle, drag, waking & idle animations.\n- **Chat & composer UX**: streaming reveal, reasoning stepped / collapsed modes, smooth caret, live Markdown / Math preview, CJK bold fallback, and mobile polish.\n- **Native model & effort picker polish**: Claude-themed model / thinking menu, tier-colored magnetic effort slider, searchable / favorited model list, native refresh and speed controls, keyboard and reduced-motion support.\n- **Quick search & active sessions**: movable `Cmd/Ctrl+K` / active-session dock, active-first ordering, and local search across loaded sessions and the current conversation.\n- **Host-native wallpaper & desktop-safe dock**: uses the existing CodexHost wallpaper by default without replacing its image; dock placement is saved and clamped to the viewport. A persistent Theme Background card always shows the entry, with a clear hint when CodexHost wallpaper is active.\n- **Host-managed zoom**: removed the extension's internal page zoom so CodexHost's native window zoom is the single source of truth and never stacks with a plugin scale.\n- **CodexHost 0.61 compatibility**: handles the Electron desktop shell (`data-codexhost-shell`), Windows caption bar safe area, host-native wallpaper layers, `assistant-step` chat rows and non-chat full pages without overlay bleed.\n- **Event-driven runtime**: dirty-flag refresh scheduling, cached host probes, incremental conversation outline updates and coalesced Studio saves eliminate idle polling and scroll-time DOM scans.\n\nOpen the **Claude Style** Studio page for all available settings.",
-        "zh-CN": "### Claude 风格主题（`v1.9.16` · 仅限 CodexHost Web）\n\n专为 **CodexHost Web** 打造的 `manifestVersion: 2` 外观与伴侣插件（不注入 Codex Desktop）。\n\n- **对齐 dsh-claude-style 0.23.5 视觉令牌**：Claude 纯白画布、`#FAFAFA` 侧栏、蓝色正文链接、中性引用 / 代码块 / 表格边框、18px 输入框、中性焦点环、13px / 28px 侧栏行、`#141414` 深色输入框表面，以及内置 Latin + Cyrillic 字体。\n- **配色与自定义**：6 套预设 + Host Native + 自定义方案与 WCAG 对比度检测、8 套字体预设与字重调节、内置氛围背景、磨砂 / 液态玻璃侧栏，以及 Claude 标志替换。\n- **像素风伙伴**：Clawd 像素蟹、Deepy 小鲸鱼、鲸娘，支持戳一戳、挠痒痒、拖拽、唤醒与待机动画。\n- **对话流与输入区体验**：流式逐字淡入、思考步进 / 保持折叠、丝滑光标、输入框 Markdown / 公式实时预览、中文标点加粗兜底与手机端排版优化。\n- **原生模型与思考强度菜单美化**：Claude 风格模型 / 思考双视图、档位着色与磁吸刻度；保留宿主搜索、收藏、刷新、速度切换和键盘操作，并支持减少动态效果。\n- **快捷搜索与活跃会话**：可拖动的 `Cmd/Ctrl+K` / 活跃会话 dock、活跃优先排序，以及加载中会话与当前对话的本地搜索。\n- **原生壁纸与跨桌面安全定位**：默认沿用 CodexHost 已设置的壁纸，不替换图片；dock 位置可保存并限制在屏幕范围内。Studio 中常驻「主题背景」入口，沿用宿主壁纸时会给出明确提示。\n- **缩放交由宿主管理**：移除插件内置的页面整体缩放，统一使用 CodexHost 原生窗口缩放，避免与宿主缩放叠加导致布局错位。\n- **CodexHost 0.61 兼容**：适配 Electron 桌面壳（`data-codexhost-shell`）、Windows 标题栏安全区、宿主原生壁纸层、`assistant-step` 对话行与非聊天全屏页，避免浮层穿透。\n- **事件驱动性能管线**：脏标记刷新调度、宿主探测缓存、增量对话大纲更新与 Studio 保存合并，消除空闲轮询和滚动期间的 DOM 全量扫描。\n\n可在 **Claude 风格** 工作台页面中配置全部可用选项。"
+        "en": "### Claude Style (`v2.0.0` — CodexHost Web Only)\n\nA `manifestVersion: 2` appearance & companion extension built exclusively for **CodexHost Web** (not enabled on Codex Desktop).\n\n- **dsh-claude-style visual parity (0.23.5 tokens)**: pure white Claude canvas, `#FAFAFA` sidebar, blue prose links, neutral blockquotes / code frames / table frames, 18px composer, neutral focus rings, 13px / 28px sidebar rows, `#141414` dark composer surface, and bundled Latin + Cyrillic fonts.\n- **Bundled Anthropic typefaces**: ships the real Anthropic Sans / Serif / Mono (Anthropic Sans Web Text, Anthropic Serif Web Text, Anthropic Mono Web) so headings, prose, interface text and code use Claude's own typography instead of look-alikes.\n- **Anthropic typeface tokens**: editorial mode now publishes the Claude stacks on CodexHost's `--dsw-font-family`, `--dsh-claude-font-*` and markdown heading tokens, so host elements that read the token (sidebar titles, labels, toolbars) switch from the system font to Anthropic Sans as well.\n- **Palettes & customization**: 6 presets + Host Native + custom schemes with WCAG contrast, 8 typography presets & font weight, ambient backgrounds, frosted / liquid glass sidebar, and Claude logo replacement.\n- **Pixel-art companions**: Clawd Crab, Deepy Whale, and Whale Girl with poke, tickle, drag, waking & idle animations.\n- **Chat & composer UX**: streaming reveal, reasoning stepped / collapsed modes, smooth caret, live Markdown / Math preview, CJK bold fallback, and mobile polish.\n- **Native model & effort picker polish**: Claude-themed model / thinking menu, tier-colored magnetic effort slider, searchable / favorited model list, native refresh and speed controls, keyboard and reduced-motion support.\n- **Quick search & active sessions**: movable `Cmd/Ctrl+K` / active-session dock, active-first ordering, and local search across loaded sessions and the current conversation.\n- **Host-native wallpaper & desktop-safe dock**: uses the existing CodexHost wallpaper by default without replacing its image; dock placement is saved and clamped to the viewport. A persistent Theme Background card always shows the entry, with a clear hint when CodexHost wallpaper is active.\n- **Host-managed zoom**: removed the extension's internal page zoom so CodexHost's native window zoom is the single source of truth and never stacks with a plugin scale.\n- **CodexHost 0.61 compatibility**: handles the Electron desktop shell (`data-codexhost-shell`), Windows caption bar safe area, host-native wallpaper layers, `assistant-step` chat rows and non-chat full pages without overlay bleed.\n- **Event-driven runtime**: dirty-flag refresh scheduling, cached host probes, incremental conversation outline updates and coalesced Studio saves eliminate idle polling and scroll-time DOM scans.\n\nOpen the **Claude Style** Studio page for all available settings.",
+        "zh-CN": "### Claude 风格主题（`v2.0.0` · 仅限 CodexHost Web）\n\n专为 **CodexHost Web** 打造的 `manifestVersion: 2` 外观与伴侣插件（不注入 Codex Desktop）。\n\n- **对齐 dsh-claude-style 0.23.5 视觉令牌**：Claude 纯白画布、`#FAFAFA` 侧栏、蓝色正文链接、中性引用 / 代码块 / 表格边框、18px 输入框、中性焦点环、13px / 28px 侧栏行、`#141414` 深色输入框表面，以及内置 Latin + Cyrillic 字体。\n- **内置 Anthropic 专有字体**：打包 Anthropic Sans / Serif / Mono 原版字体（Anthropic Sans Web Text、Anthropic Serif Web Text、Anthropic Mono Web），标题、正文、界面与代码使用 Claude 原生字形，不再只是近似替代字体。\n- **Anthropic 字体令牌**：编辑风模式现在会把 Claude 字体栈写入 CodexHost 的 `--dsw-font-family`、`--dsh-claude-font-*` 与 Markdown 标题令牌，让侧栏标题、标签、工具栏等直接读取宿主令牌的元素也从系统字体切换到 Anthropic Sans。\n- **配色与自定义**：6 套预设 + Host Native + 自定义方案与 WCAG 对比度检测、8 套字体预设与字重调节、内置氛围背景、磨砂 / 液态玻璃侧栏，以及 Claude 标志替换。\n- **像素风伙伴**：Clawd 像素蟹、Deepy 小鲸鱼、鲸娘，支持戳一戳、挠痒痒、拖拽、唤醒与待机动画。\n- **对话流与输入区体验**：流式逐字淡入、思考步进 / 保持折叠、丝滑光标、输入框 Markdown / 公式实时预览、中文标点加粗兜底与手机端排版优化。\n- **原生模型与思考强度菜单美化**：Claude 风格模型 / 思考双视图、档位着色与磁吸刻度；保留宿主搜索、收藏、刷新、速度切换和键盘操作，并支持减少动态效果。\n- **快捷搜索与活跃会话**：可拖动的 `Cmd/Ctrl+K` / 活跃会话 dock、活跃优先排序，以及加载中会话与当前对话的本地搜索。\n- **原生壁纸与跨桌面安全定位**：默认沿用 CodexHost 已设置的壁纸，不替换图片；dock 位置可保存并限制在屏幕范围内。Studio 中常驻「主题背景」入口，沿用宿主壁纸时会给出明确提示。\n- **缩放交由宿主管理**：移除插件内置的页面整体缩放，统一使用 CodexHost 原生窗口缩放，避免与宿主缩放叠加导致布局错位。\n- **CodexHost 0.61 兼容**：适配 Electron 桌面壳（`data-codexhost-shell`）、Windows 标题栏安全区、宿主原生壁纸层、`assistant-step` 对话行与非聊天全屏页，避免浮层穿透。\n- **事件驱动性能管线**：脏标记刷新调度、宿主探测缓存、增量对话大纲更新与 Studio 保存合并，消除空闲轮询和滚动期间的 DOM 全量扫描。\n\n可在 **Claude 风格** 工作台页面中配置全部可用选项。"
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 23,
-      "downloads": 597,
+      "stars": 24,
+      "downloads": 606,
       "categories": [
         "appearance",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/4ab29a659216b1b060fbd6754c9198d252dd90f5/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/9a6b774a3f181880c12de50ebe865abfdbdae77b/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/4ab29a659216b1b060fbd6754c9198d252dd90f5/assets/preview-light.png",
-        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/4ab29a659216b1b060fbd6754c9198d252dd90f5/assets/preview-dark.png"
+        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/9a6b774a3f181880c12de50ebe865abfdbdae77b/assets/preview-light.png",
+        "https://raw.githubusercontent.com/Solren-zhen/codexhost-claude-style/9a6b774a3f181880c12de50ebe865abfdbdae77b/assets/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v1.9.16/claude-style-1.9.16.zip",
-      "sha256": "4f9aa6873b8f633667f25788d107b0dad591ae0f0162f9318b34eb0b2f206fbe",
+      "downloadUrl": "https://github.com/Solren-zhen/codexhost-claude-style/releases/download/v2.0.0/claude-style-2.0.0.zip",
+      "sha256": "6f7980281451c2834aeba620facccbea87cd01196b95d60a8aad5f957e301249",
       "slots": [],
       "publishedAt": "2026-11-27T14:52:11Z",
-      "updatedAt": "2026-12-25T15:13:13Z",
+      "updatedAt": "2026-12-26T12:33:06Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1067,6 +1067,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.0.0",
+          "publishedAt": "2026-12-26T12:33:06Z",
+          "notes": "## Claude Style v2.0.0\n\nThe Anthropic typeface release.\n\n### Highlights\n\n- Bundle Anthropic's own typefaces — **Anthropic Sans**, **Anthropic Serif** and **Anthropic Mono** (WOFF2 transcodes of the upstream TTFs) — and register them via `@font-face`, so headings, prose, interface text and code use Claude's real typography instead of the look-alike cuts.\n- Publish the Claude stacks on CodexHost's own font tokens in editorial mode: `--dsw-font-family`, `--dsh-claude-font-{prose,serif,code,brand}` and `--dsw-font-markdown-h2/h3`. Sidebar session titles, labels, toolbars and other token-reading host elements now use Anthropic Sans too.\n- Lead the Studio page and the remaining brand, ban, Markdown-preview and math stacks with the Anthropic faces.\n- Notices updated: the Anthropic files remain proprietary to Anthropic, are bundled for personal use only, and are not covered by the MIT license.\n\n### Verification\n\n- `113` static checks passed\n- `11` headless Chrome browser checks passed (includes a real Anthropic WOFF2 load test)\n- Market baseline + CodexHost 0.61 compatibility checks passed\n- Release ZIP re-verified after extraction\n\nAttachment: `claude-style-2.0.0.zip`\nSHA-256: `6f7980281451c2834aeba620facccbea87cd01196b95d60a8aad5f957e301249`",
+          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v2.0.0"
+        },
         {
           "version": "1.9.16",
           "publishedAt": "2026-12-25T15:13:13Z",
@@ -1090,12 +1096,6 @@
           "publishedAt": "2026-12-05T09:47:38Z",
           "notes": "## v1.9.9\n- **彻底修复左上角 Claude 图标穿透遮挡问题**：在渲染 `brandOverlay` 前通过 `document.elementFromPoint()` 做实时命中遮挡检测——只要文件页（Files）、插件页、设置弹窗或任意全屏层盖住侧栏左上角，Claude 标志立即隐藏，不再与路径文字重叠。",
           "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.9"
-        },
-        {
-          "version": "1.9.8",
-          "publishedAt": "2026-12-05T09:42:22Z",
-          "notes": "## v1.9.8（基于 v1.9.7 修复）\n- **修复中文标点后 `**加粗**` 漏渲染问题**：针对 CommonMark 解析器在 `**样本：**46` 等中文标点紧接数字/汉字时无法闭合加粗的边界情况，新增非流式纯 DOM `<strong>` 兜底渲染（严格跳过 `code/pre/textarea` 与用户输入）。",
-          "url": "https://github.com/Solren-zhen/codexhost-claude-style/releases/tag/v1.9.8"
         }
       ]
     },
@@ -1332,7 +1332,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 197,
+      "downloads": 198,
       "categories": [
         "appearance",
         "interface"
@@ -1401,8 +1401,8 @@
       },
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
-      "stars": 1,
-      "downloads": 7,
+      "stars": 2,
+      "downloads": 12,
       "categories": [
         "interface",
         "workflow",
@@ -1816,7 +1816,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 120,
+      "downloads": 122,
       "categories": [
         "interface",
         "tools"
@@ -2009,8 +2009,8 @@
       },
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
-      "stars": 2,
-      "downloads": 7,
+      "stars": 3,
+      "downloads": 8,
       "categories": [
         "tools"
       ],
@@ -2167,7 +2167,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 38,
+      "downloads": 39,
       "categories": [
         "integrations",
         "workflow",
@@ -2241,7 +2241,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 3,
-      "downloads": 40,
+      "downloads": 42,
       "categories": [
         "analytics",
         "interface"
@@ -2292,7 +2292,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 34,
+      "downloads": 36,
       "categories": [
         "workflow",
         "tools",
@@ -2370,7 +2370,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 224,
+      "downloads": 226,
       "categories": [
         "workflow",
         "tools"
@@ -2448,7 +2448,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 40,
-      "downloads": 1161,
+      "downloads": 1170,
       "categories": [
         "workflow",
         "tools",
@@ -2529,7 +2529,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 166,
+      "downloads": 167,
       "categories": [
         "appearance",
         "interface",
@@ -2664,7 +2664,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 1,
-      "downloads": 39,
+      "downloads": 41,
       "categories": [
         "interface"
       ],
@@ -3008,7 +3008,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 21,
-      "downloads": 1033,
+      "downloads": 1043,
       "categories": [
         "integrations",
         "tools",
@@ -3152,8 +3152,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 18,
-      "downloads": 777,
+      "stars": 19,
+      "downloads": 785,
       "categories": [
         "interface"
       ],
@@ -3230,7 +3230,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 7,
-      "downloads": 89,
+      "downloads": 90,
       "categories": [
         "workflow",
         "tools",
@@ -3575,7 +3575,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 15,
-      "downloads": 388,
+      "downloads": 390,
       "categories": [
         "appearance",
         "interface",
@@ -3659,7 +3659,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 9,
-      "downloads": 55,
+      "downloads": 57,
       "categories": [
         "workflow"
       ],
@@ -3719,7 +3719,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 16,
-      "downloads": 404,
+      "downloads": 407,
       "categories": [
         "workflow",
         "tools"
@@ -4209,7 +4209,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 17,
-      "downloads": 795,
+      "downloads": 798,
       "categories": [
         "workflow",
         "interface"
@@ -4289,7 +4289,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 1,
-      "downloads": 6,
+      "downloads": 7,
       "categories": [
         "appearance",
         "interface"
@@ -4342,7 +4342,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 5,
-      "downloads": 64,
+      "downloads": 65,
       "categories": [
         "interface"
       ],
@@ -4407,7 +4407,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 53,
-      "downloads": 11611,
+      "downloads": 11636,
       "categories": [
         "interface",
         "workflow"
@@ -4490,7 +4490,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 27,
-      "downloads": 24678,
+      "downloads": 24899,
       "categories": [
         "interface",
         "workflow"
@@ -4564,8 +4564,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 30,
-      "downloads": 777,
+      "stars": 31,
+      "downloads": 780,
       "categories": [
         "tools",
         "workflow"
@@ -4699,7 +4699,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 3,
-      "downloads": 39,
+      "downloads": 40,
       "categories": [
         "workflow",
         "tools"
@@ -4779,7 +4779,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 24,
-      "downloads": 1267,
+      "downloads": 1271,
       "categories": [
         "workflow",
         "tools"
@@ -5002,7 +5002,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 6,
-      "downloads": 239,
+      "downloads": 241,
       "categories": [
         "appearance",
         "interface"
@@ -5175,7 +5175,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 24,
+      "downloads": 26,
       "categories": [
         "appearance",
         "interface"
@@ -5211,6 +5211,72 @@
           "publishedAt": "2026-12-05T01:08:09Z",
           "notes": "素笺陶墨 / Washi & Clay 的首个稳定版本，为 Codex Desktop 与 CH Web / PWA 提供统一的纸质感主题与矿物配色。\n\n- 三套主题：素笺陶墨、拾光手账、砚纸青釉，均支持浅色与深色。\n- 标题、列表、引用、代码与表格的语义配色，以及基于 CSS Custom Highlight API 的指标着色。\n- 可调整重点批注、字体预设和纸面纹理，偏好设置跨端共享。\n- Manifest v2，支持 desktop、web 和独立设置页面，纯前端且无本地后台进程。\n\n安装：下载 `washi-clay-1.0.0.zip`，在 CodexHost 插件中心导入并启用。需要 CodexHost 0.24.0 或更高版本。\n\nMIT License.",
           "url": "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "wide-fold-ux",
+      "version": "1.0.3",
+      "name": {
+        "en": "Wide Fold UX (iPhone Duo Layout)",
+        "zh-CN": "阔折叠屏原生布局（iPhone Duo 规范）"
+      },
+      "description": {
+        "en": "Native-grade foldable & wide-touch layout for CodexHost Web, tested on Xiaomi 18 Fold: 48 px Duo side rail with session-tab task rings, dual-ring quota orbs, context/speed gauge, smooth bidirectional swipes, crease avoidance, and flicker-free IME.",
+        "zh-CN": "专为阔折叠屏打造的 CodexHost Web 布局插件（已在小米 18 Fold 实机测试适配）：48 px Duo 侧边操作轨集成会话标签任务环、双环配额与上下文/速度统计，支持双侧抽屉跟手滑出、折痕避让与输入法防闪烁。"
+      },
+      "details": {
+        "en": "# Wide Fold UX 1.0\n\nA touch-first, crease-aware interface enhancement for CodexHost Web on wide-foldable phones and tablets, extensively tested and tuned on **Xiaomi 18 Fold** across both outer portrait and inner unfolded landscape postures. Ordinary desktop browsers remain completely untouched in Auto mode.\n\n## Highlights\n- **48 px Duo Side Rail**: Place on left or right edge. Houses sidebar & persistent topbar toggles, up to 3 active/recent task rings synced 1-to-1 with CodexHost session tabs (with completion reminder dots that clear on tap and subtle active highlights), native dual-ring account quota orbs, a compact context/speed gauge popover (context %, output speed, cache hit, cost, quota), and quick composer actions (screenshot, voice, add).\n- **Smooth Bidirectional Drawer Gestures**: Swipe right for sessions, swipe left for right-side tools (preview -> fullscreen -> preview -> close), with GPU pre-sized off-screen drawers, zero tap-jitter misfires, and clean handoff with CodexHost's native phone drawer.\n- **Foldable Reading & IME Ergonomics**: Edge-to-edge canvas, wide-fold crease avoidance for model/reasoning pickers, three touch-target density presets, centered composer with zero right-edge gap, and visualViewport-pinned settings dialogs that stay flicker-free when the virtual keyboard opens.\n\n## Real-Device Verification\nTested on **Xiaomi 18 Fold** (outer portrait, inner unfolded landscape, light & dark themes, virtual keyboard open/close, settings modal IME, and bidirectional drawer gestures), alongside 17 automated Playwright regression suites.",
+        "zh-CN": "# 阔折叠屏原生布局（Wide Fold UX 1.0）\n\n专为阔折叠屏及宽比例触控设备设计的 CodexHost Web 界面增强插件，已在 **小米 18 Fold（Xiaomi 18 Fold）** 完成外屏竖屏与内屏展开横屏全姿态实机测试与细节调优。默认「自动识别」模式仅在宽比例触控屏生效，不影响普通桌面端浏览器体验。\n\n## 核心特性\n- **48 px Duo 侧边操作轨（支持左/右换边）**：\n  - **顶部导航**：侧边栏开关与默认开启、跨任务持久保持的顶栏切换键。\n  - **会话标签任务环**：与 CodexHost 会话标签页 1:1 严格对齐（顺序固定、增删同步，最多展示 3 项窗口），采用「会话树-简洁」图标外圈状态环；后台任务完成时右上角显示小蓝点提醒，点按即消，当前任务配有轻柔浅色高亮。\n  - **内置双环配额**：直接读取同源配额接口，双环直观呈现 5 小时/周额度，点按弹出详情并支持刷新。\n  - **底部操作与会话统计**：分割线下方集成上下文占用环按钮（点按弹出实时统计浮层：上下文进度条、输出速度、缓存命中、费用、额度），紧接桌面截图、语音输入与添加文件入口。\n- **双侧抽屉跟手手势**：右滑展开左侧会话栏，左滑依次展开右侧工具栏（预览 → 全屏 → 预览 → 关闭）；抽屉采用 GPU 屏外预排版消除首帧重排卡顿，过滤轻触抖动误触发，兼容宿主原生手机抽屉。\n- **阅读与输入法适配**：全面屏无边框画布、内屏横屏折痕避让（模型与推理双栏面板自动避开中轴折痕）、紧凑/均衡/宽松三档触控密度、输入框居中无右侧白边，以及设置弹窗在弹出软键盘时的可视区锁定防闪烁。\n\n## 实机测试说明\n本插件已在 **小米 18 Fold** 上针对外屏竖屏、内屏展开横屏、深浅色模式、软键盘升降与设置页输入法防闪烁、高频左右滑出双侧抽屉以及会话标签同步等场景完成实机验证，并配套 17 项 Playwright 自动化回归测试保障稳定性。"
+      },
+      "author": "UR-SillyB",
+      "repository": "https://github.com/UR-SillyB/codexhost-wide-fold-ux",
+      "stars": 0,
+      "categories": [
+        "interface"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.0.3/icon.png",
+      "screenshots": [
+        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.0.3/screenshot-inner-landscape.jpg",
+        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.0.3/screenshot-outer-portrait.jpg"
+      ],
+      "downloadUrl": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.0.3/wide-fold-ux.zip",
+      "sha256": "bebab31af33a7b565d2e9dad314fc947c91df6b78b92e5622ae5f6d5daacebdf",
+      "slots": [],
+      "publishedAt": "2026-12-26T11:41:00Z",
+      "updatedAt": "2026-12-26T11:41:00Z",
+      "format": "codexhost",
+      "targets": [
+        "web"
+      ],
+      "apis": {
+        "web": 1
+      },
+      "changelog": [
+        {
+          "version": "1.0.3",
+          "publishedAt": "2026-12-26T11:41:00Z",
+          "notes": "## Wide Fold UX v1.0.3\n\n- Fixed right-sidebar flashing after repeated left/right swipes or light leftward brushes:\n  - Fixed `[right-dragging]` base CSS transform from `translate3d(0,0,0)` to off-screen `translate3d(100%,0,0)`.\n  - Added silent async revert-close guard (`pendingRevertClose` with single-shot `closeSent`) so aborted light swipes never flash open when React commits late.\n  - Raised rightbar-open horizontal slop to 12 px and kept phone-shell `nativeTools` stable until native stage close finishes.",
+          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.0.3"
+        },
+        {
+          "version": "1.0.2",
+          "publishedAt": "2026-12-26T11:12:17Z",
+          "notes": "## Wide Fold UX v1.0.2\n\n- Replaced layout preview images with real-device screenshots captured on **Xiaomi 18 Fold** (inner unfolded landscape & outer portrait).",
+          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.0.2"
+        },
+        {
+          "version": "1.0.1",
+          "publishedAt": "2026-12-26T11:04:21Z",
+          "notes": "## Wide Fold UX v1.0.1\n\n- Added 3 marketplace & README layout screenshots (inner landscape, live context/speed popover, and dark outer portrait).\n- Added real-device testing notes for **Xiaomi 18 Fold** across outer portrait and inner unfolded landscape postures.",
+          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.0.1"
+        },
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-26T10:59:26Z",
+          "notes": "## Wide Fold UX v1.0.0\n\n- **48 px Duo Side Rail**: Left/right placement, persistent default-on topbar toggle, 1-to-1 session-tab task rings (up to 3, tap-to-clear completion blue dot, subtle active highlight), built-in dual-ring account quota orbs, bottom-section context/speed gauge popover, and mirrored screenshot/voice/add composer actions.\n- **Smooth Bidirectional Drawer Swipes**: Pre-sized off-screen GPU overlay drawers with zero first-frame width reflow, no post-WAAPI ghost transitions, tap-jitter protection, and native CodexHost phone drawer coordination.\n- **Foldable Ergonomics & IME Stability**: Crease-aware dual-pane model picker, three touch-target density presets, centered composer with zero right-edge gap, and visualViewport-pinned flicker-free settings dialogs.",
+          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.0.0"
         }
       ]
     }
