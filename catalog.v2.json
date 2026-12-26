@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T04:56:12.345Z",
+  "generatedAt": "2026-12-26T08:42:46.015Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -166,8 +166,8 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
-      "stars": 0,
-      "downloads": 3,
+      "stars": 1,
+      "downloads": 4,
       "categories": [
         "tools",
         "analytics"
@@ -425,7 +425,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
       "stars": 3,
-      "downloads": 47,
+      "downloads": 48,
       "categories": [
         "workflow",
         "tools",
@@ -560,7 +560,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-text-generator",
       "stars": 2,
-      "downloads": 8,
+      "downloads": 9,
       "categories": [
         "tools",
         "workflow"
@@ -622,7 +622,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 10,
-      "downloads": 157,
+      "downloads": 158,
       "categories": [
         "workflow"
       ],
@@ -700,7 +700,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 964,
+      "downloads": 967,
       "categories": [
         "analytics",
         "interface"
@@ -774,7 +774,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 15,
-      "downloads": 116,
+      "downloads": 118,
       "categories": [
         "tools",
         "workflow"
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 27,
-      "downloads": 1052,
+      "downloads": 1055,
       "categories": [
         "interface",
         "workflow"
@@ -912,8 +912,8 @@
       },
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
-      "stars": 0,
-      "downloads": 113,
+      "stars": 1,
+      "downloads": 114,
       "categories": [
         "appearance",
         "interface"
@@ -965,7 +965,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 5,
-      "downloads": 81,
+      "downloads": 82,
       "categories": [
         "interface",
         "appearance"
@@ -1040,8 +1040,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 22,
-      "downloads": 585,
+      "stars": 23,
+      "downloads": 597,
       "categories": [
         "appearance",
         "interface"
@@ -1117,7 +1117,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 2,
-      "downloads": 63,
+      "downloads": 64,
       "categories": [
         "appearance",
         "interface"
@@ -1401,8 +1401,8 @@
       },
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
-      "stars": 0,
-      "downloads": 1,
+      "stars": 1,
+      "downloads": 7,
       "categories": [
         "interface",
         "workflow",
@@ -1816,7 +1816,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 117,
+      "downloads": 120,
       "categories": [
         "interface",
         "tools"
@@ -1994,7 +1994,7 @@
     },
     {
       "id": "git-workbench",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "name": {
         "en": "Git Workbench",
         "zh-CN": "Git 工作台"
@@ -2015,18 +2015,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/12890aaace38f11480ee2c688fa338794d203e19/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/a208376d92312eccd6b95ba12afac1c9db9e5163/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/12890aaace38f11480ee2c688fa338794d203e19/assets/history.png",
-        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/12890aaace38f11480ee2c688fa338794d203e19/assets/changes.png",
-        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/12890aaace38f11480ee2c688fa338794d203e19/assets/blame.png",
-        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/12890aaace38f11480ee2c688fa338794d203e19/assets/ai-diff.png"
+        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/a208376d92312eccd6b95ba12afac1c9db9e5163/assets/history.png",
+        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/a208376d92312eccd6b95ba12afac1c9db9e5163/assets/changes.png",
+        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/a208376d92312eccd6b95ba12afac1c9db9e5163/assets/blame.png",
+        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/a208376d92312eccd6b95ba12afac1c9db9e5163/assets/ai-diff.png"
       ],
-      "downloadUrl": "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.2/git-workbench-1.0.2.zip",
-      "sha256": "b1204fc66de7ba18d430a24bedf6b8c0d521c11cbbe924c57334c7e414515ccf",
+      "downloadUrl": "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.3/git-workbench-1.0.3.zip",
+      "sha256": "62081d3fbe12136313bece163dc7d5c726824e808a249878ce2ba68482da3f18",
       "slots": [],
       "publishedAt": "2026-12-22T15:33:24Z",
-      "updatedAt": "2026-12-25T01:37:23Z",
+      "updatedAt": "2026-12-26T05:01:38Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2036,6 +2036,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.3",
+          "publishedAt": "2026-12-26T05:01:38Z",
+          "notes": "- **本地变更与提交体验升级**：全新三态勾选文件树（支持平铺/目录切换与右键暂存/丢弃），新增提交消息面板、Amend、历史消息复用、上下拖动分隔线调整高度，以及大列表渲染保护与未跟踪文件（超过 20 个）按需懒加载。\n- **AI 生成提交消息（✨）**：支持配置 OpenAI 兼容接口（含本机免 Key 的 Ollama）一键生成并回填提交消息；未配置时自动降级将提示词填入 CodexHost 对话框。\n- **提交历史与分支操作增强**：优化提交详情与推送预览 UI，在工具栏和分支树展示待推送/待拉取状态；支持提交右键操作（复制 SHA、新建分支、Cherry-Pick、Undo、Revert、Drop）与本地分支右键删除（默认安全 `-d`，可选强制 `-D`）；支持事件驱动自动刷新与可选定时 Fetch。\n- **快捷键**：支持 `Ctrl + Alt + J` 快速展开/收起 Git 工作台。",
+          "url": "https://github.com/Qiu30/codexhost-git-workbench/releases/tag/v1.0.3"
+        },
         {
           "version": "1.0.2",
           "publishedAt": "2026-12-25T01:37:23Z",
@@ -2059,12 +2065,6 @@
           "publishedAt": "2026-12-22T15:08:20Z",
           "notes": "在 CodexHost 插件中心通过 GitHub 导入 `Qiu30/codexhost-git-workbench`，或下载下方的 `git-workbench-0.7.0.zip` 本地安装。请勿使用 GitHub 自动生成的 Source code 压缩包。\n\n### 本次更新\n\n- 点击会话改动卡片里的文件名或打开按钮，即可在底部工作台按轮次查看 AI 改动。可在工作台设置里选择是否自动展开或最大化。\n- 远程会话也能查看本轮 AI 改动。提交历史、本地变更和 Blame 仍只适用于本地仓库。\n- 在本地变更或历史提交的并排 Diff 中开启 Blame，可同时查看两侧的作者和日期。悬停查看提交摘要，点击标注可跳转到对应提交。\n- 加快 Diff 切换，减少窗口重新获得焦点时的重复刷新。内容未变时保留当前预览和 Blame，长提交列表与文件树滚动时复用已有行。\n\n本地 Git 预览需要支持 `git cat-file --batch-command -z` 的 Git 版本。\n\nSHA-256 `caeb096ec325e1b1434631b3caec0e059a9e6328c9eaa8300368a3005b7406d7`",
           "url": "https://github.com/Qiu30/codexhost-git-workbench/releases/tag/v0.7.0"
-        },
-        {
-          "version": "0.5.0",
-          "publishedAt": "2026-12-22T11:29:39Z",
-          "notes": "在 CodexHost 插件中心通过 GitHub 导入 Qiu30/codexhost-git-workbench，或下载下方的 git-workbench-0.5.0.zip 进行本地安装。请勿使用 Source code 压缩包。\n\n- 在底部工具栏或分支右键菜单中创建、切换分支，支持检出远程跟踪分支。\n- 支持 Fetch、仅快进的 Pull、Push 和首次发布分支。点击 ↑ / ↓ 可筛选待推送和待拉取的提交。\n- 推送前可逐条查看提交及变更文件。分支已分叉时停止快进，不自动合并或变基。\n- 提交历史、本地变更和 Diff 共用紧凑文件树，窄栏自动缩略长路径，悬停可查看完整路径。\n\nSHA-256 `9ffc3df6aa894c2ce29fd27aa845df78dae1e94ff85e5b93899c1d27d4552684`",
-          "url": "https://github.com/Qiu30/codexhost-git-workbench/releases/tag/v0.5.0"
         }
       ]
     },
@@ -2086,7 +2086,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 1,
-      "downloads": 160,
+      "downloads": 161,
       "categories": [
         "appearance",
         "interface"
@@ -2241,7 +2241,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 3,
-      "downloads": 39,
+      "downloads": 40,
       "categories": [
         "analytics",
         "interface"
@@ -2292,7 +2292,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 33,
+      "downloads": 34,
       "categories": [
         "workflow",
         "tools",
@@ -2370,7 +2370,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 220,
+      "downloads": 224,
       "categories": [
         "workflow",
         "tools"
@@ -2448,7 +2448,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 40,
-      "downloads": 1153,
+      "downloads": 1161,
       "categories": [
         "workflow",
         "tools",
@@ -2529,7 +2529,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 165,
+      "downloads": 166,
       "categories": [
         "appearance",
         "interface",
@@ -2664,7 +2664,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 1,
-      "downloads": 37,
+      "downloads": 39,
       "categories": [
         "interface"
       ],
@@ -2778,7 +2778,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 6,
-      "downloads": 84,
+      "downloads": 86,
       "categories": [
         "tools",
         "integrations"
@@ -2931,7 +2931,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 13,
-      "downloads": 294,
+      "downloads": 295,
       "categories": [
         "integrations",
         "tools"
@@ -3008,7 +3008,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 21,
-      "downloads": 1026,
+      "downloads": 1033,
       "categories": [
         "integrations",
         "tools",
@@ -3153,7 +3153,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 18,
-      "downloads": 772,
+      "downloads": 777,
       "categories": [
         "interface"
       ],
@@ -3230,7 +3230,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 7,
-      "downloads": 85,
+      "downloads": 89,
       "categories": [
         "workflow",
         "tools",
@@ -3307,7 +3307,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/openconnector",
       "stars": 1,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "tools",
         "integrations"
@@ -3575,7 +3575,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 15,
-      "downloads": 386,
+      "downloads": 388,
       "categories": [
         "appearance",
         "interface",
@@ -3659,7 +3659,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 9,
-      "downloads": 53,
+      "downloads": 55,
       "categories": [
         "workflow"
       ],
@@ -3719,7 +3719,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 16,
-      "downloads": 397,
+      "downloads": 404,
       "categories": [
         "workflow",
         "tools"
@@ -3857,7 +3857,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 6,
-      "downloads": 340,
+      "downloads": 341,
       "categories": [
         "tools",
         "workflow"
@@ -3991,7 +3991,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 33,
+      "downloads": 34,
       "categories": [
         "workflow"
       ],
@@ -4209,7 +4209,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 17,
-      "downloads": 793,
+      "downloads": 795,
       "categories": [
         "workflow",
         "interface"
@@ -4289,7 +4289,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 1,
-      "downloads": 4,
+      "downloads": 6,
       "categories": [
         "appearance",
         "interface"
@@ -4407,7 +4407,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 53,
-      "downloads": 11573,
+      "downloads": 11611,
       "categories": [
         "interface",
         "workflow"
@@ -4490,7 +4490,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 27,
-      "downloads": 24559,
+      "downloads": 24678,
       "categories": [
         "interface",
         "workflow"
@@ -4565,7 +4565,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 30,
-      "downloads": 770,
+      "downloads": 777,
       "categories": [
         "tools",
         "workflow"
@@ -4779,7 +4779,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 24,
-      "downloads": 1266,
+      "downloads": 1267,
       "categories": [
         "workflow",
         "tools"
@@ -5076,7 +5076,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 4,
-      "downloads": 21,
+      "downloads": 22,
       "categories": [
         "tools",
         "integrations",
