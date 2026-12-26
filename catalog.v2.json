@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T21:40:52.354Z",
+  "generatedAt": "2026-12-26T01:51:02.462Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -151,7 +151,7 @@
     },
     {
       "id": "agent-doctor",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "name": {
         "en": "Agent Doctor",
         "zh-CN": "运行诊断"
@@ -161,30 +161,30 @@
         "zh-CN": "集中查看多个 Agent 的运行状态。遇到待审批、断线、连续重试或长时间无进展时收到提醒，查看执行时间线并复制恢复上下文。"
       },
       "details": {
-        "en": "Which task needs approval? Did the file edit finish before the model started retrying? Agent Doctor helps you check progress before deciding what to run again.\n\n### Monitor several agents\nOpen Run Monitor in the sidebar. Select Waiting for questions and approvals or Issues for reported problems. Search by title and combine folder, agent and duration filters. Select a row to open the conversation and its diagnostic drawer. An inactive session does not prove delivery.\n\n### Get proactive alerts\nAlerts are on by default even with the panel closed. Cards flag pending input, three consecutive model retries or a disconnect or reconnect lasting 30 seconds during an active turn. Inactivity requires two checks beyond 90 seconds for general activity, three minutes for tools or ten minutes for terminal commands. Planned waits are excluded. Disable alerts in the installed plugin settings.\n\n### Inspect the latest turn\nClick the pulse icon below the composer to see the connection, elapsed time, tool calls, results and retries. Filter colored events by system context, user input, tools, AI output or run events. Expand multiple entries independently or toggle all matching details. Preview Markdown and inspect both tool input and output from either entry when available. Shell commands, working directories and output appear separately. Code retains indentation and line breaks. In Codex, System context shows available local instructions, project rules, environment and turn configuration. Session-start entries are labeled separately. Undisclosed server prompts are unavailable. Select the error count for tool issues. The diagnostic summary omits messages, commands, paths and raw errors.\n\n### Prepare a handoff\nChoose View snapshot from a card or the drawer. Check returned, failed and pending tools. Optionally include the request and filenames, edit sensitive text and copy the handoff. Verify the original task and artifacts before continuing. The plugin never resubmits tasks, changes models or restarts services.\n\n### Compatibility and privacy\nFor the standalone CodexHost app and CH Web. No official Codex Desktop injection. Reads session state and relevant latest turns from the current Host. While the drawer is open, a read-only plugin backend checks the matching local Codex log. No third-party uploads. Snapshots stay in window memory. Local deduplication keys are used for up to 24 hours. Background banners use existing app permissions. Hidden tabs, closed apps and sleeping devices can miss alerts. Screenshots use simulated tasks.",
-        "zh-CN": "同时跑着几个任务，哪一个在等你确认？周报已经写入文件，模型却开始重试，还需要从头再做吗？运行诊断帮你找到需要介入的会话，核对最后一步，再决定如何继续。\n\n### 在侧栏看所有任务\n打开「运行监控」，点「待处理」找出需要审批或回答的会话，点「异常」查看断线、交互失败或 Agent 不可用的会话。可以搜索标题，按目录、Agent 和运行时长组合筛选。点一行进入原会话并自动打开运行诊断。「未运行」不代表交付完成。\n\n### 需要你时主动提醒\n默认开启，关闭监控面板后仍会检查。待审批、待回答、模型连续重试至少 3 次，或运行中断线、重连持续 30 秒时，窗口内会出现提醒卡片。普通任务 90 秒、一般工具 3 分钟、终端命令 10 分钟没有可见进展，连续两次检查确认后才提醒。计划休眠不触发这类提醒。可在「插件 → 已安装 → 运行诊断」关闭主动提醒。\n\n### 查清最后一步\n在会话输入框下方点脉搏图标。按颜色筛选最近一轮的系统注入、用户输入、工具调用、AI 输出和运行事件。节点默认收起，可同时展开多条，或一键展开、收起当前筛选的详情。点调用或返回都能查看工具输入和输出。正文支持 Markdown 预览。终端命令、工作目录和输出分开展示，代码保留缩进和换行。在 Codex 会话中点「系统注入」，可核对本机记录的基础指令、开发者指令、项目规则、环境信息和本轮运行配置。会话开始时的记录单独标注，服务端未公开的提示词无法查看。点异常次数可筛选失败记录。遇到限流等明确错误时可查看建议。复制诊断摘要会省略消息正文、命令、路径和原始报错。\n\n### 从中断处继续\n点提醒或诊断抽屉里的「查看现场」，核对最近正常返回、异常和仍未返回的操作。可选择「补入本轮需求和文件名」，在本地编辑、删去敏感内容，再点「复制恢复上下文」。先确认原任务是否还在运行，核对文件和发布回执，避免重复执行。插件不会替你重发任务、切换模型或重启服务。\n\n### 适用范围与隐私\n支持独立 CodexHost 客户端和 CH Web，无官方 Codex Desktop 注入入口。通过当前 Host 读取会话状态和最近一轮记录。打开诊断抽屉时，插件后端只读核对本机对应的 Codex 会话，不向第三方上传。异常现场仅存于当前窗口内存，提醒去重标识在本机最多使用 24 小时。客户端后台横幅沿用已有通知权限，浏览器标签页隐藏、应用退出或设备休眠时无法保证提醒。截图使用模拟任务。"
+        "en": "Which task needs approval? Did the file edit finish before the model started retrying? Agent Doctor helps you check progress before deciding what to run again.\n\n### Monitor several agents\nOpen Run Monitor in the sidebar. Select Waiting for questions and approvals or Issues for reported problems. Search by title and combine folder, agent and duration filters. Select a row to open the conversation and its diagnostic drawer. An inactive session does not prove delivery.\n\n### Get proactive alerts\nAlerts are on by default even with the panel closed. Cards flag pending input, three consecutive model retries or a disconnect or reconnect lasting 30 seconds during an active turn. Inactivity requires two checks beyond 90 seconds for general activity, three minutes for tools or ten minutes for terminal commands. Planned waits are excluded. Disable alerts in the installed plugin settings.\n\n### Inspect the latest turn\nClick the pulse icon below the composer to see the connection, elapsed time, tool calls, results and retries. Filter colored events by system context, user input, tools, AI output or run events. Expand multiple entries independently or toggle all matching details. Preview Markdown and inspect both tool input and output from either entry when available. Shell commands, working directories and output appear separately. Code retains indentation and line breaks. In Codex, System context shows available local instructions, project rules, environment and turn configuration. Session-start entries are labeled separately. Undisclosed server prompts are unavailable. Use the download icon to export all turns to Excel, oldest first. Check messages, tool data and local instructions for sensitive information before sharing. Select the error count for tool issues. The diagnostic summary omits messages, commands, paths and raw errors.\n\n### Prepare a handoff\nChoose View snapshot from a card or the drawer. Check returned, failed and pending tools. Optionally include the request and filenames, edit sensitive text and copy the handoff. Verify the original task and artifacts before continuing. The plugin never resubmits tasks, changes models or restarts services.\n\n### Compatibility and privacy\nFor the standalone CodexHost app and CH Web. No official Codex Desktop injection. Reads session state and relevant latest turns from the current Host. Exporting reads the selected conversation’s full history. While the drawer is open, a read-only plugin backend checks the matching local Codex log. No third-party uploads. Snapshots stay in window memory. Local deduplication keys are used for up to 24 hours. Background banners use existing app permissions. Hidden tabs, closed apps and sleeping devices can miss alerts. Screenshots use simulated tasks.",
+        "zh-CN": "同时跑着几个任务，哪一个在等你确认？周报已经写入文件，模型却开始重试，还需要从头再做吗？运行诊断帮你找到需要介入的会话，核对最后一步，再决定如何继续。\n\n### 在侧栏看所有任务\n打开「运行监控」，点「待处理」找出需要审批或回答的会话，点「异常」查看断线、交互失败或 Agent 不可用的会话。可以搜索标题，按目录、Agent 和运行时长组合筛选。点一行进入原会话并自动打开运行诊断。「未运行」不代表交付完成。\n\n### 需要你时主动提醒\n默认开启，关闭监控面板后仍会检查。待审批、待回答、模型连续重试至少 3 次，或运行中断线、重连持续 30 秒时，窗口内会出现提醒卡片。普通任务 90 秒、一般工具 3 分钟、终端命令 10 分钟没有可见进展，连续两次检查确认后才提醒。计划休眠不触发这类提醒。可在「插件 → 已安装 → 运行诊断」关闭主动提醒。\n\n### 查清最后一步\n在会话输入框下方点脉搏图标。按颜色筛选最近一轮的系统注入、用户输入、工具调用、AI 输出和运行事件。节点默认收起，可同时展开多条，或一键展开、收起当前筛选的详情。点调用或返回都能查看工具输入和输出。正文支持 Markdown 预览。终端命令、工作目录和输出分开展示，代码保留缩进和换行。在 Codex 会话中点「系统注入」，可核对本机记录的基础指令、开发者指令、项目规则、环境信息和本轮运行配置。会话开始时的记录单独标注，服务端未公开的提示词无法查看。点时间线旁的下载图标，将整个会话的所有轮次按从早到晚导出为 Excel。表格包含本机可见的输入、输出和指令，分享前请检查敏感信息。点异常次数可筛选失败记录。遇到限流等明确错误时可查看建议。复制诊断摘要会省略消息正文、命令、路径和原始报错。\n\n### 从中断处继续\n点提醒或诊断抽屉里的「查看现场」，核对最近正常返回、异常和仍未返回的操作。可选择「补入本轮需求和文件名」，在本地编辑、删去敏感内容，再点「复制恢复上下文」。先确认原任务是否还在运行，核对文件和发布回执，避免重复执行。插件不会替你重发任务、切换模型或重启服务。\n\n### 适用范围与隐私\n支持独立 CodexHost 客户端和 CH Web，无官方 Codex Desktop 注入入口。通过当前 Host 读取会话状态和最近一轮记录，点击下载后读取当前会话的历史轮次。打开诊断抽屉时，插件后端只读核对本机对应的 Codex 会话，不向第三方上传。异常现场仅存于当前窗口内存，提醒去重标识在本机最多使用 24 小时。客户端后台横幅沿用已有通知权限，浏览器标签页隐藏、应用退出或设备休眠时无法保证提醒。截图使用模拟任务。"
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "tools",
         "analytics"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.8.0/icon.png",
+      "icon": "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.9.0/icon.png",
       "screenshots": [
-        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.8.0/monitor.png",
-        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.8.0/alert.png",
-        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.8.0/diagnosis.png",
-        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.8.0/recovery.png"
+        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.9.0/monitor.png",
+        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.9.0/alert.png",
+        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.9.0/diagnosis.png",
+        "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.9.0/recovery.png"
       ],
-      "downloadUrl": "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.8.0/agent-doctor-v0.8.0.zip",
-      "sha256": "ac32fd1d7209ced6662dc7371b2dc4b68858f712b7e227544b0a022bdd057b70",
+      "downloadUrl": "https://github.com/zxd-666/codexhost-agent-doctor/releases/download/v0.9.0/agent-doctor-v0.9.0.zip",
+      "sha256": "595f38896ca4f7eed49b3da871fbf677eb7980875f5fe34a87beb84919662693",
       "slots": [],
       "publishedAt": "2026-12-24T16:51:18Z",
-      "updatedAt": "2026-12-25T18:05:34Z",
+      "updatedAt": "2026-12-25T23:19:29Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -194,6 +194,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.9.0",
+          "publishedAt": "2026-12-25T23:19:29Z",
+          "notes": "在「运行诊断」里点击「执行时间线」旁的下载图标，即可把当前会话的所有轮次导出为 Excel 表格（.xlsx）。适用于独立 CodexHost 客户端和 CH Web。\n\n- **从早到晚查看**　按本地时间升序排列，同一时间的节点保留执行顺序。导出自动读取更早的记录，不受筛选、折叠或当前显示条数影响。\n- **按轮次核对**　表格包含序号、轮次、本地时间、类别、节点、工具名称、内容和备注。类别用颜色区分，表头固定，支持筛选。同一轮的工具调用和返回使用相同编号。\n- **长内容与附件**　超长文本分行保留，图片用占位文字表示。无法取得完整工具结果或匹配本机指令时，备注会说明。\n\n**分享前请检查敏感内容。** 导出文件会包含用户输入、AI 输出、工具参数与返回，以及本机可读取的指令。表格在本地生成，插件不会上传到第三方。\n\n可在市场同步后更新，或下载 `agent-doctor-v0.9.0.zip` 并在插件中心导入。[使用说明](https://github.com/zxd-666/codexhost-agent-doctor#readme)",
+          "url": "https://github.com/zxd-666/codexhost-agent-doctor/releases/tag/v0.9.0"
+        },
         {
           "version": "0.8.0",
           "publishedAt": "2026-12-25T18:05:34Z",
@@ -341,7 +347,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 10,
-      "downloads": 413,
+      "downloads": 414,
       "categories": [
         "workflow",
         "tools"
@@ -500,7 +506,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 5,
-      "downloads": 24,
+      "downloads": 25,
       "categories": [
         "interface",
         "workflow"
@@ -616,7 +622,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 10,
-      "downloads": 156,
+      "downloads": 157,
       "categories": [
         "workflow"
       ],
@@ -694,7 +700,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 961,
+      "downloads": 964,
       "categories": [
         "analytics",
         "interface"
@@ -768,7 +774,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 15,
-      "downloads": 115,
+      "downloads": 116,
       "categories": [
         "tools",
         "workflow"
@@ -828,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 27,
-      "downloads": 1045,
+      "downloads": 1049,
       "categories": [
         "interface",
         "workflow"
@@ -907,7 +913,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 0,
-      "downloads": 112,
+      "downloads": 113,
       "categories": [
         "appearance",
         "interface"
@@ -1034,8 +1040,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 21,
-      "downloads": 575,
+      "stars": 22,
+      "downloads": 579,
       "categories": [
         "appearance",
         "interface"
@@ -1326,7 +1332,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 195,
+      "downloads": 196,
       "categories": [
         "appearance",
         "interface"
@@ -1573,7 +1579,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 4,
-      "downloads": 86,
+      "downloads": 87,
       "categories": [
         "workflow",
         "tools"
@@ -1644,7 +1650,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-dual-session",
       "stars": 6,
-      "downloads": 66,
+      "downloads": 67,
       "categories": [
         "interface",
         "workflow"
@@ -1808,7 +1814,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 112,
+      "downloads": 116,
       "categories": [
         "interface",
         "tools"
@@ -2233,7 +2239,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 3,
-      "downloads": 37,
+      "downloads": 38,
       "categories": [
         "analytics",
         "interface"
@@ -2284,7 +2290,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 32,
+      "downloads": 33,
       "categories": [
         "workflow",
         "tools",
@@ -2362,7 +2368,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 217,
+      "downloads": 218,
       "categories": [
         "workflow",
         "tools"
@@ -2440,7 +2446,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 40,
-      "downloads": 1142,
+      "downloads": 1148,
       "categories": [
         "workflow",
         "tools",
@@ -2770,7 +2776,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 6,
-      "downloads": 83,
+      "downloads": 84,
       "categories": [
         "tools",
         "integrations"
@@ -3000,7 +3006,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 21,
-      "downloads": 1015,
+      "downloads": 1021,
       "categories": [
         "integrations",
         "tools",
@@ -3145,7 +3151,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 18,
-      "downloads": 765,
+      "downloads": 769,
       "categories": [
         "interface"
       ],
@@ -3222,7 +3228,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 7,
-      "downloads": 81,
+      "downloads": 83,
       "categories": [
         "workflow",
         "tools",
@@ -3348,7 +3354,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 6,
-      "downloads": 136,
+      "downloads": 137,
       "categories": [
         "appearance",
         "workflow",
@@ -3429,7 +3435,7 @@
       "author": "Paiven · dooublemai-boop",
       "repository": "https://github.com/paiwoo/codexhost-task-pet",
       "stars": 1,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "appearance",
         "workflow",
@@ -3567,7 +3573,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 15,
-      "downloads": 384,
+      "downloads": 386,
       "categories": [
         "appearance",
         "interface",
@@ -3651,7 +3657,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 9,
-      "downloads": 51,
+      "downloads": 52,
       "categories": [
         "workflow"
       ],
@@ -3711,7 +3717,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 16,
-      "downloads": 393,
+      "downloads": 397,
       "categories": [
         "workflow",
         "tools"
@@ -3772,7 +3778,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 6,
-      "downloads": 214,
+      "downloads": 215,
       "categories": [
         "workflow",
         "tools"
@@ -3983,7 +3989,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 30,
+      "downloads": 32,
       "categories": [
         "workflow"
       ],
@@ -4201,7 +4207,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 17,
-      "downloads": 791,
+      "downloads": 792,
       "categories": [
         "workflow",
         "interface"
@@ -4281,7 +4287,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 1,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "appearance",
         "interface"
@@ -4399,7 +4405,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 53,
-      "downloads": 11500,
+      "downloads": 11541,
       "categories": [
         "interface",
         "workflow"
@@ -4482,7 +4488,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 27,
-      "downloads": 24218,
+      "downloads": 24428,
       "categories": [
         "interface",
         "workflow"
@@ -4557,7 +4563,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 30,
-      "downloads": 761,
+      "downloads": 766,
       "categories": [
         "tools",
         "workflow"
@@ -4691,7 +4697,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 3,
-      "downloads": 37,
+      "downloads": 38,
       "categories": [
         "workflow",
         "tools"
@@ -4771,7 +4777,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 24,
-      "downloads": 1262,
+      "downloads": 1266,
       "categories": [
         "workflow",
         "tools"
@@ -4847,7 +4853,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
       "stars": 2,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "workflow",
         "tools"
@@ -5068,7 +5074,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 4,
-      "downloads": 20,
+      "downloads": 21,
       "categories": [
         "tools",
         "integrations",
