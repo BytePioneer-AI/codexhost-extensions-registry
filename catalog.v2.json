@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T01:51:02.462Z",
+  "generatedAt": "2026-12-26T04:56:12.345Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 27,
-      "downloads": 1049,
+      "downloads": 1052,
       "categories": [
         "interface",
         "workflow"
@@ -965,7 +965,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 5,
-      "downloads": 80,
+      "downloads": 81,
       "categories": [
         "interface",
         "appearance"
@@ -1041,7 +1041,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 22,
-      "downloads": 579,
+      "downloads": 585,
       "categories": [
         "appearance",
         "interface"
@@ -1332,7 +1332,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 196,
+      "downloads": 197,
       "categories": [
         "appearance",
         "interface"
@@ -1432,7 +1432,9 @@
           "notes": "Initial public GitHub release of **CodexHost Infinite Canvas (无限画布)** v0.7.10.\n\n### Highlights\n- Free 2D Infinite Canvas + customizable Split-Screen Grid (presets & custom 1–4 × 1–5 grids with draggable splitters and multi-page horizontal scroll).\n- Live embedded CodexHost sessions with shared bottom/floating composer dock, focus isolation, independent unsent drafts, and native menu/model-picker stacking.\n- Temporary side-by-side file reading view, quick session jump popover, adjustable font size (Aa), and mobile responsive layout.\n- Regions, Collections, Sticky Notes, read-only File Preview cards, delegation edges, minimap, PNG export, and configurable warm-pool / staggered-boot controls.\n\n### Install\n- In CodexHost **Extensions / 插件中心**, choose **Install from GitHub** and enter \\linxbxxh/codexhost-infinite-canvas\\, or import \\codexhost-infinite-canvas-0.7.10.zip\\ directly.",
           "url": "https://github.com/linxbxxh/codexhost-infinite-canvas/releases/tag/v0.7.10"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 6
     },
     {
       "id": "codexhost-prompt-enhancer",
@@ -1814,7 +1816,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 116,
+      "downloads": 117,
       "categories": [
         "interface",
         "tools"
@@ -2239,7 +2241,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 3,
-      "downloads": 38,
+      "downloads": 39,
       "categories": [
         "analytics",
         "interface"
@@ -2368,7 +2370,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 218,
+      "downloads": 220,
       "categories": [
         "workflow",
         "tools"
@@ -2446,7 +2448,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 40,
-      "downloads": 1148,
+      "downloads": 1153,
       "categories": [
         "workflow",
         "tools",
@@ -2662,7 +2664,7 @@
       "author": "BeiLuoqu",
       "repository": "https://github.com/BeiLuoqu/codexhost-intelligence-picker",
       "stars": 1,
-      "downloads": 36,
+      "downloads": 37,
       "categories": [
         "interface"
       ],
@@ -2849,7 +2851,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 79,
+      "downloads": 80,
       "categories": [
         "integrations",
         "tools",
@@ -3006,7 +3008,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 21,
-      "downloads": 1021,
+      "downloads": 1026,
       "categories": [
         "integrations",
         "tools",
@@ -3151,7 +3153,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 18,
-      "downloads": 769,
+      "downloads": 772,
       "categories": [
         "interface"
       ],
@@ -3228,7 +3230,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 7,
-      "downloads": 83,
+      "downloads": 85,
       "categories": [
         "workflow",
         "tools",
@@ -3657,7 +3659,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 9,
-      "downloads": 52,
+      "downloads": 53,
       "categories": [
         "workflow"
       ],
@@ -3989,7 +3991,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 32,
+      "downloads": 33,
       "categories": [
         "workflow"
       ],
@@ -4207,7 +4209,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 17,
-      "downloads": 792,
+      "downloads": 793,
       "categories": [
         "workflow",
         "interface"
@@ -4405,7 +4407,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 53,
-      "downloads": 11541,
+      "downloads": 11573,
       "categories": [
         "interface",
         "workflow"
@@ -4488,7 +4490,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 27,
-      "downloads": 24428,
+      "downloads": 24559,
       "categories": [
         "interface",
         "workflow"
@@ -4563,7 +4565,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 30,
-      "downloads": 766,
+      "downloads": 770,
       "categories": [
         "tools",
         "workflow"
@@ -4697,7 +4699,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 3,
-      "downloads": 38,
+      "downloads": 39,
       "categories": [
         "workflow",
         "tools"
@@ -5000,7 +5002,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 6,
-      "downloads": 238,
+      "downloads": 239,
       "categories": [
         "appearance",
         "interface"
