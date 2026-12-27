@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T09:30:26.166Z",
+  "generatedAt": "2026-12-27T16:41:07.537Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -700,7 +700,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 975,
+      "downloads": 978,
       "categories": [
         "analytics",
         "interface"
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 29,
-      "downloads": 1068,
+      "downloads": 1069,
       "categories": [
         "interface",
         "workflow"
@@ -1040,8 +1040,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 24,
-      "downloads": 630,
+      "stars": 25,
+      "downloads": 634,
       "categories": [
         "appearance",
         "interface"
@@ -1402,7 +1402,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 3,
-      "downloads": 21,
+      "downloads": 22,
       "categories": [
         "interface",
         "workflow",
@@ -1520,7 +1520,7 @@
       "author": "Daymark contributors",
       "repository": "https://github.com/World-controller/daymark-calendar",
       "stars": 1,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "workflow",
         "integrations"
@@ -1816,7 +1816,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 128,
+      "downloads": 129,
       "categories": [
         "interface",
         "tools"
@@ -2086,7 +2086,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 1,
-      "downloads": 161,
+      "downloads": 162,
       "categories": [
         "appearance",
         "interface"
@@ -2167,7 +2167,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 39,
+      "downloads": 40,
       "categories": [
         "integrations",
         "workflow",
@@ -2370,7 +2370,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 229,
+      "downloads": 230,
       "categories": [
         "workflow",
         "tools"
@@ -2448,7 +2448,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 40,
-      "downloads": 1186,
+      "downloads": 1191,
       "categories": [
         "workflow",
         "tools",
@@ -2778,7 +2778,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 6,
-      "downloads": 87,
+      "downloads": 88,
       "categories": [
         "tools",
         "integrations"
@@ -2931,7 +2931,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 13,
-      "downloads": 296,
+      "downloads": 298,
       "categories": [
         "integrations",
         "tools"
@@ -3008,7 +3008,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 23,
-      "downloads": 1058,
+      "downloads": 1060,
       "categories": [
         "integrations",
         "tools",
@@ -3153,7 +3153,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 20,
-      "downloads": 791,
+      "downloads": 793,
       "categories": [
         "interface"
       ],
@@ -3230,7 +3230,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 7,
-      "downloads": 97,
+      "downloads": 98,
       "categories": [
         "workflow",
         "tools",
@@ -3659,7 +3659,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 9,
-      "downloads": 62,
+      "downloads": 65,
       "categories": [
         "workflow"
       ],
@@ -3719,7 +3719,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 18,
-      "downloads": 418,
+      "downloads": 422,
       "categories": [
         "workflow",
         "tools"
@@ -3857,7 +3857,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 6,
-      "downloads": 342,
+      "downloads": 343,
       "categories": [
         "tools",
         "workflow"
@@ -3991,7 +3991,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 42,
+      "downloads": 45,
       "categories": [
         "workflow"
       ],
@@ -4295,7 +4295,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 1,
-      "downloads": 8,
+      "downloads": 9,
       "categories": [
         "appearance",
         "interface"
@@ -4413,7 +4413,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 54,
-      "downloads": 11740,
+      "downloads": 11769,
       "categories": [
         "interface",
         "workflow"
@@ -4495,8 +4495,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 29,
-      "downloads": 25525,
+      "stars": 31,
+      "downloads": 25746,
       "categories": [
         "interface",
         "workflow"
@@ -4570,8 +4570,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 31,
-      "downloads": 785,
+      "stars": 33,
+      "downloads": 793,
       "categories": [
         "tools",
         "workflow"
@@ -4705,7 +4705,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 3,
-      "downloads": 41,
+      "downloads": 42,
       "categories": [
         "workflow",
         "tools"
@@ -4785,7 +4785,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 24,
-      "downloads": 1276,
+      "downloads": 1280,
       "categories": [
         "workflow",
         "tools"
@@ -4927,7 +4927,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-museion",
       "stars": 3,
-      "downloads": 42,
+      "downloads": 43,
       "categories": [
         "workflow",
         "tools"
@@ -5082,7 +5082,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 4,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "tools",
         "integrations",
@@ -5132,7 +5132,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 6,
-      "downloads": 98,
+      "downloads": 99,
       "categories": [
         "tools",
         "workflow"
@@ -5222,7 +5222,7 @@
     },
     {
       "id": "wide-fold-ux",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "name": {
         "en": "Wide Fold UX · DSH Mist Glass",
         "zh-CN": "阔折叠屏原生布局（DSH 雾蓝玻璃）"
@@ -5242,16 +5242,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.1/icon.png",
+      "icon": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.2/icon.png",
       "screenshots": [
-        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.1/screenshot-inner-landscape.jpg",
-        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.1/screenshot-outer-portrait.jpg"
+        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.2/screenshot-inner-landscape.jpg",
+        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.2/screenshot-outer-portrait.jpg"
       ],
-      "downloadUrl": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.1/wide-fold-ux.zip",
-      "sha256": "17c8719b4168ba3a44edf19daf608654a7b9ff76720dfc7ffefd6e4e8970ef8d",
+      "downloadUrl": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.2/wide-fold-ux.zip",
+      "sha256": "c4799abd7ec4431abd354994cbdeeaf48756802abcee200fa11f3171440730f3",
       "slots": [],
       "publishedAt": "2026-12-26T11:41:00Z",
-      "updatedAt": "2026-12-26T14:16:25Z",
+      "updatedAt": "2026-12-27T14:59:29Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -5260,6 +5260,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.2",
+          "publishedAt": "2026-12-27T14:59:29Z",
+          "notes": "## Wide Fold UX v1.1.2 · CodexHost 0.64.0 Compatibility\n\n- **Full CodexHost 0.64.0 CSS Module Compatibility** (backward-compatible with 0.62.x):\n  - Updated selectors for sidebar shell (`_6lxy2_`), session list (`_5ysh_`), session rows (`_tpp8r_`), conversation scroll/to-bottom (`_w9rso_`), segmented host filter tabs (`_vv7vf_`), menu portal (`_1o6ec_`), screenshot trigger (`_w53x0_`), and voice trigger (`_xtmb3_`).\n  - Fixes invisible white-on-white \"New Session\" button text, vertically stacked 5-item shortcut dock, host filter pill styling, and menu portal clamping on CodexHost 0.64.0.\n- **Fixed Live Metrics Dock Replacement Detection**:\n  - In CodexHost 0.64.0+, `[data-composer-dock]` lives inside `_dockSurface_` (a sibling of `_cardStack_`). Added `dockParent` observation in `composerPathObserver` so Duo rail stats always update immediately when React replaces the dock.\n- **New UI Polish & Spacing**:\n  - Styled the new 0.64.0 hero workspace top rail (`[data-composer-top-bar]`) with matching Mist Glass surface and hairline border.\n  - Scoped Mist Glass \"New Session\" white text safely to expanded redesigned sidebar pills, centered the pill label cleanly, and recalibrated `virtual-spacer` trim (`-22px`) to preserve the `12px` bottom gap.\n- **Verified**: All **17/17** Playwright regression suites passing against CodexHost 0.64.0.",
+          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.1.2"
+        },
         {
           "version": "1.1.1",
           "publishedAt": "2026-12-26T14:16:25Z",
@@ -5283,12 +5289,6 @@
           "publishedAt": "2026-12-26T11:12:17Z",
           "notes": "## Wide Fold UX v1.0.2\n\n- Replaced layout preview images with real-device screenshots captured on **Xiaomi 18 Fold** (inner unfolded landscape & outer portrait).",
           "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.0.2"
-        },
-        {
-          "version": "1.0.1",
-          "publishedAt": "2026-12-26T11:04:21Z",
-          "notes": "## Wide Fold UX v1.0.1\n\n- Added 3 marketplace & README layout screenshots (inner landscape, live context/speed popover, and dark outer portrait).\n- Added real-device testing notes for **Xiaomi 18 Fold** across outer portrait and inner unfolded landscape postures.",
-          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.0.1"
         }
       ]
     }
