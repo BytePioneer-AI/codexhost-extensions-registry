@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T23:06:49.452Z",
+  "generatedAt": "2026-12-27T02:37:19.793Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -20,7 +20,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail",
       "stars": 2,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "integrations",
         "workflow",
@@ -167,7 +167,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
       "stars": 1,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "tools",
         "analytics"
@@ -232,7 +232,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 5,
-      "downloads": 34,
+      "downloads": 35,
       "categories": [
         "tools",
         "analytics"
@@ -283,7 +283,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 3,
-      "downloads": 56,
+      "downloads": 57,
       "categories": [
         "workflow",
         "tools",
@@ -425,7 +425,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-background-shells",
       "stars": 3,
-      "downloads": 48,
+      "downloads": 49,
       "categories": [
         "workflow",
         "tools",
@@ -560,7 +560,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-text-generator",
       "stars": 2,
-      "downloads": 10,
+      "downloads": 11,
       "categories": [
         "tools",
         "workflow"
@@ -700,7 +700,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 972,
+      "downloads": 973,
       "categories": [
         "analytics",
         "interface"
@@ -1041,7 +1041,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 24,
-      "downloads": 616,
+      "downloads": 619,
       "categories": [
         "appearance",
         "interface"
@@ -1402,7 +1402,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 3,
-      "downloads": 16,
+      "downloads": 18,
       "categories": [
         "interface",
         "workflow",
@@ -1816,7 +1816,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 124,
+      "downloads": 126,
       "categories": [
         "interface",
         "tools"
@@ -2370,7 +2370,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 227,
+      "downloads": 228,
       "categories": [
         "workflow",
         "tools"
@@ -2608,8 +2608,8 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
-      "stars": 12,
-      "downloads": 104,
+      "stars": 13,
+      "downloads": 105,
       "categories": [
         "tools",
         "workflow"
@@ -2778,7 +2778,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 6,
-      "downloads": 86,
+      "downloads": 87,
       "categories": [
         "tools",
         "integrations"
@@ -3007,8 +3007,8 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 22,
-      "downloads": 1052,
+      "stars": 23,
+      "downloads": 1053,
       "categories": [
         "integrations",
         "tools",
@@ -3230,7 +3230,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 7,
-      "downloads": 92,
+      "downloads": 93,
       "categories": [
         "workflow",
         "tools",
@@ -3719,7 +3719,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 18,
-      "downloads": 413,
+      "downloads": 414,
       "categories": [
         "workflow",
         "tools"
@@ -3780,7 +3780,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 6,
-      "downloads": 215,
+      "downloads": 216,
       "categories": [
         "workflow",
         "tools"
@@ -3975,7 +3975,7 @@
     },
     {
       "id": "relay-baton",
-      "version": "0.3.2",
+      "version": "0.4.0",
       "name": {
         "en": "Relay Baton",
         "zh-CN": "接力棒"
@@ -3985,29 +3985,29 @@
         "zh-CN": "智能体额度用尽时，将任务交给另一个会话继续。"
       },
       "details": {
-        "en": "### What it does\n\nWhen an agent runs out of quota in the middle of a task, Relay Baton opens a new session with the next agent on your list and hands the task over. The new session carries on in the same folder.\n\n### How it works\n\n- It samples your running conversations about every 20 seconds and looks for a failed turn.\n- It decides whether the failure was a quota failure. Other failures are only recorded.\n- It picks the next step on your relay chain, after the step of the agent that failed.\n- Unless you asked to be asked first, it waits for a grace period (90 seconds by default) and sends a system notification. You can cancel in that time.\n- It starts the new session through CodexHost, next to the old one, and sends a context pack: the original task, your latest request, the progress at the interruption, the conclusions of earlier turns and the state of the working folder.\n- The Records tab shows every step of every relay.\n- The master switch is off by default. Turning it on asks you to confirm.\n\n### Main features\n\n- **Relay chain**: Line up steps, each an agent, a model and a thinking level. Keep several chains. Pin a chain to an agent or to one conversation. When every step is used up, the chain waits for quota to return or stops, as you choose.\n- **Ask before relaying**: Off by default. When on, you are asked before each relay: follow the plan, choose another step, or do not relay. The question shows in a card in the CodexHost window and in the Records tab. It waits for you and reminds you every 10 minutes.\n- **Choose another, or Custom…**: Pick any step of the chain, or Custom…: any agent, any of its models and any thinking level. A step whose quota is out can still be picked, with a note on when it comes back.\n- **Agent icons**: Every agent shows the icon CodexHost gives it.\n- **DeepSeek balance**: It reads your DeepSeek balance through CodexHost every 10 minutes, and again when a DeepSeek turn fails. When the balance is used up, the chain skips DeepSeek until you top up.\n- **One Claude model rate limited**: When the Claude Code error names the model and the reset time, only that model is marked as used up. Your other Claude Code steps stay available.\n- **Group seats and child conversations**: A child conversation carries on under the same parent, and the parent gets two short notices. A group chat member's seat moves to the new session with the same name and role, and the group gets one system line. A new session also gets the role of the conversation it replaces.\n\n### Requirements\n\n- CodexHost 0.49 or newer is recommended.\n- Carrying a role over to the new session relies on interfaces that exist from 0.49. On an older version the relay works as before, without roles.\n- Taking over a group seat needs CodexHost 0.34 or newer.\n- Reading a DeepSeek balance uses a public interface that CodexHost provides from 0.48.\n\n### Privacy\n\nRelay Baton collects nothing and uploads nothing. It has no server of its own.\n\n- It runs a small Node backend on your computer, inside CodexHost.\n- The backend talks only to CodexHost's local public interface, with the credentials of the local CLI.\n- From the CodexHost log it reads one kind of line, the failure of an external turn, and keeps four items from it: agent, session, turn and error code. You can switch this off in Settings.\n- It reads the DeepSeek balance through CodexHost. The amount stays in memory. It is not logged, saved or put in a notification.\n- On macOS it sends system notifications by running `osascript` with a fixed script. A notice carries no conversation title and no conversation text.\n- It runs read-only `git` commands in your working folder (`rev-parse`, `status --short` and `diff --stat`) to put the branch, the state and the changes into the context pack.\n- On macOS it runs `caffeinate -i` to keep the computer awake while it watches or relays. You can change this in Settings.\n- These three, `osascript`, `git` and `caffeinate`, are the only programs it starts (`child_process`). It starts nothing through a shell.\n- Settings, state and a short log stay on your computer, in the plugin's data folder and in CodexHost's own plugin settings. Unsaved chain drafts stay in the page's local storage. The log holds no titles and no conversation text.\n- When a relay starts, the context pack goes to the next agent through CodexHost, and that agent sends it to its own model provider. Common credential patterns are masked first, and unusual ones can stay. The new session can also read the whole original conversation, and that read is not masked.\n\n### Known limitations\n\n- It does not catch every failure. It samples running conversations, so a turn that fails within seconds can be missed.\n- It works only while CodexHost is running, the plugin is enabled and the computer is awake. Closing the window does not matter. **Prevent sleep** stops idle sleep only, so a closed lid or a manual sleep still interrupts it.\n- When a start request has an unclear result, it stops and asks you to check the folder and the session list. It never resends on its own. The new session may or may not have started.\n- It cannot keep you or other sessions out of the working folder, and it cannot see background commands that the old session left running.\n- New sessions do not stop to ask for approval: Codex, DeepSeek Harness and WorkBuddy run with full access, Claude Code in auto mode, Antigravity with permission checks skipped, and pi by its own settings. CodexHost's public interface cannot set a permission mode.\n- It recognises quota failures of Codex, Claude Code, Antigravity and DeepSeek. For Claude Code it relies on the CodexHost log, whose format is not a public contract. pi and WorkBuddy can take over from another agent, but when their own quota runs out it is not recognised. A failure it cannot recognise is only reported.\n- When every step that is left is blocked by a quota pool that does not recover by itself (a used-up DeepSeek balance, a Claude Code billing limit), the relay stops and asks for you. It does not wait for the top-up.\n- Used on macOS. On other systems, system notifications and sleep prevention are unavailable, and the rest has not been tried.\n- Only the default data folder, `~/.codexhost`, is supported.\n- These cases are covered by automated tests only and have not happened on a real host: a DeepSeek balance that really runs out, a single Claude model that is really rate limited, a relay that really starts after you pick Custom…, and a group seat that really carries its role to the new session.",
-        "zh-CN": "### 做什么\n\n任务做到一半，智能体的额度用完了。接力棒在同一个文件夹里开一个新会话，换上你排好的下一个智能体，把上下文交过去，接着做同一项任务。\n\n### 怎么工作\n\n- 大约每 20 秒看一遍运行中的对话，找失败的那一轮。\n- 判断这次失败是不是额度用完。别的失败只记录。\n- 按你的接力链，从失败的智能体的下一步开始选。\n- 没开「接力前先问我」时，先等一段宽限（默认 90 秒），同时发系统通知，这段时间里可以取消。\n- 通过 CodexHost 在原会话旁边开新会话，并交上下文包：原始任务、你最近的要求、中断时的进度、之前各轮的结论、工作文件夹的状态。\n- 「记录」页写着每次接力的每一步。\n- 总开关默认关着，打开前会让你确认。\n\n### 主要功能\n\n- **接力链**：排好一串步骤，每一步是智能体、模型和思考档。可以有几条链，也可以把链指给某个智能体或某一个对话。步骤都用完时，链可以等额度恢复，也可以停下，由你选。\n- **接力前先问我**：默认关。打开后，每次接力前先问你：按计划、换一个，或这次不接力。问题显示在 CodexHost 窗口里的卡片和「记录」页上。你不回答就一直等，每 10 分钟提醒一次。\n- **「换一个」和「自选…」**：可以选链上的任何一步，也可以自选：任何智能体、它的任何模型、任何思考档。额度用完的步骤也能选，旁边会写它几点恢复。\n- **智能体图标**：每个智能体显示 CodexHost 给它的图标。\n- **DeepSeek 余额**：通过 CodexHost 读 DeepSeek 余额，每 10 分钟读一次，DeepSeek 的一轮失败时也读一次。余额用完时，接力链先跳过 DeepSeek，充值后自动恢复。\n- **Claude 单个模型限流**：Claude Code 的报错写明是哪个模型、几点恢复时，只把这个模型标成用完。链上别的 Claude Code 步骤照常可用。\n- **群座位和子对话**：子对话额度用完，新会话接在同一个父对话下面，父对话收到两条简短通知。群聊成员额度用完，座位换给新会话，名字和角色不变，群里发一行系统消息。新会话也会带上它所接替的会话的角色。\n\n### 要求\n\n- 建议使用 CodexHost 0.49 或更新版本。\n- 把角色带给新会话，用的是 0.49 起才有的接口。更旧的版本照常接力，只是不带角色。\n- 接替群座位要 CodexHost 0.34 或更新。\n- 读 DeepSeek 余额用的是 CodexHost 从 0.48 起提供的公开接口。\n\n### 隐私\n\n接力棒不收集、不上传任何数据，也没有自己的服务器。\n\n- 它有一个运行在你电脑上的 Node 后台，随 CodexHost 启动。\n- 后台只连本机 CodexHost 的公开接口，用本机命令行的凭据。\n- 它读 CodexHost 日志里的一种行，也就是外部智能体的一轮失败，只取其中四项：智能体、会话、轮次和错误码。可以在设置里关掉。\n- 它通过 CodexHost 读 DeepSeek 余额。金额只留在内存里，不写日志，不落盘，不进通知。\n- 在 macOS 上用 `osascript` 运行一段固定的脚本来发系统通知。通知里没有对话标题，也没有对话内容。\n- 它在你的工作文件夹里运行只读的 `git` 命令（`rev-parse`、`status --short`、`diff --stat`），把分支、状态和改动写进上下文包。\n- 在 macOS 上运行 `caffeinate -i`，在监视或接力期间防止电脑睡眠。可以在设置里改。\n- `osascript`、`git` 和 `caffeinate` 这三个，是它启动的全部程序（`child_process`）。它不经过 shell 启动任何程序。\n- 设置、状态和一份简短的日志只存在你的电脑上：插件的数据目录，以及 CodexHost 自己保存的插件设置。没保存的链草稿存在页面的本地存储里。日志里没有标题，也没有对话内容。\n- 接力开始时，上下文包经 CodexHost 交给下一个智能体，由它发给自己的模型服务商。发出前会按常见的凭据样式遮蔽，认不出的样式仍会留下。新会话还可以回读原对话的全文，这一步不遮蔽。\n\n### 已知限制\n\n- 不保证覆盖每一次失败。它定时采样运行中的对话，几秒内就失败的一轮可能看不到。\n- 只有在 CodexHost 运行、插件已启用、电脑没有睡眠时才起作用。关掉窗口没有影响。「防止睡眠」只拦住空闲睡眠，合上盖子或手动睡眠仍会打断它。\n- 起跑请求的结果不明时，它会停下，请你核对工作文件夹和会话列表，不会自己重发。新会话可能已经开始工作，也可能没有。\n- 它拦不住你或别的会话同时改同一个文件夹，也看不到旧会话遗留的后台命令。\n- 新会话不会停下来等批准：Codex、DeepSeek Harness 和 WorkBuddy 是完全访问，Claude Code 是 auto 模式，Antigravity 跳过权限检查，pi 按它自己的设置。CodexHost 的公开接口不能指定权限模式。\n- 认得出额度用完的智能体有 Codex、Claude Code、Antigravity 和 DeepSeek。Claude Code 要靠 CodexHost 日志，日志格式不是公开契约。pi 和 WorkBuddy 可以接替别人，但它们自己的额度用完时认不出来。认不出的失败只提醒。\n- 剩下的步骤都被不会自己恢复的额度池挡着时（DeepSeek 余额用完、Claude Code 账单或余额问题），接力会停下来等你处理，不会等到充值。\n- 在 macOS 上用过。其他系统上，系统通知和防睡眠不可用，其余部分没有试过。\n- 只支持默认的数据目录 `~/.codexhost`。\n- 下面几种情况只有自动测试覆盖，还没有在真实的宿主上发生过：DeepSeek 余额真的用完；Claude 单个模型真的被限流；选了「自选…」后真的起跑；群座位接手时真的带上角色。"
+        "en": "### What it does\n\nWhen an agent runs out of quota in the middle of a task, Relay Baton opens a new session with the next agent on your list and hands the task over. The new session carries on in the same folder.\n\n### How it works\n\n- It samples your running conversations about every 20 seconds and looks for a failed turn.\n- It decides whether the failure was a quota failure. Other failures are only recorded.\n- It picks the next step on your relay chain, after the step of the agent that failed.\n- Unless you asked to be asked first, it waits for a grace period (90 seconds by default) and sends a system notification. You can cancel in that time.\n- It starts the new session through CodexHost, next to the old one, and sends a context pack: the original task, your latest request, the progress at the interruption, the conclusions of earlier turns and the state of the working folder.\n- The Records tab shows every step of every relay.\n- The master switch is off by default. Turning it on asks you to confirm.\n\n### Main features\n\n- **Relay chain**: Line up steps, each an agent, a model and a thinking level. Keep several chains. Pin a chain to an agent or to one conversation. When every step is used up, the chain waits for quota to return or stops, as you choose.\n- **Ask before relaying**: Off by default. When on, you are asked before each relay: follow the plan, choose another step, or do not relay. The question shows in a card in the CodexHost window and in the Records tab. It waits for you and reminds you every 10 minutes.\n- **Continue here once quota is back**: an answer in the Ask before relaying question. Instead of a new session, Relay Baton waits for this conversation's own quota, checks that nobody has continued it, and sends it one message to carry on. It is not offered to a session that had already taken over, or for a turn a group chat delivered.\n- **Choose another, or Custom…**: Pick any step of the chain, or Custom…: any agent, any of its models and any thinking level. A step whose quota is out can still be picked, with a note on when it comes back.\n- **Agent icons**: Every agent shows the icon CodexHost gives it.\n- **DeepSeek balance**: It reads your DeepSeek balance through CodexHost every 10 minutes, and again when a DeepSeek turn fails. When the balance is used up, the chain skips DeepSeek until you top up.\n- **One Claude model rate limited**: When the Claude Code error names the model and the reset time, only that model is marked as used up. Your other Claude Code steps stay available.\n- **Group seats and child conversations**: A child conversation carries on under the same parent, and the parent gets two short notices. A group chat member's seat moves to the new session with the same name and role, and the group gets one system line. A new session also gets the role of the conversation it replaces.\n\n### Requirements\n\n- CodexHost 0.49 or newer is recommended.\n- Carrying a role over to the new session relies on interfaces that exist from 0.49. On an older version the relay works as before, without roles.\n- Taking over a group seat needs CodexHost 0.34 or newer.\n- Reading a DeepSeek balance uses a public interface that CodexHost provides from 0.48.\n\n### Privacy\n\nRelay Baton collects nothing and uploads nothing. It has no server of its own.\n\n- It runs a small Node backend on your computer, inside CodexHost.\n- The backend talks only to CodexHost's local public interface, with the credentials of the local CLI.\n- From the CodexHost log it reads one kind of line, the failure of an external turn, and keeps four items from it: agent, session, turn and error code. You can switch this off in Settings.\n- It reads the DeepSeek balance through CodexHost. The amount stays in memory. It is not logged, saved or put in a notification.\n- On macOS it sends system notifications by running `osascript` with a fixed script. A notice carries no conversation title and no conversation text.\n- It runs read-only `git` commands in your working folder (`rev-parse`, `status --short` and `diff --stat`) to put the branch, the state and the changes into the context pack.\n- On macOS it runs `caffeinate -i` to keep the computer awake while it watches or relays. You can change this in Settings.\n- These three, `osascript`, `git` and `caffeinate`, are the only programs it starts (`child_process`). It starts nothing through a shell.\n- Settings, state and a short log stay on your computer, in the plugin's data folder and in CodexHost's own plugin settings. Unsaved chain drafts stay in the page's local storage. The log holds no titles and no conversation text.\n- When a relay starts, the context pack goes to the next agent through CodexHost, and that agent sends it to its own model provider. Common credential patterns are masked first, and unusual ones can stay. The new session can also read the whole original conversation, and that read is not masked.\n\n### Known limitations\n\n- It does not catch every failure. It samples running conversations, so a turn that fails within seconds can be missed.\n- It works only while CodexHost is running, the plugin is enabled and the computer is awake. Closing the window does not matter. **Prevent sleep** stops idle sleep only, so a closed lid or a manual sleep still interrupts it.\n- When a start request has an unclear result, it stops and asks you to check the folder and the session list. It never resends on its own. The new session may or may not have started.\n- It cannot keep you or other sessions out of the working folder, and it cannot see background commands that the old session left running.\n- New sessions do not stop to ask for approval: Codex, DeepSeek Harness and WorkBuddy run with full access, Claude Code in auto mode, Antigravity with permission checks skipped, and pi by its own settings. CodexHost's public interface cannot set a permission mode.\n- It recognises quota failures of Codex, Claude Code, Antigravity and DeepSeek. For Claude Code it relies on the CodexHost log, whose format is not a public contract. pi and WorkBuddy can take over from another agent, but when their own quota runs out it is not recognised. A failure it cannot recognise is only reported.\n- When every step that is left is blocked by a quota pool that does not recover by itself (a used-up DeepSeek balance, a Claude Code billing limit), the relay stops and asks for you. It does not wait for the top-up.\n- Used on macOS. On other systems, system notifications and sleep prevention are unavailable, and the rest has not been tried.\n- Only the default data folder, `~/.codexhost`, is supported.\n- These cases are covered by automated tests only and have not happened on a real host: a conversation that carries on after a real quota reset (tried there with simulated failures), a DeepSeek balance that really runs out, a single Claude model that is really rate limited, a relay that really starts after you pick Custom…, and a group seat that really carries its role to the new session.",
+        "zh-CN": "### 做什么\n\n任务做到一半，智能体的额度用完了。接力棒在同一个文件夹里开一个新会话，换上你排好的下一个智能体，把上下文交过去，接着做同一项任务。\n\n### 怎么工作\n\n- 大约每 20 秒看一遍运行中的对话，找失败的那一轮。\n- 判断这次失败是不是额度用完。别的失败只记录。\n- 按你的接力链，从失败的智能体的下一步开始选。\n- 没开「接力前先问我」时，先等一段宽限（默认 90 秒），同时发系统通知，这段时间里可以取消。\n- 通过 CodexHost 在原会话旁边开新会话，并交上下文包：原始任务、你最近的要求、中断时的进度、之前各轮的结论、工作文件夹的状态。\n- 「记录」页写着每次接力的每一步。\n- 总开关默认关着，打开前会让你确认。\n\n### 主要功能\n\n- **接力链**：排好一串步骤，每一步是智能体、模型和思考档。可以有几条链，也可以把链指给某个智能体或某一个对话。步骤都用完时，链可以等额度恢复，也可以停下，由你选。\n- **接力前先问我**：默认关。打开后，每次接力前先问你：按计划、换一个，或这次不接力。问题显示在 CodexHost 窗口里的卡片和「记录」页上。你不回答就一直等，每 10 分钟提醒一次。\n- **恢复后在原对话继续**：「接力前先问我」的一个回答。不开新会话，接力棒等这个对话自己的额度恢复，确认没有人接着聊过，再给它发一条消息让它接着做。接手过的会话又用完时，以及群聊送来的那一轮失败时，没有这个选项。\n- **「换一个」和「自选…」**：可以选链上的任何一步，也可以自选：任何智能体、它的任何模型、任何思考档。额度用完的步骤也能选，旁边会写它几点恢复。\n- **智能体图标**：每个智能体显示 CodexHost 给它的图标。\n- **DeepSeek 余额**：通过 CodexHost 读 DeepSeek 余额，每 10 分钟读一次，DeepSeek 的一轮失败时也读一次。余额用完时，接力链先跳过 DeepSeek，充值后自动恢复。\n- **Claude 单个模型限流**：Claude Code 的报错写明是哪个模型、几点恢复时，只把这个模型标成用完。链上别的 Claude Code 步骤照常可用。\n- **群座位和子对话**：子对话额度用完，新会话接在同一个父对话下面，父对话收到两条简短通知。群聊成员额度用完，座位换给新会话，名字和角色不变，群里发一行系统消息。新会话也会带上它所接替的会话的角色。\n\n### 要求\n\n- 建议使用 CodexHost 0.49 或更新版本。\n- 把角色带给新会话，用的是 0.49 起才有的接口。更旧的版本照常接力，只是不带角色。\n- 接替群座位要 CodexHost 0.34 或更新。\n- 读 DeepSeek 余额用的是 CodexHost 从 0.48 起提供的公开接口。\n\n### 隐私\n\n接力棒不收集、不上传任何数据，也没有自己的服务器。\n\n- 它有一个运行在你电脑上的 Node 后台，随 CodexHost 启动。\n- 后台只连本机 CodexHost 的公开接口，用本机命令行的凭据。\n- 它读 CodexHost 日志里的一种行，也就是外部智能体的一轮失败，只取其中四项：智能体、会话、轮次和错误码。可以在设置里关掉。\n- 它通过 CodexHost 读 DeepSeek 余额。金额只留在内存里，不写日志，不落盘，不进通知。\n- 在 macOS 上用 `osascript` 运行一段固定的脚本来发系统通知。通知里没有对话标题，也没有对话内容。\n- 它在你的工作文件夹里运行只读的 `git` 命令（`rev-parse`、`status --short`、`diff --stat`），把分支、状态和改动写进上下文包。\n- 在 macOS 上运行 `caffeinate -i`，在监视或接力期间防止电脑睡眠。可以在设置里改。\n- `osascript`、`git` 和 `caffeinate` 这三个，是它启动的全部程序（`child_process`）。它不经过 shell 启动任何程序。\n- 设置、状态和一份简短的日志只存在你的电脑上：插件的数据目录，以及 CodexHost 自己保存的插件设置。没保存的链草稿存在页面的本地存储里。日志里没有标题，也没有对话内容。\n- 接力开始时，上下文包经 CodexHost 交给下一个智能体，由它发给自己的模型服务商。发出前会按常见的凭据样式遮蔽，认不出的样式仍会留下。新会话还可以回读原对话的全文，这一步不遮蔽。\n\n### 已知限制\n\n- 不保证覆盖每一次失败。它定时采样运行中的对话，几秒内就失败的一轮可能看不到。\n- 只有在 CodexHost 运行、插件已启用、电脑没有睡眠时才起作用。关掉窗口没有影响。「防止睡眠」只拦住空闲睡眠，合上盖子或手动睡眠仍会打断它。\n- 起跑请求的结果不明时，它会停下，请你核对工作文件夹和会话列表，不会自己重发。新会话可能已经开始工作，也可能没有。\n- 它拦不住你或别的会话同时改同一个文件夹，也看不到旧会话遗留的后台命令。\n- 新会话不会停下来等批准：Codex、DeepSeek Harness 和 WorkBuddy 是完全访问，Claude Code 是 auto 模式，Antigravity 跳过权限检查，pi 按它自己的设置。CodexHost 的公开接口不能指定权限模式。\n- 认得出额度用完的智能体有 Codex、Claude Code、Antigravity 和 DeepSeek。Claude Code 要靠 CodexHost 日志，日志格式不是公开契约。pi 和 WorkBuddy 可以接替别人，但它们自己的额度用完时认不出来。认不出的失败只提醒。\n- 剩下的步骤都被不会自己恢复的额度池挡着时（DeepSeek 余额用完、Claude Code 账单或余额问题），接力会停下来等你处理，不会等到充值。\n- 在 macOS 上用过。其他系统上，系统通知和防睡眠不可用，其余部分没有试过。\n- 只支持默认的数据目录 `~/.codexhost`。\n- 下面几种情况只有自动测试覆盖，还没有在真实的宿主上发生过：真实的额度恢复后在原对话继续（在宿主上用模拟的失败试过）；DeepSeek 余额真的用完；Claude 单个模型真的被限流；选了「自选…」后真的起跑；群座位接手时真的带上角色。"
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 34,
+      "downloads": 35,
       "categories": [
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.2/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.4.0/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.2/chains-zh-dark.png",
-        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.2/ask-custom-en-light.png",
-        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.2/records-zh-light.png",
-        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.2/settings-en-dark.png"
+        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.4.0/chains-zh-dark.png",
+        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.4.0/ask-en-light.png",
+        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.4.0/records-zh-light.png",
+        "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.4.0/settings-en-dark.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.3.2/relay-baton-0.3.2.zip",
-      "sha256": "f2f229b5d71a2bf594070343889756f6ae568be3f7c1a93ffe4bee3940ccb152",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/download/v0.4.0/relay-baton-0.4.0.zip",
+      "sha256": "88ec605dd29e7468553622e0960b0de7e473e24e8995574d9232db8104d9a0c5",
       "slots": [],
       "publishedAt": "2026-12-20T08:47:38Z",
-      "updatedAt": "2026-12-22T03:53:43Z",
+      "updatedAt": "2026-12-27T00:40:32Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -4020,6 +4020,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.4.0",
+          "publishedAt": "2026-12-27T00:40:32Z",
+          "notes": "额度用完时可以不换会话了：等额度恢复，让原来的对话自己接着做。\n\n**中文**\n\n- **恢复后在原对话继续。** 打开「接力前先问我」后，询问卡片多一个回答「恢复后在原对话继续」。接力棒不开新会话，等这个对话的额度恢复，确认没有人接着聊过，再给它发一条消息，让它从停下的地方接着做。额度又用完时继续等，不再问你，最多 24 轮。\n  - 等待时你自己在对话里发了消息，接力棒就停下。也可以在「记录」页取消等待。\n  - 只有用完额度的那个对话本身才有这个选项。接手的新会话也用完时、群聊送来的一轮失败时、额度不会自己恢复时（账单上限、DeepSeek 余额用完），都没有。\n- **同一个 Claude 模型被限流时，恢复时间不再丢。** 以前别的对话也碰到这个限流后，先失败的那个对话，卡片和「记录」页会丢掉几点恢复。\n- **后台写的文字跟随界面语言。** 系统通知、上下文包、新会话的标题、发给对话和群聊的消息、报错，现在和 CodexHost 界面用同一种语言（中文或英文）。以前从桌面启动 CodexHost 时一律是英文。\n\n「恢复后在原对话继续」已在真实的 CodexHost 上用模拟的额度失败走通。真实的额度恢复之后接着做，目前只有自动测试覆盖。\n\n安装或升级：插件市场收录 0.4.0 后，可以直接在市场更新。也可以在插件中心选「导入插件」，导入下面的 `relay-baton-0.4.0.zip`；已经装了旧版的，先卸载接力棒并保留数据，再导入。\n\n用法、隐私说明和已知限制见 [README](https://github.com/sduhantao-maker/codexhost-relay-baton/blob/main/README.zh-CN.md)，第三方说明见 [NOTICE.md](https://github.com/sduhantao-maker/codexhost-relay-baton/blob/main/NOTICE.md)。\n\n**English**\n\nWhen an agent runs out of quota, the conversation can now wait and carry on by itself instead of moving to a new session.\n\n- **Continue here once quota is back.** With **Ask before relaying** on, the question has a fourth answer. Relay Baton opens no new session. It waits until this conversation's quota is back, checks that nobody has continued the conversation, and sends it one message to carry on where it stopped. If the quota runs out again, it waits again without asking, up to 24 times.\n  - If you write in the conversation while it waits, Relay Baton stops. You can also cancel the wait in the Records tab.\n  - Only the conversation that ran out has this answer. It is not offered when a session that had taken over runs out too, for a turn that a group chat delivered, or when the quota does not come back by itself (a billing limit, a used-up DeepSeek balance).\n- **A rate-limited Claude model keeps its reset time.** After another conversation ran into the same limit, the card and the Records tab could drop the time for the one that failed first.\n- **What Relay Baton writes follows the language of the interface.** System notifications, context packs, titles of new sessions, messages to conversations and group chats, and errors are now in Chinese or English, as CodexHost is. They were always in English when CodexHost was started from the desktop.\n\n\"Continue here once quota is back\" was tried on a real CodexHost with simulated quota failures. Carrying on after a real quota reset is covered by automated tests only so far.\n\nInstall or upgrade: once the extension market lists 0.4.0, update it there. Or choose \"Import\" in the plugin center and import `relay-baton-0.4.0.zip` below; if an older version is installed, uninstall Relay Baton first and keep its data.\n\nSee the [README](https://github.com/sduhantao-maker/codexhost-relay-baton/blob/main/README.md) for usage, privacy and known limitations, and [NOTICE.md](https://github.com/sduhantao-maker/codexhost-relay-baton/blob/main/NOTICE.md) for third-party notices.",
+          "url": "https://github.com/sduhantao-maker/codexhost-relay-baton/releases/tag/v0.4.0"
+        },
         {
           "version": "0.3.2",
           "publishedAt": "2026-12-22T03:53:43Z",
@@ -4209,7 +4215,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 18,
-      "downloads": 799,
+      "downloads": 800,
       "categories": [
         "workflow",
         "interface"
@@ -4342,7 +4348,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 5,
-      "downloads": 65,
+      "downloads": 66,
       "categories": [
         "interface"
       ],
@@ -4391,7 +4397,7 @@
     },
     {
       "id": "sidebar-thread-tree",
-      "version": "0.6.14",
+      "version": "0.6.15",
       "name": {
         "en": "Sidebar Thread Tree",
         "zh-CN": "侧栏委派树"
@@ -4407,27 +4413,27 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 54,
-      "downloads": 11667,
+      "downloads": 11673,
       "categories": [
         "interface",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.14/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.15/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.14/expanded.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.14/handoff.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.14/collapsed.png",
-        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.14/dark.png"
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.15/expanded.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.15/handoff.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.15/collapsed.png",
+        "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.15/dark.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.14/sidebar-thread-tree.zip",
-      "sha256": "302c3014ca265121eb407e09427eff6b22b2c515484a140ba41699f25d3227e1",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/download/v0.6.15/sidebar-thread-tree.zip",
+      "sha256": "52772d3871f0b7d667d35c28dc5bd2059eafe37773f35bd1038cb54e4a51787b",
       "slots": [
         "sidebar.thread-badge",
         "sidebar.thread-layout"
       ],
       "publishedAt": "2026-11-20T16:00:04Z",
-      "updatedAt": "2026-12-25T12:09:35Z",
+      "updatedAt": "2026-12-27T01:21:30Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -4438,6 +4444,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.6.15",
+          "publishedAt": "2026-12-27T01:21:30Z",
+          "notes": "- **改进（网页端）：群里「已转接」中的旧会话显示真实标题。** 不在侧栏里的旧会话，从「一个旧会话（暂时拿不到标题）」占位行，变成真实标题和 Agent 图标，并显示更新时间。这需要 codexhost 0.60.0 或更高版本；没有标题的（例如已删除的会话）和更早的 codexhost 上，仍显示占位行。已归档的旧会话不列出。\n- **已在 codexhost 0.63.0 上核对。**\n- 其他功能和 0.6.14 相同。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同；codexhost 自己画的群聊（「最近」「群聊」「置顶」）里的连线颜色需要 0.48.0 或更高版本。\n\n---\n\n- **Improved (Web): earlier Threads in a group's handed-off lists show their real titles.** An earlier Thread that is not in the sidebar now shows its title, agent icon and update time instead of \"An earlier session (title not available yet)\". This needs codexhost 0.60.0 or later; one without a title, such as a deleted Thread, and any on an older codexhost, still shows the placeholder. Archived earlier Threads are left out.\n- **Verified on codexhost 0.63.0.**\n- Everything else is as in 0.6.14.\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before; inside a group chat that codexhost draws (Recent, Group chats, Pinned), these colors need codexhost 0.48.0 or later.",
+          "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.15"
+        },
         {
           "version": "0.6.14",
           "publishedAt": "2026-12-25T12:09:35Z",
@@ -4461,12 +4473,6 @@
           "publishedAt": "2026-12-20T03:40:52Z",
           "notes": "- **改进（网页端）：当前树的连线颜色也接上了群聊。** 群里的会话打开时，群聊行就是树根，到这个会话的一段用原色；打开「已转接」里的旧会话也一样。群里其余连线调暗。打开群聊本身时，整个群都是原色。插件画的群聊（活动视图、项目文件夹、自定义分区）也一样。\n- **已在 codexhost 0.49.1 上核对。**\n- 其他功能和 0.6.10 相同。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同；codexhost 自己画的群聊（「最近」「群聊」「置顶」）里的连线颜色需要 0.48.0 或更高版本。\n\n---\n\n- **Improved (Web): the colors of the open Thread's tree reach group chats.** When the open Thread is in a group chat, the group's row is the tree's root: the way from it down to the open Thread is in full color, also when the open Thread is an earlier one in a seat's \"handed-off\" list, and the rest of the group is dimmer. Open the group chat itself and the whole group is in full color. Group chats the extension draws (Activity view, project folders, custom sections) work the same way.\n- **Verified on codexhost 0.49.1.**\n- Everything else is as in 0.6.10.\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before; inside a group chat that codexhost draws (Recent, Group chats, Pinned), these colors need codexhost 0.48.0 or later.",
           "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.11"
-        },
-        {
-          "version": "0.6.10",
-          "publishedAt": "2026-12-19T03:20:55Z",
-          "notes": "- **改进（网页端）：嵌套的座位排成同一层。** 别的成员委派出来的座位，不再缩在委派者下面，而是按群里的座位顺序和其他成员排在同一层，带着自己的子会话、「N 个已转接会话」和座位名标签；委派者的「N 个子会话」只算还留在它下面的会话。委派者收起时，这些座位是插件画的行，点击能打开会话，但没有右键菜单。\n- **新功能（网页端）：插件画的群聊行也有状态点。** 活动视图、项目文件夹、自定义分区里的群聊行，有会话在运行或待处理时，收起、展开都显示状态点。\n- **修复（网页端）：复制过来的会话分支，子会话的连线对齐了。** 例如「已转接」里的旧会话展开后，连线之前偏左 2px，弯线够不到子会话图标。\n- **已在 codexhost 0.49.1 上核对，包括顶层分区换了顺序的情况。**\n- 其他功能和 0.6.9 相同。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同。\n\n---\n\n- **Improved (Web): nested seats sit at one level.** A seat another member delegated no longer sits under its delegator: it stands with the other members in seat order, with its own children, \"N handed-off sessions\" line and seat-name badge, and the delegator's \"N child sessions\" counts only the Threads still under it. While the delegator is collapsed, such a seat is a drawn row: selecting it opens the Thread, but it has no right-click menu.\n- **New (Web): group rows the extension draws show a status dot.** In the Activity view, project folders and custom sections, a group row shows the dot while a session is running or waiting, collapsed or expanded.\n- **Fixed (Web): guides under copied branches line up.** For example, under an earlier Thread in a \"handed-off\" list, the guides sat 2px to the left and the curves missed the child icons.\n- **Verified on codexhost 0.49.1, including reordered top-level sections.**\n- Everything else is as in 0.6.9.\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before.",
-          "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.10"
         }
       ],
       "featured": true,
@@ -4489,8 +4495,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 28,
-      "downloads": 25159,
+      "stars": 29,
+      "downloads": 25242,
       "categories": [
         "interface",
         "workflow"
