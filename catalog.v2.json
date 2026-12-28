@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T08:10:23.556Z",
+  "generatedAt": "2026-12-28T19:04:57.500Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -167,7 +167,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
       "stars": 1,
-      "downloads": 8,
+      "downloads": 9,
       "categories": [
         "tools",
         "analytics"
@@ -232,7 +232,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 5,
-      "downloads": 36,
+      "downloads": 38,
       "categories": [
         "tools",
         "analytics"
@@ -347,7 +347,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 10,
-      "downloads": 415,
+      "downloads": 419,
       "categories": [
         "workflow",
         "tools"
@@ -699,8 +699,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 17,
-      "downloads": 980,
+      "stars": 18,
+      "downloads": 984,
       "categories": [
         "analytics",
         "interface"
@@ -774,7 +774,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 15,
-      "downloads": 120,
+      "downloads": 121,
       "categories": [
         "tools",
         "workflow"
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 29,
-      "downloads": 1072,
+      "downloads": 1081,
       "categories": [
         "interface",
         "workflow"
@@ -913,7 +913,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-claude-brand",
       "stars": 1,
-      "downloads": 115,
+      "downloads": 117,
       "categories": [
         "appearance",
         "interface"
@@ -1040,8 +1040,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 26,
-      "downloads": 642,
+      "stars": 27,
+      "downloads": 646,
       "categories": [
         "appearance",
         "interface"
@@ -1117,7 +1117,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 2,
-      "downloads": 65,
+      "downloads": 66,
       "categories": [
         "appearance",
         "interface"
@@ -1260,7 +1260,7 @@
       "author": "doubleauu",
       "repository": "https://github.com/doubleauu/codex-account-waker",
       "stars": 3,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "workflow",
         "tools"
@@ -1332,7 +1332,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 200,
+      "downloads": 203,
       "categories": [
         "appearance",
         "interface"
@@ -1402,7 +1402,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 4,
-      "downloads": 27,
+      "downloads": 36,
       "categories": [
         "interface",
         "workflow",
@@ -1520,7 +1520,7 @@
       "author": "Daymark contributors",
       "repository": "https://github.com/World-controller/daymark-calendar",
       "stars": 1,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "workflow",
         "integrations"
@@ -1581,7 +1581,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 4,
-      "downloads": 88,
+      "downloads": 89,
       "categories": [
         "workflow",
         "tools"
@@ -1766,7 +1766,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-freehand",
       "stars": 4,
-      "downloads": 6,
+      "downloads": 8,
       "categories": [
         "integrations"
       ],
@@ -1816,7 +1816,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 131,
+      "downloads": 135,
       "categories": [
         "interface",
         "tools"
@@ -1875,7 +1875,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 11,
-      "downloads": 189,
+      "downloads": 190,
       "categories": [
         "tools",
         "workflow"
@@ -2010,7 +2010,7 @@
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
       "stars": 4,
-      "downloads": 16,
+      "downloads": 22,
       "categories": [
         "tools"
       ],
@@ -2086,7 +2086,7 @@
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
       "stars": 1,
-      "downloads": 162,
+      "downloads": 165,
       "categories": [
         "appearance",
         "interface"
@@ -2167,7 +2167,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 41,
+      "downloads": 42,
       "categories": [
         "integrations",
         "workflow",
@@ -2241,7 +2241,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 3,
-      "downloads": 43,
+      "downloads": 45,
       "categories": [
         "analytics",
         "interface"
@@ -2276,14 +2276,14 @@
     },
     {
       "id": "group-knowledge-base",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "name": {
         "en": "External Brain Knowledge Base (MCP)",
         "zh-CN": "外脑知识库 (MCP)"
       },
       "description": {
-        "en": "Standalone MCP External Brain for CodexHost Group Chat: zero-parse PDF/Markdown & folder/archive indexing, seamless collaboration with Group Memory and Group Task Board (lazy task staging workspace, deliverable promotion, room-scoped joint task recall, one-click gap dispatch, three-way shared-memory coexistence) with 100% zero-loss solo fallback.",
-        "zh-CN": "面向 CodexHost 群聊的独立 MCP 外脑知识库：支持本机文件夹挂载/压缩包开箱即用，与群记忆（group-memory）及群聊任务看板（group-task-board）深度联动提效（按群懒创建临时协作暂存区、交付产物一键沉淀、同群任务联查、知识缺口一键派单、三方群共享记忆无冲突共存），单装时自动零损耗无损降级。"
+        "en": "Standalone MCP External Brain for CodexHost Group Chat: zero-parse PDF/Markdown & folder/archive indexing, seamless collaboration with Group Memory and Group Task Board (lazy task staging workspace & background delegation report handoff, deliverable promotion, room-scoped joint task recall, one-click gap dispatch, three-way shared-memory coexistence, CodexHost v0.65+ Lightweight Mode) with 100% zero-loss solo fallback.",
+        "zh-CN": "面向 CodexHost 群聊的独立 MCP 外脑知识库：支持本机文件夹挂载/压缩包开箱即用，与群记忆（group-memory）及群聊任务看板（group-task-board）深度联动提效（按群懒创建临时协作暂存区并承接后台委派完整报告、交付产物一键沉淀、同群任务联查、知识缺口一键派单、三方群共享记忆无冲突共存、适配 CodexHost v0.65+ 轻量协作模式），单装时自动零损耗无损降级。"
       },
       "details": {
         "en": "An index-first External Brain knowledge base extension for CodexHost Desktop and CH Web, built on pure Node 22+ native SQLite (FTS5 `bm25()`) and native `node:zlib` with zero third-party runtime dependencies.\n\n- **Friendly Collaboration with Group Task Board (`group-task-board`) & Zero-Loss Solo Fallback**:\n  - *Lazy Task-Board Staging Workspace (`kb_task_staging`)*: Lazily provisions an isolated room directory (`staging/task-board/<roomId>/`, `0700`/`0600`, 2 MiB/file & 50 MiB/room quotas) and staging index (`is_staging=1`) only on first task write, keeping formal `vault/` and Knowledge Gaps unpolluted. `kb_search` surfaces same-room WIP drafts separately under `stagingHits`, supports independent-copy promotion into formal `vault/` with `staging-origin:` provenance, and provides one-click safe cleanup of completed task drafts.\n  - *One-Click Deliverable Promotion (Strictly Read-Only)*: Automatically detects co-installed `group-task-board` boards (never mutates board files) and provides a promotion drawer & right-sidebar card to index completed deliverables zero-copy as `file_ref`/`url` cards plus a task summary card linked via `[[wikilinks]]`, with automatic deduplication.\n  - *Room-Scoped Joint Task Recall (`@`-Free)*: `kb_search`, Hit Test, and right-sidebar search optionally surface matching live/completed tasks and deliverable paths in the **same room only** with leading `@` mentions stripped.\n  - *Knowledge Gap → Task Board Dispatch*: One-click dispatch of unanswered Knowledge Gaps via `group-task-board`'s official local MCP `group_task_create`, gracefully degrading to a copyable `@`-free prompt whenever sibling MCP is offline or token-protected.\n  - *Three-Way Shared Memory Coexistence & Sidebar Deep Links*: Safely coexists with both `<!-- group-memory:... -->` and `<!-- group-task-board:start -->` blocks byte-for-byte, and supports `rightSidebar.openTab(\"task-board\", { params: { roomId, taskId } })` and `onParamsChange` deep linking.\n  - *100% Zero-Loss Solo Mode*: When `group-task-board` is not installed, zero staging directories/indexes are created, `kb_task_staging` is hidden (9 tools only), all task-board UI entries are omitted, and retrieval/MCP/protocols incur zero overhead.\n- **Out-of-the-Box Folder & Archive Import (`.zip` / `.tar.gz` / `.tgz` / `.tar`)**: Mount any local directory (zero file copying, incremental sync that preserves human notes/problems, and missing-file tracking), pick/drag-drop entire folders via browser, or unpack `.zip`/`.tar.gz` archives safely (pure native decompression with Zip Slip & Zip Bomb protection and automatic junk skipping). Automatically generates a Folder MOC overview card with bidirectional `[[wikilinks]]` to every file.\n- **Three-Tier Brain Collaboration with Group Memory (`group-memory`)**:\n  - *Conflict-Free Navigation Card Sync*: Projects a compact `<!-- group-kb:... -->` External Brain directory into CodexHost Group Shared Memory while preserving `<!-- group-memory:... -->`, `<!-- group-task-board:... -->`, and manual notes byte-for-byte (with adaptive 4 KiB budget & one-click removal).\n  - *Read-Only Unified Recall & Override Alerts*: Safely reads sibling `group-memory` SQLite (strictly read-only, room-isolated) during `kb_search` & Hit Test to surface latest `[correction]`/`[rule]`/`[decision]` overrides above older docs.\n  - *Bidirectional Warm ↔ Cold Flow*: Promote high-value, 4 KiB-overflow, or decaying group memories into permanent External Brain index cards, auto-resolve Knowledge Gaps using `group-memory` clues in one click, and distill any index card into a single-line rule directly captured by `group-memory`.\n- **Zero-Config External Brain Mode & FTS5 BM25**: Import PDF/Markdown/TXT without configuring any embedding model or heavy PDF parser, with readable `.index.md` mirrors, `[[wikilinks]]` graph, 20-version revision rollback, Knowledge Gap Radar, CodexHost session-assisted indexing, optional Embedding/Rerank hybrid RRF upgrade, and portable secret-free JSON backup.\n- **Local MCP Server (9 Solo / 10 Co-Installed Annotated Tools) & Direct `POST /query`**: Non-blocking startup, `0600` local file permissions, Streamable HTTP (`/mcp`, `/mcp/room/<roomId>`, `/mcp/kb/<slug>`), Legacy SSE, stdio bridge, and direct HTTP `/query`.",
@@ -2292,23 +2292,23 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 38,
+      "downloads": 43,
       "categories": [
         "workflow",
         "tools",
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.5.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.6.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.5.0/screenshot-main.png",
-        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.5.0/screenshot-hittest.png"
+        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.6.0/screenshot-main.png",
+        "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.6.0/screenshot-hittest.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.5.0/group-knowledge-base-v1.5.0.zip",
-      "sha256": "0963dd3b57d888fcaeeabef339e879f29bef7c0b64cf2ee6b4cba4ac584c6fb1",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/download/v1.6.0/group-knowledge-base-v1.6.0.zip",
+      "sha256": "64715f24d12888122c60eeeb5192e3769630f06b1e95aa2e8bfc7e35dab1181f",
       "slots": [],
       "publishedAt": "2026-12-16T09:21:59Z",
-      "updatedAt": "2026-12-23T02:01:10Z",
+      "updatedAt": "2026-12-28T09:28:11Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2320,6 +2320,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.6.0",
+          "publishedAt": "2026-12-28T09:28:11Z",
+          "notes": "## v1.6.0 更新\n\n适配 CodexHost `v0.57`–`v0.65+`（含 PR `#2901`/`#2902` 轻量协作模式）并与 `group-task-board` v1.9.0 后台委派深度联动：\n\n- **适配轻量协作模式与 v0.65+ 群聊元数据**：`backend/rooms.mjs` 完整解析 `lightweightMode` / `lightweightActive`、`custom:<filename>` 群头像、`createdByThreadId` 与已变为可选的 `formerSeatHistoryVersion`；MCP `kb_list` 输出与结构化响应同步呈现轻量协作状态。\n- **无缝承接 `group-task-board` v1.9.0 后台委派完整报告**：`kb_task_staging(action=\"write\")` 接收后台委派写入的完整研究/执行报告并建立全文暂存索引（供同群 `kb_search` 以 `stagingHits` 分层检索并支持独立拷贝转正入正式外脑库）；`kb_task_staging(action=\"list\")` 同步回传对应任务的 `taskBackgroundState`。\n- **只读看板桥接感知后台运行态**：`TaskBoardBridge` 新增只读解析 `task.background` 状态，自动跳过仍在后台排队/运行/待回答中的任务（避免半成品误入待沉淀交付抽屉），并在同群任务联查与状态统计中透出 `backgroundState`、`backgroundReadOnly`、`backgroundReportPath` 与 `backgroundRunningCount`。\n\n### Verification\n- 40/40 unit & contract tests passed (`npm test`)\n- Packaged & schema-verified (`npm run pack`)\n- End-to-end verified in isolated CodexHost v0.65.1 (Host + Web) with `group-task-board` v1.9.0 and `group-memory` v1.6.0",
+          "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.6.0"
+        },
         {
           "version": "1.5.0",
           "publishedAt": "2026-12-23T02:01:10Z",
@@ -2343,18 +2349,12 @@
           "publishedAt": "2026-12-17T03:45:44Z",
           "notes": "## v1.3.1 — 按钮悬浮修复与整体界面视觉精修\n\n### 修复与优化\n\n- **修复「✦ 会话协助导入」等靛蓝按钮悬浮变白底白字的 CSS 优先级缺陷**：\n  - 所有按钮变体（主按钮、靛蓝 AI 按钮、危险按钮及 CH Web 右侧栏按钮）统一升级为高优先级复合选择器，显式锁定默认态 / `:hover` / `:active` / `:focus-visible` 的背景、边框与文字色；\n  - 移除易失真的 `filter: brightness(...)`，改为精准调校的悬停色阶与柔和微投影，并优化暗黑模式对比度（深浅色悬停对比度全面达 WCAG AA/AAA 级）。\n- **管理台与 CH Web 群聊右侧栏整体美观度升级**：\n  - 优化浅色/深色双主题发丝线边框、柔和卡片投影、导航 Tab 悬浮态、左侧知识库选中指示条、文档卡分隔线与输入框聚焦光环；\n  - 抽屉遮罩升级为毛玻璃虚化（`backdrop-filter: blur(3px)`），子标签胶囊切换与右侧栏卡片层次更清晰；\n  - 统一 `color-scheme`、`accent-color` 与 `tabular-nums` 等宽数字角标，更好融入宿主深浅色控件。\n\n### 校验信息\n\n- 自动化单测：`npm test` **24/24 全绿**\n- 浏览器真机验证：浅色/暗黑桌面、抽屉与移动端（`390×844`）悬停及对比度核验全部通过，零未捕获异常\n- 安装包：`group-knowledge-base-v1.3.1.zip`（SHA-256: `bd1c2b8aa165588ec45bc835a99714d48cf74eac422296d4dc16c86ee68b5a3d`）",
           "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.3.1"
-        },
-        {
-          "version": "1.3.0",
-          "publishedAt": "2026-12-17T03:21:43Z",
-          "notes": "## v1.3.0 — 群聊任务看板友好协同 & 按群临时协作暂存区\n\n同时安装姐妹插件 [`codexhost-group-task-board`](https://github.com/lonehsigle/codexhost-group-task-board) 时自动激活完整提效闭环；**仅安装本插件时 100% 无损降级**（零创建暂存目录/暂存库、MCP 仅暴露原 9 工具、所有任务看板 UI 零占位、零额外 IO 开销）。\n\n### 新增亮点\n\n1. **按群懒创建临时协作暂存区（`kb_task_staging` 动态第 10 个 MCP 工具）**\n   - 物理与逻辑双隔离：独立暂存目录 `staging/task-board/<roomId>/`（`0o700`/`0o600` 权限、单文件 2 MiB / 单群 50 MiB 配额、防路径穿越）与 `is_staging = 1` 暂存库，仅在双装且首次写入时按群懒创建，绝不污染正式 `vault/` 与知识缺口雷达；\n   - 支持覆写/追加写入、全文自动分块供同群 `kb_search` / 命中测试通过独立 `stagingHits`（WIP）分层召回（不挤占正式 Top-K、不抑制缺口雷达、严格禁止跨群读取与 `kb_upsert_index` 篡改）；\n   - 支持一键**独立拷贝转正**至正式外脑库（保留 `staging-origin:` 溯源，支持 `resolveGapId` 自动闭环缺口），以及按已完成任务一键安全清理并自动回收空目录（不影响已转正的正式资产）。\n\n2. **任务交付产物一键沉淀（严格只读）**\n   - 自动探测同机 `group-task-board` 看板（绝不修改原看板文件），管理台顶栏抽屉（「已完成交付沉淀 / 临时协作暂存区」双子标签）与 CH Web 群聊右侧栏支持一键零复制建卡（`file_ref`/`url`），并生成含 `[[wikilinks]]` 双向互链的任务总结卡与自动去重跳过。\n\n3. **同群任务只读联查（严格隔离、无 `@` 误唤醒）**\n   - `kb_search`、`POST /query`、命中测试与右侧栏检索自动附带同群相关进行中/已完成任务与交付路径，自动剥离负责人和正文前导 `@` 避免误唤醒群成员，支持 `includeTaskBoard: false` / `includeStaging: false` 显式关闭。\n\n4. **知识缺口一键派发看板任务**\n   - 管理台「知识缺口雷达」与右侧栏支持通过 `group-task-board` 官方本地 MCP（`group_task_create`）一键创建补档任务；当看板 MCP 离线或开启 Bearer Token 保护时自动降级复制无 `@` 委派文案。\n\n5. **三方群共享记忆无冲突共存 & 右侧栏深链联动**\n   - 外脑导航卡与 `group-memory`、`group-task-board` 标记段逐字节互不覆盖；右侧栏支持点击任务直达 `task-board` 标签及 `onParamsChange` 跨插件联动检索，并修复右侧栏刷新期间搜索输入框异步重绘丢字问题。\n\n### 质量校验\n\n- 自动化单测：`npm test` **24/24 全绿**（覆盖单装零创建、双装暂存区全链路、跨群硬隔离、独立拷贝转正与逐群精准清理）\n- 真机浏览器端到端实测（桌面端 + 移动端 + 暗黑模式）：零未捕获异常、零横向溢出\n- 安装包：`group-knowledge-base-v1.3.0.zip`（SHA-256: `0246446f43ace2a397b6734e060fed9f0d3fe9d18663b92f1bed75fe02bcfb34`）",
-          "url": "https://github.com/lonehsigle/codexhost-group-knowledge-base/releases/tag/v1.3.0"
         }
       ]
     },
     {
       "id": "group-memory",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "name": {
         "en": "Memory Library",
         "zh-CN": "增强记忆库"
@@ -2364,30 +2364,30 @@
         "zh-CN": "支持相关性搜索、凭据防泄露、记忆健康体检、版本对比与按需群发布的本机记忆库。"
       },
       "details": {
-        "en": "A local, versioned memory library for CodexHost Desktop and Web.\n\n## Features\n\n- Global, project, agent and per-group libraries with up to 500 entries each. Cross-library search blends Unicode NFKC lexical relevance with memory salience and supports copying memories across libraries.\n- Six memory types with feedback and time decay. Feedback and pin/archive toggles preserve content age, while low-weight memories can be explicitly confirmed valid or batch-archived in one reversible snapshot.\n- Secret guard detects possible API keys, tokens, private keys and credential URLs in editors, pasted imports and group previews, with one-click explicit redaction and publish confirmation.\n- Learning inbox filters match summaries, pattern keys, sources and review notes within the selected library. Review labeled lines from public group messages, local threads or pasted Markdown notes on demand, plus your answers to group members' questions.\n- Filter any non-empty library by type, health status or keywords, and copy visible memories as Markdown.\n- Editing conflicts keep page-local drafts with explicit copy and discard-and-refresh actions.\n- Keep the last 50 local versions with structured diffs between snapshots. Restoring creates a new version.\n- Preview shared group memory before publishing. Only the plugin's marked section changes.\n\n## Boundaries\n\nLearning evidence stays local and is excluded from cross-library search, memory exports and group previews. Data stays in this Host's extension data directory (SQLite WAL). Regular chats are never scanned or modified automatically. Nothing is sent to third-party memory services. Asking a member to reflect posts a public request and can use model credits. Thread review and Desktop group access use the local `codexhost` CLI.",
-        "zh-CN": "运行在 CodexHost Desktop 与 Web 的本机记忆库，带版本历史与变更对比。\n\n## 功能\n\n- 全局、项目、Agent 与群聊库，每库最多 500 条。跨库搜索融合 Unicode NFKC 词法相关度与记忆显著度排序，并支持将记忆复制到其他库。\n- 六类记忆结合反馈与时间衰减排序，反馈、置顶和归档保留内容年龄；支持查看库健康概览、对衰减条目「确认仍有效」或二次确认一键归档低权项。\n- 敏感凭据防泄露护栏：在编辑、学习录入、候选提取与群发布预览中主动识别常见 API Key、Token、私钥与凭据链接，提供显式一键脱敏与发布二次确认，绝不静默改写原文。\n- 学习记录可按类型和关键词匹配本库摘要、关联键、来源与备注；除群消息与本机会话外，支持直接粘贴笔记或 Markdown 在本地提取候选，并可提炼你在群里对成员提问的回答。\n- 列表支持按类型、健康状态与关键词筛选（Esc 快速清空），一键复制可见记忆为 Markdown。\n- 编辑冲突时保留页面内草稿，支持复制草稿或主动放弃并刷新。\n- 保留最近 50 个本地版本并展示与上一版本的增删改对比，恢复会生成新版本。\n- 先预览再发布群共享记忆，只维护插件标记的段落并保留原有笔记；同步适配宿主亮/暗主题，回到页面时更新群聊列表。\n\n## 边界\n\n学习依据只保存在本机，不进入跨库搜索、记忆导出或群发布预览。数据位于当前 Host 的扩展数据目录（SQLite WAL 模式）。不自动扫描或改写普通会话，不向第三方记忆服务发送内容。邀请成员复盘会发送公开消息，可能消耗模型额度。会话提炼与 Desktop 群聊读写依赖本机 `codexhost` CLI。"
+        "en": "A local, versioned memory library for CodexHost Desktop and Web.\n\n## Features\n\n- Global, project, agent and per-group libraries with up to 500 entries each. Cross-library search blends Unicode NFKC lexical relevance with memory salience and supports copying memories across libraries.\n- Six memory types with feedback and time decay. Feedback and pin/archive toggles preserve content age, while low-weight memories can be explicitly confirmed valid or batch-archived in one reversible snapshot.\n- Secret guard detects possible API keys, tokens, private keys and credential URLs in editors, pasted imports and group previews, with one-click explicit redaction and publish confirmation.\n- Learning inbox filters match summaries, pattern keys, sources and review notes within the selected library. Review labeled lines from public group messages, local threads or pasted Markdown notes on demand, plus your answers to group members' questions.\n- Filter any non-empty library by type, health status or keywords, and copy visible memories as Markdown.\n- Editing conflicts keep page-local drafts with explicit copy and discard-and-refresh actions.\n- Keep the last 50 local versions with structured diffs between snapshots. Restoring creates a new version.\n- Preview shared group memory before publishing. Only the plugin's marked section changes. Adapted for CodexHost v0.65+ Lightweight Mode (leader-first reflection hints) and structured system/schedule message filtering.\n\n## Boundaries\n\nLearning evidence stays local and is excluded from cross-library search, memory exports and group previews. Data stays in this Host's extension data directory (SQLite WAL). Regular chats are never scanned or modified automatically. Nothing is sent to third-party memory services. Asking a member to reflect posts a public request and can use model credits. Thread review and Desktop group access use the local `codexhost` CLI.",
+        "zh-CN": "运行在 CodexHost Desktop 与 Web 的本机记忆库，带版本历史与变更对比。\n\n## 功能\n\n- 全局、项目、Agent 与群聊库，每库最多 500 条。跨库搜索融合 Unicode NFKC 词法相关度与记忆显著度排序，并支持将记忆复制到其他库。\n- 六类记忆结合反馈与时间衰减排序，反馈、置顶和归档保留内容年龄；支持查看库健康概览、对衰减条目「确认仍有效」或二次确认一键归档低权项。\n- 敏感凭据防泄露护栏：在编辑、学习录入、候选提取与群发布预览中主动识别常见 API Key、Token、私钥与凭据链接，提供显式一键脱敏与发布二次确认，绝不静默改写原文。\n- 学习记录可按类型和关键词匹配本库摘要、关联键、来源与备注；除群消息与本机会话外，支持直接粘贴笔记或 Markdown 在本地提取候选，并可提炼你在群里对成员提问的回答。\n- 列表支持按类型、健康状态与关键词筛选（Esc 快速清空），一键复制可见记忆为 Markdown。\n- 编辑冲突时保留页面内草稿，支持复制草稿或主动放弃并刷新。\n- 保留最近 50 个本地版本并展示与上一版本的增删改对比，恢复会生成新版本。\n- 先预览再发布群共享记忆，只维护插件标记的段落并保留原有笔记；同步适配宿主亮/暗主题、回到页面时更新群聊列表，以及 CodexHost v0.65+ 轻量协作模式与结构化系统/定时消息过滤。\n\n## 边界\n\n学习依据只保存在本机，不进入跨库搜索、记忆导出或群发布预览。数据位于当前 Host 的扩展数据目录（SQLite WAL 模式）。不自动扫描或改写普通会话，不向第三方记忆服务发送内容。邀请成员复盘会发送公开消息，可能消耗模型额度。会话提炼与 Desktop 群聊读写依赖本机 `codexhost` CLI。"
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 237,
+      "downloads": 244,
       "categories": [
         "workflow",
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.5.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.6.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.5.0/screenshot-library.png",
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.5.0/screenshot-review.png",
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.5.0/screenshot-publish.png",
-        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.5.0/screenshot-dark-en.png"
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.6.0/screenshot-library.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.6.0/screenshot-review.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.6.0/screenshot-publish.png",
+        "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.6.0/screenshot-dark-en.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.5.0/group-memory.zip",
-      "sha256": "e99d0cd742993517af03b2cddd385565b65d276c002de6db638c89bf570509f6",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-memory/releases/download/v1.6.0/group-memory.zip",
+      "sha256": "bda73a86b753fbe35395291d443371f661819125a51673517268ca12455aae0c",
       "slots": [],
       "publishedAt": "2026-12-12T15:09:13Z",
-      "updatedAt": "2026-12-23T02:10:43Z",
+      "updatedAt": "2026-12-28T09:28:04Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2398,6 +2398,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.6.0",
+          "publishedAt": "2026-12-28T09:28:04Z",
+          "notes": "## 1.6.0 更新\n\n1.6.0 适配 CodexHost v0.57 至 v0.65+（含 PR `#2901`/`#2902` 轻量协作模式与结构化群消息契约）。旧数据库无需迁移，不提高最低宿主版本。\n\n- **适配轻量协作模式（`lightweightMode` / `recipientMemberIds`）**：识别已开启轻量协作且存在有效领队的群聊，在左侧群聊列表标注「轻量 / Lightweight」，回到页面刷新群列表时同步感知模式变化；「邀请成员复盘」默认选中领队，为非领队成员标注「仅看定向消息」并提示轻量模式下仅领队掌握完整公开上下文。\n- **过滤结构化系统通知与定时触发提示**：在 `groups.mjs` 与 `engine.mjs` 中显式跳过 v0.60+ 结构化系统通知（`systemNotice`）以及定时任务自动触发的提示词消息（`senderType: \"user\"` 且带 `schedule`），防止把定时任务模板或系统故障通知误提炼进记忆库，同时正常保留定时任务执行后 Agent 的公开结论回复。\n\n### Summary\nAdapts to CodexHost v0.57–v0.65+ Lightweight Mode (`lightweightMode` / `recipientMemberIds`) with sidebar labels, leader-first reflection guidance, and structured `systemNotice` / scheduled prompt trigger filtering. Existing SQLite databases require no migration.\n\n### Verification\n- 52/52 unit & contract tests passed (`npm test`)\n- Packaged & statically verified (`npm run pack`)\n- End-to-end verified in isolated CodexHost v0.65.1 (Host + Web) alongside `group-task-board` v1.9.0 and `group-knowledge-base` v1.6.0",
+          "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.6.0"
+        },
         {
           "version": "1.5.0",
           "publishedAt": "2026-12-23T02:10:43Z",
@@ -2421,51 +2427,45 @@
           "publishedAt": "2026-12-15T05:34:50Z",
           "notes": "# 增强记忆库 1.3.0\n\n## 更新\n\n- 修正反馈、置顶和归档操作重置内容年龄的问题，衰减从最近一次新增或编辑结论的时间计算。\n- 学习记录新增类型与关键词筛选，可搜索当前库各来源的摘要、关联键、来源编号和处理备注。待复核来源较多的组优先显示，数量相同时按最新来源排序。\n- 跨库搜索、本库筛选与学习记录筛选支持全角、半角及等价 Unicode 字符匹配，保留原文和既有归组规则。所有非空记忆库均可筛选和复制可见条目。\n- 编辑或复核发生版本、依据冲突时保留当前页面的输入，支持复制草稿后主动放弃并刷新，阻止过时表单继续提交。\n\n## 兼容性与边界\n\n- SQLite 表结构不变，旧条目和快照可继续读取、恢复。旧条目使用已有 `updated` 时间作为内容时间基线，无法恢复旧版本中已经被反馈覆盖的原始时间。\n- 草稿仅保存在当前页面，切库、返回、关闭或重载页面会丢失。「复制草稿」会按用户操作复制结论及所填处理备注。\n- 学习依据及备注仍限当前库学习页使用，不进入跨库记忆搜索、记忆导出或群发布。共享记忆仍需预览并确认发布。\n- 继续采用 LGPL-3.0-only，随安装包提供 LGPL v3 和 GPL v3 文本。\n\n## 安装与验证\n\n在插件中心更新「增强记忆库」，或下载本 Release 的 `group-memory.zip`，通过「导入插件」安装。\n\n源码和实际 ZIP 解包后的源码各通过 31 项测试。安装包检查涵盖全部文件字节、相对模块依赖、入口、资源、许可文本及 ZIP 完整性。未在真实 Host GUI 安装，未读取真实会话或向实际群发布。截图沿用现有界面，新增控件尚无实机截图。\n\n# Memory Library 1.3.0\n\n- Preserve content age across feedback, pin and archive operations while retaining their effects on ranking and publishing eligibility.\n- Filter learning records by type or keywords across local summaries, pattern keys, sources and review notes. Prioritize groups by pending source count and then by the latest occurrence.\n- Apply Unicode NFKC and lowercase search consistently without rewriting stored text or changing grouping and deduplication. Filter any non-empty library and copy visible memories.\n- Keep editing and review drafts on the page when memory versions or evidence change. Copy the draft before explicitly discarding it and refreshing. Leaving the page loses the draft.\n\nExisting SQLite tables and snapshots remain compatible. Older entries use their saved `updated` timestamp as the content-age baseline. Earlier timestamps already overwritten by older feedback operations cannot be recovered. Learning evidence stays local and remains excluded from cross-library memory search, memory exports and group publishing. Publishing still requires explicit preview and confirmation. Licensing remains LGPL-3.0-only, with both license texts included.\n\nInstall the single `group-memory.zip` asset. Source and extracted-package tests each pass 31/31. No installation in a real Host GUI, real conversation access or actual group publishing was performed. Existing screenshots are retained.",
           "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.3.0"
-        },
-        {
-          "version": "1.2.0",
-          "publishedAt": "2026-12-13T12:56:21Z",
-          "notes": "## 更新内容\n\n- **学习记录**。在每个库里手动记录纠错、错误、改进建议和经验，也可以粘贴 self-improvement 条目预览，或按需从会话中勾选带标签的内容。插件不会自动读取 `.learnings/` 目录。\n- **分组复核**。同类记录按关联键或摘要归组，重复导入同一来源不重复计数。复核后可忽略整组待处理项，或将确认的结论保存为新记忆、更新关联记忆。新来源需要重新复核。\n- **查看依据**。从记忆追溯来源、处理备注、时间和版本。待复核记录不进入记忆搜索、Markdown 导出或群发布预览。群聊共享仍需另行预览并确认，来源和备注不会自动发布。\n- **升级与保留**。兼容 v1.1.0 的本机记忆和历史快照。学习记录与处理历史单独保存在本机数据库中。删除记忆、恢复快照或旧版本过期都会保留这些记录。卸载时选择删除扩展数据会将它们一并删除。\n\n## What's new\n\n- **Learning inbox**. Log corrections, errors, suggestions and lessons in each library. Preview pasted self-improvement entries or pick labeled lines from a chat on demand. The plugin never scans `.learnings/`.\n- **Review recurring findings**. Group findings by category and pattern key or summary. Each source counts once. Ignore pending findings, create a local memory or update the linked one. New sources require another review.\n- **View sources**. Trace a memory to its sources, review notes, timestamps and versions. Pending entries stay out of search, Markdown exports and group previews. Group sharing still requires a separate preview and confirmation. Sources and notes stay local.\n- **Upgrade and retention**. Existing v1.1.0 memories and snapshots remain usable. The local database keeps findings and review history separately, even after a memory is deleted, a snapshot is restored or an old version expires. Removing extension data during uninstall also clears those records.\n\n在 CodexHost 插件中心刷新后更新，或下载 `group-memory.zip`，选择「插件 → 导入插件」。  \nRefresh the CodexHost Plugin Center to update, or import `group-memory.zip` from Plugins.  \n`LGPL-3.0-only` · SHA-256 `c1e8f29d254ab3db9cc20ef013e7668a62cf31c7db4c278455e13fa3b4637526`",
-          "url": "https://github.com/lonehsigle/codexhost-group-memory/releases/tag/v1.2.0"
         }
       ]
     },
     {
       "id": "group-task-board",
-      "version": "1.8.0",
+      "version": "1.9.0",
       "name": {
         "en": "Group Task Board (MCP)",
         "zh-CN": "群聊任务协同看板 (MCP)"
       },
       "description": {
-        "en": "Search group tasks and deliverables in CodexHost or via local MCP. Preview files, protect concurrent edits and clear only visible completed tasks. Manual collaboration by default, with optional auto-dispatch.",
-        "zh-CN": "在 CodexHost 群聊和本地 MCP 中按编号、负责人或产物搜索任务。支持交付预览、多人编辑冲突提醒、按筛选结果清理。默认人工协作，可选空闲自动派发。"
+        "en": "Shared Group Chat task board & local MCP server for CodexHost v0.45–v0.65+. Supports Lightweight Mode, opt-in background delegation, deliverable preview, conflict protection, and optional auto-dispatch.",
+        "zh-CN": "面向 CodexHost v0.45–v0.65+ 的群聊任务协同看板与本地 MCP 服务：适配轻量协作模式，支持可选后台委派与外脑暂存区报告联动、交付预览、并发冲突保护与按需自动派发。"
       },
       "details": {
-        "en": "Decouples **CodexHost Multi-Harness Group Chat** discussion (message timeline) from live execution state (shared task board) across **Codex Desktop** and **CH Web** — fully adapted for **CodexHost v0.45–v0.55+** (native subagent activity aggregation, interactive Q&A receipt excerpts, per-member worktree cwd matching & artifact preview fallback, Desktop Shell in-place route navigation via `ctx.windows.showHost`, inverted-theme CSS fix, mobile responsive layout, 2 MiB IPC guard & private whisper isolation), with an optional heavy auto-dispatch collaboration mode.\n\n## Key Features\n\n- **Latest CodexHost (v0.45–v0.55+) Deep Compatibility**: Aggregates native subagent sessions (`parentThreadId` / `agentNickname` / `agentRole`) onto parent group members so live busy/waiting states and auto-dispatch stay accurate while subagents run; respects room `pendingWakes` to avoid duplicate wakes; parses v0.50+ interactive question card receipts (`interactionAnswer`) into readable message excerpts; includes per-member `cwd` worktrees in room resolution and artifact preview fallbacks; enables standalone Desktop Shell in-place navigation (`/?session=...` & `/?room=...` via `ctx.windows.showHost`) from the overview page; enforces strict JSON sanitization, 2 MiB IPC payload guards, bounded `harnesses.describe` concurrency, `<1s` backend shutdown, and v0.49 private whisper isolation (`visibleToMemberIds`); fixes inverted OS/host light-mode nesting, trims duplicate CH Web page padding, and optimizes mobile responsive layouts.\n- **Dual Collaboration Modes (Manual Default + One-Click Auto-Dispatch)**: Defaults to classic **Manual Collaboration** (`autoDispatchOnIdle: false`) with a clean UI, zero background auto-dispatching, and **8 core MCP tools**. Click the **Auto-Dispatch Collaboration** toggle at the top of either the Group Chat right sidebar or the cross-room command page (hot-switches without restarting MCP) to unlock heavy multi-agent orchestration (**10 MCP tools**).\n- **Opt-In Busy-Member Queue & Auto-Dispatch on Idle**: When Auto-Dispatch Collaboration is turned on and the leader assigns work to a teammate who is currently working (`running`) or waiting for approval (`waiting`), tasks safely park in the board's claimable queue (`dispatchState: queued`) instead of interrupting them or getting lost in chat. Once the member becomes stably idle and prerequisites are satisfied, the background dispatcher automatically sends a canonical `@mention` in Group Chat to wake them for claiming (with dedup & cooldown guards).\n- **Opt-In Atomic Claiming & Seamless Handoffs**: Turning on Auto-Dispatch Collaboration dynamically exposes `group_task_claim` (race-safe atomic claiming with prerequisite & ownership checks) and `group_task_dispatch` (`auto` / `queue` / `now` / `cancel`), surfaces `nextClaimableForActor` automatically when a member marks a task `done`, and lists currently idle teammates (`idleCandidates`) for instant reassignment.\n- **In-Place Right Sidebar & Cross-Room Command Page**: Pins a native **Task Board** tab in the Group Chat right sidebar with dynamic badge counts, smart room/thread session binding (with draft-session switch hints), quick-create from recent group messages (auto-stripping leading `@mentions` and pre-selecting mentioned teammates), inline quick-reassign with live workload labels, plus a cross-room overview page aggregating **Needs you**, **Active / Blocked**, and (when enabled) **Queued / Claimable** queues.\n- **Deep CodexHost Group & Leader Mode Integration**: Auto-detects room leaders, muted/removed states, relay pause status, and live member activity (`working` / `waiting` / `idle`) via official Host APIs. Defaults new tasks to the active leader when Leader Mode is enabled (configurable), supports one-click jump to any member's native Thread, and resolves slim `<codexhost_group>` room titles automatically.\n- **Prerequisites, Priorities & Deliverables with Built-In Previewer**: Manage priorities (`high` / `normal` / `low`), multi-row prerequisites (mixing `#shortId` links with custom conditions and automatic downstream unlock hints on completion), Markdown detail summaries with XSS-safe preview, and linked source group messages. Completed tasks now stay vivid with a green deliverable accent, direct clickable artifact chips, a prominent **View artifacts** CTA, a completed summary banner, featured deliverable lists in task detail, and a built-in read-only **Artifact Previewer** supporting Markdown (rendered/raw), code/text, image zoom, audio/video playback, directory drill-down, external links, and friendly missing/too-large/binary states.\n- **Refined Visual Craft, Interaction Continuity & Accessibility**: Clean whitespace-first grouping, hairline borders, concentric compact radii, restrained single-accent primary actions, semantic status dots with tabular numerals, and consistent light/dark contrast across the right sidebar and Shadow DOM overview page; includes scroll-position anchoring across refreshes, interactive **Undo Toast** for status/claim actions, empty-filter one-click reset, double-submit guards, layered `Escape` / arrow-key / `Cmd/Ctrl+Enter` shortcuts, container-query adaptation for narrow sidebars, and full ARIA + reduced-motion support.\n- **Two-Way Group Chat Actions & Zero-Wake Briefs**: One-click sync of mode-aware collaboration rules into shared group memory (`<roomId>.memory.md` with optimistic locking), direct `@follow-up` messages using native `group-member://` mentions, 0-token non-waking system notices, and strictly `@`-free status briefs that never accidentally ping teammates.\n- **Built-In Standard Local MCP Server**: Runs inside the single-instance Host backend on `127.0.0.1:39741` (hot-reconfigurable), exposing **Streamable HTTP (`/mcp`)**, **Legacy SSE (`/sse`)**, and an auto-generated zero-dependency **stdio bridge** (`mcp-stdio-bridge.mjs`).\n\n## Quick Start\n\n1. **Enable the extension** — the local MCP server starts automatically on `http://127.0.0.1:39741/mcp` in lightweight Manual Collaboration mode.\n2. **Connect your harnesses** — open the top **Group Task Board** page and copy the one-click setup snippet for **Codex CLI**, **Claude Code**, **Generic JSON**, or **Stdio Bridge**.\n3. **Sync group rules (and optionally enable Auto-Dispatch)** — inside any Group Chat's right-sidebar Task Board, use the top **Auto-Dispatch Collaboration** switch if you want busy-member queueing & auto-dispatch, then click **Sync to Memory** (or **Copy Rule**) so teammates follow the active collaboration workflow.\n\n## Exposed MCP Tools (8 Core + 2 Auto-Dispatch)\n\n- `group_rooms_list` — Discover local Group Chat rooms, Leader/Peer mode, live member activity, and task stats.\n- `group_room_context` — Fetch room rules, roster workload & live states, `@`-free brief, optional shared memory, and recent messages (plus queued/claimable tasks when Auto-Dispatch is on) in one call.\n- `group_task_list` / `group_task_get` — Query tasks by status, priority, assignee, or `needsHuman` (plus `dispatchState` / `claimableOnly` when Auto-Dispatch is on) with full dependency readiness and Markdown details.\n- `group_task_create` / `group_task_update` / `group_task_delete` — Maintain ownership, priorities, `blockedBy` prerequisites, progress notes, and atomic artifacts with downstream unlock hints (plus queueing & `nextClaimableForActor` handoffs when Auto-Dispatch is on).\n- `group_board_brief` — Generate a concise, `@`-free Markdown status brief safe to quote in Group Chat.\n- `group_task_claim` *(Auto-Dispatch mode only)* — Atomically claim a specific ready task or auto-claim your highest-priority queued/assigned ready task.\n- `group_task_dispatch` *(Auto-Dispatch mode only)* — Dispatch immediately when the assignee is idle, or safely park in the board queue for automatic `@dispatch` once idle.\n\n## Privacy & Security\n\n- **100% local & zero dependencies**: Built purely on Node built-in modules inside the Host backend with no third-party packages, no spawned subprocesses, and no telemetry.\n- **Loopback-hardened**: Binds strictly to `127.0.0.1` with `Host`/`Origin` DNS-rebinding checks and an optional `Bearer Token`.\n- **Isolated storage**: Reads group metadata read-only and stores all board data exclusively inside the extension's private data directory.",
-        "zh-CN": "将 **CodexHost 多 Agent 群聊**中的过程讨论（消息时间线）与实时执行态势（共享任务看板）彻底解耦，同时支持 **Codex Desktop** 与 **CH Web**——全面适配最新版 **CodexHost v0.45–v0.55+**（原生子智能体运行态聚合、群聊交互式问答回执解析、成员独立 Worktree 目录匹配与产物预览回退、Desktop Shell 页内免刷新切换会话/群聊、系统反色主题修复与移动端响应式精修、2 MiB IPC 守卫与私聊密语隔离），默认保持轻量人工协作，支持看板顶部一键开启「自动派发协作」重度多 Agent 编排模式。\n\n## 核心功能\n\n- **最新版 CodexHost (v0.45–v0.55+) 全面适配**：接入 v0.52+ 原生子智能体身份聚合（`parentThreadId` / `agentNickname` / `agentRole`），成员有活跃子代理运行时准确保持忙/待审批态并展示子代理徽章，同时感知宿主 `pendingWakes` 防止自动派发撞车；解析 v0.50+ 群聊交互式问题卡片回执（`interactionAnswer`），避免来源消息摘录空白；将成员独立 `member.cwd` Worktree 纳入群聊定位与产物预览回退路径；在独立管理页接入 v0.55 `ctx.windows.showHost` 免刷新原地切会话/打开群聊；完整保持严格 JSON 清洗、2 MiB IPC 载荷守卫、有界 `harnesses.describe` 并发、`<1s` 快速关停、私聊密语隔离（`visibleToMemberIds`）、`projectlessWorkspace`、`formerThreadIds`、修复系统暗色+宿主亮色反色嵌套偏差、收敛 CH Web 独立页双重留白并优化窄屏/移动端布局。\n- **双协作模式（默认人工协作 + 一键开启自动派发）**：插件默认处于轻量**人工协作模式**（`autoDispatchOnIdle: false`），后台不主动自动派发、界面简洁无额外排队操作、MCP 仅暴露 **8 个核心工具**；随时可在群聊右侧栏或跨群指挥台顶部点击**「自动派发协作」**开关一键热切换（无需重启本地 MCP 服务），启用重度多 Agent 协同并动态开放全部 **10 个 MCP 工具**。\n- **按需启用忙碌成员看板排队 & 空闲自动唤醒派发**：开启「自动派发协作」后，当领队拆解任务分配给**正在工作中**（`running`）或**待审批**（`waiting`）的成员、导致对方无法立刻认领时，任务自动安全挂入群任务看板排队队列（`dispatchState: queued`），不再硬 `@` 打断或沉底失联；一旦后台检测到目标成员稳定空闲且前置依赖就绪，自动向群聊发送原生 `[@成员](group-member://...)` 派发通知唤醒认领（内置防抖、冷却与去重保护）。\n- **按需启用原子认领防抢单 & 完工无缝接力**：开启「自动派发协作」后动态暴露 `group_task_claim`（锁内校验归属与依赖就绪，支持不传参自动认领名下最高优就绪任务）与 `group_task_dispatch`（空闲即发、忙碌排队、强制派发、取消排队）；成员调用 `group_task_update(status: \"done\")` 完工时自动返回名下下一项挂起待认领任务（`nextClaimableForActor`），同时在派单遇忙时给出当前空闲队友列表（`idleCandidates`）供灵活改派。\n- **群聊右侧栏原地协同 + 跨群指挥台**：常驻群聊右侧工作区栏，增强对群 `roomId` / `group:` / 成员 `threadId` 的精准跟随与草稿会话切群提醒；支持顶部一键「从群消息」建单（自动去除标题前导 `@` 并预选被提及成员）、带实时忙闲负载标注的负责人选择与卡片快捷「改派」；开启自动派发协作后额外呈现卡片「接单开工 / 排队等空闲」与跨群「待认领 / 排队」汇总视图。\n- **深度适配领队模式与成员实时运行态**：自动识别领队模式、静音/移出状态与接力暂停态，接入宿主官方活动接口实时展示成员「运行中 / 待审批 / 空闲」状态，支持一键跳转成员原生 Thread 处理审批，并适配精简 `<codexhost_group>` 群名/工作目录智能定位，杜绝幽灵看板。\n- **多行前置依赖与已完成交付产物内联预览**：支持高/中/低优先级与多行混合前置依赖编辑器（`#任务号` 实时回显 + 自定义文字条件，前置完成时自动提示解锁下游任务）、Markdown 详情编辑与安全预览、关联群来源消息原文。已完成界面新增交付统计横幅、直达产物芯片与绿色「查看产物」主按钮，详情页产物区自动置顶高亮，并内置只读**产物预览器**（支持 Markdown 渲染/源码切换、代码与文本截断提示、图片缩放、音视频播放、目录逐级下钻浏览、外部链接与缺失/超大/二进制友好提示）。\n- **精致视觉工艺、交互连续性与无障碍升级**：遵循留白优先分组、去卡片套娃、极细描边、同心紧凑圆角、克制单强调色、语义状态点配等宽数字与双主题高对比规范；并内置刷新滚动锚定、状态流转/认领/标完工可**撤销（Undo）轻提示**、筛选零结果一键重置、连点防重与错误横幅反馈、分层 `Esc` / 方向键切产物 / `Cmd/Ctrl+Enter` 快捷键、窄栏容器查询自适应与完整 ARIA / 减弱动态效果支持。\n- **官方群聊双向联动 & 零误唤醒简报**：支持一键将贴合当前模式（人工协作 / 自动派发协作）的协作规范幂等写入群共享记忆（乐观锁保护、不覆盖已有内容）、一键直发带原生提及链接的 `@跟进`、发送 0-Token 不唤醒成员的系统公告；所有看板简报严格去除成员前导 `@`，直接引用进群也绝不误唤醒队友。\n- **内置标准本地 MCP 服务**：由共享 Host 单实例后端托管，默认监听 `127.0.0.1:39741`（支持热改端口与可选 Bearer Token），同时兼容 **Streamable HTTP (`/mcp`)**、**Legacy SSE (`/sse`)** 与自动生成的零依赖 **Stdio 桥接脚本**。\n\n## 快速上手\n\n1. **启用插件**：安装启用后，本地 MCP 服务即自动运行在 `http://127.0.0.1:39741/mcp`（默认处于轻量人工协作模式）。\n2. **一键接入 Agent**：打开顶部 **「群聊任务看板」** 页签，一键复制 **Codex CLI / Claude Code / 通用 JSON / Stdio 桥接** 配置。\n3. **按需切换模式并同步规则**：如需启用忙碌挂看板排队、空闲自动派发与原子认领，直接在右侧栏或跨群指挥台顶部打开 **「自动派发协作」** 开关，再点击 **「同步规则到群记忆」**（或复制规则）即可。\n\n## 已暴露的 MCP 工具（8 个基础核心 + 2 个自动派发扩展）\n\n- `group_rooms_list`：列出本机全部群聊房间、领队/自由模式、成员实时忙闲态与看板统计。\n- `group_room_context`：单次调用获取当前群领队规则、花名册忙闲负载、零 `@` 简报、可选共享记忆与最近消息（开启自动派发协作时额外返回你名下待认领任务与全群排队队列）。\n- `group_task_list` / `group_task_get`：按状态、优先级、负责人、待协助筛选任务（开启自动派发协作时支持 `dispatchState` 与 `claimableOnly`），读取完整依赖就绪状态与 Markdown 详情。\n- `group_task_create` / `group_task_update` / `group_task_delete`：维护任务归属、优先级、前置依赖 `blockedBy`、进展备注与原子增删产物，完成时自动提示解锁下游任务（开启自动派发协作时支持创建时排队/派发与 `nextClaimableForActor` 接力提示）。\n- `group_board_brief`：生成极简、绝对无 `@` 的 Markdown 态势简报。\n- `group_task_claim`（*仅开启「自动派发协作」后暴露*）：原子认领指定或名下最高优先级的就绪任务，杜绝多成员并发抢单。\n- `group_task_dispatch`（*仅开启「自动派发协作」后暴露*）：智能派发或挂起排队（目标空闲即发 `@` 唤醒，目标忙碌或等待依赖则挂看板排队等空闲自动派发）。\n\n## 隐私与安全\n\n- **纯本地、零第三方依赖**：全部基于 Node 内置模块实现，无外部依赖、不启动子进程、无任何遥测上报。\n- **回环安全加固**：严格绑定 `127.0.0.1`，内置 `Host`/`Origin` 防 DNS Rebinding 校验，并支持配置可选 `Bearer Token`。\n- **数据隔离存储**：仅只读读取本机群聊元数据，所有看板数据均独立保存在扩展私有数据目录中。"
+        "en": "Decouples **CodexHost Multi-Harness Group Chat** discussion (message timeline) from live execution state (shared task board) across **Codex Desktop** and **CH Web** — fully adapted for **CodexHost v0.45–v0.65+** (Lightweight Mode routing & `recipientMemberIds`, explicit named dispatch client token `hostClientToken` for v0.65+ group posting, opt-in **Background Delegation** with `group-knowledge-base` staging report handoff, structured `systemNotice` / `schedule` / `uiCardId` parsing, native subagent activity aggregation, interactive Q&A receipts, per-member worktree cwd matching, Desktop Shell in-place navigation via `ctx.windows.showHost`, 2 MiB IPC guard & private whisper isolation).\n\n## Key Features\n\n- **CodexHost v0.65+ & Lightweight Mode Adaptation**: Recognizes room `lightweightMode` / `lightweightActive` and message `recipientMemberIds` so pending-wake inference, room HUD badges, MCP guidance (`group_rooms_list` / `group_room_context`), and synced group memory protocols stay accurate when non-leader teammates only receive routed messages; parses `systemNotice`, `schedule`, `uiCardId`, `source: \"direct_turn\"`, and `custom:` room avatars safely; supports explicit named `dispatch` client tokens (`hostClientToken` or `CODEXHOST_CLIENT_TOKEN`) paired with `external-client-endpoint.json` for CodexHost v0.65+ group posting while keeping `local-cli` read/memory/delegation zero-config.\n- **Opt-In Background Delegation (`group_task_delegate`)**: Toggle **Background delegation** on from the sidebar or command page (mutually exclusive with Auto-Dispatch) to run independent tasks in isolated child sessions outside the group chat. Reuses each member's harness, role, and workspace, serializes writable tasks per overlapping workspace while allowing read-only runs in parallel (up to 4 concurrent runs), persists state across restarts with idempotent `requestId`, saves full reports into sibling `group-knowledge-base` staging (with local `reports/` fallback), and wakes the room leader once with a concise receipt when the batch finishes.\n- **Three Collaboration Modes (Manual Default + Auto-Dispatch / Background Delegation)**: Defaults to lightweight **Manual Collaboration** (8 core MCP tools); toggle **Auto-Dispatch Collaboration** (10 MCP tools: busy-member queue, idle auto-dispatch, atomic `group_task_claim` & `group_task_dispatch`) or **Background Delegation** (9 MCP tools: adds `group_task_delegate`) hot without restarting MCP.\n- **In-Place Right Sidebar & Cross-Room Command Page**: Native **Task Board** tab in the Group Chat right sidebar with dynamic badge counts, smart room/thread binding, quick-create from chat messages, inline quick-reassign, plus a cross-room overview page aggregating **Needs you**, **Active / Blocked**, and **Queued / Claimable** queues.\n- **Prerequisites, Priorities & Built-In Artifact Previewer**: Multi-row `blockedBy` prerequisites, Markdown detail preview, optimistic `revision` conflict protection, and a read-only **Artifact Previewer** for Markdown, code/text, images, audio/video, directories, and external URLs.\n- **Built-In Standard Local MCP Server**: Runs on `127.0.0.1:39741` (hot-reconfigurable), exposing **Streamable HTTP (`/mcp`)**, **Legacy SSE (`/sse`)**, and an auto-generated zero-dependency **stdio bridge** (`mcp-stdio-bridge.mjs`).\n\n## Privacy & Security\n\n- **100% local & zero dependencies**: Pure Node built-ins, loopback-only (`127.0.0.1`) with `Host`/`Origin` DNS-rebinding checks and optional `Bearer Token`.\n- **Explicit Host client auth**: Respects CodexHost v0.65+ external client boundaries (`codexhost client add group-task-board --scope dispatch`) without bypassing Host access controls.",
+        "zh-CN": "将 **CodexHost 多 Agent 群聊**中的过程讨论（消息时间线）与实时执行态势（共享任务看板）彻底解耦，同时支持 **Codex Desktop** 与 **CH Web**——全面适配最新版 **CodexHost v0.45–v0.65+**（轻量协作模式 `lightweightMode` 与定向收信 `recipientMemberIds`、v0.65+ 显式具名 `dispatch` 发群令牌 `hostClientToken`、按需开启的**后台委派**及外脑知识库暂存区报告联动、`systemNotice` / `schedule` / `uiCardId` 解析、原生子智能体运行态聚合、问答回执、成员 Worktree 回退、Desktop Shell 原地导航、2 MiB IPC 守卫与私聊密语隔离）。\n\n## 核心功能\n\n- **CodexHost v0.65+ 与轻量协作模式全面适配**：识别群聊 `lightweightMode` / `lightweightActive` 及消息 `recipientMemberIds`，在非领队成员仅接收定向消息时保持待唤醒推断、看板「轻量协作」徽标、MCP 协作指引（`group_rooms_list` / `group_room_context`）与群记忆协议完全准确；安全解析 `systemNotice`、`schedule`、`uiCardId`、`source: \"direct_turn\"` 与 `custom:` 自定义头像；正式支持 CodexHost v0.65+ 显式具名 `dispatch` 客户端令牌（设置项 `hostClientToken` 或 `CODEXHOST_CLIENT_TOKEN`，配合 `external-client-endpoint.json`）向群发跟进/发公告/自动派发/唤醒领队，同时保持读取、同步记忆与委派启动零配置可用。\n- **按需启用后台委派（`group_task_delegate`）**：在右侧栏或跨群指挥台顶部打开「后台委派」（与「自动派发协作」二选一），即可将独立任务派到群外独立会话执行，过程不进群聊；自动沿用成员的 Harness、角色与工作目录，同一工作目录（含上下级目录）串行防写冲突、只读任务可并行（最多 4 并发），重启后幂等接续跟踪；完整报告自动写入外脑知识库暂存区（未安装或开启令牌保护时降级写入插件 `reports/` 目录），全部完成后只向领队发一次精简回执。\n- **三种协作模式热切换**：默认轻量**人工协作模式**（8 个核心 MCP 工具）；可一键热切换为**自动派发协作**（10 个 MCP 工具：忙碌挂队列排队、稳定空闲自动 `@` 派发与原子认领）或**后台委派**（9 个 MCP 工具：新增 `group_task_delegate`），无需重启本地 MCP。\n- **群聊右侧栏原地协同 + 跨群指挥台**：支持群聊/成员会话自动跟随、从群消息一键建单、成员实时忙闲与子代理徽章、卡片快捷改派，以及跨群汇总待我协助 / 进行中阻塞 / 排队待认领队列。\n- **前置依赖、并发冲突保护与内置只读产物预览器**：支持高/中/低优先级、`blockedBy` 前置依赖与下游解锁提示、多人编辑 `revision` 冲突保护，以及内置只读产物预览器（Markdown、代码/文本、图片、音视频、目录逐级浏览与外链）。\n- **内置标准本地 MCP 服务**：默认监听 `127.0.0.1:39741`，同时支持 Streamable HTTP（`/mcp`）、Legacy SSE（`/sse`）与零依赖 Stdio 桥接脚本。\n\n## 隐私与安全\n\n- **纯本地、零第三方依赖**：全部基于 Node 内置模块实现，严格绑定 `127.0.0.1` 并带 `Host`/`Origin` 防 DNS Rebinding 校验与可选 Bearer Token。\n- **严格遵守宿主鉴权边界**：针对 CodexHost v0.65+ 禁用 `local-cli` 发群消息的限制，仅使用官方 `codexhost client add <name> --scope dispatch` 注册的具名客户端令牌，绝不绕过访问控制。"
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 40,
-      "downloads": 1202,
+      "stars": 45,
+      "downloads": 1228,
       "categories": [
         "workflow",
         "tools",
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.8.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.9.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.8.0/screenshot-sidebar.png",
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.8.0/screenshot-detail.png",
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.8.0/screenshot-page.png"
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.9.0/screenshot-sidebar.png",
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.9.0/screenshot-detail.png",
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.9.0/screenshot-page.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.8.0/group-task-board-v1.8.0.zip",
-      "sha256": "925e68b8baf3dacc05de51cb830c844d477048a5c7907e02959c7acce9772239",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.9.0/group-task-board-v1.9.0.zip",
+      "sha256": "e12f6c7bb8bd1c2d0244560bd6b0912a63736941b0283b12a1ab69cc5fda7ebb",
       "slots": [],
       "publishedAt": "2026-12-05T17:24:29Z",
-      "updatedAt": "2026-12-22T14:42:36Z",
+      "updatedAt": "2026-12-28T09:27:59Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2477,6 +2477,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.9.0",
+          "publishedAt": "2026-12-28T09:27:59Z",
+          "notes": "## v1.9.0 亮点更新\n\n### 1. 后台委派（Background Delegation）正式发布\n- 在右侧栏或跨群指挥台顶部一键开启「后台委派」（与「自动派发协作」二选一，默认关闭），并动态暴露 MCP 工具 `group_task_delegate`（9 工具模式）。\n- 将独立任务派至群外独立子会话执行，沿用成员 Harness、角色与工作目录；同一工作目录（含上下级目录）自动串行防写冲突，只读任务可并行（最多 4 并发），支持插件/宿主重启后以幂等 `requestId` 接续跟踪。\n- 卡片保留精简结论，完整报告自动写入同机外脑知识库（`group-knowledge-base`）暂存区（未安装或开启令牌保护时降级存到插件 `reports/` 目录）；全部结束后仅唤醒领队一次汇总。\n\n### 2. CodexHost v0.65+ 轻量协作模式与外部客户端契约适配\n- **轻量协作模式（PR `#2901`/`#2902`）**：解析 `lightweightMode` / `lightweightActive` 与消息 `recipientMemberIds`；群聊 HUD 与跨群侧栏展示「轻量协作」徽标，待唤醒推断严格忽略未路由给非领队成员的消息，`group_rooms_list`、`group_room_context` 与群记忆协议自动补充轻量模式协作规则。\n- **结构化群消息兼容**：安全解析 `systemNotice`、`schedule`、`uiCardId`、`source: \"direct_turn\"`、`createdByThreadId` 与 `custom:` 群头像。\n- **v0.65+ 显式具名 `dispatch` 客户端令牌（`hostClientToken`）**：遵循 CodexHost v0.65+ 安全边界（禁止 `local-cli` 发群消息），正式支持通过 `codexhost client add group-task-board --scope dispatch` 生成的 `chc_...` 令牌（支持扩展设置、指挥台快捷表单或 `CODEXHOST_CLIENT_TOKEN`），并在未配置时返回结构化中英文引导提示。\n\n### Verification\n- 54/54 unit & contract tests passed (`npm test`)\n- Packaged & schema-verified (`npm run pack`)\n- End-to-end verified in isolated CodexHost v0.65.1 (Host + Web) with `group-memory` v1.6.0 and `group-knowledge-base` v1.6.0",
+          "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.9.0"
+        },
         {
           "version": "1.8.0",
           "publishedAt": "2026-12-22T14:42:36Z",
@@ -2500,12 +2506,6 @@
           "publishedAt": "2026-12-18T02:31:00Z",
           "notes": "## v1.6.0 — 全面适配最新版 CodexHost (v0.49.0，兼容 v0.45–v0.49+)\n\n### 核心更新\n- **严格 JSON 清洗、2 MiB IPC 载荷守卫与 `<1s` 快速关停**：\n  - 统一通过 `guardIpcResponse` 守卫全部 20 个后端 RPC 返回值，加固 `toJsonSafe`（处理 `bigint`/`Date`/环引用并剔除 `undefined`/`function`/`symbol`/`NaN`/`Infinity`），超限时自动将超限媒体平滑降级为 `too_large` 或对大文本/看板动态裁剪并标记 `ipcTruncated: true`。\n  - 内联媒体预览上限收敛至 `1344 KiB`（~1.31 MiB），确保 Base64 dataUrl + JSON 外壳安全低于 CodexHost 2 MiB 硬上限。\n  - `McpTaskServer.stop()` 增加 `closeIdleConnections`/`closeAllConnections` 与 500ms 兜底超时，确保远低于 v0.49.0 `1000ms` 关停时限。\n- **有界并发 `ctx.harnesses.describe` 保护**：\n  - `HostGroupBridge` 内置并发槽位队列（上限 `8`），严防撞穿 CodexHost v0.49.0 `harness` 车道 `16` 并发限制。\n- **v0.49 群私聊密语隔离（`visibleToMemberIds`）与无项目群（`projectlessWorkspace`）**：\n  - `readGroupMessages` 新增对齐宿主的 `viewerMemberId` 可见性校验，MCP 工具（`group_room_context`、`group_task_get`、`group_task_claim`）与自动派发去重均严格隔离私聊密语，防止跨成员泄露。\n  - 完整解析 `projectlessWorkspace`（`workspaceRoot` / `outputDirectory`）、`member.cwd` / `projectless` 与 `memorySha256`，支持按无项目工作区目录匹配群聊及回退解析相对路径交付产物。\n- **CH Web 亮暗主题同步、Desktop 顶部安全区与 `Escape` 捕获防误关**：\n  - 右侧栏与跨群主面板全面适配 CH Web v0.49.0 `data-cx-color-scheme` 及 `--cx-page-surface`/`--cx-page-border` 变量，修复系统与宿主反色时的暗色误触发与深色下拉框白底。\n  - 跨群主面板顶部适配 Desktop 沉浸式标题栏 `var(--dsh-frame-top-clearance, 0px)` 安全区，并容错接入 `api.navigate?.openThread` 与 `api.threads?.watchGroups`。\n  - 内层 `Escape` 快捷键升级为捕获阶段（`capture: true`）消费并阻止冒泡，关闭更多菜单/产物预览/任务详情/清空搜索时不再误关 CodexHost v0.49.0 独立主面板。\n- **打包校验门禁与官方 `hostExtensionManifestV2Schema` 完全对齐**：\n  - `npm run pack` 补齐 Windows 保留名、可移植路径段与 32 层深度校验、大小写/NFC 路径去重、白名单扩展名、禁用 `.host-extension-generation.json`、单脚本与截图 2 MiB 上限及去注释静态安全审计。\n\n### 资产校验\n- 插件包：`group-task-board-v1.6.0.zip`（`622,468 bytes`，SHA-256: `5b866ea49d116e71fd55e25409e0599ae116e30c4113f823800d9207e28d74d8`）\n- 验证状态：26/26 单元测试通过，`npm run pack` v0.49 Schema 门禁通过，真实浏览器（CH Web 右侧栏 & Desktop/Web 独立主面板）全链路交互实测通过。",
           "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.6.0"
-        },
-        {
-          "version": "1.5.0",
-          "publishedAt": "2026-12-16T08:47:28Z",
-          "notes": "## v1.5.0 — 适配最新版 CodexHost (v0.45–v0.48+) / Latest CodexHost Compatibility\n\n### 核心更新（中文）\n\n- **成员重置/重绑会话兼容（`formerThreadIds`）**：支持 CodexHost v0.40+ 群成员原地重置（`groups/member/reset`）与重绑（`groups/member/rebind`）后的四级优先级归属识别（活跃当前会话 → 活跃历史 `formerThreadIds` → 已移出当前会话 → 已移出历史 `formerThreadIds`），避免打开历史会话时掉出群看板；`GroupTaskDispatcher` 在检测到成员 `threadId` 变更时自动重置空闲稳定计时器，防止重置瞬间误派发。\n- **远端镜像群与远端 Peer 成员防碰撞隔离**：自动识别并过滤远端镜像群（`remote`）以及远端 Peer 成员（`hostId` / `remote`），在本机线程归属、实时活动态（`ctx.activity.read()`）与空闲候选人计算中跳过远端 `threadId`，杜绝跨机碰撞；同步兼容最高 `256 KiB` 共享群记忆上限与 `formerSeatHistoryVersion` 元数据。\n- **实时群聊快照推送（`api.threads.watchGroups`）**：CH Web 右侧栏接入 CodexHost v0.47.1+ `api.threads.watchGroups` 实时推送订阅（120ms 防抖静默刷新），建群、改名、增删成员、切换领队或重置成员会话即时生效，老版本宿主平滑降级。\n- **右侧栏直达定位（`context.params` / `context.onParamsChange`）**：支持通过 `api.rightSidebar.openTab(\"task-board\", { params: { roomId, taskId } })` 直达指定群聊或任务详情（兼容 UUID、`#shortId` 与 `group:<uuid>` 引用）；设置弹窗改动同步后即时静默刷新已挂载视图。\n- **跨端主题与深色表单同步（`api.colorScheme` / `api.onColorSchemeChange`）**：跨群管理页显式订阅宿主亮/暗主题与 `api.hostTarget`，同步 `data-color-scheme` 与 `color-scheme`（采用跨浏览器安全选择器），并在右侧栏与管理页补充原生表单 `color-scheme: inherit` 消除深色下拉框白底问题。\n- **发布级静态安全与契约校验门禁**：升级 `scripts/pack.mjs`，自动校验版本一致性（`manifest.json` / `package.json` / `SERVER_INFO.version`）、图片魔数与官方体积上限、运行时静态安全扫描与 CSS 约束。\n\n### Highlights (English)\n\n- **Member Reset / Rebind Support (`formerThreadIds`)**: 4-tier priority resolution for active/removed current and former thread IDs across backend RPCs and MCP tools, plus automatic idle-stability window reset in `GroupTaskDispatcher` when a member's `threadId` changes.\n- **Remote Room & Peer Isolation**: Excludes remote-mirrored rooms and skips remote Peer members (`hostId` / `remote`) during local thread matching, live activity lookup, and idle-candidate selection to prevent cross-host `threadId` collisions.\n- **Real-Time Group Sync (`api.threads.watchGroups`)**: Subscribes to CodexHost v0.47.1+ real-time group updates in the right sidebar with 120ms debounced silent refresh (graceful fallback on older hosts).\n- **Right-Sidebar Deep Linking (`context.params` / `context.onParamsChange`)**: Supports opening directly into a target `roomId`/`scopeId` and `taskId` (`#shortId` or UUID), plus silent refresh after settings sync.\n- **Explicit Cross-Platform Theme Sync (`api.colorScheme` / `api.onColorSchemeChange`)**: Syncs `data-color-scheme`, `color-scheme`, and `api.hostTarget` across Shadow DOM and sidebar views with cross-browser CSS selectors and dark-mode native form controls.\n- **Release-Grade Packaging Gate**: Enforces manifest/package/MCP version parity, official image & style size budgets, and static security checks during `npm run pack`.\n\n### 校验与资产（Verification & Assets）\n\n- **Tests**: `npm test` — 20/20 passed\n- **Package**: `group-task-board-v1.5.0.zip` (`617,578` bytes)\n- **SHA-256**: `d51fd52fcad2b7e528864db7ef8717858244e86cbccd49de0142e3cc083be187`\n- **License**: `LGPL-3.0-only`",
-          "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.5.0"
         }
       ],
       "featured": true,
@@ -2529,7 +2529,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 168,
+      "downloads": 170,
       "categories": [
         "appearance",
         "interface",
@@ -2609,7 +2609,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 13,
-      "downloads": 105,
+      "downloads": 107,
       "categories": [
         "tools",
         "workflow"
@@ -2778,7 +2778,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 6,
-      "downloads": 89,
+      "downloads": 91,
       "categories": [
         "tools",
         "integrations"
@@ -2931,7 +2931,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 14,
-      "downloads": 299,
+      "downloads": 303,
       "categories": [
         "integrations",
         "tools"
@@ -3008,7 +3008,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 23,
-      "downloads": 1074,
+      "downloads": 1123,
       "categories": [
         "integrations",
         "tools",
@@ -3153,7 +3153,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 20,
-      "downloads": 796,
+      "downloads": 802,
       "categories": [
         "interface"
       ],
@@ -3229,8 +3229,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
-      "stars": 8,
-      "downloads": 103,
+      "stars": 9,
+      "downloads": 117,
       "categories": [
         "workflow",
         "tools",
@@ -3307,7 +3307,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/openconnector",
       "stars": 1,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "tools",
         "integrations"
@@ -3356,7 +3356,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 6,
-      "downloads": 138,
+      "downloads": 139,
       "categories": [
         "appearance",
         "workflow",
@@ -3574,8 +3574,8 @@
       },
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
-      "stars": 16,
-      "downloads": 397,
+      "stars": 17,
+      "downloads": 401,
       "categories": [
         "appearance",
         "interface",
@@ -3659,7 +3659,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 9,
-      "downloads": 70,
+      "downloads": 76,
       "categories": [
         "workflow"
       ],
@@ -3719,7 +3719,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 20,
-      "downloads": 429,
+      "downloads": 441,
       "categories": [
         "workflow",
         "tools"
@@ -3780,7 +3780,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-prompt-templates",
       "stars": 6,
-      "downloads": 216,
+      "downloads": 218,
       "categories": [
         "workflow",
         "tools"
@@ -3857,7 +3857,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 6,
-      "downloads": 343,
+      "downloads": 345,
       "categories": [
         "tools",
         "workflow"
@@ -3933,7 +3933,7 @@
       "author": "Deky0827",
       "repository": "https://github.com/Deky0827/codexhost-quota-waker",
       "stars": 3,
-      "downloads": 12,
+      "downloads": 14,
       "categories": [
         "tools",
         "workflow"
@@ -3991,7 +3991,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 57,
+      "downloads": 62,
       "categories": [
         "workflow"
       ],
@@ -4145,7 +4145,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-extension-script-runner",
       "stars": 4,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "tools",
         "workflow"
@@ -4199,7 +4199,7 @@
     },
     {
       "id": "second-brain",
-      "version": "0.11.3",
+      "version": "0.12.0",
       "name": {
         "en": "Second Brain",
         "zh-CN": "第二大脑"
@@ -4209,30 +4209,30 @@
         "zh-CN": "有限的注意力，迅速收回。记住每个对话在做什么、做到哪一步、哪段回复值得留下：鼠标停在侧栏的对话上，一眼看清它到了哪、接着做什么；总览页先列出需要你的事。终端风的外观，四种配色可选。"
       },
       "details": {
-        "en": "**Your attention is limited; get it back fast.**\n\nSwitching between many conversations, it is easy to forget what each one is doing and how far it got, and the replies worth keeping end up scattered where nobody finds them again. Second Brain keeps track of that for you.\n\n- **One conversation, one mainline, written by a model.** After each reply, a small model reads the conversation and writes a specific title, at most two tags that other conversations share (a project, a kind of work) and the milestones (✓ reached, ● current, ○ planned), each named by its outcome in a few words. It marks a conversation done when its goal looks reached or dropped, and paused after 7 quiet days. What you edit by hand stays.\n- **A glance from the sidebar.** Rest the pointer on a conversation in the sidebar: the card says its state in one word (running, waiting for you, failed, summarizing, done) and its progress, then the folder it works in (so one in Recent still says where it belongs), then where it is now, what comes next, what was just reached and what you last asked; milestones, child conversations and PRs or issues open in place.\n- **The overview starts with what needs you.** On top, **Needs you**: conversations whose last turn failed, that wait for your answer, with news on their PRs or issues, or with spin-offs to handle; below, one line per conversation, and keys for all of it (j/k, Enter, o, /, Esc).\n- **News on your PRs and issues.** When someone else reviews, comments on, merges, closes or reopens a PR or issue you worked on, the conversation it came from gets a small square in the sidebar and **PR/Issue** lights up in its card. The **PRs and issues** tab groups them into news, open, merged and closed, sorted by mention, activity, number or repository.\n- **Side issues become child conversations.** A new problem that comes up is noted, then opened as a child conversation from the hover card with two clicks, with photos, files or videos if you like.\n- **Keep the replies worth keeping.** Select text and click **★ Save**, or tell the agent to save the last reply; the **Favorites** tab keeps where each came from, and **Go to passage** opens the conversation with it highlighted.\n- **A calm terminal look, in four colors.** Monospace for structure, one highlight color, hairlines, no emoji. Choose cyan (the default), blue, ink or amber; the background is frosted glass that lets the host's wallpaper show, or solid if you prefer. Light and dark follow the host.\n- **Conversations on other computers too.** Conversations on a remote host that codexhost Web is connected to are summarized as well, and the card says which computer and whether it is connected.\n- **An optional capsule.** Turned on, the conversation header shows one line: state, title, what is being done and progress.\n\nThe data stays on this machine. Two things leave it: for summaries, the conversation text, with secrets masked, goes to the provider of the model set for that conversation (Claude Haiku through your Claude Code login, or Codex; conversations of other agents only if you choose a model for them), with up to 30 of the most shared tags of other conversations that the same model summarizes anyway, secrets masked first; and PR alerts read GitHub through your gh login. The agent integration changes only its own hook in `~/.claude/settings.json` and its own marked section in `~/.codex/AGENTS.md`, shows the exact change first, keeps a backup only you can read, and can be removed from the overview at any time. Remove it there before you uninstall the extension: uninstalling leaves the hook, the section and the data folder `~/.codexhost/host-extension-data/second-brain/` in place (the hook then says and records nothing).\n\nIdeas and bug reports are welcome in [GitHub Issues](https://github.com/sduhantao-maker/codexhost-second-brain/issues). I read every one and act on it as soon as I can.\n\n⭐ If Second Brain is useful to you, please give it a star on [GitHub](https://github.com/sduhantao-maker/codexhost-second-brain)! ⭐",
-        "zh-CN": "**有限的注意力，迅速收回。**\n\n在多个对话之间来回切换，很容易忘了每个对话在做什么、做到了哪一步；值得留下的回复也散在各处，过后找不回来。第二大脑替你记着这些。\n\n- **一个对话一条主线，由模型凝练。** 每轮回复结束后，小模型读对话，写出具体的标题、最多两个和别的对话共用的标签（项目、工作类型），以及里程碑（✓ 已达成、● 当前、○ 计划），每个里程碑用几个字写清成果。看出目标已完成或已放下时标为已完成，7 天没动的标为暂停；你手动改过的保持不动。\n- **侧栏悬停，一眼看清。** 鼠标停在侧栏的对话上，卡片先说一个词的状态（运行中、等你处理、失败、凝练中、已完成）和进度，下面一行写着它所在的文件夹（在「最近」里也看得出它属于哪个文件夹），再说现在到了哪、接着做什么、刚达成什么、你最后问了什么；里程碑、子对话、PR 与 Issue 点一下就在卡片里展开。\n- **总览页先列出需要你的事。** 最上面是「需要你」：上一轮失败的、等你回答的、PR 与 Issue 有新动态的、有引申问题没处理的对话；下面每个对话一行，可以只用键盘（j/k、Enter、o、/、Esc）。\n- **PR 与 Issue 的新动态。** 别人评审、评论、合并、关闭或重新打开你经手的 PR 或 Issue 时，提出它的对话行旁出现一个小方块，卡片里的「PR/Issue」亮起。「PR 与 Issue」页签按新动态、进行中、已合并、已关闭分组，可按最近提到、最近动态、编号、仓库排序。\n- **引申问题开成子对话。** 对话中冒出的新问题先记下来，在悬停卡片里连点两次就开成子对话，还能附带照片、文件或视频。\n- **收藏值得留下的回复。** 选中文字点「★ 收藏」，或者让 Agent「收藏上一条回复」；「收藏」页签记着出处，点「跳回原文」打开对话并高亮那段话。\n- **终端风的外观，四种配色。** 等宽字做结构，一种强调色，细线，不用表情符号。强调色可选青蓝（默认）、蓝、墨色、橙棕；默认是毛玻璃背景，看得见宿主的壁纸，也可以换成实色。浅色和深色跟随宿主。\n- **其他电脑上的对话也有主线。** codexhost Web 连着的远程主机上的对话同样凝练，卡片写明它在哪台电脑上、连接着没有。\n- **可选的主线胶囊。** 打开后，对话标题栏显示一行：状态、标题、正在做和进度。\n\n数据只存在本机。会离开本机的只有两样：凝练时，对话内容（先遮掉密钥）发给这个对话所设模型的服务商（经你已登录的 Claude Code 调 Claude Haiku，或用 Codex；其他 Agent 的对话只在你为它们选了模型时发送），同时附上这个模型本来就会凝练的其他对话里共用最多的至多 30 个标签（同样先遮掉密钥）；PR 提醒经你已登录的 gh 读 GitHub。Agent 协作只增删它自己在 `~/.claude/settings.json` 里的一条 hook 和 `~/.codex/AGENTS.md` 里带标记的一段说明，修改前先给你看具体改动并备份（只有你能读），随时可以在总览页卸载。卸载插件前先在那里卸载 Agent 协作：卸载插件不会删掉这条 hook、这段说明和数据目录 `~/.codexhost/host-extension-data/second-brain/`（之后 hook 什么都不说、什么都不记）。\n\n有任何意见或问题，欢迎到 [GitHub Issues](https://github.com/sduhantao-maker/codexhost-second-brain/issues) 反馈，每一条我都会认真看，并尽快参考修改。\n\n⭐ 如果第二大脑对你有帮助，欢迎到 [GitHub](https://github.com/sduhantao-maker/codexhost-second-brain) 点个 Star！⭐"
+        "en": "**Your attention is limited; get it back fast.**\n\nSwitching between many conversations, it is easy to forget what each one is doing and how far it got, and the replies worth keeping end up scattered where nobody finds them again. Second Brain keeps track of that for you.\n\n- **One conversation, one mainline, written by a model.** After each reply, a small model reads the conversation and writes a specific title, at most two tags that other conversations share (a project, a kind of work) and the milestones (✓ reached, ● current, ○ planned), each named by its outcome in a few words. It marks a conversation done when its goal looks reached or dropped, and paused after 7 quiet days. What you edit by hand stays.\n- **A glance from the sidebar.** Rest the pointer on a conversation in the sidebar: the card says its state in one word (running, waiting for you, failed, summarizing, done) and its progress, then the folder it works in (so one in Recent still says where it belongs), then where it is now, what comes next, what was just reached and what you last asked; milestones, child conversations and PRs or issues open in place.\n- **The overview starts with what needs you.** On top, **Needs you**: conversations whose last turn failed, that wait for your answer, with news on their PRs or issues, or with spin-offs to handle; below, one line per conversation, and keys for all of it (j/k, Enter, o, /, Esc).\n- **News on your PRs and issues.** When someone else reviews, comments on, merges, closes or reopens a PR or issue you worked on, the conversation it came from gets a small square in the sidebar and **PR/Issue** lights up in its card. The **PRs and issues** tab groups them into news, open, merged and closed, sorted by mention, activity, number or repository.\n- **Side issues become child conversations.** A new problem that comes up is noted, then opened as a child conversation from the hover card with two clicks, with photos, files or videos if you like.\n- **Keep the replies worth keeping.** Select text and click **★ Save**, or tell the agent to save the last reply; the **Favorites** tab keeps where each came from, and **Go to passage** opens the conversation with it highlighted.\n- **A calm terminal look, in four colors.** Monospace for structure, one highlight color, hairlines, no emoji. Choose cyan (the default), blue, ink or amber; the background is frosted glass that lets the host's wallpaper show, or solid if you prefer. Light and dark follow the host.\n- **Conversations on other computers too.** Conversations on a remote host that codexhost Web is connected to are summarized as well, and the card says which computer and whether it is connected.\n- **A new conversation knows where to pick up.** Start one in a folder, and its agent is told at once which hand-off notes lie there and where the latest conversations stand (file names, titles, milestones and ids only; you can turn it off).\n- **An optional capsule.** Turned on, the conversation header shows one line: state, title, what is being done and progress.\n\nThe data stays on this machine. Three things leave it: for summaries, the conversation text, with secrets masked, goes to the provider of the model set for that conversation (Claude Haiku through your Claude Code login, or Codex; conversations of other agents only if you choose a model for them), with up to 30 of the most shared tags of other conversations that the same model summarizes anyway, secrets masked first; with the agent integration, a conversation's mainline goes with your messages to the model of that conversation's agent, and in a new conversation also the names of hand-off notes in the same folder and the titles and milestones of the latest conversations there (secrets masked too; you can turn it off); and PR alerts read GitHub through your gh login. The agent integration changes only its own hook in `~/.claude/settings.json` and its own marked section in `~/.codex/AGENTS.md`, shows the exact change first, keeps a backup only you can read, and can be removed from the overview at any time. Remove it there before you uninstall the extension: uninstalling leaves the hook, the section and the data folder `~/.codexhost/host-extension-data/second-brain/` in place (the hook then says and records nothing).\n\nIdeas and bug reports are welcome in [GitHub Issues](https://github.com/sduhantao-maker/codexhost-second-brain/issues). I read every one and act on it as soon as I can.\n\n⭐ If Second Brain is useful to you, please give it a star on [GitHub](https://github.com/sduhantao-maker/codexhost-second-brain)! ⭐",
+        "zh-CN": "**有限的注意力，迅速收回。**\n\n在多个对话之间来回切换，很容易忘了每个对话在做什么、做到了哪一步；值得留下的回复也散在各处，过后找不回来。第二大脑替你记着这些。\n\n- **一个对话一条主线，由模型凝练。** 每轮回复结束后，小模型读对话，写出具体的标题、最多两个和别的对话共用的标签（项目、工作类型），以及里程碑（✓ 已达成、● 当前、○ 计划），每个里程碑用几个字写清成果。看出目标已完成或已放下时标为已完成，7 天没动的标为暂停；你手动改过的保持不动。\n- **侧栏悬停，一眼看清。** 鼠标停在侧栏的对话上，卡片先说一个词的状态（运行中、等你处理、失败、凝练中、已完成）和进度，下面一行写着它所在的文件夹（在「最近」里也看得出它属于哪个文件夹），再说现在到了哪、接着做什么、刚达成什么、你最后问了什么；里程碑、子对话、PR 与 Issue 点一下就在卡片里展开。\n- **总览页先列出需要你的事。** 最上面是「需要你」：上一轮失败的、等你回答的、PR 与 Issue 有新动态的、有引申问题没处理的对话；下面每个对话一行，可以只用键盘（j/k、Enter、o、/、Esc）。\n- **PR 与 Issue 的新动态。** 别人评审、评论、合并、关闭或重新打开你经手的 PR 或 Issue 时，提出它的对话行旁出现一个小方块，卡片里的「PR/Issue」亮起。「PR 与 Issue」页签按新动态、进行中、已合并、已关闭分组，可按最近提到、最近动态、编号、仓库排序。\n- **引申问题开成子对话。** 对话中冒出的新问题先记下来，在悬停卡片里连点两次就开成子对话，还能附带照片、文件或视频。\n- **收藏值得留下的回复。** 选中文字点「★ 收藏」，或者让 Agent「收藏上一条回复」；「收藏」页签记着出处，点「跳回原文」打开对话并高亮那段话。\n- **终端风的外观，四种配色。** 等宽字做结构，一种强调色，细线，不用表情符号。强调色可选青蓝（默认）、蓝、墨色、橙棕；默认是毛玻璃背景，看得见宿主的壁纸，也可以换成实色。浅色和深色跟随宿主。\n- **其他电脑上的对话也有主线。** codexhost Web 连着的远程主机上的对话同样凝练，卡片写明它在哪台电脑上、连接着没有。\n- **新对话知道从哪接着做。** 在一个文件夹里开新对话时，Agent 一开头就知道这里有哪些接续文件、最近几个对话做到了哪（只有文件名、标题、里程碑和编号，可以关掉）。\n- **可选的主线胶囊。** 打开后，对话标题栏显示一行：状态、标题、正在做和进度。\n\n数据只存在本机。会离开本机的有三样：凝练时，对话内容（先遮掉密钥）发给这个对话所设模型的服务商（经你已登录的 Claude Code 调 Claude Haiku，或用 Codex；其他 Agent 的对话只在你为它们选了模型时发送），同时附上这个模型本来就会凝练的其他对话里共用最多的至多 30 个标签（同样先遮掉密钥）；装了 Agent 协作时，本对话的主线随你的消息到这个对话的 Agent 所用的模型，新对话里还带上同一文件夹里接续文件的文件名和最近几个对话的标题、里程碑（同样先遮掉密钥，可以关掉）；PR 提醒经你已登录的 gh 读 GitHub。Agent 协作只增删它自己在 `~/.claude/settings.json` 里的一条 hook 和 `~/.codex/AGENTS.md` 里带标记的一段说明，修改前先给你看具体改动并备份（只有你能读），随时可以在总览页卸载。卸载插件前先在那里卸载 Agent 协作：卸载插件不会删掉这条 hook、这段说明和数据目录 `~/.codexhost/host-extension-data/second-brain/`（之后 hook 什么都不说、什么都不记）。\n\n有任何意见或问题，欢迎到 [GitHub Issues](https://github.com/sduhantao-maker/codexhost-second-brain/issues) 反馈，每一条我都会认真看，并尽快参考修改。\n\n⭐ 如果第二大脑对你有帮助，欢迎到 [GitHub](https://github.com/sduhantao-maker/codexhost-second-brain) 点个 Star！⭐"
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 18,
-      "downloads": 806,
+      "downloads": 813,
       "categories": [
         "workflow",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.3/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.12.0/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.3/hover-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.3/accents-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.3/overview-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.3/how-it-works-zh.png"
+        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.12.0/hover-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.12.0/accents-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.12.0/overview-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.12.0/how-it-works-zh.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.11.3/second-brain.zip",
-      "sha256": "3fb35588344cc49f4fa3be9a37670935e384f4eb0982c96b9daa1a306e8e6ab3",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/download/v0.12.0/second-brain.zip",
+      "sha256": "2ba7937bd0457a057720e562c308a4d50c501886b791f1eadd7f9cfacc5294b1",
       "slots": [],
       "publishedAt": "2026-11-24T12:55:19Z",
-      "updatedAt": "2026-12-16T09:10:37Z",
+      "updatedAt": "2026-12-28T15:10:42Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -4245,6 +4245,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.12.0",
+          "publishedAt": "2026-12-28T15:10:42Z",
+          "notes": "## 中文\n\n- **新对话知道从哪接着做。** 装好 Agent 协作后，在一个文件夹里开新对话时，Agent 一开头就会知道两件事：这个文件夹最上层有哪些接续文件（文件名以「接续」「交接」或 `handoff` 开头的 `.md`、`.txt`，最多 2 个），以及比它们更新的最多 4 个没完成的对话做到了哪。你说「接着做」时，它知道先读哪个文件、看哪个对话；你没提到时，它不会去管它们。\n- **给什么、不给什么。** 只给文件名、标题、日期、里程碑和编号，不含对话内容，先遮掉密钥。这些会随你的消息发给这个对话的 Agent 所用的模型。不想要时，在设置里关掉「新对话开始时，告诉 Agent 同一文件夹里的接续文件和最近的对话」。\n- **分得清副本和同名文件夹。** 第一轮完全相同的分叉副本只算最近动过的那个；文件夹按真实路径认，同名的另一个不算。已完成的、归档的、子对话和其他电脑上的对话不列。主文件夹和 codexhost 给单个对话建的文件夹里不带。\n- 更新后第一次启动时，后台给没完成的旧对话各读一次第一轮，好认出副本；不调用模型。\n\n完整的更新记录见 [CHANGELOG](https://github.com/sduhantao-maker/codexhost-second-brain/blob/main/CHANGELOG.md)。可以在插件市场里更新，也可以下载 `second-brain.zip`，在 codexhost 的「插件 → 导入插件 → 本地 .zip」选择它。\n\n## English\n\n- **A new conversation knows where to pick up.** With the agent integration installed, an agent that starts in a folder is told two things at once: which hand-off notes lie at its top (`.md` or `.txt` files whose names start with `handoff`, 接续 or 交接; 2 at most), and where the latest unfinished conversations there stand, 4 at most and only those newer than the notes. When you say \"go on\", it knows which file to read and which conversation to look at; if you do not bring them up, it leaves them alone.\n- **What it gets, and what it does not.** File names, titles, dates, milestones and ids only, secrets masked first, and no conversation text. They go to the model of that conversation's agent with your message. To turn it off, clear \"Tell the agent of a new conversation about hand-off notes and the latest conversations in the same folder\" in the settings.\n- **Forks and folders of the same name are told apart.** Of forks whose first turn is the same only the one that moved last counts, and folders are known by their real path, so another one of the same name does not count. Finished and archived conversations, child conversations and those on other computers are left out. Nothing is said in your home folder or in a folder codexhost made for a single conversation.\n- After the update the backend reads the first turn of each unfinished older conversation once, to know such forks. No model is called for it.\n\nThe full list is in the [CHANGELOG](https://github.com/sduhantao-maker/codexhost-second-brain/blob/main/CHANGELOG.md). Update it from the marketplace, or download `second-brain.zip` and choose it under Plugins → Import plugin → Local .zip in codexhost.",
+          "url": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/tag/v0.12.0"
+        },
         {
           "version": "0.11.3",
           "publishedAt": "2026-12-16T09:10:37Z",
@@ -4268,12 +4274,6 @@
           "publishedAt": "2026-11-30T15:10:55Z",
           "notes": "## 中文\n\n这一版把第二大脑换成安静的终端风，并让悬停卡片一眼就能看清。\n\n![四种配色下的同一张悬停卡片](https://raw.githubusercontent.com/sduhantao-maker/codexhost-second-brain/main/docs/images/accents-zh.png)\n\n- **一眼看清的悬停卡片。** 最上面是标题和一个词的状态（失败、等你处理、运行中、凝练中、已完成、已暂停、空闲）和进度，下面四行：现在、接着、刚才、请求。里程碑、子对话、PR 与 Issue 收在一行里，点哪个就在卡片里展开哪个。页脚不再换行，截断的一行点一下就展开全文。\n- **终端风的外观。** 结构用等宽字，只用一种强调色，细线代替底色，字形代替图标和表情符号。侧栏行上的 🔔 换成一个小方块，悬停行上的进度胶囊去掉了。\n- **四种配色，毛玻璃背景。** 强调色可选青蓝（默认）、蓝、墨色、橙棕。一种配色里，状态、进度、标签、当前里程碑、新动态和操作都用同一种颜色。默认打开毛玻璃：总览页透出宿主的背景和壁纸，卡片和弹出层是半透明的毛玻璃，也可以换成实色。都在总览页「设置 → 外观」里，点一下就生效。\n- **总览页先列出需要你的事。** 最上面是「需要你」：上一轮失败、等你回答、PR 与 Issue 有新动态、有引申问题没处理的对话。下面每个对话一行，可以只用键盘（j/k、Enter、o、/、Esc）。\n- **PR 与 Issue 分组、排序。** 「PR 与 Issue」页签按新动态、进行中、已合并、已关闭分组，可按最近提到、最近动态、编号或仓库排序。有新动态时，卡片里的「PR/Issue」亮起。别人关闭或重新打开 PR、Issue 现在也算新动态。\n- **标签更少、更有用。** 最多显示两个和别的对话共用的标签（项目、工作类型），不显示 PR 或 Issue 编号、版本号和标题里已有的词。已有的数据不改写。\n- **界面里不再写介绍。** 用法都在 README 里。\n- **修复。** 子对话停下时写进父对话的通知不再被当成你的请求；子对话的「请求」只显示问题本身。\n\n完整的更新记录见 [CHANGELOG](https://github.com/sduhantao-maker/codexhost-second-brain/blob/main/CHANGELOG.md)。安装：下载 `second-brain.zip`，在 codexhost 的「插件 → 导入插件 → 本地 .zip」选择它；也可以在插件市场里更新。\n\n## English\n\nThis release gives Second Brain a calm terminal look and turns the hover card into a glance.\n\n![The same hover card in the four color schemes](https://raw.githubusercontent.com/sduhantao-maker/codexhost-second-brain/main/docs/images/accents-en.png)\n\n- **A hover card you read at a glance.** On top are the title, the state in one word (failed, needs you, running, summarizing, done, paused or idle) and the progress; below are four rows: Now, Next, Last and Asked. Milestones, child conversations and PRs or issues sit in one row and open in place in the card. The foot no longer wraps, and a cut row opens in full when you select it.\n- **A terminal look.** Monospace for structure, one highlight color, hairlines instead of fills, glyphs instead of icons and emoji. The 🔔 on sidebar rows is now a small square, and the progress pill on the hovered row is gone.\n- **Four color schemes, frosted glass.** Choose cyan (the default), blue, ink or amber as the highlight color. Within a scheme, the state, the progress, the labels, the current milestone, the news and the actions all take that one color. Frosted glass is on by default: the overview shows the host's own background and wallpaper, and the card and popovers are translucent frosted glass; solid is one click away. Both are under Settings → Look on the overview and apply at once.\n- **The overview starts with what needs you.** On top, Needs you: conversations whose last turn failed, that wait for your answer, with news on their PRs or issues, or with spin-offs to handle. Below, one line per conversation, all of it usable from the keyboard (j/k, Enter, o, /, Esc).\n- **PRs and issues, grouped and sorted.** The PRs and issues tab groups them into news, open, merged and closed, sorted by last mention, last activity, number or repository. With news, PR/Issue lights up in the card. A close or a reopening by someone else now counts as news too.\n- **Fewer, more useful tags.** At most two tags that other conversations share (a project, a kind of work) show; PR and issue numbers, versions and words already in the title do not. Nothing stored is rewritten.\n- **No more explanations inside the interface.** How to use it is in the README.\n- **Fixes.** The note codexhost writes into a parent conversation when a child stops is no longer taken for your request, and a child's Asked row shows only the question itself.\n\nThe full list is in the [CHANGELOG](https://github.com/sduhantao-maker/codexhost-second-brain/blob/main/CHANGELOG.md). To install, download `second-brain.zip` and choose it under Plugins → Import plugin → Local .zip in codexhost, or update it from the marketplace.",
           "url": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/tag/v0.11.0"
-        },
-        {
-          "version": "0.10.6",
-          "publishedAt": "2026-11-27T04:03:28Z",
-          "notes": "修复了侧栏悬停卡里新关联的 GitHub Issue 状态留白的问题。卡片会优先查询缺少状态的条目，一旦取得结果就显示「进行中」或「已关闭」。如果 GitHub 暂时没有返回状态，卡片会显示「状态待确认」，稍后自动更新。\n\nNewly linked GitHub issues could appear without a status in the sidebar hover card. The card now checks items with a missing status first and shows “Open” or “Closed” as soon as GitHub confirms it. While the status is unavailable, the card shows “Status unknown” and updates automatically when the lookup succeeds.",
-          "url": "https://github.com/sduhantao-maker/codexhost-second-brain/releases/tag/v0.10.6"
         }
       ]
     },
@@ -4295,7 +4295,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 1,
-      "downloads": 10,
+      "downloads": 12,
       "categories": [
         "appearance",
         "interface"
@@ -4348,7 +4348,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 5,
-      "downloads": 69,
+      "downloads": 71,
       "categories": [
         "interface"
       ],
@@ -4412,8 +4412,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 54,
-      "downloads": 11842,
+      "stars": 58,
+      "downloads": 11881,
       "categories": [
         "interface",
         "workflow"
@@ -4495,8 +4495,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 32,
-      "downloads": 26005,
+      "stars": 33,
+      "downloads": 26611,
       "categories": [
         "interface",
         "workflow"
@@ -4570,8 +4570,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 33,
-      "downloads": 808,
+      "stars": 35,
+      "downloads": 828,
       "categories": [
         "tools",
         "workflow"
@@ -4634,7 +4634,7 @@
       "author": "nisekoe",
       "repository": "https://github.com/nisekoe/codexhost-ext-smart-file-actions",
       "stars": 1,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "tools",
         "workflow"
@@ -4705,7 +4705,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 3,
-      "downloads": 42,
+      "downloads": 43,
       "categories": [
         "workflow",
         "tools"
@@ -4784,8 +4784,8 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 24,
-      "downloads": 1285,
+      "stars": 26,
+      "downloads": 1292,
       "categories": [
         "workflow",
         "tools"
@@ -4861,7 +4861,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-kibisis",
       "stars": 2,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "workflow",
         "tools"
@@ -5008,7 +5008,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 6,
-      "downloads": 243,
+      "downloads": 244,
       "categories": [
         "appearance",
         "interface"
@@ -5132,7 +5132,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 6,
-      "downloads": 99,
+      "downloads": 100,
       "categories": [
         "tools",
         "workflow"
@@ -5181,7 +5181,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 30,
+      "downloads": 34,
       "categories": [
         "appearance",
         "interface"
