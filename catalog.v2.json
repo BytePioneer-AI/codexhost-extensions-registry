@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T01:09:28.088Z",
+  "generatedAt": "2026-12-28T08:10:23.556Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -167,7 +167,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
       "stars": 1,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "tools",
         "analytics"
@@ -347,7 +347,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 10,
-      "downloads": 414,
+      "downloads": 415,
       "categories": [
         "workflow",
         "tools"
@@ -622,7 +622,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 10,
-      "downloads": 161,
+      "downloads": 163,
       "categories": [
         "workflow"
       ],
@@ -700,7 +700,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 17,
-      "downloads": 979,
+      "downloads": 980,
       "categories": [
         "analytics",
         "interface"
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 29,
-      "downloads": 1071,
+      "downloads": 1072,
       "categories": [
         "interface",
         "workflow"
@@ -1040,8 +1040,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 25,
-      "downloads": 636,
+      "stars": 26,
+      "downloads": 642,
       "categories": [
         "appearance",
         "interface"
@@ -1332,7 +1332,7 @@
       "author": "NIU-001-LIU",
       "repository": "https://github.com/NIU-001-LIU/codexhost-island",
       "stars": 1,
-      "downloads": 199,
+      "downloads": 200,
       "categories": [
         "appearance",
         "interface"
@@ -1401,8 +1401,8 @@
       },
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
-      "stars": 3,
-      "downloads": 24,
+      "stars": 4,
+      "downloads": 27,
       "categories": [
         "interface",
         "workflow",
@@ -1816,7 +1816,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 129,
+      "downloads": 131,
       "categories": [
         "interface",
         "tools"
@@ -1875,7 +1875,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-git-branch-status",
       "stars": 11,
-      "downloads": 186,
+      "downloads": 189,
       "categories": [
         "tools",
         "workflow"
@@ -2009,8 +2009,8 @@
       },
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
-      "stars": 3,
-      "downloads": 13,
+      "stars": 4,
+      "downloads": 16,
       "categories": [
         "tools"
       ],
@@ -2070,18 +2070,18 @@
     },
     {
       "id": "github-primer-themes",
-      "version": "1.2.8",
+      "version": "2.0.1",
       "name": {
         "en": "GitHub Primer Themes",
         "zh-CN": "GitHub 官方外观主题"
       },
       "description": {
-        "en": "Official GitHub Primer appearance themes (3 Light + 4 Dark including Soft Dark, plus High Contrast) across Codex Desktop and CH Web, sourced directly from GitHub's @primer/primitives.",
-        "zh-CN": "完整还原 GitHub 官方外观主题（3 款浅色 + 4 款深色含 Soft dark，并支持高对比度开关），全部 CSS 色板直接提取自 GitHub 官方 @primer/primitives 仓库，支持 Codex Desktop 与 CH Web 跨端同步。"
+        "en": "Official GitHub Primer appearance themes (3 Light + 4 Dark including Soft Dark, High Contrast, and Standard/Dashboard surface hierarchy) rebuilt for codexhost v0.65+ across Codex Desktop and CH Web, sourced from @primer/primitives v11.10.1.",
+        "zh-CN": "全新重构适配 codexhost v0.65+ 的 GitHub 官方外观主题（3 款浅色 + 4 款深色含 Soft dark、高对比度与「标准/Dashboard」双画布层次），100% 源自 @primer/primitives v11.10.1，全覆盖 Desktop 与 CH Web 及 14 处 Shadow DOM。"
       },
       "details": {
-        "en": "### Highlights\n\n- **100% Official GitHub Primer CSS**: Every color token (`--bgColor-*`, `--fgColor-*`, `--borderColor-*`, `--button-*`, `--diffBlob-*`, `--prettylights-syntax-*`) is synced directly from GitHub's official [`primer/primitives`](https://github.com/primer/primitives) (`@primer/primitives@11.10.0`).\n- **All 7 GitHub Themes + High Contrast (14 Official Stylesheets)**:\n  - **Light (3)**: Light default, Light protanopia & deuteranopia (`Beta`), Light tritanopia (`Beta`).\n  - **Dark (4)**: Dark default, Dark protanopia & deuteranopia (`Beta`), Dark tritanopia (`Beta`), and **Soft dark** (`dark_dimmed`).\n  - **Increase Contrast**: One-click switch to the official `*-high-contrast.css` counterpart for every theme.\n- **Single Theme & Sync with System**: Lock one theme or automatically switch between your preferred Day (Light) and Night (Dark) GitHub themes.\n- **Cross-Platform Settings Page & Quick Switcher Widget**: Manage themes in the GitHub-style **Theme preferences** page or switch instantly from the edge-docking floating capsule widget on both Codex Desktop and CH Web — pure frontend with zero background processes.",
-        "zh-CN": "### 特性亮点\n\n- **100% 源自 GitHub 官方 Primer CSS**：全部颜色与语义变量（`--bgColor-*`、`--fgColor-*`、`--borderColor-*`、`--button-*`、`--diffBlob-*`、`--prettylights-syntax-*`）均直接读取自 GitHub 官方 [`primer/primitives`](https://github.com/primer/primitives)（`@primer/primitives@11.10.0`）主题样式表。\n- **完整收录 7 大主题 × 高对比度（共 14 套官方样式）**：\n  - **浅色模式（3 套）**：Light default、Light protanopia & deuteranopia（红绿色盲友好 `Beta`）、Light tritanopia（蓝黄色盲友好 `Beta`）。\n  - **深色模式（4 套）**：Dark default、Dark protanopia & deuteranopia（红绿色盲友好 `Beta`）、Dark tritanopia（蓝黄色盲友好 `Beta`）、**Soft dark**（`dark_dimmed` 柔和深色）。\n  - **增强对比度开关**：一键切换至每款主题对应的官方 `*-high-contrast.css` 高对比度变体。\n- **单一主题 & 跟随系统自动切换**：支持锁定单一主题，或按日间浅色 / 夜间深色分别指定 GitHub 主题并跟随系统自动切换。\n- **跨端主题偏好页 + 悬浮速切挂件**：完整复刻 GitHub Settings → Appearance 界面体验，同时提供主界面轻量悬浮速切胶囊；纯前端实现，零后台常驻进程，Desktop 与 Web 通过共享 Host 存储实时同步。"
+        "en": "### What's New in v2.0.1\n\n- **Fixed Draft Worktree Selector Pill Chrome**: Stopped applying the upper composer-tray box background/border to the outer `[data-draft-worktree-dock]` flex container below the composer; styled the inner `Local / Worktree` segmented pill, active thumb, and Worktree branch/base triggers directly with cross-scheme Primer tokens.\n\n### Highlights from v2.0.0\n\n- **Upgraded to `@primer/primitives@11.10.1`**: Every official color, button, control, diff, chart, and PrettyLights syntax token is synced verbatim from GitHub's [`primer/primitives`](https://github.com/primer/primitives).\n- **Selectable Surface Hierarchy (`Standard` & `Dashboard`)**: Defaults to GitHub's calm **Standard** workspace layout (softer `#212830` canvas with deeper `#151b23` sidebar and `#262c36` cards in Soft dark) with one-click switching to the **Dashboard** layout (`#151b23` canvas with `#212830` sidebar/cards).\n- **Built for `codex-host v0.65+`**: Full coverage of the 14 inline accent tokens, 3-tier button system (`primary` / `tinted` / `neutral`), elevation/radius/font-mono scales, Git Workbench & Diff View, Roles showcase, Group Chat & Editor, Right Sidebar / DockKit / Split Panes, JsonTree, Plan Preview, Quota Floating Orb, Summary Island, Wallpaper coexistence, and live Interactive UI Card sync.\n- **Recursive Shadow DOM Engine (14 Roots)**: Automatically themes nested Settings shells, Usage Statistics, About / Contributors Pool, Sponsor, Accounts & Quota meters, Delegation, Release Announcements, and Codex Desktop single-source React surfaces (`desktop-surfaces.js`).\n- **All 7 GitHub Themes × High Contrast (14 Official Stylesheets)**: Light default, Light protanopia & deuteranopia (`Beta`), Light tritanopia (`Beta`), Dark default, Dark protanopia & deuteranopia (`Beta`), Dark tritanopia (`Beta`), and **Soft dark** (`dark_dimmed`).",
+        "zh-CN": "### v2.0.1 修复\n\n- **修复新开会话下方「本地 / Worktree」工作区选择器外框样式**：移除误套在 `[data-draft-worktree-dock]` 外层容器上的上方托盘矩形底色与直角边框，改为透明容器 + 对内层分段胶囊、选中滑块及 Worktree 分支按钮按浅/深色 Primer Token 独立配色。\n\n### v2.0.0 全新重构亮点\n\n- **同步最新 `@primer/primitives@11.10.1`**：全部背景、前景、边框、按钮、Diff、图表色板与 PrettyLights 语法高亮均逐字提取自 GitHub 官方 [`primer/primitives`](https://github.com/primer/primitives)。\n- **可选画布层次（标准工作台 / Dashboard）**：默认采用 GitHub **标准工作台层次**（Soft dark 下主画布 `#212830` 柔和耐看、侧栏 `#151b23` 沉稳分隔、卡片 `#262c36` 轻抬），并支持一键切换为 **Dashboard 层次**（主画布 `#151b23`、侧栏与卡片 `#212830`）。\n- **全面适配 `codex-host v0.65+` 新外观体系**：完整覆盖 14 个宿主内联强调色、三层按钮体系（`primary` / `tinted` / `neutral`）、Elevation 描边投影与圆角字体、Git Diff 与提交图谱、Roles 角色页、群聊与编辑弹窗、右侧栏/DockKit/分屏、JsonTree、Plan 预览、额度悬浮球、会话摘要浮岛、壁纸模式共存及交互卡片实时同步。\n- **递归 Shadow DOM 同步引擎（覆盖全部 14 处 Shadow Root）**：完整接管设置页及嵌套子页面、用量统计、关于/贡献者池、赞助页、账号额度条、委派、更新公告，以及 Codex Desktop 单源 React 界面（`desktop-surfaces.js`）与侧栏辅助卡片。\n- **完整收录 7 大主题 × 高对比度（共 14 套官方样式）**：3 款浅色 + 4 款深色（默认 **Soft dark**），支持单一主题与跟随系统自动切换。"
       },
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
@@ -2092,19 +2092,19 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.8/icon.png",
+      "icon": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v2.0.1/icon.png",
       "screenshots": [
-        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.8/preview-dark.png",
-        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.8/preview-light.png",
-        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.8/preview-widget.png"
+        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v2.0.1/preview-dark.png",
+        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v2.0.1/preview-light.png",
+        "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v2.0.1/preview-widget.png"
       ],
-      "downloadUrl": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v1.2.8/github-primer-themes-1.2.8.zip",
-      "sha256": "582753e84882aee34334b1a2995cecef18a846711a0f8db788598cc8d81d44e9",
+      "downloadUrl": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/download/v2.0.1/github-primer-themes-2.0.1.zip",
+      "sha256": "9cc3a8e1e54e8af13cd328c0e99a3772b731c9c659184e701faa65e2651beae2",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-11-24T10:59:53Z",
-      "updatedAt": "2026-12-21T03:45:35Z",
+      "updatedAt": "2026-12-28T07:18:43Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2117,6 +2117,18 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.0.1",
+          "publishedAt": "2026-12-28T07:18:43Z",
+          "notes": "## What's Fixed in v2.0.1\n\n- **Draft Worktree Selector Pill (`[data-draft-worktree-dock]`)**: Stopped applying the upper composer-tray box background, border, and top-only `8px` radius to the outer `[data-draft-worktree-dock]` flex container below the composer.\n- **Primer Pill & Branch Controls**: Styled the inner `Local / Worktree` segmented pill (`[role=\"radiogroup\"]`), active thumb (`[role=\"radio\"][aria-checked=\"true\"]`), and Worktree base/branch pill triggers (`[data-worktree-base-trigger]`, `[data-worktree-branch-trigger]`) directly with official `@primer/primitives@11.10.1` tokens across Light/Dark and Standard/Dashboard layouts.\n- **Validation**: Added static regression assertions in `scripts/pack-and-validate.mjs` and verified on real CodexHost.\n\n## 中文说明\n\n- **修复新开会话下方「本地 / Worktree」工作区选择器外框样式**：移除误套在 `[data-draft-worktree-dock]` 外层容器上的上方托盘矩形背景与直角边框，消除胶囊四角露底问题。\n- **内层 Primer 胶囊配色**：改为直接为分段胶囊轨道、选中滑块及 Worktree 基线/分支按钮配置官方 Primer Token，兼容浅/深色跨主题切换与 Standard / Dashboard 双层次。",
+          "url": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/tag/v2.0.1"
+        },
+        {
+          "version": "2.0.0",
+          "publishedAt": "2026-12-28T04:16:41Z",
+          "notes": "### Highlights\n\n- **Upgraded to `@primer/primitives@11.10.1`**: Synced all 14 official GitHub Primer stylesheets (7 base themes × High Contrast, 136 tokens each including `--data-*` chart series and PrettyLights syntax).\n- **Selectable Surface Hierarchy (`Standard` & `Dashboard`)**: Defaults to GitHub's calm **Standard** layout (Soft dark `#212830` canvas / `#151b23` sidebar / `#262c36` cards), with one-click switching to **Dashboard** layout (`#151b23` canvas / `#212830` sidebar & cards) in both the Theme Preferences page and the floating widget.\n- **Full `codex-host v0.65+` Coverage**: Overrides all 14 inline `ThemePresenter` accent tokens (including `--dsw-alias-button-tinted-label`), 3-tier buttons (`primary` / `tinted` / `neutral`), elevation/radius/`--dsw-font-mono`, double-negation macOS shell selectors, wallpaper coexistence, Git Workbench & Diff/Commit Graph, Roles showcase, Group Chat & Editor, Right Sidebar / DockKit / Split Panes, JsonTree, Plan Preview, Quota Floating Orb, Summary Island, Preview Floating Chat, and live `SandboxedHtmlFrame` sync.\n- **Recursive Shadow DOM Engine (14 Roots)**: Automatically themes Settings shells (all 40 `--settings-*` tokens), Usage Statistics (`--usage-*`), About & Contributors Pool (`--ab-*`/`--cp-*`), Sponsor (`--sp-*`), Accounts & Quota meters (`--account-*`/`--meter-*`), Delegation (`--dlg-*`), Receipts, Release Announcements, and Codex Desktop single-source React surfaces (`desktop-surfaces.js`, including 3 nested Settings Shadow DOMs) plus auxiliary sidebar cards.\n- **Floating Widget UX Polish**: Clicking outside the quick-switcher popover (including into embedded iframes) now dismisses it cleanly alongside `×` and `Esc`, using Shadow-DOM-safe `composedPath()` detection.",
+          "url": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/tag/v2.0.0"
+        },
         {
           "version": "1.2.8",
           "publishedAt": "2026-12-21T03:45:35Z",
@@ -2134,18 +2146,6 @@
           "publishedAt": "2026-11-30T06:53:36Z",
           "notes": "### Fixes\n\n- **Composer `/` slash-command & `@` mention menu theming**: Rebound `--dsw-menu-surface-fill`, `--dsw-specific-menu`, `--dsw-alias-menu-group-header-fill`, and the inner `MenuSurface` `.material` backdrop on `[data-menu-material]:not([class*=\"phoneList\"])`.\n- **Eliminated cross-scheme white-on-white menu bug**: Overrides `MenuView.module.css` hardcoded `rgb(248, 249, 250)` / `rgb(48, 49, 54)` surface colors so slash-command popovers, sticky group headers (`[data-menu-group-heading][data-stuck]`), and overflow fade masks match all 14 official GitHub Primer themes regardless of host native Light/Dark mode.",
           "url": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/tag/v1.2.6"
-        },
-        {
-          "version": "1.2.5",
-          "publishedAt": "2026-11-30T04:59:14Z",
-          "notes": "### Fixes\n\n- **CH Web & Codex Desktop Settings Shadow DOM theming**: Added automatic open Shadow DOM theme synchronization in `web/index.mjs` and `desktop/index.js` for codexhost settings pages (`Connections`, `Accounts`, `Multi-Agent Delegation`, `Usage`, `Resources`, `Updates`, `About`) and release announcement dialogs.\n- **Eliminated Light-on-Dark mismatch**: Enforces the active GitHub Primer theme's `color-scheme` inside Settings Shadow Roots (`:host, :host > *`) and maps `--settings-*`, `--dlg-*`, and `--account-*` tokens onto inherited official `@primer/primitives@11.10.0` variables, preventing native light `host.style.colorScheme` from turning cards white or headings black under dark GitHub themes.\n- **Tab-switch resilience & clean teardown**: Automatically re-attaches the Primer `CSSStyleSheet` whenever switching settings tabs resets `shadowRoot.adoptedStyleSheets`, and cleanly detaches observers and stylesheets on extension disable/unload.",
-          "url": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/tag/v1.2.5"
-        },
-        {
-          "version": "1.2.4",
-          "publishedAt": "2026-11-25T02:31:43Z",
-          "notes": "## GitHub Primer Themes v1.2.4\n\n### Fixed\n- **Markdown Table Cell Padding**: Restore GitHub `.markdown-body` standard `padding: 6px 13px` on `table th` and `table td`, overriding CH Web's native borderless `th:first-child / td:first-child { padding-left: 0 }` and `td:last-child { padding-right: 0 }` so leftmost and rightmost column text never touches the table grid borders.",
-          "url": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes/releases/tag/v1.2.4"
         }
       ]
     },
@@ -2167,7 +2167,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-gitlab-connect",
       "stars": 3,
-      "downloads": 40,
+      "downloads": 41,
       "categories": [
         "integrations",
         "workflow",
@@ -2292,7 +2292,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 37,
+      "downloads": 38,
       "categories": [
         "workflow",
         "tools",
@@ -2370,7 +2370,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 233,
+      "downloads": 237,
       "categories": [
         "workflow",
         "tools"
@@ -2448,7 +2448,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 40,
-      "downloads": 1193,
+      "downloads": 1202,
       "categories": [
         "workflow",
         "tools",
@@ -2930,8 +2930,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
-      "stars": 13,
-      "downloads": 298,
+      "stars": 14,
+      "downloads": 299,
       "categories": [
         "integrations",
         "tools"
@@ -2992,7 +2992,7 @@
     },
     {
       "id": "mcp-sync-hub",
-      "version": "2.10.2",
+      "version": "2.10.3",
       "name": {
         "en": "MCP Sync Hub",
         "zh-CN": "MCP 统一中心"
@@ -3008,25 +3008,25 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 23,
-      "downloads": 1062,
+      "downloads": 1074,
       "categories": [
         "integrations",
         "tools",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.2/icon.png",
+      "icon": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.3/icon.png",
       "screenshots": [
-        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.2/preview.png",
-        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/0f49b2cc58677d1343bb0086df459762020af020/assets/preview-gateway.png",
-        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/0f49b2cc58677d1343bb0086df459762020af020/assets/preview-targets.png",
-        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/0f49b2cc58677d1343bb0086df459762020af020/assets/preview-autosync.png"
+        "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.3/preview.png",
+        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/8f00f9de3a3f8a58a6722b6d3654df53d93721a5/assets/preview-gateway.png",
+        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/8f00f9de3a3f8a58a6722b6d3654df53d93721a5/assets/preview-targets.png",
+        "https://raw.githubusercontent.com/ErkundenSie/codexhost-mcp-hub/8f00f9de3a3f8a58a6722b6d3654df53d93721a5/assets/preview-autosync.png"
       ],
-      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.2/mcp-sync-hub-2.10.2.zip",
-      "sha256": "cbe14ae15fa575e62302cb2b8f64011c910446cca99814c7555ba456724b8c74",
+      "downloadUrl": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/download/v2.10.3/mcp-sync-hub-2.10.3.zip",
+      "sha256": "8b09ec2f0ab9ac50fef87a7772b8ef58d8524fc5fd08a6554393658324d0b78c",
       "slots": [],
       "publishedAt": "2026-11-26T07:44:25Z",
-      "updatedAt": "2026-12-23T15:21:27Z",
+      "updatedAt": "2026-12-28T04:21:18Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3038,6 +3038,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "2.10.3",
+          "publishedAt": "2026-12-28T04:21:18Z",
+          "notes": "### ✨ Code Mode 超时、签名与结果压缩优化\n- **Code Mode 执行超时扩展至 300 秒档位**：在保持默认 `30s` 不变的前提下，将允许范围扩展为 `5–300s`，网关配置抽屉新增 `300s` 预设并同步更新双语 README；`code_execute` 工具 Schema 暴露实时超时上限，并在 `sleep()` 触发截断时给出清晰的上限提示。\n- **紧凑参数签名、返回类型与错误提示增强**：在字符预算紧张时优先保留必填参数与必填输出字段，采用 O(N log N) 降级策略先将冗长类型退化为 `unknown` 而不丢弃字段名，避免在全部紧凑字段可容纳时误留省略标记；修复 `invalid parameter` / `missing` / ``Pass `field` `` 错误提示匹配，改用有界 O(N) 词元提取并支持单字符参数名；按服务过滤 `code_search_tools` / `hub_search_tools` 时精简冗余字段，并在 `code_execute` 说明中强化 `return r.json ?? r.text` 指引。\n- **按预算比例保留 JSON 压缩与全预算合法 JSON 兜底**：大结果压缩按字符预算比例动态保留长字符串字段；收紧所有预算档位（含 22 字符以下极小预算及多文本块空间回收）的 JSON 兜底逻辑，确保输出严格不超过预算且始终可被 `JSON.parse()` 合法解析。\n\n### 🛡️ HTTP 上游会话与断连恢复加固\n- **严格收口 HTTP 400 会话识别**：仅对去除标准包装后完整锚定的 MCP 传输层 `mcp-session-id` / `No valid session ID provided` 拒绝响应执行自动恢复，先拦截应用层/参数/配置类 400 错误并禁止对写操作在歧义 400 下重放，同时保留标准 HTTP 404 会话过期恢复。\n- **并发会话代际对齐与安全重放校验**：为 `HttpUpstreamWorker` 引入单调会话代际（`sessionGeneration`），在异步 `resolveAuthHeaders` / 构建请求头前后校验已初始化状态与代际一致性，防止并发延迟失败清空新会话或发出未初始化请求；自动断连重试严格要求缓存目录未过期且满足 `readOnlyHint: true` 且 `destructiveHint !== true`，并显式排除 JSON-RPC 应用错误、HTTP 状态错误与取消错误。\n- **回归测试扩展**：自动化回归测试扩展至 **351 项全部通过**。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.10.2...v2.10.3",
+          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.10.3"
+        },
         {
           "version": "2.10.2",
           "publishedAt": "2026-12-23T15:21:27Z",
@@ -3061,12 +3067,6 @@
           "publishedAt": "2026-12-22T08:54:22Z",
           "notes": "相较于 v2.8.3，本次主要扩展本地网关能力，减少重复进程与工具调用的上下文占用。\n\n### ✨ 网关与工具调用\n- **HTTP / SSE 服务也可托管**：在共享本地 `stdio` 进程之外，新增远程 Streamable HTTP 与 Legacy SSE 代理，统一使用本地网关入口接入 AI；远程服务不占用本地上游子进程。\n- **新增 Code Mode 与双入口共存**：AI 通过 `code_search_tools` 查找工具，再用 `code_execute` 执行短 JavaScript，编排多个 MCP 并在本地过滤结果；支持单独使用 Code Mode，或保留分服务 / 统一入口并同时开放 Code 入口。\n- **统一入口可选工具按需加载**：通过搜索、描述和调用三个元工具按需发现工具，减少一次性加载全部工具定义；该选项与 Code Mode 独立，默认关闭。\n- **长结果自动压缩与原文回读**：可选 16K / 32K / 64K 字符预算，在最终返回 AI 前压缩大结果，并通过 `hub_read_overflow` 搜索或分页读取本地保留内容；Code Mode 同样支持跨轮回读，界面分别统计脚本过滤与压缩的估算节省量。\n- **工具发现与缓存增强**：支持多关键词、驼峰名称和参数搜索，返回紧凑 TypeScript 参数签名；补齐 24 小时缓存过期、入口文件变化检测、调用错误后的刷新与探测恢复。\n\n### 🛠️ 授权、执行与配置可靠性\n- **远程托管支持 OAuth 按需续期**：网关调用前获取对应账户的有效令牌；独立命令行网关在 CodexHost 退出后仍可按请求刷新。续期依赖服务端提供有效刷新令牌，手动填写的认证头保持原有管理方式。\n- **Code Mode 执行保护与诊断**：增加可选只读保护、并发与超时限制、会话取消和断连清理；运行中重新检查已应用的服务范围，令牌轮换或关闭模式时终止已有执行。返回逐步执行状态，明确区分失败、取消和结果未确认，不自动重放结果未知的写入；运行时支持时启用 Node Permission Model，`node:vm` 不等同于 OS 级安全隔离。\n- **配置迁移与进程回收更稳健**：端口、令牌等变更失败时回滚已写入的 AI 配置，并保护并发外部编辑；修复托管新增 / 编辑 / 删除的配置联动、远程连接与预热执行器回收、缓存索引并发写入及页面卸载后的异步更新。\n\n### 🎨 界面与文档\n- 统一下拉交互，修复抽屉闪烁、文字裁切和混合缩放屏幕下的按钮对齐，收紧配置间距；README 补齐路由选择、授权续期、兼容性与执行边界说明。\n\n### 📌 升级说明与验证\n- 保留已保存的路由模式和授权记录；新配置仍默认分服务，Code Mode、工具按需加载及结果压缩需按需开启。AI 客户端需支持 Streamable HTTP 与 Bearer 认证；Code Mode 调用不稳定时可切回分服务。\n- 自动化回归测试扩展至 **302 项**，覆盖多协议托管、Code Mode、结果压缩、配置回滚、缓存并发及换屏重新对齐。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.8.3...v2.9.0",
           "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.9.0"
-        },
-        {
-          "version": "2.8.3",
-          "publishedAt": "2026-12-19T02:17:34Z",
-          "notes": "### 🎨 按钮排版与视觉居中精修\n- **修复 Windows 下按钮文字垂直偏下问题（`page/style.css`、`web/style.css`）**：为 `.mh-btn`、`.mh-gw-btn` 及其文本子元素补充 `text-box: trim-both cap alphabetic`，消除微软雅黑在 `line-height: 1` 下的文字下沉偏差，使图标与中英文文字严格垂直居中。\n- **统一中英文混排按钮字重**：将 `.mh-btn`、`.mh-header-actions .mh-btn` 与 `.mh-gw-btn` 统一为 `font-weight: 400`，避免 Windows 下 `Segoe UI`（英文如 `MCP`）与 `Microsoft YaHei`（中文）字重不一致。\n\n---\n**Full Changelog**: https://github.com/ErkundenSie/codexhost-mcp-hub/compare/v2.8.2...v2.8.3",
-          "url": "https://github.com/ErkundenSie/codexhost-mcp-hub/releases/tag/v2.8.3"
         }
       ],
       "featured": true,
@@ -3153,7 +3153,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 20,
-      "downloads": 793,
+      "downloads": 796,
       "categories": [
         "interface"
       ],
@@ -3214,7 +3214,7 @@
     },
     {
       "id": "next-prompt",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "name": {
         "en": "Next Prompt Suggestions",
         "zh-CN": "下一步输入建议"
@@ -3229,25 +3229,25 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
-      "stars": 7,
-      "downloads": 99,
+      "stars": 8,
+      "downloads": 103,
       "categories": [
         "workflow",
         "tools",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.1/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.2/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.1/preview-light.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.1/preview-dark.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.1/preview-mobile.png"
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.2/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.2/preview-dark.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.2/preview-mobile.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.1/codexhost-next-prompt-v1.5.1.zip",
-      "sha256": "88e14b1b14b560f93e951ab446ccb6d2ba10332600e75624917e0726a5d3a231",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/download/v1.5.2/codexhost-next-prompt-v1.5.2.zip",
+      "sha256": "985ca71cfb58ace2ce25b336bd6cf40b2e4e85d00ae3020a65eda2df06898186",
       "slots": [],
       "publishedAt": "2026-12-20T12:59:40Z",
-      "updatedAt": "2026-12-24T02:11:19Z",
+      "updatedAt": "2026-12-28T02:32:34Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -3257,6 +3257,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.5.2",
+          "publishedAt": "2026-12-28T02:32:34Z",
+          "notes": "## Highlights（核心优化与修复）\n\n- **稳定内容指纹缓存校验，彻底解决重启/重载后反复出旧建议**：\n  - 前后端新增一致的双路 FNV-1a 内容指纹（`computeTurnFingerprint`），基于最新一轮问答文本校验内存与磁盘缓存，彻底消除 CodexHost 重启或久置重建会话后临时序号（`2^40` 起点）重置导致的旧缓存无法失效问题；\n  - 切回已有内存缓存的会话时后台静默复核内容新鲜度；历史尚未落盘时延长重试窗口并在重试耗尽后直接中止，绝不回退拿上一轮旧内容充数。\n- **对齐宿主真实事件数据结构**：\n  - 按 CodexHost 真实 `ThreadTreeSnapshot` 结构（`nodes` 对象映射 + `status` / `updatedAtMs`）修复 `api.threads.watchTree` 监听，后台线程完成后切回自动刷新；\n  - 修复 `api.conversation.observeMessages` 无 `seq` 字段时的按 `sessionId` / `nodeKey` / `turn` 去重逻辑，防止滚动重绘复活已关闭的旧建议。\n- **本轮作用域场景识别 & 等待期本地预览去套话**：\n  - `extractActivityHighlights` 将工具报错与代码改动信号收敛至最新一轮，收紧 `hasActiveErrorSignal` 排除「没有报错 / 0 失败 / 异常处理 / 排查思路」等否定与讨论型表述，解决正常对话高频误判为 `error_debug` 的问题；\n  - 等待 AI 期间仅在回复存在明确选项、待确认提议、本轮未解决报错或草稿/划词/定向模式下才秒出本地预览，常规对话维持干净等待态直到真实 AI 结果上屏；超时或失败时仍保留完整本地兜底。\n- **偏好学习去污染 & 真实工作目录透传**：\n  - 停止将历史采纳原句注入系统提示词，仅保留字数简洁度与常用意图摘要并在样本充足时严格按项目隔离，杜绝跨项目串台与复读旧任务；\n  - `fetchSessionContext` 补充从当前会话读取真实工作目录（`fallbackCwd`）与 `worktreeInfo.branch`，让项目隔离与只读 `git status` 检测稳定生效。\n- **上下文净化与近似建议排重**：\n  - 自动过滤宿主合成交互卡片（`codexhost-ui-card`）、折叠同轮中间短进度播报、读取 `turn/end` 中断状态、按 `callId` 还原报错工具名，并增强换一批与跨轮近似建议排重。\n\n---\n\n## Verification\n- Automated tests: **39/39 passed** (`npm test`).\n- Packaged archive: `codexhost-next-prompt-v1.5.2.zip` (363,711 bytes, 10 files).",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.5.2"
+        },
         {
           "version": "1.5.1",
           "publishedAt": "2026-12-24T02:11:19Z",
@@ -3280,12 +3286,6 @@
           "publishedAt": "2026-12-21T01:39:09Z",
           "notes": "## Highlights（核心亮点）\n\n- **追加拼接复合指令（`Shift+单击` / `+`）**：将多条建议自动用「，然后 / `, then `」拼进输入框，采用原生 Lexical 尾部粘贴（保留 `Cmd/Ctrl+Z` 单步撤回），并自动切至下一条候选方便连续叠加。\n- **一键定向换一批（悬停 / 右键 `↻`）**：呼出方向浮层（**🧪 偏向测试验证 / 🚀 偏向提交收尾 / 🔍 偏向边界深挖**），同步引导本地预览与 AI 生成。\n- **0ms 常用固定指令 & 收藏抽屉（`★` / 右键底栏 `✨`）**：合并展示设置项 `pinnedPrompts` 与建议条一键星标收藏（持久化于 `ctx.dataDir/suggestion-prefs-v1.json`，跨端同步），支持秒填、直接发送或追加拼接。\n- **单会话静音免打扰（右键 `×` 或 `★` 抽屉底部）**：对指定会话暂停自动触发省额度；底栏 `✨` 显示淡化静音态，点击即恢复并生成，内置诊断页新增静音计数与一键「全部取消静音」。\n\n---\n\n## 快速上手（Usage Guide）\n\n1. **拼接多条建议**：点建议条右侧 `+`（或 `Shift+单击`）填入第 1 条 → 自动切到第 2 条 → 再点 `+` 自动拼成「第 1 条，然后第 2 条」→ 回车发送（手动打字或按 `Esc` 立即退出拼接态）。\n2. **定向换一批**：直接点 `↻` 普通刷新；**悬停约 0.3s 或右键 `↻`** 选择 **🧪 测试验证 / 🚀 提交收尾 / 🔍 边界深挖** 定向重生成。\n3. **0ms 调用常用指令**：点 `★` 或在空态**右键底栏 `✨`** 打开收藏抽屉（单击秒填、`Cmd/Ctrl+单击` 秒发、点 `+` 追加），在顶部点 **☆ 收藏当前建议** 或在设置 `pinnedPrompts` 中用 `|` / 换行预填常用短语。\n4. **单会话静音**：**右键 `×`** 或在 `★` 抽屉底部点击 **🔕 本会话静音**；恢复时点一下淡化的 `✨` 图标，或在诊断页一键 **全部取消静音**。\n\n---\n\n## Verification\n- Automated tests: **26/26 passed** across `ubuntu-latest`, `macos-latest`, and `windows-latest`.\n- Marketplace sync: dispatched to CodexHost Extensions Marketplace (`ext-stats.chost.dev/sync`).",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.3.0"
-        },
-        {
-          "version": "1.2.0",
-          "publishedAt": "2026-12-21T01:26:25Z",
-          "notes": "## Highlights\n\n- **Smarter Context Signals**:\n  - Detects already-completed milestones (`alreadyTested`, `alreadyCommitted`, `alreadyReleased`, `alreadySummarized`) from both tool history and the assistant's reply so suggestions never repeat actions that were just finished.\n  - Filters out completed changelog/summary numbered lists from `extractExplicitChoices` so only genuine pending decision choices are extracted.\n  - Extracts trailing direct questions (`extractTrailingQuestion`) and explicit assistant offers (`extractPendingOffers`) to anchor slot #1 directly on what the assistant just asked or offered.\n- **Workspace-Aware Local Preference Learning (Zero Upload)**:\n  - Classifies feedback into 7 intents (`verify`, `implement`, `commit_release`, `review_edge`, `explain_doc`, `select_choice`, `general`), weights same-workspace history 1.5×, and retains up to 3 secret-sanitized phrasing exemplars.\n  - Re-ranks instant local previews using learned intent weights and injects concise learned style hints into AI prompts.\n  - Added `enablePreferenceLearning` toggle in settings (default on) and displays the learned profile summary right in the Diagnostics settings page (with one-click **Reset stats**).",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt/releases/tag/v1.2.0"
         }
       ]
     },
@@ -3575,7 +3575,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 16,
-      "downloads": 394,
+      "downloads": 397,
       "categories": [
         "appearance",
         "interface",
@@ -3659,7 +3659,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 9,
-      "downloads": 66,
+      "downloads": 70,
       "categories": [
         "workflow"
       ],
@@ -3718,8 +3718,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 18,
-      "downloads": 425,
+      "stars": 20,
+      "downloads": 429,
       "categories": [
         "workflow",
         "tools"
@@ -3991,7 +3991,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 47,
+      "downloads": 57,
       "categories": [
         "workflow"
       ],
@@ -4215,7 +4215,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 18,
-      "downloads": 805,
+      "downloads": 806,
       "categories": [
         "workflow",
         "interface"
@@ -4348,7 +4348,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 5,
-      "downloads": 66,
+      "downloads": 69,
       "categories": [
         "interface"
       ],
@@ -4413,7 +4413,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 54,
-      "downloads": 11785,
+      "downloads": 11842,
       "categories": [
         "interface",
         "workflow"
@@ -4495,8 +4495,8 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 31,
-      "downloads": 25822,
+      "stars": 32,
+      "downloads": 26005,
       "categories": [
         "interface",
         "workflow"
@@ -4571,7 +4571,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 33,
-      "downloads": 794,
+      "downloads": 808,
       "categories": [
         "tools",
         "workflow"
@@ -4785,7 +4785,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 24,
-      "downloads": 1281,
+      "downloads": 1285,
       "categories": [
         "workflow",
         "tools"
@@ -5082,7 +5082,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 4,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "tools",
         "integrations",
@@ -5165,42 +5165,42 @@
     },
     {
       "id": "washi-clay",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "name": {
         "en": "Washi & Clay",
         "zh-CN": "素笺陶墨"
       },
       "description": {
-        "en": "Tactile paper-and-mineral theme suite for Codex Desktop and CH Web, with three curated paper palettes, customizable emphasis & typography, subtle paper grain, and zero-DOM-mutation metric coloring.",
-        "zh-CN": "面向 Codex Desktop 与 CH Web 的手作纸质感与矿物语义排版主题套装：内置三套东方纸韵色板、可选重点批注与字体预设、细腻纸纹，以及零 DOM 侵入的数据自动着色。"
+        "en": "Tactile paper-and-mineral theme suite for Codex Desktop and CH Web, with three curated paper palettes, independent Light/Dark custom color studio (paper HSL, headings, copy, code tags, quotes, selection), subtle paper grain, and zero-DOM-mutation metric coloring.",
+        "zh-CN": "面向 Codex Desktop 与 CH Web 的手作纸质感与矿物语义排版主题套装：内置三套东方纸韵预设，支持浅/深色独立自定义调色（纸面色调/饱和度/明度、标题、正文、加粗、行内代码、引用与选区高亮）、细腻纸纹及零 DOM 侵入数据着色。"
       },
       "details": {
-        "en": "### Highlights\n\n- **Three Curated Paper Palettes (Light & Dark)**:\n  - **Washi & Clay (Flagship Default)**: Warm ivory cotton paper by day and kiln-fired charcoal by night, accented with terracotta and mineral pigments.\n  - **Atelier Folio**: Editorial cream folio paper with luminous amber highlighter emphasis and crisp metric callouts.\n  - **Ink & Celadon**: Xuan paper paired with Song-dynasty celadon glaze and vermilion seal accents for calm, long-session readability.\n- **Editorial Semantic Coloring**: Turns walls of monochrome output into structured reading pages—styled headings, terracotta/celadon list markers, folio blockquotes, paper-tag inline code, mineral syntax highlighting, and publication-grade tables.\n- **Zero-DOM-Mutation Metric Coloring (On by Default)**: Uses the native CSS Custom Highlight API (`CSS.highlights`) to color growth deltas (`+24.8%`), drops (`-41.5%`), numeric metrics (`62ms`, `99.4%`, `¥1,280`), and versions (`v2.4.0`) without inserting DOM nodes or disturbing streaming output and copy-paste.\n- **Flexible Reading Controls**: Switch between Ink / Highlighter / Classic bold emphasis, three Windows-safe CJK/Latin typography presets (Mixed Editorial, Warm Sans, Editorial Serif), and toggleable SVG paper grain.\n- **Cross-Platform & Pure Frontend**: Works seamlessly across both **Codex Desktop** and **CH Web / PWA** with shared Host settings, zero background processes, and instant Native fallback.\n\nRequires CodexHost **0.24.0 or later** with Host extension v2 support.",
-        "zh-CN": "### 核心特性\n\n- **内置三套东方纸韵色板（均支持浅色纸面与深色墨纸）**：\n  - **素笺陶墨（主打默认）**：象牙棉纸与窑变黑陶底面，配暖陶印墨与矿物颜料语义色，书房出版物般从容耐看。\n  - **拾光手账**：乳白道林纸与暮色皮面，配暖珀荧光批注与鲜明数据标注，扫读效率拉满。\n  - **砚纸青釉**：玉版宣纸与歙砚墨灰，宋瓷青釉搭配朱砂小印，冷暖平衡、长时间编码格外护眼。\n- **输出内容语义色彩分层**：让 AI 回复不再是一整片黑白字——多级标题装帧线、陶红/青釉列表序号、手账边注引用卡、纸签式行内代码、矿物颜料语法高亮与出版物风格数据表格。\n- **零 DOM 侵入数据自动着色（默认开启）**：基于浏览器原生 `CSS.highlights` API，在不向 React 节点插入任何标签、不影响流式输出与文本复制的前提下，自动为正增长（`+24.8%`）、负变化（`-41.5%`）、指标数值（`62ms` / `99.4%` / `¥1,280`）与版本号（`v2.4.0`）赋予温润矿物色，并精准避开普通序号（如“第 1 点”）。\n- **高度顺手的排版自定义**：支持「印墨色 / 荧光批注 / 经典纯墨」三种重点加粗风格、三套规避 Windows 点阵宋体的中英字体预设（英衬中黑 / 温润无衬线 / 书卷衬线），以及可调节细腻度的轻量化纸面纤维纹理。\n- **双端统一 · 零后台进程**：原生支持 **Codex Desktop 主窗口**、**CH Web / PWA** 与跨端独立设置页，偏好自动同步，随时可切回「原生」一键无痕撤销。\n\n需要支持 Host 扩展 v2 的 CodexHost **0.24.0 或更高版本**。"
+        "en": "### Highlights\n\n- **Three Curated Paper Palettes (Light & Dark)**:\n  - **Washi & Clay (Flagship Default)**: Warm ivory cotton paper by day and kiln-fired charcoal by night, accented with terracotta and mineral pigments.\n  - **Atelier Folio**: Editorial cream folio paper with luminous amber highlighter emphasis and crisp metric callouts.\n  - **Ink & Celadon**: Xuan paper paired with Song-dynasty celadon glaze and vermilion seal accents for calm, long-session readability.\n- **Independent Light & Dark Custom Color Studio**:\n  - Tune the **paper base surface** with quick paper swatches, a direct color picker, and **Hue / Saturation / Lightness** sliders—automatically harmonizing sidebars, elevated cards, bubbles, code blocks, tables, and borders with a live WCAG contrast readout.\n  - Customize **accent, headings (H1/H2/H3), body & secondary copy, bold emphasis, inline code tags, blockquote rail & fill, text selection tint, and metric highlight colors**, with sticky live specimen preview and JSON preset export/import.\n- **Editorial Semantic Coloring**: Turns walls of monochrome output into structured reading pages—styled headings, terracotta/celadon list markers, folio blockquotes, paper-tag inline code, mineral syntax highlighting, and publication-grade tables.\n- **Zero-DOM-Mutation Metric Coloring (On by Default)**: Uses the native CSS Custom Highlight API (`CSS.highlights`) to color growth deltas (`+24.8%`), drops (`-41.5%`), numeric metrics (`62ms`, `99.4%`, `¥1,280`), and versions (`v2.0.0`) without inserting DOM nodes or disturbing streaming output and copy-paste.\n- **Flexible Reading Controls**: Switch between Ink / Highlighter / Classic bold emphasis, three Windows-safe CJK/Latin typography presets (Mixed Editorial, Warm Sans, Editorial Serif), and four tactile SVG paper grain levels.\n- **Cross-Platform & Pure Frontend**: Works seamlessly across both **Codex Desktop** and **CH Web / PWA** with shared Host settings, zero background processes, and instant Native fallback.\n\nRequires CodexHost **0.24.0 or later** with Host extension v2 support.",
+        "zh-CN": "### 核心特性\n\n- **内置三套东方纸韵预设（均支持浅色纸面与深色墨纸）**：\n  - **素笺陶墨（主打默认）**：象牙棉纸与窑变黑陶底面，配暖陶印墨与矿物颜料语义色，书房出版物般从容耐看。\n  - **拾光手账**：乳白道林纸与暮色皮面，配暖珀荧光批注与鲜明数据标注，扫读效率拉满。\n  - **砚纸青釉**：玉版宣纸与歙砚墨灰，宋瓷青釉搭配朱砂小印，冷暖平衡、长时间编码格外护眼。\n- **浅 / 深色独立自定义调色工作台**：\n  - **纸面底色自由调节**：支持快捷纸色、直接取色器与 **色调（Hue）/ 饱和度（Sat）/ 明度（Light）** 三滑块，自动联动推导侧边栏、卡片、气泡、代码块、表格与边框层次，并实时显示正文 WCAG 对比度。\n  - **标题、文案与细节元素可控**：外层直调主强调色、主标题（H2）、正文墨色、次级/引用文案、重点加粗、行内代码、引用竖线与选区高亮；折叠进阶区开放 H1/H3、引用/纸签底色、数据着色四色及配方 JSON 导入导出，右侧黏性标本实时所见即所得预览。\n- **输出内容语义色彩分层**：让 AI 回复不再是一整片黑白字——多级标题装帧线、陶红/青釉列表序号、手账边注引用卡、纸签式行内代码、矿物颜料语法高亮与出版物风格数据表格。\n- **零 DOM 侵入数据自动着色（默认开启）**：基于浏览器原生 `CSS.highlights` API，在不向 React 节点插入任何标签、不影响流式输出与文本复制的前提下，自动为正增长（`+24.8%`）、负变化（`-41.5%`）、指标数值（`62ms` / `99.4%` / `¥1,280`）与版本号（`v2.0.0`）赋予温润矿物色，并支持自定义着色。\n- **高度顺手的排版自定义**：支持「印墨色 / 荧光批注 / 经典纯墨」三种重点加粗风格、三套规避 Windows 点阵宋体的中英字体预设（英衬中黑 / 温润无衬线 / 书卷衬线），以及四档轻量化纸面纤维纹理。\n- **双端统一 · 零后台进程**：原生支持 **Codex Desktop 主窗口**、**CH Web / PWA** 与跨端独立设置页，偏好自动同步，随时可切回「原生」一键无痕撤销。\n\n需要支持 Host 扩展 v2 的 CodexHost **0.24.0 或更高版本**。"
       },
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 27,
+      "downloads": 30,
       "categories": [
         "appearance",
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v1.0.0/icon.png",
+      "icon": "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v2.0.0/icon.png",
       "screenshots": [
-        "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v1.0.0/preview-washi-light.png",
-        "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v1.0.0/preview-washi-dark.png",
-        "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v1.0.0/preview-celadon-dark.png",
-        "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v1.0.0/preview-settings.png"
+        "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v2.0.0/preview-washi-light.png",
+        "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v2.0.0/preview-washi-dark.png",
+        "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v2.0.0/preview-celadon-dark.png",
+        "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v2.0.0/preview-settings.png"
       ],
-      "downloadUrl": "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v1.0.0/washi-clay-1.0.0.zip",
-      "sha256": "2f00e2a4bd71c1f4de10c445feb4b7eaf8b8d98dafa8f475c3987b54d6f26976",
+      "downloadUrl": "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/download/v2.0.0/washi-clay-2.0.0.zip",
+      "sha256": "46043d46e692ad5ab4406dfe15300d389571977403ade7e50a20fe4f6e656217",
       "slots": [
         "appearance.theme"
       ],
       "publishedAt": "2026-12-05T01:08:09Z",
-      "updatedAt": "2026-12-05T01:08:09Z",
+      "updatedAt": "2026-12-28T05:50:21Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -5212,6 +5212,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.0.0",
+          "publishedAt": "2026-12-28T05:50:21Z",
+          "notes": "## Washi & Clay (素笺陶墨) v2.0.0\n\n### Highlights / 核心升级\n\n- **Independent Light & Dark Custom Color Studio / 浅深独立自定义调色工作台**\n  - Adjust the **paper base surface** via quick paper swatches, a direct color picker, and **Hue / Saturation / Lightness** sliders—automatically harmonizing sidebars, elevated cards, user bubbles, code blocks, tables, and borders with a live WCAG contrast indicator.\n  - Customize **primary accent, headings (H1 / H2 / H3), body & secondary copy, bold emphasis, inline code tags, blockquote rail & fill, text selection highlight (::selection), and metric highlight colors**, with a sticky live reading specimen and JSON preset export/import.\n- **Refined Editorial Sidebar Hierarchy / 轻轨书脊侧边栏层次优化**\n  - Removes visual clutter while clearly separating workspaces from conversation threads through crisp ink weight, a slim 1.5px directory spine rail on expanded workspaces, and a single warm bookmark highlight on the active session.\n- **Cross-Platform Managed Style Injection / 双端无痕动态注入**\n  - Uses extension-owned <style> nodes managed via \u0007pi.dom.mount across both Codex Desktop and CH Web, with instant zero-residue cleanup when switching to Native or disabling the extension.",
+          "url": "https://github.com/dooublemai-boop/codexhost-washi-clay/releases/tag/v2.0.0"
+        },
         {
           "version": "1.0.0",
           "publishedAt": "2026-12-05T01:08:09Z",
