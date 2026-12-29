@@ -92,6 +92,8 @@ CodexHost Desktop / CH Web 插件中心展示列表与更新提示
 
 > **注意**：只要 ZIP 字节发生变化就**必须递增 `manifest.json` 中的 `version`**（版本号不变但内容变化会被校验器拒绝）；源码模式下即使只修改 README 也会改变 zipball 字节。
 
+GitHub Release 的下载次数包含自动请求。校验器会下载 ZIP，并逐一比对随 Release 发布的同名图标和截图。想了解市场使用情况，请参考市场统计。它记录客户端上报的成功安装和更新次数，不能据此计算独立用户数。
+
 ---
 
 ## 扩展包与校验要求
@@ -268,6 +270,8 @@ npx wrangler deploy --keep-vars
 - **Fallback (Default Branch)**: If your repo has no Release, bump `version` and push built files to the default branch.
 - The Cloudflare Worker checks for updates every **5 minutes** via GraphQL batching (with a staggered GitHub Actions schedule as fallback) and purges jsDelivr after GitHub propagates the commit. Authors who want near-instant sync (~1 min) can optionally call `curl -fsS -X POST https://ext-stats.chost.dev/sync` (60s cooldown). Clients refresh on demand or after their 5-minute local cache expires.
 - **Note**: Registry updates never auto-install or auto-update extensions on user devices.
+
+GitHub release download counts include automated requests. The validator downloads the ZIP and checks matching icon and screenshot assets against it. Marketplace statistics count successful installs and updates reported by clients. Neither counter measures unique users.
 
 ### Curated Role Catalog
 
