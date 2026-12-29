@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T13:16:58.765Z",
+  "generatedAt": "2026-12-29T13:22:05.016Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1117,7 +1117,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 3,
-      "downloads": 71,
+      "downloads": 72,
       "categories": [
         "appearance",
         "interface"
@@ -1404,7 +1404,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 5,
-      "downloads": 51,
+      "downloads": 52,
       "categories": [
         "interface",
         "workflow",
@@ -2423,7 +2423,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 53,
+      "downloads": 54,
       "categories": [
         "workflow",
         "tools",
@@ -2501,7 +2501,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 276,
+      "downloads": 277,
       "categories": [
         "workflow",
         "tools"
@@ -2579,7 +2579,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 49,
-      "downloads": 1323,
+      "downloads": 1325,
       "categories": [
         "workflow",
         "tools",
@@ -3139,7 +3139,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 25,
-      "downloads": 1173,
+      "downloads": 1174,
       "categories": [
         "integrations",
         "tools",
@@ -3361,7 +3361,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 11,
-      "downloads": 129,
+      "downloads": 130,
       "categories": [
         "workflow",
         "tools",
@@ -4543,7 +4543,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 58,
-      "downloads": 11931,
+      "downloads": 11932,
       "categories": [
         "interface",
         "workflow"
