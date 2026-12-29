@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T06:12:14.455Z",
+  "generatedAt": "2026-12-29T06:14:14.148Z",
   "extensions": [
     {
       "id": "a2a-mail",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "name": {
         "en": "A2A Mail",
         "zh-CN": "外联信箱"
@@ -28,16 +28,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.0/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.1/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.0/preview-light.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.0/preview-dark.png"
+        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.1/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.1/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.0/codexhost-a2a-mail-v1.3.0.zip",
-      "sha256": "4ff7230839033130a6017df4f1e57e781a74b3f2a2750a0c941b12d6a349b21f",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.1/codexhost-a2a-mail-v1.3.1.zip",
+      "sha256": "674b6f116a45099d93b2e83fadb0916f2ef0d8d023efb7a0697bdda5fe39fb06",
       "slots": [],
       "publishedAt": "2026-12-21T05:43:38Z",
-      "updatedAt": "2026-12-21T09:59:07Z",
+      "updatedAt": "2026-12-29T06:11:40Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -49,6 +49,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.3.1",
+          "publishedAt": "2026-12-29T06:11:40Z",
+          "notes": "## Bug Fixes & Hardening\n\n### UI & UX\n- **Contact Allow-Rule Editing**: Typing custom allow rules in the Contacts tab now unlocks the Save button immediately without losing focus, and clicking Save always persists the latest typed text instead of a stale closure value.\n- **Inbox Search Input**: Filtering threads updates only the thread list container instead of rebuilding the whole panel, fixing focus loss and broken Chinese IME composition on every keystroke.\n- **Live State Refresh**: Expanded main panel and sidebar state digests to track per-message `local_status`, `draft.generated_at`, `handoff_thread` state/timestamps, contact policies, and latest activity ID—so background handoff updates and policy holds refresh immediately even after `activity_log` reaches its 120-entry display cap.\n- **Web Theme & Action Consistency**: Stopped stamping a stale `data-color-scheme` attribute on the Web root so dark-to-light theme switching follows the host cleanly; kept Web main panel's \"Copy Prompt\" button strictly copying to clipboard without writing into hidden composer elements.\n\n### Backend & Self-Hosted Relay\n- **Handoff Concurrency Guard**: Serialized background watcher polling and manual \"Pull Reply\" (`syncHandoffResult`) per message ID to prevent concurrent double-sending when opt-in auto-send is enabled.\n- **Handoff Lifecycle**: Added `turn.status` failure detection, `.unref()` on watcher timers, watcher cleanup on thread deletion, and an explicit `timed_out` prompt when auto-polling reaches its 80-attempt limit.\n- **Relay `allowlist` Enforcement & WS Fragment Cap**: Fixed `relay-server/server.mjs` so `a2a_policy: \"allowlist\"` rejects senders when a target node has no `allow_from` list; added a 1 MB cumulative cap across fragmented WebSocket frames (`1009`) and synced `/healthz` docs.\n- **Engine Isolation Docs**: Clarified in settings that `claude`, `codex`, and `local-http` provide strict tool-less / read-only enforcement while `agy` / `opencode` isolate via an empty temporary workspace.\n\n## Verification\n- `npm test`: 13/13 tests passing (including concurrent auto-send serialization, live self-hosted relay allowlist enforcement, and main-panel DOM input/save regressions).\n- Package SHA-256 (`codexhost-a2a-mail-v1.3.1.zip`): `674b6f116a45099d93b2e83fadb0916f2ef0d8d023efb7a0697bdda5fe39fb06`",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.3.1"
+        },
         {
           "version": "1.3.0",
           "publishedAt": "2026-12-21T09:59:07Z",
@@ -72,12 +78,6 @@
           "publishedAt": "2026-12-21T07:16:08Z",
           "notes": "## Fixes\n- **Handoff delegation `--cwd` fallback**: Always resolves a valid working directory (explicit active session cwd → most recent CodexHost workspace in `workspaces.json` → user home) when calling `codexhost delegate start`, fixing silent `INVALID_ARGUMENT` failures from Desktop Page and idle Web panels.\n- **Atomic handoff state**: Only marks a message `handed_off` and logs activity *after* `codexhost delegate start` succeeds, and persists `handoff_thread` (`thread_id` / `deep_link`) on the message for one-click access.\n- **Claude harness ID**: Maps Claude Code to CodexHost's real harness ID `claude-code` (with backward-compatible `claude` normalization).\n- **Clearer handoff UX & Toast positioning**: Shows inline red error feedback inside the handoff box on failure, auto-opens the created thread on Web, anchors toasts inside the panel shell (`position: absolute`) so they are never clipped in Shadow DOM, and labels Main Panel fallback honestly as copy-to-clipboard.",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.2.1"
-        },
-        {
-          "version": "1.2.0",
-          "publishedAt": "2026-12-21T05:43:38Z",
-          "notes": "全面打磨 UI 质感、补齐高频交互闭环并优化后端打包产物的 **`v1.2.0`** 正式发布！\n\n### UI 与交互升级\n- **全套统一线性 SVG 图标体系**：替换顶栏、标签页、操作按钮与提示条中的所有杂乱 Emoji，视觉与 CodexHost 原生高度统一。\n- **全高弹性分栏 + 窄屏单屏切换**：大屏下左右独立滚动、底部回复框固定吸底（告别底部留白）；窄屏 / 手机 PWA 自动切换「列表 ↔ 详情」单屏模式。\n- **节点首字母头像 + 在线圆点**：按对端节点自动分配柔和色头像并实时叠加中继在线状态。\n- **三段式策略切换条 + 放行拦截审阅卡**：联系人策略由下拉框升级为 `先审后发 ｜ 自动只读 ｜ 拉黑拒收` 三段控制器；触发 `放行拦截` 的来信提供醒目审阅提示条与「填入参考草稿」按钮。\n- **折叠 `for_llm` 输入框 + 快捷键 + 二次确认防误删**：日常回复默认单行更清爽，按需展开 `for_llm`；回复/发信/转助理全面支持 `Cmd/Ctrl + Enter`；删除本地线程需二次确认。\n\n### 功能闭环增强\n- **信箱搜索与筛选**：支持按节点或正文关键词搜索，一键过滤 `全部 / 未读 / 待审草稿`。\n- **处理记录审计闭环**：支持按动作筛选（`放行拦截 / 自动回复 / 转交助理 / 异常`）、逐条展开审查 `for_llm` 原文，并可点击 **「查看会话 →」** 一键跳回信箱原线程。\n- **右侧栏补齐快速发信与隔离拟稿**：写代码时直接在右侧栏发起新邮件（含同中继节点在线点选）或一键隔离拟稿。\n- **Web 标签页未读微标**：接入官方 `api.tabIcon?.set()`，有未读外联来信时自动在浏览器标签页图标上显示未读红点，已读后自动恢复原图标。\n- **隔离引擎探测状态 + 单文件后端打包**：配置抽屉实时展示本机 `agy / claude / codex / opencode / local-http` 可用状态；发版 ZIP 内合并为单一 `backend/index.mjs`，彻底消除市场扫描器对多文件后端的误报。\n\n### 安装 / 更新\n- 从本页下载 `codexhost-a2a-mail-v1.2.0.zip` 导入 CodexHost，或在插件中心填入 `https://github.com/ABC-xiaoxuan/codexhost-a2a-mail` 更新。",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.2.0"
         }
       ]
     },
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 32,
-      "downloads": 1118,
+      "downloads": 1119,
       "categories": [
         "interface",
         "workflow"
@@ -4495,7 +4495,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 26959,
+      "downloads": 26961,
       "categories": [
         "interface",
         "workflow"
@@ -4570,7 +4570,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 36,
-      "downloads": 861,
+      "downloads": 864,
       "categories": [
         "tools",
         "workflow"
