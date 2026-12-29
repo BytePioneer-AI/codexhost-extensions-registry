@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T10:12:25.594Z",
+  "generatedAt": "2026-12-29T10:17:15.386Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4626,7 +4626,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27465,
+      "downloads": 27476,
       "categories": [
         "interface",
         "workflow"
@@ -4839,7 +4839,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 3,
-      "downloads": 46,
+      "downloads": 47,
       "categories": [
         "workflow",
         "tools"
