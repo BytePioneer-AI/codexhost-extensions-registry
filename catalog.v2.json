@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T19:12:29.277Z",
+  "generatedAt": "2026-12-29T19:17:13.659Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4122,7 +4122,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 75,
+      "downloads": 76,
       "categories": [
         "workflow"
       ],
@@ -4627,7 +4627,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27948,
+      "downloads": 27949,
       "categories": [
         "interface",
         "workflow"
