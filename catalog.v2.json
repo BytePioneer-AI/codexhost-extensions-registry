@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T06:57:05.925Z",
+  "generatedAt": "2026-12-29T07:02:19.961Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4495,7 +4495,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27009,
+      "downloads": 27024,
       "categories": [
         "interface",
         "workflow"
@@ -4570,7 +4570,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 870,
+      "downloads": 871,
       "categories": [
         "tools",
         "workflow"
