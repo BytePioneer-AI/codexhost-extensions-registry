@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T06:36:52.314Z",
+  "generatedAt": "2026-12-29T06:42:02.940Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 32,
-      "downloads": 1122,
+      "downloads": 1123,
       "categories": [
         "interface",
         "workflow"
@@ -1041,7 +1041,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 27,
-      "downloads": 653,
+      "downloads": 654,
       "categories": [
         "appearance",
         "interface"
@@ -1401,7 +1401,7 @@
       },
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
-      "stars": 4,
+      "stars": 5,
       "downloads": 42,
       "categories": [
         "interface",
@@ -2447,8 +2447,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 46,
-      "downloads": 1298,
+      "stars": 47,
+      "downloads": 1299,
       "categories": [
         "workflow",
         "tools",
@@ -3007,7 +3007,7 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 23,
+      "stars": 24,
       "downloads": 1154,
       "categories": [
         "integrations",
@@ -3717,7 +3717,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 21,
+      "stars": 22,
       "downloads": 453,
       "categories": [
         "workflow",
@@ -4412,7 +4412,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 58,
-      "downloads": 11909,
+      "downloads": 11910,
       "categories": [
         "interface",
         "workflow"
@@ -4569,8 +4569,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 36,
-      "downloads": 867,
+      "stars": 37,
+      "downloads": 868,
       "categories": [
         "tools",
         "workflow"
