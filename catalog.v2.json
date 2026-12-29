@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T14:17:39.945Z",
+  "generatedAt": "2026-12-29T14:23:15.902Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4626,7 +4626,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27658,
+      "downloads": 27679,
       "categories": [
         "interface",
         "workflow"
@@ -5216,7 +5216,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 4,
-      "downloads": 29,
+      "downloads": 30,
       "categories": [
         "tools",
         "integrations",
