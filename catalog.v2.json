@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T20:17:18.692Z",
+  "generatedAt": "2026-12-29T20:27:24.415Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2983,7 +2983,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 84,
+      "downloads": 85,
       "categories": [
         "integrations",
         "tools",
@@ -4627,7 +4627,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27950,
+      "downloads": 27952,
       "categories": [
         "interface",
         "workflow"
