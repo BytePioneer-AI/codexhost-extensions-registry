@@ -1,0 +1,6 @@
+{
+  "id": "group-handoff-rebind",
+  "repository": "https://github.com/lj16054/codexhost-group-handoff-rebind",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
