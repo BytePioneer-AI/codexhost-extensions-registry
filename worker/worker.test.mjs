@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { generateKeyPairSync } from "node:crypto";
 import worker, { checkAndDispatchSync, refreshStatsSnapshot, resetSyncState } from "./worker.js";
 
 function createMockKv(initial = {}) {
@@ -1597,6 +1598,122 @@ test("GET /badges/downloads.json aggregates paginated GitHub Releases, npm, npmm
       assert.equal(res.headers.get("Cache-Control"), "public, max-age=120, s-maxage=120");
       const body = await res.json();
       assert.equal(body.message, "190k");
+    },
+  );
+});
+
+test("runSyncCheck authenticates via GitHub App installation token and sanitizes auth errors on /health", async () => {
+  const { privateKey } = generateKeyPairSync("rsa", { modulusLength: 2048 });
+  const pkcs1Pem = privateKey.export({ type: "pkcs1", format: "pem" }).toString();
+  const issuedToken = "ghs_WORKER_INTEGRATION_SECRET_TOKEN";
+  const sources = [{ id: "ext-app", repository: "https://github.com/org/ext-app" }];
+  const catalog = [
+    {
+      id: "ext-app",
+      downloadUrl: "https://github.com/org/ext-app/releases/download/v1.0.0/ext-app.zip",
+    },
+  ];
+
+  let currentNow = Date.parse("2026-12-29T10:00:00.000Z");
+  let tokenExchangeCount = 0;
+  let tokenExchangeStatus = 201;
+
+  await withMockedGlobals(
+    {
+      nowMs: () => currentNow,
+      fetchImpl: async (url, init) => {
+        const href = String(url);
+        if (href === "https://api.github.com/app/installations/77777/access_tokens") {
+          tokenExchangeCount += 1;
+          if (tokenExchangeStatus !== 201) {
+            return new Response(`Denied JWT ${init.headers.Authorization}`, {
+              status: tokenExchangeStatus,
+            });
+          }
+          return Response.json(
+            {
+              token: issuedToken,
+              expires_at: new Date(currentNow + 60 * 60 * 1000).toISOString(),
+            },
+            { status: 201 },
+          );
+        }
+        if (href === "https://api.github.com/graphql") {
+          assert.equal(init.headers.Authorization, `Bearer ${issuedToken}`);
+          const { query } = JSON.parse(init.body);
+          if (query.includes("query RegistryState")) {
+            return makeRegistryGraphQLResponse(sources, catalog);
+          }
+          return Response.json({
+            data: {
+              r0: {
+                latestRelease: {
+                  isDraft: false,
+                  isPrerelease: false,
+                  publishedAt: "2026-12-28T00:00:00Z",
+                  releaseAssets: {
+                    nodes: [
+                      {
+                        name: "ext-app.zip",
+                        downloadUrl: "https://github.com/org/ext-app/releases/download/v1.0.0/ext-app.zip",
+                      },
+                    ],
+                  },
+                },
+                defaultBranchRef: { target: { oid: "f".repeat(40) } },
+              },
+            },
+          });
+        }
+        throw new Error(`Unexpected fetch: ${href}`);
+      },
+    },
+    async () => {
+      const appEnv = {
+        GITHUB_APP_ID: "66666",
+        GITHUB_APP_INSTALLATION_ID: "77777",
+        GITHUB_APP_PRIVATE_KEY: pkcs1Pem,
+      };
+
+      const first = await checkAndDispatchSync(appEnv);
+      assert.equal(first.ok, true);
+      assert.equal(first.needsSync, false);
+      assert.equal(first.error, null);
+      assert.equal(tokenExchangeCount, 1);
+
+      // 5 minutes later: reuses cached installation token
+      currentNow += 5 * 60 * 1000;
+      const second = await checkAndDispatchSync(appEnv);
+      assert.equal(second.ok, true);
+      assert.equal(tokenExchangeCount, 1);
+
+      // Incomplete GitHub App config surfaces clean error on /health without leaking key material
+      const partial = await checkAndDispatchSync({
+        GITHUB_APP_ID: "66666",
+        GITHUB_APP_PRIVATE_KEY: pkcs1Pem,
+      });
+      assert.equal(partial.ok, false);
+      assert.equal(
+        partial.error,
+        "Incomplete GitHub App credentials: missing GITHUB_APP_INSTALLATION_ID",
+      );
+
+      // Non-2xx token exchange surfaces sanitized HTTP error without leaking JWT or PEM
+      resetSyncState();
+      tokenExchangeStatus = 401;
+      const failed = await checkAndDispatchSync(appEnv);
+      assert.equal(failed.ok, false);
+      assert.equal(failed.error, "GitHub App token HTTP 401");
+
+      const healthRes = await worker.fetch(new Request("https://stats.example.com/health"), appEnv);
+      const rawHealth = await healthRes.text();
+      assert.equal(rawHealth.includes("BEGIN RSA PRIVATE KEY"), false);
+      assert.equal(rawHealth.includes("Bearer"), false);
+      assert.equal(rawHealth.includes(issuedToken), false);
+      const health = JSON.parse(rawHealth);
+      assert.equal(health.ok, true);
+      assert.equal(health.sync.ok, false);
+      assert.equal(health.sync.error, "GitHub App token HTTP 401");
     },
   );
 });

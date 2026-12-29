@@ -230,18 +230,22 @@ CodexHost Desktop / CH Web 插件中心展示列表与更新提示
 - `secrets.CLOUDFLARE_ACCOUNT_ID`：Cloudflare Account ID；
 - `secrets.CLOUDFLARE_STATS_DB_ID`（或同名 Variable）：Cloudflare D1 `codexhost-stats` 数据库 ID（用于部署时替换 `worker/wrangler.toml` 中的 `YOUR_D1_DATABASE_ID`，仅承载扩展下载量与零 ID 本地去重聚合计数，不设设备表、不存设备 ID 或 IP）；
 - `secrets.CLOUDFLARE_STATS_KV_ID`（或同名 Variable）：`STATS_KV` 命名空间 ID（用于部署时替换 `worker/wrangler.toml` 中的 `YOUR_KV_NAMESPACE_ID`）；
-- `secrets.WORKER_GITHUB_TOKEN`（可选）：仅拥有本仓库 **Actions: Read and write** 与 **Contents: Read** 的 Fine-grained PAT，配置后会在部署时自动同步为 Worker 的 `GITHUB_TOKEN` Secret；
+- `secrets.WORKER_GITHUB_APP_ID`、`secrets.WORKER_GITHUB_APP_INSTALLATION_ID`、`secrets.WORKER_GITHUB_APP_PRIVATE_KEY`（推荐，可选）：组织专用 GitHub App 凭据（仅安装到单仓 `BytePioneer-AI/codexhost-extensions-registry`，最小权限 `Actions: Read and write` 与 `Contents: Read`），配置后会在部署时自动同步为 Worker 的 `GITHUB_APP_ID`、`GITHUB_APP_INSTALLATION_ID`、`GITHUB_APP_PRIVATE_KEY`，由 Worker 在运行时自动签发短期 Installation Token（私钥支持 PKCS#1 / PKCS#8 PEM）；
+- `secrets.WORKER_GITHUB_TOKEN`（可选，未配置 GitHub App 时的回退方案）：仅拥有本仓库 **Actions: Read and write** 与 **Contents: Read** 的 Fine-grained PAT，配置后会在部署时自动同步为 Worker 的 `GITHUB_TOKEN` Secret；
 - `secrets.DASHBOARD_TOKEN`（可选，或通过 `npx wrangler secret put DASHBOARD_TOKEN` 本地配置）：保护 `/dashboard` 与 `/v1/dashboard/*` 的管理员访问令牌；
 - `vars.STATS_URL`：Worker 根地址（如 `https://ext-stats.chost.dev`），配置后自动开启部署后 `/health` 冒烟检查与 `registry-sync.yml` 中的定时健康监控（当 `/health` 异常、巡检超过 45 分钟未刷新或 `/stats.json` 报错时自动创建去重告警 Issue，恢复后自动关闭）。
 
 如需手工本地配置 Secret 与部署，也可在 `worker/` 目录执行：
 
 ```sh
-npx wrangler secret put GITHUB_TOKEN
+npx wrangler secret put GITHUB_APP_ID
+npx wrangler secret put GITHUB_APP_INSTALLATION_ID
+npx wrangler secret put GITHUB_APP_PRIVATE_KEY
+# 若不使用 GitHub App，可改配回退 PAT：npx wrangler secret put GITHUB_TOKEN
 npx wrangler deploy --keep-vars
 ```
 
-未配置 `GITHUB_TOKEN` 时自动跳过检测，不影响下载统计接口。
+未配置 GitHub App 凭据与 `GITHUB_TOKEN` 时自动跳过检测，不影响下载统计接口。
 
 </details>
 

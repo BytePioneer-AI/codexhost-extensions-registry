@@ -45,6 +45,11 @@ import {
   RELAY_HEALTH_CACHE_CONTROL,
   runRelayHealthProbe,
 } from "./relay-health.js";
+import {
+  GitHubAuthError,
+  resetGitHubAuthCache,
+  resolveGitHubToken,
+} from "./github-auth.js";
 
 const prefix = "count:";
 const extensionLikePrefix = "ext-like:";
@@ -161,7 +166,10 @@ function githubHeaders(token, accept = "application/vnd.github+json") {
 }
 
 function sanitizeSyncError(error) {
-  if (error instanceof SyncCheckError && typeof error.safeMessage === "string") {
+  if (
+    (error instanceof SyncCheckError || error instanceof GitHubAuthError) &&
+    typeof error.safeMessage === "string"
+  ) {
     return error.safeMessage;
   }
   if (error?.name === "SyntaxError") return "Invalid JSON response";
@@ -410,6 +418,7 @@ export function resetSyncState() {
   lastStatsSnapshotAtMs = 0;
   inFlightSyncPromise = null;
   mirrorProbeMemCache.clear();
+  resetGitHubAuthCache();
 }
 
 export function checkAndDispatchSync(env = {}) {
@@ -424,21 +433,6 @@ export function checkAndDispatchSync(env = {}) {
 async function runSyncCheck(env = {}) {
   const nowMs = Date.now();
   const checkedAt = new Date(nowMs).toISOString();
-  const token = env.GITHUB_TOKEN?.trim();
-
-  if (!token) {
-    const summary = {
-      checkedAt,
-      ok: false,
-      needsSync: false,
-      dispatched: false,
-      sourceCount: 0,
-      error: "Missing GITHUB_TOKEN",
-    };
-    await recordSyncCheck(env, summary, nowMs);
-    return summary;
-  }
-
   const registryRepo = env.REGISTRY_REPO || "BytePioneer-AI/codexhost-extensions-registry";
   const workflow = env.REGISTRY_WORKFLOW || "registry-sync.yml";
 
@@ -447,6 +441,7 @@ async function runSyncCheck(env = {}) {
   let dispatched = false;
 
   try {
+    const token = await resolveGitHubToken(env, { nowMs });
     const { sources, catalogDoc } = await readRegistryState(registryRepo, token);
     sourceCount = sources.length;
 

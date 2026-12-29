@@ -17,8 +17,9 @@ id = "YOUR_KV_NAMESPACE_ID"
 
 # Stateless 5-minute update watcher: compares sources/ against catalog.v2.json
 # and dispatches registry-sync.yml when a package URL changes or a source is removed.
-# Requires `npx wrangler secret put GITHUB_TOKEN` (fine-grained PAT with
-# Actions: Read and write on the registry repository).
+# Configure GitHub App secrets (GITHUB_APP_ID, GITHUB_APP_INSTALLATION_ID,
+# GITHUB_APP_PRIVATE_KEY) with Actions: Read and write + Contents: Read on the
+# registry repository, or fallback `npx wrangler secret put GITHUB_TOKEN`.
 # Dashboard requires `npx wrangler secret put DASHBOARD_TOKEN`.
 [triggers]
 crons = ["*/5 * * * *"]
