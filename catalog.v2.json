@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T02:52:16.046Z",
+  "generatedAt": "2026-12-29T02:57:22.437Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -167,7 +167,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
       "stars": 1,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "tools",
         "analytics"
@@ -2448,7 +2448,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 45,
-      "downloads": 1271,
+      "downloads": 1272,
       "categories": [
         "workflow",
         "tools",
