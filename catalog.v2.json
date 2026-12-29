@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T13:42:32.856Z",
+  "generatedAt": "2026-12-29T13:49:06.811Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -700,7 +700,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 19,
-      "downloads": 989,
+      "downloads": 990,
       "categories": [
         "analytics",
         "interface"
@@ -2319,7 +2319,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 3,
-      "downloads": 45,
+      "downloads": 46,
       "categories": [
         "analytics",
         "interface"
@@ -3851,7 +3851,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 23,
-      "downloads": 461,
+      "downloads": 462,
       "categories": [
         "workflow",
         "tools"
