@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T06:17:32.568Z",
+  "generatedAt": "2026-12-29T06:21:56.063Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -347,7 +347,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 11,
-      "downloads": 420,
+      "downloads": 421,
       "categories": [
         "workflow",
         "tools"
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 32,
-      "downloads": 1119,
+      "downloads": 1120,
       "categories": [
         "interface",
         "workflow"
@@ -2370,7 +2370,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 267,
+      "downloads": 269,
       "categories": [
         "workflow",
         "tools"
@@ -2448,7 +2448,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 46,
-      "downloads": 1295,
+      "downloads": 1296,
       "categories": [
         "workflow",
         "tools",
@@ -4214,7 +4214,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 18,
-      "downloads": 844,
+      "downloads": 846,
       "categories": [
         "workflow",
         "interface"
@@ -4495,7 +4495,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 26970,
+      "downloads": 26971,
       "categories": [
         "interface",
         "workflow"
@@ -4790,7 +4790,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 26,
-      "downloads": 1297,
+      "downloads": 1298,
       "categories": [
         "workflow",
         "tools"
