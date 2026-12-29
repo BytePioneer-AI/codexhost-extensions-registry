@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T09:50:11.733Z",
+  "generatedAt": "2026-12-29T09:56:10.280Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 33,
-      "downloads": 1138,
+      "downloads": 1139,
       "categories": [
         "interface",
         "workflow"
@@ -2579,7 +2579,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 47,
-      "downloads": 1313,
+      "downloads": 1314,
       "categories": [
         "workflow",
         "tools",
@@ -3284,7 +3284,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 21,
-      "downloads": 811,
+      "downloads": 812,
       "categories": [
         "interface"
       ],
@@ -4626,7 +4626,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27347,
+      "downloads": 27396,
       "categories": [
         "interface",
         "workflow"
@@ -4699,7 +4699,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 905,
+      "downloads": 906,
       "categories": [
         "tools",
         "workflow"
