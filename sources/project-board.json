@@ -2,5 +2,7 @@
   "id": "project-board",
   "repository": "https://github.com/liuxxxu/codexhost-project-board",
   "trustTier": "community",
-  "allowChildProcess": true
+  "allowChildProcess": true,
+  "featured": true,
+  "featuredOrder": 4
 }
