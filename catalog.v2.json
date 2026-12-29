@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T08:32:17.635Z",
+  "generatedAt": "2026-12-29T08:38:15.796Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 33,
-      "downloads": 1129,
+      "downloads": 1130,
       "categories": [
         "interface",
         "workflow"
@@ -1435,6 +1435,82 @@
       ],
       "featured": true,
       "featuredOrder": 6
+    },
+    {
+      "id": "codexhost-mcp",
+      "version": "1.4.0",
+      "name": {
+        "en": "CodexHost MCP Bridge",
+        "zh-CN": "CodexHost MCP 桥接"
+      },
+      "description": {
+        "en": "Expose CodexHost activity, sessions, notifications and harness metadata as MCP tools plus a real-time SSE stream, so other agents can read and monitor CodexHost.",
+        "zh-CN": "将 CodexHost 的活动、会话、通知与 Harness 元数据暴露为 MCP 工具与实时 SSE 流，供其他 Agent 读取与监控 CodexHost。"
+      },
+      "details": {
+        "en": "## What it does\n\nThis extension turns **CodexHost** into a local **MCP server**. Other agents can call MCP tools to read CodexHost's live activity summary, session list and notifications, and subscribe to a real-time SSE stream for push updates.\n\n## MCP tools\n\n| Tool | Description |\n| --- | --- |\n| `codexhost_status` | Current activity summary (epoch, revision, running/waiting counts, session summaries) |\n| `codexhost_sessions` | List sessions, optionally filtered by state (`running` / `waiting` / `all`) |\n| `codexhost_notifications` | Recent notifications (summaries only, no prompts or tool output) |\n| `codexhost_harness` | Display metadata for an installed harness id |\n| `codexhost_show_host` | Bring up the CodexHost Desktop Shell |\n| `codexhost_bridge_info` | Bridge endpoint, protocol version and tool names |\n\n## Real-time stream\n\n`GET /events` is an SSE stream that pushes a full activity snapshot whenever the activity epoch or notification revision changes. Connect with any MCP client's HTTP transport or plain `EventSource`.\n\n## Control limits\n\nThe bridge is read-oriented: it exposes what the shared Host provides via `ctx.activity`, `ctx.harnesses` and `ctx.windows`. It does not start, stop or reassign threads — extensions must not bypass the Host API.\n\n## Bidirectional workflow\n\nThe bridge prefers CodexHost's **official external-client MCP endpoint** (registered via `codexhost client add`, dispatched scope) for thread read/send, with the `codexhost` CLI as fallback.\n\nThe bridge is not read-only: `codexhost_read_thread` pulls each Turn's user messages and the agent's final reply, and `codexhost_send_message` starts a new Turn in a thread (plain / steer / mailbox / interrupt modes). Combined with the SSE activity stream this forms a loop: read agy's latest reply, decide, send the next instruction, read again.",
+        "zh-CN": "## 功能\n\n本扩展将 **CodexHost** 包装为一个本机 **MCP 服务器**：其他 Agent 可通过 MCP 工具读取 CodexHost 的实时活动摘要、会话列表与通知，并通过实时 SSE 流订阅推送更新。\n\n## MCP 工具\n\n| 工具 | 说明 |\n| --- | --- |\n| `codexhost_status` | 当前活动摘要（epoch、revision、运行/等待计数、会话摘要） |\n| `codexhost_sessions` | 列出会话，可按状态过滤（`running` / `waiting` / `all`） |\n| `codexhost_notifications` | 最近通知（仅摘要，不含提示词或工具输出） |\n| `codexhost_harness` | 按 id 读取已安装 Harness 的展示元数据 |\n| `codexhost_show_host` | 唤起 CodexHost Desktop Shell |\n| `codexhost_bridge_info` | 桥接端点、协议版本与工具名列表 |\n\n## 实时流\n\n`GET /events` 是 SSE 流，每当活动 epoch 或通知 revision 变化时推送完整活动快照。可用任意 MCP 客户端的 HTTP 传输或原生 `EventSource` 连接。\n\n## 控制边界\n\n桥接以读取为主：仅暴露共享 Host 通过 `ctx.activity`、`ctx.harnesses`、`ctx.windows` 提供的能力，不启动、停止或改派 Thread——扩展不得绕过 Host API。\n\n## 双向工作流\n\n桥接优先走 CodexHost **官方外部客户端 MCP 端点**（`codexhost client add` 注册，dispatch 权限）读写线程，CLI 作为兜底。\n\n桥接并非只读：`codexhost_read_thread` 读取每个 Turn 的用户消息与 Agent 最终回复，`codexhost_send_message` 向线程发送新指令（plain / steer / mailbox / interrupt 模式）。配合 SSE 活动流构成闭环：读 agy 最新回复 → 判断 → 发下一步指令 → 再读。"
+      },
+      "author": "Tonystarkw12",
+      "repository": "https://github.com/Tonystarkw12/codexhost-mcp-bridge",
+      "stars": 0,
+      "categories": [
+        "integrations",
+        "tools",
+        "analytics"
+      ],
+      "trustTier": "community",
+      "icon": "https://raw.githubusercontent.com/Tonystarkw12/codexhost-mcp-bridge/fe8e3b01479cd4dc2ea78c004464c557e829928c/assets/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Tonystarkw12/codexhost-mcp-bridge/fe8e3b01479cd4dc2ea78c004464c557e829928c/assets/preview.png"
+      ],
+      "downloadUrl": "https://github.com/Tonystarkw12/codexhost-mcp-bridge/releases/download/v1.4.0/codexhost-mcp.zip",
+      "sha256": "56b28f9c448689d7eae06991e0ab6ad03b965c2eecba8b7f367142fad3cb07a4",
+      "slots": [],
+      "publishedAt": "2026-12-29T08:20:01Z",
+      "updatedAt": "2026-12-29T08:20:01Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "widget": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.4.0",
+          "publishedAt": "2026-12-29T08:20:01Z",
+          "notes": "## Manifest fix (v1.4.0)\n\n- Added required \"author\" and \"repository\" fields to manifest.json (directory validation previously failed on missing author)\n- Includes v1.3.0 MCP handshake support (initialize / notifications/initialized / GET SSE)",
+          "url": "https://github.com/Tonystarkw12/codexhost-mcp-bridge/releases/tag/v1.4.0"
+        },
+        {
+          "version": "1.3.0",
+          "publishedAt": "2026-12-29T08:14:43Z",
+          "notes": "## MCP handshake fix (v1.3.0)\n\n- Implements initialize + notifications/initialized + GET /mcp SSE session stream, so standard MCP clients (Claude Code / Codex / ModelScope form) can connect\n- Verified: initialize -> 200, notifications/initialized -> 202, tools/list -> 9 tools",
+          "url": "https://github.com/Tonystarkw12/codexhost-mcp-bridge/releases/tag/v1.3.0"
+        },
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-12-29T07:56:03Z",
+          "notes": "## Official MCP path (v1.2.0)\n\n- Thread read/send now prefer CodexHost's official external-client MCP endpoint (registered via `codexhost client add`, dispatch scope); CLI remains fallback\n- Verified end-to-end on a live harness: send MCP_OK test -> agent replied MCP_OK -> read back turn 3\n- Same semantics as Desktop for steer/mailbox/interrupt modes",
+          "url": "https://github.com/Tonystarkw12/codexhost-mcp-bridge/releases/tag/v1.2.0"
+        },
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-29T07:43:48Z",
+          "notes": "## Bidirectional workflow (v1.1.0)\n\n- **codexhost_read_thread**: read each Turn's user messages + agent final reply\n- **codexhost_send_message**: send a new instruction to a thread (plain/steer/mailbox/interrupt)\n- **codexhost_threads**: list threads by state\n- Verified end-to-end on a live harness: send -> agent replied BRIDGE_OK -> read back the reply.",
+          "url": "https://github.com/Tonystarkw12/codexhost-mcp-bridge/releases/tag/v1.1.0"
+        },
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-29T07:28:50Z",
+          "notes": "## What's included\n\n- **MCP tools**: codexhost_status / codexhost_sessions / codexhost_notifications / codexhost_harness / codexhost_show_host / codexhost_bridge_info\n- **Real-time SSE stream** at GET /events (activity epoch / notification revision push)\n- **page**: standalone management page with live activity panel + MCP config copy\n- **widget**: main-window Shadow DOM widget (pointer-events only on interactive areas)\n- **backend**: single-instance Node backend hosted by the shared Host\n\n## Install\n\nImport codexhost-mcp.zip in Desktop「设置 → 插件」or Web「插件」workspace, or point localDir at this repo root. Enable, then copy the MCP endpoint config from the plugin page.\n\n## Boundary\n\nRead-oriented: exposes ctx.activity / ctx.harnesses / ctx.windows only; no thread control.",
+          "url": "https://github.com/Tonystarkw12/codexhost-mcp-bridge/releases/tag/v1.0.0"
+        }
+      ]
     },
     {
       "id": "codexhost-prompt-enhancer",
@@ -2501,7 +2577,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 47,
-      "downloads": 1307,
+      "downloads": 1308,
       "categories": [
         "workflow",
         "tools",
@@ -3061,7 +3137,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 24,
-      "downloads": 1161,
+      "downloads": 1162,
       "categories": [
         "integrations",
         "tools",
@@ -3771,7 +3847,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 23,
-      "downloads": 456,
+      "downloads": 457,
       "categories": [
         "workflow",
         "tools"
@@ -4266,8 +4342,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
-      "stars": 19,
-      "downloads": 851,
+      "stars": 20,
+      "downloads": 852,
       "categories": [
         "workflow",
         "interface"
@@ -4548,7 +4624,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27111,
+      "downloads": 27125,
       "categories": [
         "interface",
         "workflow"
@@ -4623,7 +4699,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 887,
+      "downloads": 892,
       "categories": [
         "tools",
         "workflow"
