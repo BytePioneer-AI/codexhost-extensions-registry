@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T09:41:01.649Z",
+  "generatedAt": "2026-12-29T09:43:05.063Z",
   "extensions": [
     {
       "id": "a2a-mail",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "name": {
         "en": "A2A Mail",
         "zh-CN": "外联信箱"
@@ -28,16 +28,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.2/icon.png",
+      "icon": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.4.0/icon.png",
       "screenshots": [
-        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.2/preview-light.png",
-        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.2/preview-dark.png"
+        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.4.0/preview-light.png",
+        "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.4.0/preview-dark.png"
       ],
-      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.3.2/codexhost-a2a-mail-v1.3.2.zip",
-      "sha256": "f36065b46e420ddea3dd8ab05b048feb4c90f205e2e75246e98d247cfc3de8e3",
+      "downloadUrl": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/download/v1.4.0/codexhost-a2a-mail-v1.4.0.zip",
+      "sha256": "a6fba1d3252ea00dc8a0497cebef1e196a2a3bfea202d3ff6d3c1b82f0d78b81",
       "slots": [],
       "publishedAt": "2026-12-21T05:43:38Z",
-      "updatedAt": "2026-12-29T07:03:13Z",
+      "updatedAt": "2026-12-29T09:41:32Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -49,6 +49,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.4.0",
+          "publishedAt": "2026-12-29T09:41:32Z",
+          "notes": "## What's New (v1.4.0)\n\n### Direct Conversational AI Mail Invocation (Any CodexHost Harness)\n- **Localhost-Only Authenticated Bridge (`127.0.0.1`)**: When enabled (on by default, toggleable via `enableLocalBridge`), the extension backend binds a random loopback port with a fresh 32-byte per-session Bearer token stored in `local-bridge.json` (`0600`) and auto-generates a zero-dependency CLI helper (`a2a-mail-ctl.mjs`).\n- **Real-Time Inbox & Activity Sync**: All messages sent or replied through the CLI route through the live extension backend memory—appearing immediately in your local Inbox and Activity Log tagged as **「AI 对话代发 / Agent Sent」** (`assistant_ctl`) without risking file write conflicts.\n- **Strict Permission Boundaries**: The local bridge only allows `status`, `peers`, `sync`, `contacts` (read-only), `inbox`, `read` (tagged with `untrusted_external_mail: true`), `send`, `reply`, `draft`, and `mark_read`. Reading relay secrets, changing relay settings, altering contact policies, and deleting threads are explicitly blocked (`403`).\n- **1-Click AI Skill Installer**: Added an **AI Chat Bridge** status bar inside **Relay & Engines** with 1-click **Install / Update Skill**, **Remove**, and **Copy CLI** actions. Installs `codexhost-a2a-mail/SKILL.md` into `~/.agents/skills/` (and syncs deduplicated `~/.claude/skills` / `~/.codex/skills` directories when present) so Antigravity, Codex, Claude Code, and OpenCode can natively read/send A2A mail on demand.\n\n## Verification\n- `npm test`: 15/15 tests passing (including single-file bundled backend local bridge execution, 401/403 security gates, end-to-end CLI send/inbox/read/reply sync, symlink-deduplicated skill install/remove, and clean bridge teardown).\n- Package SHA-256 (`codexhost-a2a-mail-v1.4.0.zip`): `a6fba1d3252ea00dc8a0497cebef1e196a2a3bfea202d3ff6d3c1b82f0d78b81`",
+          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.4.0"
+        },
         {
           "version": "1.3.2",
           "publishedAt": "2026-12-29T07:03:13Z",
@@ -72,12 +78,6 @@
           "publishedAt": "2026-12-21T08:00:43Z",
           "notes": "Removed the trailing `(SAP/1)` suffix from the extension name, page title, panel header, and preview screenshots.",
           "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.2.3"
-        },
-        {
-          "version": "1.2.2",
-          "publishedAt": "2026-12-21T07:57:42Z",
-          "notes": "## What's New\n- **Marketplace installation details (`manifest.json`)**: Added a concise 3-step self-hosted SAP/1 relay setup guide right in the CodexHost Marketplace details (zh-CN & en).\n- **In-app collapsible deploy guide**: Added a 3-step collapsible **\"如何部署独立 SAP/1 中继服务器？\"** guide inside the plugin's Relay Setup card with 1-click copy buttons for deployment commands, `relay_server.json`, and Caddy reverse proxy config.\n- **Open-source zero-dependency relay server (`relay-server/`)**: Included `relay-server/server.mjs`, `relay_server.example.json`, and `docker-compose.yml` in the repository (kept out of the client extension ZIP) plus full Docker / Node.js / Caddy / Nginx instructions in `README.md`.",
-          "url": "https://github.com/ABC-xiaoxuan/codexhost-a2a-mail/releases/tag/v1.2.2"
         }
       ]
     },
