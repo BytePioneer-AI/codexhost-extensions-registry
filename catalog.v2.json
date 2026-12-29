@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T18:27:37.550Z",
+  "generatedAt": "2026-12-29T18:37:33.209Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -167,7 +167,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
       "stars": 1,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "tools",
         "analytics"
@@ -3790,7 +3790,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 11,
-      "downloads": 92,
+      "downloads": 93,
       "categories": [
         "workflow"
       ],
@@ -4544,7 +4544,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 60,
-      "downloads": 11943,
+      "downloads": 11944,
       "categories": [
         "interface",
         "workflow"
@@ -4627,7 +4627,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27925,
+      "downloads": 27927,
       "categories": [
         "interface",
         "workflow"
