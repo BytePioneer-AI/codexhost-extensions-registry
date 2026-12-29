@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T07:17:45.512Z",
+  "generatedAt": "2026-12-29T07:22:37.328Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 33,
-      "downloads": 1126,
+      "downloads": 1127,
       "categories": [
         "interface",
         "workflow"
@@ -965,7 +965,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 5,
-      "downloads": 85,
+      "downloads": 86,
       "categories": [
         "interface",
         "appearance"
@@ -1041,7 +1041,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 27,
-      "downloads": 654,
+      "downloads": 655,
       "categories": [
         "appearance",
         "interface"
@@ -1117,7 +1117,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 2,
-      "downloads": 67,
+      "downloads": 68,
       "categories": [
         "appearance",
         "interface"
@@ -4214,7 +4214,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 19,
-      "downloads": 847,
+      "downloads": 848,
       "categories": [
         "workflow",
         "interface"
@@ -4570,7 +4570,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 874,
+      "downloads": 875,
       "categories": [
         "tools",
         "workflow"
