@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T06:47:04.862Z",
+  "generatedAt": "2026-12-29T06:51:56.856Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -346,8 +346,8 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
-      "stars": 11,
-      "downloads": 421,
+      "stars": 12,
+      "downloads": 422,
       "categories": [
         "workflow",
         "tools"
@@ -3153,7 +3153,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 21,
-      "downloads": 808,
+      "downloads": 809,
       "categories": [
         "interface"
       ],
@@ -3856,7 +3856,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-prompt-vault",
       "stars": 7,
-      "downloads": 345,
+      "downloads": 346,
       "categories": [
         "tools",
         "workflow"
@@ -4495,7 +4495,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 26994,
+      "downloads": 27000,
       "categories": [
         "interface",
         "workflow"
@@ -4570,7 +4570,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 869,
+      "downloads": 870,
       "categories": [
         "tools",
         "workflow"
@@ -4790,7 +4790,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 27,
-      "downloads": 1298,
+      "downloads": 1299,
       "categories": [
         "workflow",
         "tools"
