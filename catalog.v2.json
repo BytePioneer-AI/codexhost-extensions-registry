@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T05:38:02.744Z",
+  "generatedAt": "2026-12-29T05:46:55.912Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4570,7 +4570,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 36,
-      "downloads": 848,
+      "downloads": 852,
       "categories": [
         "tools",
         "workflow"
