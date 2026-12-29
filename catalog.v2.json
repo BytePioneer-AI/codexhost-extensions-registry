@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T10:22:27.136Z",
+  "generatedAt": "2026-12-29T10:27:23.744Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3705,7 +3705,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 17,
-      "downloads": 404,
+      "downloads": 405,
       "categories": [
         "appearance",
         "interface",
@@ -4626,7 +4626,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27484,
+      "downloads": 27504,
       "categories": [
         "interface",
         "workflow"
