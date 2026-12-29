@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T08:02:18.150Z",
+  "generatedAt": "2026-12-29T08:09:46.356Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2271,6 +2271,59 @@
           "publishedAt": "2026-12-12T12:47:58Z",
           "notes": "在 CodexHost 独立桌面端和 Web/PWA 的群聊主会话输入框下方显示累计 Token、输入、输出及预估美元费用。单成员视图隐藏统计。数据不完整时显示小计和覆盖的会话数。\n\n统计按成员会话去重，包含群聊保留的历史会话。复用已有会话时，可能包含群聊外的消耗。\n\n下载 group-chat-usage.zip，在「插件」中导入本地 ZIP 并启用。",
           "url": "https://github.com/lonehsigle/codexhost-group-chat-usage/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "group-handoff-rebind",
+      "version": "0.1.0",
+      "name": {
+        "en": "Group Handoff & Rebind",
+        "zh-CN": "群聊交接与热换绑助手"
+      },
+      "description": {
+        "en": "Inspect group seats, hot-rebind a seat to another thread by exact memberId, and copy ready-to-run handoff commands.",
+        "zh-CN": "一眼看清群席位，按精确 memberId 一键热换绑，并一键复制开箱即用的交接命令。"
+      },
+      "details": {
+        "en": "### Group Handoff & Rebind\n\nA small local companion for CodexHost multi-agent Group Rooms.\n\n- **Seat overview**: list rooms and their member rosters (handle, display name, memberId, bound thread, harness, status, leader, memory version) with thread titles and engine badges.\n- **One-click hot rebind**: pick a recent thread (or paste a thread ID / `codex://threads/<id>`), add an optional note or `--redeliver-from`, confirm explicitly, and rebind using the exact `memberId` (immune to Windows PowerShell `@` argument quirks and display-name changes). Idempotent 'already a member' responses are shown as a friendly notice.\n- **Handoff snippets**: generate and copy a ready-to-run one-liner for PowerShell, Bash, or a Markdown handoff card, pre-filled with the exact roomId and memberId and reading the new session's `CODEXHOST_THREAD_ID`.\n- **Role-based roster wizard**: create a group or add a seat with fixed role `@handle`s and configurable `unmentionedPolicy`, `allowAgentMentions`, and `maxAgentHops`.\n- **Shared memory**: read and copy a room's shared memory document (optional version-checked update with explicit confirmation).\n\nEvery state-changing action requires an explicit confirmation in the UI. Pure local operation: only talks to the local `codexhost` CLI and local Host loopback endpoint. No telemetry, no remote assets, no third-party runtime dependencies.",
+        "zh-CN": "### 群聊交接与热换绑助手\n\n面向 CodexHost 多 Agent 群聊的轻量本地辅助插件。\n\n- **席位总览**：列出全部群与成员花名册（`@handle`、显示名、`memberId`、绑定会话、引擎、状态、Leader、记忆版本），并展示会话标题与引擎徽标。\n- **一键热换绑**：从近期会话中挑选（或粘贴 `threadId` / `codex://threads/<id>`），可选填写备注与 `--redeliver-from`，显式二次确认后按精确 `memberId` 调用换绑（彻底避开 Windows PowerShell `@` 参数转义坑，且不受改名影响）；对“该会话已在群中”的幂等提示友好展示。\n- **交接命令生成**：一键生成并复制 PowerShell / Bash / Markdown 交接卡首屏命令，预填精确 `roomId` 与 `memberId`，自动读取新会话的 `CODEXHOST_THREAD_ID`。\n- **按职务固定 `@handle` 建群 / 加人**：支持自定义职务 `@handle`，可配置 `unmentionedPolicy`、`allowAgentMentions` 与 `maxAgentHops`，避免 `@antigravity-2` 类混淆命名。\n- **群共享记忆**：只读查看与一键复制群共享记忆（可选带版本号校验的更新，更新前显式确认）。\n\n所有会改变群状态的操作都必须经前端确认框显式触发；纯本地运行，仅与本机 `codexhost` CLI 与本机 Host 回环接口通信，无遥测、无外链资源、无第三方运行时依赖。"
+      },
+      "author": "lj16054",
+      "repository": "https://github.com/lj16054/codexhost-group-handoff-rebind",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/lj16054/codexhost-group-handoff-rebind/releases/download/v0.1.0/icon.png",
+      "screenshots": [
+        "https://github.com/lj16054/codexhost-group-handoff-rebind/releases/download/v0.1.0/screenshot-1.png",
+        "https://github.com/lj16054/codexhost-group-handoff-rebind/releases/download/v0.1.0/screenshot-2.png",
+        "https://github.com/lj16054/codexhost-group-handoff-rebind/releases/download/v0.1.0/screenshot-3.png"
+      ],
+      "downloadUrl": "https://github.com/lj16054/codexhost-group-handoff-rebind/releases/download/v0.1.0/group-handoff-rebind-0.1.0.zip",
+      "sha256": "d25c76717b3cbb8eabfdaa7c09afb36dba1721a4dbcf728d8b035bf0cd680618",
+      "slots": [],
+      "publishedAt": "2026-12-29T07:25:25Z",
+      "updatedAt": "2026-12-29T07:25:25Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "publishedAt": "2026-12-29T07:25:25Z",
+          "notes": "Initial release of Group Handoff & Rebind (group seat overview, hot rebind by exact memberId, handoff snippets, role-based roster wizard, shared memory view/export).",
+          "url": "https://github.com/lj16054/codexhost-group-handoff-rebind/releases/tag/v0.1.0"
         }
       ]
     },
@@ -4570,7 +4623,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 882,
+      "downloads": 883,
       "categories": [
         "tools",
         "workflow"
