@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T03:32:49.411Z",
+  "generatedAt": "2026-12-29T03:36:59.516Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 30,
-      "downloads": 1102,
+      "downloads": 1104,
       "categories": [
         "interface",
         "workflow"
@@ -2448,7 +2448,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 45,
-      "downloads": 1281,
+      "downloads": 1282,
       "categories": [
         "workflow",
         "tools",
@@ -4496,7 +4496,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 26823,
+      "downloads": 26824,
       "categories": [
         "interface",
         "workflow"
