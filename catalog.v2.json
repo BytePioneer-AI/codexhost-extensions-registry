@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T05:26:52.430Z",
+  "generatedAt": "2026-12-29T05:31:52.082Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2778,7 +2778,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 6,
-      "downloads": 94,
+      "downloads": 95,
       "categories": [
         "tools",
         "integrations"
@@ -4496,7 +4496,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 26911,
+      "downloads": 26913,
       "categories": [
         "interface",
         "workflow"
@@ -4571,7 +4571,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 36,
-      "downloads": 842,
+      "downloads": 844,
       "categories": [
         "tools",
         "workflow"
