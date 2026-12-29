@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T05:31:52.082Z",
+  "generatedAt": "2026-12-29T05:36:05.027Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3489,33 +3489,33 @@
     },
     {
       "id": "phone-tweaks",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "name": {
         "en": "Phone Tweaks",
         "zh-CN": "手机版优化"
       },
       "description": {
-        "en": "Mobile-only usability pack: compact sidebar rows, icon-only drawer logo row, hide the context-usage pill, and long-press the header title for the session menu. Session-list auto-expand also works on desktop. Everything else is inactive in desktop browsers.",
-        "zh-CN": "仅移动端生效的体验优化集合：侧边栏紧凑列表、抽屉 logo 行 icon 控件、隐藏上下文用量胶囊、长按对话窗顶栏标题打开当前会话菜单。会话列表自动展开在桌面浏览器也生效。其余功能桌面不生效。"
+        "en": "Mobile usability pack: compact sidebar rows, icon-only drawer logo row, hide the context-usage pill and the computer-switcher row, and long-press the header title for the session menu. Session-list auto-expand also works on desktop. Everything else is inactive in desktop browsers.",
+        "zh-CN": "移动端体验优化集合：侧边栏紧凑列表、抽屉 logo 行 icon 控件、隐藏上下文用量胶囊与远程电脑切换器入口、长按对话窗顶栏标题打开当前会话菜单。会话列表自动展开在桌面浏览器也生效。其余功能桌面不生效。"
       },
       "details": {
-        "en": "# Phone Tweaks\n\nA usability pack. Everything stays inactive in desktop browsers except auto-expand, which also works there: no style injection, DOM observers, or gestures for the mobile-only features.\n\n- **Drawer logo row**: icon-only panel, settings and drawer-toggle controls.\n- **Compact sidebar rows**: denser session lists.\n- **Auto-expand session lists**: reveal every loaded session (mobile and desktop).\n- **Full-width composer**: stretch the input card edge-to-edge and remove its corners.\n- **Hide context pill**: remove the composer's context-usage ring.\n- **Session menu**: long-press the conversation header title.\n\nEach feature has its own settings switch. No app code is patched.",
-        "zh-CN": "# 手机版优化\n\n仅移动端生效的体验优化集合，会话列表自动展开在桌面浏览器也生效。桌面端其余功能完全禁用：不注入样式、不监听 DOM、不安装手势。\n\n- **抽屉 logo 行**：面板、设置和收起抽屉改为 icon 控件。\n- **紧凑侧边栏**：同屏显示更多会话。\n- **自动展开列表**：显示所有已加载会话（手机和桌面）。\n- **输入框贯通**：输入框卡片左右贴边并去除圆角。\n- **隐藏用量胶囊**：隐藏输入框上方的上下文占用圆环。\n- **会话菜单**：长按对话窗顶栏标题打开。\n\n每个功能有独立设置开关，不修改应用代码。"
+        "en": "# Phone Tweaks\n\nA usability pack. Everything stays inactive in desktop browsers except auto-expand, which also works there: no style injection, DOM observers, or gestures for the mobile-only features.\n\n- **Drawer logo row**: icon-only panel, settings and drawer-toggle controls.\n- **Compact sidebar rows**: denser session lists.\n- **Auto-expand session lists**: reveal every loaded session (mobile and desktop).\n- **Full-width composer**: stretch the input card edge-to-edge and remove its corners.\n- **Hide context pill**: remove the composer's context-usage ring.\n- **Hide computer switcher**: remove the drawer footer's remote-machine entry row (penguin badge + host name + chevron).\n- **Session menu**: long-press the conversation header title.\n\nEach feature has its own settings switch. No app code is patched.",
+        "zh-CN": "# 手机版优化\n\n移动端体验优化集合，会话列表自动展开在桌面浏览器也生效。桌面端其余功能完全禁用：不注入样式、不监听 DOM、不安装手势。\n\n- **抽屉 logo 行**：面板、设置和收起抽屉改为 icon 控件。\n- **紧凑侧边栏**：同屏显示更多会话。\n- **自动展开列表**：显示所有已加载会话（手机和桌面）。\n- **输入框贯通**：输入框卡片左右贴边并去除圆角。\n- **隐藏用量胶囊**：隐藏输入框上方的上下文占用圆环。\n- **隐藏远程电脑切换器**：去掉抽屉底部的远程机入口行（企鹅徽标 + 主机名 + 上下箭头）。\n- **会话菜单**：长按对话窗顶栏标题打开。\n\n每个功能有独立设置开关，不修改应用代码。"
       },
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 57,
+      "downloads": 67,
       "categories": [
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/514b6851308e8ce7b91ae0a225e303f53b191c9c/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v2.2.0/phone-tweaks-2.2.0.zip",
-      "sha256": "ce1584662baced4c7d32b91b6db1ef7622c3ff93a1a6d3c5b1840b3662e1da6d",
+      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/a47edec779505be9c5197e9b730c31af34a077b0/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v2.3.0/phone-tweaks-2.3.0.zip",
+      "sha256": "6f2f031400e1693f66b999e123410e1c6fbd98d2f367ec048e0429df1b76c83b",
       "slots": [],
       "publishedAt": "2026-12-09T19:47:52Z",
-      "updatedAt": "2026-12-17T17:34:18Z",
+      "updatedAt": "2026-12-29T05:00:23Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -3524,6 +3524,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.3.0",
+          "publishedAt": "2026-12-29T05:00:23Z",
+          "notes": "在 CodexHost 插件市场搜索「手机版优化」或「Phone Tweaks」即可安装或更新。手动安装请下载下方的 `phone-tweaks-2.3.0.zip`。\n\n## 修复\n\n- **修复 0.66 上 logo 行控件开启后设置入口消失**：0.66 重构了抽屉底部栏，settingsArea 里现在是账户头像、远程访问、设置三个按钮，且都不再带旧的 `trigger` class——插件找不到设置触发器，而整个 settingsArea 又被隐藏，导致设置入口消失。现改用 `aria-haspopup=\"dialog\"` 结构化匹配设置按钮（保留旧 class 匹配作兼容回退）。\n- **底部栏只隐藏设置按钮本身**，不再整块隐藏 settingsArea——账户头像和远程访问按钮保持可见。\n\n## 新增\n\n- **隐藏远程电脑切换器**（`hideComputerSwitcher`，默认开）：隐藏抽屉底部的远程机入口行（企鹅徽标 + 主机名 + 上下箭头，0.66 新增的电脑切换器触发器）。",
+          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.3.0"
+        },
         {
           "version": "2.2.0",
           "publishedAt": "2026-12-17T17:34:18Z",
@@ -3547,15 +3553,8 @@
           "publishedAt": "2026-12-15T13:09:04Z",
           "notes": "## 修复\n\n- `hideContextPill`（隐藏上下文用量胶囊）现在完整接入插件设置。\n- `composerFullBleed`（输入框左右贯通）现在完整接入插件设置。\n- 关闭开关时立即移除对应样式和运行时校准监听；重新开启时恢复。\n- 保持整个插件仅移动端生效。",
           "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.1.3"
-        },
-        {
-          "version": "2.1.2",
-          "publishedAt": "2026-12-15T12:51:06Z",
-          "notes": "## 变更\n\n- 整个插件改为仅在移动端生效，桌面浏览器等效禁用。\n- 桌面端不再注入样式、监听 DOM 或安装任何手势。\n- 移动判定使用 `pointer: coarse` + `hover: none`，触屏笔记本等有鼠标悬停能力的设备仍视为桌面端。\n- 清理详情页残留的旧返回键说明。\n\n## 验证\n\n- 桌面视口：插件注入样式数量为 0\n- 移动视口：注入样式数量正常，功能保持可用",
-          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.1.2"
         }
-      ],
-      "archived": true
+      ]
     },
     {
       "id": "prism-facets",
