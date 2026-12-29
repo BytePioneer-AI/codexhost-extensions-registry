@@ -113,6 +113,23 @@ export function renderDashboardHtml({ authenticated, configured }) {
     }
     .brand { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .brand h1 { font-size: 19px; margin: 0; font-weight: 700; letter-spacing: -0.02em; }
+    .console-switch {
+      display: inline-flex; align-items: center; gap: 2px;
+      background: var(--surface-muted); border: 1px solid var(--border);
+      border-radius: 9px; padding: 2px; margin-left: 4px;
+    }
+    .console-switch a, .console-switch span {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 11px; border-radius: 7px; font-size: 12.5px; font-weight: 550;
+      text-decoration: none; white-space: nowrap; transition: background 120ms, color 120ms;
+    }
+    .console-switch .sw-ico { font-style: normal; font-size: 13px; line-height: 1; }
+    .console-switch .active {
+      background: var(--surface); color: var(--text);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+    }
+    .console-switch a { color: var(--muted); }
+    .console-switch a:hover { color: var(--text); }
     .live-dot {
       display: inline-block; width: 7px; height: 7px; border-radius: 50%;
       background: var(--green);
@@ -1188,6 +1205,10 @@ export function renderDashboardHtml({ authenticated, configured }) {
                  </form>
                  \${state.error ? '<div class="err">' + esc(state.error) + '</div>' : ''}\`
             }
+            <div style="margin-top:12px;display:flex;justify-content:center;gap:14px;font-size:12.5px;">
+              <a href="https://account.chost.dev/admin" rel="noopener" style="color:var(--muted);text-decoration:none;">← 返回用户管理</a>
+              <a href="https://account.chost.dev/admin#artifacts" rel="noopener" style="color:var(--muted);text-decoration:none;">产物分享</a>
+            </div>
           </div>
         </div>\`;
       const form = $("login-form");
@@ -1261,6 +1282,11 @@ export function renderDashboardHtml({ authenticated, configured }) {
               <div class="brand">
                 <i class="live-dot" title="实时 D1 统计"></i>
                 <h1>CodexHost 产品数据看板</h1>
+                <nav class="console-switch" aria-label="后台切换">
+                  <a href="https://account.chost.dev/admin" rel="noopener"><i class="sw-ico" aria-hidden="true">👥</i>用户管理</a>
+                  <a href="https://account.chost.dev/admin#artifacts" rel="noopener"><i class="sw-ico" aria-hidden="true">📦</i>产物分享</a>
+                  <span class="active" aria-current="page"><i class="sw-ico" aria-hidden="true">📊</i>数据分析</span>
+                </nav>
                 <span class="pill">Cloudflare D1 · Zero-ID</span>
                 <span class="pill \${syncOk ? "ok" : "warn"}">\${esc(syncText)}</span>
               </div>
