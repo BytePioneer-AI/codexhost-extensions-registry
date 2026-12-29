@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T19:04:57.500Z",
+  "generatedAt": "2026-12-29T02:07:08.121Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -167,7 +167,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
       "stars": 1,
-      "downloads": 9,
+      "downloads": 11,
       "categories": [
         "tools",
         "analytics"
@@ -232,7 +232,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 5,
-      "downloads": 38,
+      "downloads": 39,
       "categories": [
         "tools",
         "analytics"
@@ -346,8 +346,8 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
-      "stars": 10,
-      "downloads": 419,
+      "stars": 11,
+      "downloads": 420,
       "categories": [
         "workflow",
         "tools"
@@ -700,7 +700,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 18,
-      "downloads": 984,
+      "downloads": 986,
       "categories": [
         "analytics",
         "interface"
@@ -818,7 +818,7 @@
     },
     {
       "id": "chatgpt-codex-tabs",
-      "version": "1.9.0",
+      "version": "1.10.1",
       "name": {
         "en": "Codex Tabs",
         "zh-CN": "Codex 标签栏"
@@ -828,30 +828,30 @@
         "zh-CN": "在对话上方加一排浏览器式标签，Codex 桌面版和 CodexHost 自己的桌面版、网页版都能用。"
       },
       "details": {
-        "en": "Open a thread and it gets a tab. Press ⌘1 to ⌘8 to switch, ⌘9 for the last tab. Drag tabs to reorder them; the order survives restarts. Right-click a tab to close it, the others, the ones to its right, or all tabs. Closing a tab never deletes or archives the thread. If a tab's thread was archived or deleted, the tab says so on its own page, and an archived thread comes back with one click. Each tab shows the same state as the sidebar: a spinner while the thread runs, orange when it needs you, red on an error, and a dot for a finished thread you haven't read yet (blue in Codex, green in CodexHost). The labels follow the app's language.\n\nEach tab carries its agent's logo. Thread options… in the tab menu opens the sidebar's own thread menu next to it: pin, rename, move to a section, fork, archive and the rest.\n\nSubthreads (delegations and context handoffs in CodexHost) group under their main thread and expand downward into a second row so Row 1 stays strictly main tabs and ⌘1–⌘9 never shift. Live subthreads are discovered automatically: the main tab immediately shows a count badge and the most urgent state dot, and Row 2 shows unopened subthreads as dashed bubbles you can click to open or drag to reorder. Click the count badge to expand or collapse; expanding or collapsing the parent in the sidebar stays in sync.\n\nGroup chats get tabs too. A group's tab shows the same state as its sidebar row, Group chat options… in the tab menu opens its menu (pin, rename, delete), and a deleted group's tab says so on its own page. Group chats stay in the main window: they can't be popped out.\n\nYou can move a tab into its own window: drag it off the bar, or right-click it and choose Open in new window. In the Codex desktop app the thread opens in a new app window. In CodexHost's Web UI the window shows just that thread, and Move back to main window sits in the conversation header to return it to the bar. In a browser this opens a popup window. CodexHost's desktop app does not let pages open windows, so there the plugin's small backend opens them, on macOS and Windows.\n\nOn CodexHost's phone remote (phones, PWA, Android app, or narrow phone layout), the plugin stays off so CodexHost's built-in mobile switcher stays unobstructed.\n\nIf you installed the LaunchAgent version from the repository before, you can remove it with python3 uninstall.py. Left in place, it steps aside while this extension is on.",
-        "zh-CN": "打开一个对话，它就有了自己的标签。⌘1 到 ⌘8 切换，⌘9 跳到最后一个。拖动标签可以调整顺序，重启后顺序还在。右键标签可以关闭它、关闭其他、关闭右侧或关闭所有标签。关标签不会删除或归档对话。标签对应的对话被归档或删除了，点开会看到一页说明；归档的对话点一下就能取消归档。标签上的状态和侧栏一致：运行中转圈，等你处理是橙点，出错是红点，跑完还没看的对话有个小点（Codex 里是蓝色，CodexHost 里是绿色）。界面文字跟随应用语言。\n\n标签上带着各自 Agent 的图标。右键菜单里的“对话选项…”会在旁边打开侧栏原本的对话菜单，置顶、重命名、移动到分区、分叉、归档都在里面。\n\n子对话（CodexHost 里的委派和上下文交接）会按主对话归组，并在标签栏内向下展开为第二行，第一行始终只留主对话，⌘1 到 ⌘9 不会错位。只要主对话下存在实时子对话，即使还没点开，主标签旁也会立刻显示数量和最紧急的状态点；第二行会以虚线气泡展示未点开的子对话，点一下即可打开，也支持在第二行拖动排序。点数量徽章即可展开或收起，在侧栏里展开或收起父对话也会跟着同步。\n\n群聊也有自己的标签。标签上的状态和侧栏里的群聊行一致，右键菜单的“群聊选项…”能打开它的菜单（置顶、重命名、删除）。群聊被删了，点开标签会看到一页说明。群聊只能留在主窗口，不能拆成单独的窗口。\n\n标签可以拆成单独的窗口：把它拖出标签栏，或者右键选“在新窗口中打开”。Codex 桌面版会在一个新的 App 窗口里打开这个对话。CodexHost 网页版里，新窗口只显示这一个对话，对话标题栏右上角的“放回主窗口”按钮能把它放回标签栏。浏览器里会开一个弹出窗口。CodexHost 自己的桌面版不让网页开新窗口，插件带的小后端会替它开（macOS 和 Windows 都支持）。\n\n在 CodexHost 手机遥控端（手机浏览器、PWA、Android 客户端以及手机窄屏布局）本插件会自动禁用，不干扰官方自带的移动端切换体验。\n\n如果之前装过仓库里的 LaunchAgent 版，可以用 python3 uninstall.py 卸掉。不卸也行，这个扩展开着时它会自动让开。"
+        "en": "Open a thread and it gets a tab. Press ⌘1 to ⌘8 to switch, ⌘9 for the last tab. Drag tabs to reorder them; the order survives restarts. Right-click a tab to close it, the others, the ones to its right, or all tabs. Closing a tab never deletes or archives the thread. If a tab's thread was archived or deleted, the tab says so on its own page, and an archived thread comes back with one click. Each tab shows the same state as the sidebar: a spinner while the thread runs, orange when it needs you, red on an error, and a dot for a finished thread you haven't read yet (blue in Codex, green in CodexHost). The labels follow the app's language.\n\nThe duck button next to + opens the tab bar's settings. Group by project puts each project's tabs together in that project's color, like tab groups in Chrome. Click a group's name to fold it into one label with its tab count and the most urgent state; right-click the name to pick one of nine colors or close the group. Your saved tab order stays as it was. The same panel turns agent icons, ⌘1–⌘9 and drag-to-pop-out on or off, and picks the bar's language. The bar follows the app between light and dark.\n\nEach tab carries its agent's logo. Thread options… in the tab menu opens the sidebar's own thread menu next to it: pin, rename, move to a section, fork, archive and the rest.\n\nSubthreads (delegations and context handoffs in CodexHost) group under their main thread and expand downward into a second row so Row 1 stays strictly main tabs and ⌘1–⌘9 never shift. Live subthreads are discovered automatically: the main tab immediately shows a count badge and the most urgent state dot, and Row 2 shows unopened subthreads as dashed bubbles you can click to open or drag to reorder. Click the count badge to expand or collapse; expanding or collapsing the parent in the sidebar stays in sync.\n\nGroup chats get tabs too. A group's tab shows the same state as its sidebar row, Group chat options… in the tab menu opens its menu (pin, rename, delete), and a deleted group's tab says so on its own page. Group chats stay in the main window: they can't be popped out.\n\nYou can move a tab into its own window: drag it off the bar, or right-click it and choose Open in new window. In the Codex desktop app the thread opens in a new app window. In CodexHost's Web UI the window shows just that thread, and Move back to main window sits in the conversation header to return it to the bar. In a browser this opens a popup window. CodexHost's desktop app does not let pages open windows, so there the plugin's small backend opens them, on macOS and Windows.\n\nOn CodexHost's phone remote (phones, PWA, Android app, or narrow phone layout), the plugin stays off so CodexHost's built-in mobile switcher stays unobstructed.\n\nIf you installed the LaunchAgent version from the repository before, you can remove it with python3 uninstall.py. Left in place, it steps aside while this extension is on.",
+        "zh-CN": "打开一个对话，它就有了自己的标签。⌘1 到 ⌘8 切换，⌘9 跳到最后一个。拖动标签可以调整顺序，重启后顺序还在。右键标签可以关闭它、关闭其他、关闭右侧或关闭所有标签。关标签不会删除或归档对话。标签对应的对话被归档或删除了，点开会看到一页说明；归档的对话点一下就能取消归档。标签上的状态和侧栏一致：运行中转圈，等你处理是橙点，出错是红点，跑完还没看的对话有个小点（Codex 里是蓝色，CodexHost 里是绿色）。界面文字跟随应用语言。\n\n「+」左边的小鸭子按钮是标签栏设置。打开“按项目分组”，同一项目的标签会排在一起，用这个项目的颜色，和 Chrome 的标签分组一样。点组名，整组收成一个小标签，显示有几个标签和最紧急的状态；右键组名可以从九种颜色里换一种，或者关掉整组。你存下的标签顺序不会变。这里还能开关 Agent 图标、⌘1–⌘9 和拖出新窗口，也能单独给标签栏选语言。标签栏会跟着 App 切换浅色和深色。\n\n标签上带着各自 Agent 的图标。右键菜单里的“对话选项…”会在旁边打开侧栏原本的对话菜单，置顶、重命名、移动到分区、分叉、归档都在里面。\n\n子对话（CodexHost 里的委派和上下文交接）会按主对话归组，并在标签栏内向下展开为第二行，第一行始终只留主对话，⌘1 到 ⌘9 不会错位。只要主对话下存在实时子对话，即使还没点开，主标签旁也会立刻显示数量和最紧急的状态点；第二行会以虚线气泡展示未点开的子对话，点一下即可打开，也支持在第二行拖动排序。点数量徽章即可展开或收起，在侧栏里展开或收起父对话也会跟着同步。\n\n群聊也有自己的标签。标签上的状态和侧栏里的群聊行一致，右键菜单的“群聊选项…”能打开它的菜单（置顶、重命名、删除）。群聊被删了，点开标签会看到一页说明。群聊只能留在主窗口，不能拆成单独的窗口。\n\n标签可以拆成单独的窗口：把它拖出标签栏，或者右键选“在新窗口中打开”。Codex 桌面版会在一个新的 App 窗口里打开这个对话。CodexHost 网页版里，新窗口只显示这一个对话，对话标题栏右上角的“放回主窗口”按钮能把它放回标签栏。浏览器里会开一个弹出窗口。CodexHost 自己的桌面版不让网页开新窗口，插件带的小后端会替它开（macOS 和 Windows 都支持）。\n\n在 CodexHost 手机遥控端（手机浏览器、PWA、Android 客户端以及手机窄屏布局）本插件会自动禁用，不干扰官方自带的移动端切换体验。\n\n如果之前装过仓库里的 LaunchAgent 版，可以用 python3 uninstall.py 卸掉。不卸也行，这个扩展开着时它会自动让开。"
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
-      "stars": 29,
-      "downloads": 1081,
+      "stars": 30,
+      "downloads": 1084,
       "categories": [
         "interface",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.9.0/icon.png",
+      "icon": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.10.1/icon.png",
       "screenshots": [
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.9.0/web-subthreads.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.9.0/web-windows.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.9.0/web-menu.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.9.0/codex-menu.png"
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.10.1/web-projects.png",
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.10.1/web-subthreads.png",
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.10.1/web-windows.png",
+        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.10.1/codex-menu.png"
       ],
-      "downloadUrl": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.9.0/chatgpt-codex-tabs.zip",
-      "sha256": "cefb0eef7b9c636a4a06c42f7362f6a70db2aa1a23ce7dcf618eedc712448a44",
+      "downloadUrl": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.10.1/chatgpt-codex-tabs.zip",
+      "sha256": "aaa763909d40342a6d65e4fd698908d1ff64a6e051b50baab51313444e95c039",
       "slots": [],
       "publishedAt": "2026-12-02T14:50:16Z",
-      "updatedAt": "2026-12-19T05:06:44Z",
+      "updatedAt": "2026-12-28T20:07:09Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -863,6 +863,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.10.1",
+          "publishedAt": "2026-12-28T20:07:09Z",
+          "notes": "## New\n\n- **Project groups.** Turn on **Group by project** in the tab bar settings and each project's tabs sit together in that project's color, like tab groups in Chrome. The color comes from the project and stays the same; right-click a group's name to pick one of nine, fold or unfold the group, or close every tab in it. A folded group shows its tab count and the most urgent state. Membership comes only from the sidebar (project lists in the Codex desktop app, workspaces in CodexHost), and a thread the bar can't place stays ungrouped. Off by default; your saved tab order never changes.\n- **Settings.** The duck next to `+` opens the tab bar settings: project groups, agent icons, `⌘1`–`⌘9`, drag-to-pop-out, and the bar's language (follow the app, or pick one of 20). The defaults behave like 1.9.0.\n\n## Changes\n\n- The bar, its menus and the settings follow the app between light and dark as soon as it switches.\n- Inside a group, the selected tab no longer draws a ring of its own, and the group keeps a single underline.\n- Contrast: inactive tab titles in the Codex desktop app, group labels in all nine colors (at least 4.5:1), and the status dot on a folded group. With Reduce transparency or Increase contrast, menus and settings get a solid background.\n\n1.10.0 was not released on its own; its changes ship here.\n\n## Install\n\n- **CodexHost plugin market:** **Codex Tabs** updates when the registry next syncs; click Refresh in Plugins to see 1.10.1.\n- **Direct import:** download `chatgpt-codex-tabs.zip` below and import it in CodexHost.\n- **Without CodexHost:** download `chatgpt-codex-tabs-standalone.tar.gz`, see the README.",
+          "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.10.1"
+        },
         {
           "version": "1.9.0",
           "publishedAt": "2026-12-19T05:06:44Z",
@@ -886,12 +892,6 @@
           "publishedAt": "2026-12-14T15:36:04Z",
           "notes": "## New\n\n- **Group chats get tabs.** Open one of CodexHost's group chats and it gets a tab, the same as a thread. This works in CodexHost's Web UI, its desktop app and the Codex desktop app. The tab shows a group icon and the same marks as the group's sidebar row: a spinner while members are working, orange when one needs you, a green dot for messages you haven't read. Click the tab or press ⌘1–⌘9 to go back to the group; drag it to reorder.\n- **Group chat options…** in a group tab's right-click menu opens the group's own menu: pin, rename, delete. It opens at the group's row in the sidebar, where CodexHost places it.\n- A tab whose group was deleted opens the 404 page, which then says **This group chat was deleted**.\n- On a group's page the tab bar sits under the group's header, and the shared memory panel moves down below it.\n\n## Limits\n\n- Group chats can't be popped out into their own window, so the tab menu leaves that item out for them.\n- A group tab opens its group through the group's sidebar row. With **Show Group Chats in sidebar** turned off, group tabs can't open anything.\n- Group tabs in the Codex desktop app were tested against a copy of CodexHost's page structure, not yet in the app itself. If something looks off there, please open an issue.\n\n## Install\n\n- CodexHost plugin market: **Codex Tabs** updates itself the next time the market syncs.\n- Or import `chatgpt-codex-tabs.zip` below in CodexHost.\n- Without CodexHost: `chatgpt-codex-tabs-standalone.tar.gz`, see the README.",
           "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.7.0"
-        },
-        {
-          "version": "1.6.0",
-          "publishedAt": "2026-12-08T19:52:55Z",
-          "notes": "## New\n\n- **A page for archived and deleted threads.** A tab can outlive its thread. Before, picking such a tab in CodexHost did nothing but flash a toast (archived) or left an error bar over an empty chat (deleted). Now the tab opens its own page with the duck and a 404 that says what happened. An archived thread gets an **Unarchive and open** button that brings it back in one click; a deleted one gets **Close tab**. These tabs show their title dimmed in the bar.\n\n## Fixes\n\n- **CodexHost shortcuts work again with the plugin on.** ⌘, (Settings), ⌘N, ⌘W, ⌘B and the rest of CodexHost's shortcuts and menu bar commands could stop working once Codex Tabs was installed. CodexHost treats any element marked as a menu as an open menu, even a hidden one, and the tab bar always kept its closed right-click menu in the page. The menu is now marked only while it is open.\n- **⌘1–⌘9 no longer get in CodexHost's way.** The tab bar now hears these keys after CodexHost does. It leaves alone any key CodexHost already used, and any key pressed while Settings, a dialog or a menu is open. Recording a ⌘-number shortcut in CodexHost's Settings works, and a ⌘-number you bound yourself in CodexHost takes precedence over switching tabs.\n- **The Changes panel no longer covers the tabs.** CodexHost's floating summary panel (Changes, subagents) at the top right of a chat now sits below the tab bar.\n\n## If shortcuts still don't work\n\nAnother plugin can cause the same problem. intelligence-picker, for one, keeps a hidden menu in the page. Turn plugins off one at a time in Settings → Plugins to find it. We have asked CodexHost to ignore hidden menus; once that ships, no plugin can block shortcuts this way.\n\n## Install\n\n- CodexHost plugin market: **Codex Tabs** updates itself the next time the market syncs.\n- Or import `chatgpt-codex-tabs.zip` below in CodexHost.\n- Without CodexHost: `chatgpt-codex-tabs-standalone.tar.gz`, see the README.",
-          "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.6.0"
         }
       ]
     },
@@ -965,7 +965,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 5,
-      "downloads": 84,
+      "downloads": 85,
       "categories": [
         "interface",
         "appearance"
@@ -1041,7 +1041,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 27,
-      "downloads": 646,
+      "downloads": 650,
       "categories": [
         "appearance",
         "interface"
@@ -1117,7 +1117,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 2,
-      "downloads": 66,
+      "downloads": 67,
       "categories": [
         "appearance",
         "interface"
@@ -1179,7 +1179,7 @@
       "author": "vv-get-ti",
       "repository": "https://github.com/vv-get-ti/claude-vps-bridge",
       "stars": 7,
-      "downloads": 6,
+      "downloads": 7,
       "categories": [
         "workflow",
         "tools",
@@ -1402,7 +1402,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 4,
-      "downloads": 36,
+      "downloads": 39,
       "categories": [
         "interface",
         "workflow",
@@ -1816,7 +1816,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 135,
+      "downloads": 138,
       "categories": [
         "interface",
         "tools"
@@ -2010,7 +2010,7 @@
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
       "stars": 4,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "tools"
       ],
@@ -2292,7 +2292,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 43,
+      "downloads": 48,
       "categories": [
         "workflow",
         "tools",
@@ -2370,7 +2370,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 244,
+      "downloads": 258,
       "categories": [
         "workflow",
         "tools"
@@ -2448,7 +2448,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 45,
-      "downloads": 1228,
+      "downloads": 1263,
       "categories": [
         "workflow",
         "tools",
@@ -2778,7 +2778,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 6,
-      "downloads": 91,
+      "downloads": 92,
       "categories": [
         "tools",
         "integrations"
@@ -3008,7 +3008,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 23,
-      "downloads": 1123,
+      "downloads": 1145,
       "categories": [
         "integrations",
         "tools",
@@ -3153,7 +3153,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 20,
-      "downloads": 802,
+      "downloads": 806,
       "categories": [
         "interface"
       ],
@@ -3230,7 +3230,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 9,
-      "downloads": 117,
+      "downloads": 119,
       "categories": [
         "workflow",
         "tools",
@@ -3356,7 +3356,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 6,
-      "downloads": 139,
+      "downloads": 140,
       "categories": [
         "appearance",
         "workflow",
@@ -3575,7 +3575,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 17,
-      "downloads": 401,
+      "downloads": 403,
       "categories": [
         "appearance",
         "interface",
@@ -3659,7 +3659,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 9,
-      "downloads": 76,
+      "downloads": 77,
       "categories": [
         "workflow"
       ],
@@ -3718,8 +3718,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 20,
-      "downloads": 441,
+      "stars": 21,
+      "downloads": 447,
       "categories": [
         "workflow",
         "tools"
@@ -3991,7 +3991,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 62,
+      "downloads": 65,
       "categories": [
         "workflow"
       ],
@@ -4215,7 +4215,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 18,
-      "downloads": 813,
+      "downloads": 830,
       "categories": [
         "workflow",
         "interface"
@@ -4295,7 +4295,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 1,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "appearance",
         "interface"
@@ -4348,7 +4348,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 5,
-      "downloads": 71,
+      "downloads": 72,
       "categories": [
         "interface"
       ],
@@ -4413,7 +4413,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 58,
-      "downloads": 11881,
+      "downloads": 11896,
       "categories": [
         "interface",
         "workflow"
@@ -4496,7 +4496,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 26611,
+      "downloads": 26739,
       "categories": [
         "interface",
         "workflow"
@@ -4570,8 +4570,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 35,
-      "downloads": 828,
+      "stars": 36,
+      "downloads": 835,
       "categories": [
         "tools",
         "workflow"
@@ -4634,7 +4634,7 @@
       "author": "nisekoe",
       "repository": "https://github.com/nisekoe/codexhost-ext-smart-file-actions",
       "stars": 1,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "tools",
         "workflow"
@@ -4785,7 +4785,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 26,
-      "downloads": 1292,
+      "downloads": 1296,
       "categories": [
         "workflow",
         "tools"
@@ -5181,7 +5181,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 34,
+      "downloads": 37,
       "categories": [
         "appearance",
         "interface"
@@ -5228,7 +5228,7 @@
     },
     {
       "id": "wide-fold-ux",
-      "version": "1.1.2",
+      "version": "1.1.4",
       "name": {
         "en": "Wide Fold UX · DSH Mist Glass",
         "zh-CN": "阔折叠屏原生布局（DSH 雾蓝玻璃）"
@@ -5248,16 +5248,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.2/icon.png",
+      "icon": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.4/icon.png",
       "screenshots": [
-        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.2/screenshot-inner-landscape.jpg",
-        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.2/screenshot-outer-portrait.jpg"
+        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.4/screenshot-inner-landscape.jpg",
+        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.4/screenshot-outer-portrait.jpg"
       ],
-      "downloadUrl": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.2/wide-fold-ux.zip",
-      "sha256": "c4799abd7ec4431abd354994cbdeeaf48756802abcee200fa11f3171440730f3",
+      "downloadUrl": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.4/wide-fold-ux.zip",
+      "sha256": "44adcdffe86d88cc59d8d22048aa4ac317df7955bcb8db42ea5cb072784a7e38",
       "slots": [],
       "publishedAt": "2026-12-26T11:41:00Z",
-      "updatedAt": "2026-12-27T14:59:29Z",
+      "updatedAt": "2026-12-28T19:34:45Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -5266,6 +5266,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.4",
+          "publishedAt": "2026-12-28T19:34:45Z",
+          "notes": "## Wide Fold UX v1.1.4 · CodexHost 0.66.0 Compatibility & Rightbar Swipe Optimization\n\n- **CodexHost 0.66.0 CSS Module Compatibility (backward-compatible with earlier builds)**:\n  - Added 0.66.0 hashes across sidebar root/toggle (`_1t1e0_`), group section (`_16qra_`), session rows (`_rpmlb_`), menu portal (`_118aq_`), account bar icon wrap (`_iconWrap_1lgua_`), desktop screenshot trigger (`_entry_zw4le_`), and voice trigger (`_icon_1exla_`).\n  - Restores the Mist blue New Session pill, 5-up horizontal shortcut dock, sidebar density & glass styling, and menu portal clamping on CodexHost 0.66.0.\n- **Layout Polish**:\n  - Reset `margin-right: 0` on `[data-cx-region=\"topbar\"] [class*=\"_headerCorner_\"]` so the top-right toggle button no longer clips 6px past the viewport edge.\n  - Moved the Duo rail active task indicator bar outside the 36px spinner ring (`left/right: -3px`) to avoid overlapping the ring arc.\n- **Right Sidebar Swipe Smoothness**:\n  - Dropped `border-radius` and blurred `box-shadow` during `right-dragging` (restored cleanly at rest) to eliminate per-frame rounded-mask/shadow rasterization.\n  - Added `contain: layout style`, `backface-visibility: hidden`, drag-time `pointer-events: none` on children, and `will-change` pre-promotion for phone `native-tools` motion targets & stage.\n  - Tuned `RIGHT_OPEN_H_SLOP` (`12` → `8`, ratio `1.35` → `1.25`) for faster response, unified `stopPropagation()` for locked `nativeTools` rightbar drags, and canceled leftover host WAAPI animations on swipe takeover.\n- **Verified**: Static hash audit reports `0` missing base names, `node --check` passes, and live CodexHost 0.66.0 browser checks pass across outer portrait (`450×700`), inner landscape (`900×740`), dark theme, quota/stats popovers, and model picker.",
+          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.1.4"
+        },
         {
           "version": "1.1.2",
           "publishedAt": "2026-12-27T14:59:29Z",
@@ -5289,12 +5295,6 @@
           "publishedAt": "2026-12-26T11:41:00Z",
           "notes": "## Wide Fold UX v1.0.3\n\n- Fixed right-sidebar flashing after repeated left/right swipes or light leftward brushes:\n  - Fixed `[right-dragging]` base CSS transform from `translate3d(0,0,0)` to off-screen `translate3d(100%,0,0)`.\n  - Added silent async revert-close guard (`pendingRevertClose` with single-shot `closeSent`) so aborted light swipes never flash open when React commits late.\n  - Raised rightbar-open horizontal slop to 12 px and kept phone-shell `nativeTools` stable until native stage close finishes.",
           "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.0.3"
-        },
-        {
-          "version": "1.0.2",
-          "publishedAt": "2026-12-26T11:12:17Z",
-          "notes": "## Wide Fold UX v1.0.2\n\n- Replaced layout preview images with real-device screenshots captured on **Xiaomi 18 Fold** (inner unfolded landscape & outer portrait).",
-          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.0.2"
         }
       ]
     }
