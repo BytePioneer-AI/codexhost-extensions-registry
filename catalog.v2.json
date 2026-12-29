@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T16:37:54.046Z",
+  "generatedAt": "2026-12-29T16:47:12.802Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2579,7 +2579,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 49,
-      "downloads": 1337,
+      "downloads": 1338,
       "categories": [
         "workflow",
         "tools",
@@ -3284,7 +3284,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 21,
-      "downloads": 816,
+      "downloads": 817,
       "categories": [
         "interface"
       ],
@@ -4121,7 +4121,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 72,
+      "downloads": 73,
       "categories": [
         "workflow"
       ],
@@ -4542,8 +4542,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 59,
-      "downloads": 11942,
+      "stars": 60,
+      "downloads": 11943,
       "categories": [
         "interface",
         "workflow"
@@ -4626,7 +4626,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27854,
+      "downloads": 27856,
       "categories": [
         "interface",
         "workflow"
