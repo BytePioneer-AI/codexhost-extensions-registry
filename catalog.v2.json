@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T09:37:25.046Z",
+  "generatedAt": "2026-12-29T09:41:01.649Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1159,7 +1159,9 @@
           "notes": "**Full Changelog**: https://github.com/JraveCary/ch-claude-ui/commits/v1.6.45",
           "url": "https://github.com/JraveCary/ch-claude-ui/releases/tag/v1.6.45"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 5
     },
     {
       "id": "claude-vps-sessions",
@@ -3827,7 +3829,9 @@
           "notes": "CodexHost Project Board extension 1.0.0",
           "url": "https://github.com/liuxxxu/codexhost-project-board/releases/tag/v1.0.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 4
     },
     {
       "id": "prompt-enhancement",
@@ -3886,9 +3890,7 @@
           "notes": "Cross-platform Prompt Enhancement extension (Manifest v2) for Codex Desktop and CH Web, powered by your own OpenAI-compatible or Anthropic API.",
           "url": "https://github.com/Solren-zhen/codexhost-prompt-enhancement/releases/tag/v2.0.0"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 5
+      ]
     },
     {
       "id": "prompt-templates",
@@ -4624,7 +4626,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27306,
+      "downloads": 27324,
       "categories": [
         "interface",
         "workflow"
@@ -4677,9 +4679,7 @@
           "notes": "Official lightweight Codex Desktop-only edition of Sidebar Thread Tree, forked from [sduhantao-maker/codexhost-sidebar-thread-tree](https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree) `v0.1.5` (LGPL-3.0-only).\n\n### Highlights\n- **Codex Desktop only**: Folds delegated Threads under their parent in Codex Desktop without injecting into CH Web or Desktop Shell.\n- **Streaming performance fix**: Short-circuits root `MutationObserver` mutations outside the connected sidebar container.\n- **Isolated identity & state**: Uses `sidebar-thread-tree-lite` markers and storage key while sharing `sidebar.thread-badge` / `sidebar.thread-layout` slots so users can freely switch to the community `sidebar-thread-tree` extension anytime.",
           "url": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite/releases/tag/v0.1.0"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 4
+      ]
     },
     {
       "id": "skill-duck",
