@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T16:23:44.833Z",
+  "generatedAt": "2026-12-29T16:29:34.777Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4626,7 +4626,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27819,
+      "downloads": 27833,
       "categories": [
         "interface",
         "workflow"
@@ -4699,7 +4699,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 942,
+      "downloads": 943,
       "categories": [
         "tools",
         "workflow"
@@ -5410,7 +5410,7 @@
     },
     {
       "id": "wide-fold-ux",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "name": {
         "en": "Wide Fold UX · DSH Mist Glass",
         "zh-CN": "阔折叠屏原生布局（DSH 雾蓝玻璃）"
@@ -5420,8 +5420,8 @@
         "zh-CN": "融合 DSH Go 雾蓝玻璃视觉（Mist Glass）与 6 套低饱和配色的阔折叠屏布局插件（已在小米 18 Fold 实机测试适配）：48 px Duo 侧边操作轨集成任务环、双环配额、上下文/速度统计与一键换肤，支持双侧抽屉跟手滑出、折痕避让与输入法防闪烁。"
       },
       "details": {
-        "en": "# Wide Fold UX 1.1 (DSH Mist Glass)\n\nA touch-first, crease-aware interface enhancement for CodexHost Web on wide-foldable phones and tablets, now unified with the **DSH Go Mist Glass** visual language and **6 low-chroma OKLCH accent presets**. Extensively tested and tuned on **Xiaomi 18 Fold** across both outer portrait and inner unfolded landscape postures. Ordinary desktop browsers remain completely untouched in Auto mode.\n\n## Highlights\n- **DSH Mist Glass Visual System & 6 Accents**: Optional frosted glass theme matching the Android native app 1:1, with 6 curated low-chroma accents (**Mist**, **Daiqing**, **Dusk**, **Turquoise**, **Amber**, **Graphite**) switchable both in settings and via a one-tap color strip inside the metrics popover.\n- **48 px Duo Side Rail**: Place on left or right edge. Houses refined 20×20 vector icons for sidebar & persistent topbar toggles, up to 3 active/recent task rings synced 1-to-1 with CodexHost session tabs (with completion reminder dots that clear on tap and subtle active highlights), native dual-ring account quota orbs with round caps, a compact context/speed gauge popover, and quick composer actions (screenshot, voice, add).\n- **Smooth Bidirectional Drawer Gestures**: Swipe right anywhere on the left half for sessions (including over buttons/tool rows), swipe left for right-side tools (preview -> fullscreen -> preview -> close), with GPU pre-sized off-screen drawers, light-swipe flash protection, zero snap-back jump, and clean handoff with CodexHost's native phone drawer.\n- **120Hz Mobile Performance & IME Optimization**: Disables 65+ host backdrop-filter blur passes via `--dsh-backdrop-override: none`, eliminates full-screen drawer rounded-mask/shadow GPU overhead, defers non-visual DOM scans past drawer open frames, uses zero-reparse CSS variables and `100lvh` locked Mist canvas.\n\n## Real-Device Verification\nTested on **Xiaomi 18 Fold** (outer portrait, inner unfolded landscape, light & dark themes, virtual keyboard open/close, settings modal IME, and bidirectional drawer gestures with `dumpsys gfxinfo` profiling), alongside 17 automated Playwright regression suites.",
-        "zh-CN": "# 阔折叠屏原生布局（Wide Fold UX 1.1 · DSH 雾蓝玻璃）\n\n专为阔折叠屏及宽比例触控设备设计的 CodexHost Web 界面增强插件，全面升级为 **DSH Go 雾蓝玻璃视觉（Mist Glass）** 与 **6 套低饱和 OKLCH 配色**，与 Android 原生 App 保持 1:1 质感统一。已在 **小米 18 Fold（Xiaomi 18 Fold）** 完成外屏竖屏与内屏展开横屏全姿态实机测试与帧率调优。默认「自动识别」模式仅在宽比例触控屏生效，不影响普通桌面端浏览器体验。\n\n## 核心特性\n- **DSH 雾蓝玻璃视觉与 6 套配色**：默认启用 Mist Glass 毛玻璃质感，内置 **雾蓝（Mist）**、**黛青（Daiqing）**、**暮紫（Dusk）**、**松石（Turquoise）**、**琥珀（Amber）**、**石墨（Graphite）** 6 套低饱和护眼配色；既可在设置中切换，也可在统计浮层底部点按色点条一键秒切。\n- **48 px Duo 侧边操作轨（支持左/右换边）**：\n  - **精修矢量图标与顶部导航**：统一 20×20 圆角矢量图标，提供侧边栏开关与默认开启、跨任务持久保持的顶栏切换键。\n  - **会话标签任务环**：与 CodexHost 会话标签页 1:1 严格对齐（顺序固定、增删同步，最多展示 3 项窗口），采用「会话树-简洁」图标外圈状态环；后台任务完成时右上角显示小蓝点提醒，点按即消，当前任务配有轻柔浅色高亮。\n  - **内置双环配额**：直接读取同源配额接口，圆角双环直观呈现 5 小时/周额度，点按弹出详情并支持刷新。\n  - **底部操作与会话统计**：分割线下方集成上下文占用环按钮（点按弹出实时统计浮层：上下文进度条、输出速度、缓存命中、费用、额度），紧接桌面截图、语音输入与添加文件入口。\n- **双侧抽屉跟手手势与防闪烁**：左半屏全区域右滑（含按钮/工具卡片上方）即可顺滑呼出左侧会话栏，左滑依次展开右侧工具栏（预览 → 全屏 → 预览 → 关闭）；保留轻触防闪出保护与无缝手机端原生抽屉协同，消除关闭跳变。\n- **120Hz 渲染与输入法深度优化**：通过 `--dsh-backdrop-override: none` 全局关闭宿主 65+ 处高频模糊回读，移除抽屉整屏圆角遮罩与模糊阴影、首帧推迟重型 DOM 扫描、移除 `:root` 样式表重解析与容器查询重排、锁定 `100lvh` 雾蓝渐变画布，实机抽屉帧率较官方原版提升 2 倍以上、GPU 耗时砍半。\n\n## 实机测试说明\n本插件已在 **小米 18 Fold** 上针对外屏竖屏、内屏展开横屏、深浅色模式、软键盘升降、高频左右滑出双侧抽屉以及会话标签同步等场景完成实机 `dumpsys gfxinfo` 帧率实测，并配套 17 项 Playwright 自动化回归测试保障稳定性。"
+        "en": "# Wide Fold UX 1.1 (DSH Mist Glass)\n\nA touch-first, crease-aware interface enhancement for CodexHost Web on wide-foldable phones and tablets, now unified with the **DSH Go Mist Glass** visual language and **6 low-chroma OKLCH accent presets**. Extensively tested and tuned on **Xiaomi 18 Fold** across both outer portrait and inner unfolded landscape postures. Ordinary desktop browsers remain completely untouched in Auto mode.\n\n## Highlights\n- **DSH Mist Glass Visual System & 6 Accents**: Optional frosted glass theme matching the Android native app 1:1, with 6 curated low-chroma accents (**Mist**, **Daiqing**, **Dusk**, **Turquoise**, **Amber**, **Graphite**) switchable in settings.\n- **48 px Duo Side Rail**: Place on left or right edge. Houses refined 20×20 vector icons for sidebar & persistent topbar toggles, up to 3 active/recent task rings synced 1-to-1 with CodexHost session tabs (with completion reminder dots that clear on tap and subtle active highlights), native dual-ring account quota orbs with round caps, a compact context/speed gauge popover, and quick composer actions (screenshot, voice, add).\n- **Smooth Bidirectional Drawer Gestures**: Swipe right anywhere on the left half for sessions (including over buttons/tool rows), swipe left for right-side tools (preview -> fullscreen -> preview -> close), with GPU pre-sized off-screen drawers, light-swipe flash protection, zero snap-back jump, and clean handoff with CodexHost's native phone drawer.\n- **120Hz Mobile Performance & IME Optimization**: Disables 65+ host backdrop-filter blur passes via `--dsh-backdrop-override: none`, eliminates full-screen drawer rounded-mask/shadow GPU overhead, defers non-visual DOM scans past drawer open frames, uses zero-reparse CSS variables and `100lvh` locked Mist canvas.\n\n## Real-Device Verification\nTested on **Xiaomi 18 Fold** (outer portrait, inner unfolded landscape, light & dark themes, virtual keyboard open/close, settings modal IME, and bidirectional drawer gestures with `dumpsys gfxinfo` profiling), alongside 17 automated Playwright regression suites.",
+        "zh-CN": "# 阔折叠屏原生布局（Wide Fold UX 1.1 · DSH 雾蓝玻璃）\n\n专为阔折叠屏及宽比例触控设备设计的 CodexHost Web 界面增强插件，全面升级为 **DSH Go 雾蓝玻璃视觉（Mist Glass）** 与 **6 套低饱和 OKLCH 配色**，与 Android 原生 App 保持 1:1 质感统一。已在 **小米 18 Fold（Xiaomi 18 Fold）** 完成外屏竖屏与内屏展开横屏全姿态实机测试与帧率调优。默认「自动识别」模式仅在宽比例触控屏生效，不影响普通桌面端浏览器体验。\n\n## 核心特性\n- **DSH 雾蓝玻璃视觉与 6 套配色**：默认启用 Mist Glass 毛玻璃质感，内置 **雾蓝（Mist）**、**黛青（Daiqing）**、**暮紫（Dusk）**、**松石（Turquoise）**、**琥珀（Amber）**、**石墨（Graphite）** 6 套低饱和护眼配色，可在设置中切换。\n- **48 px Duo 侧边操作轨（支持左/右换边）**：\n  - **精修矢量图标与顶部导航**：统一 20×20 圆角矢量图标，提供侧边栏开关与默认开启、跨任务持久保持的顶栏切换键。\n  - **会话标签任务环**：与 CodexHost 会话标签页 1:1 严格对齐（顺序固定、增删同步，最多展示 3 项窗口），采用「会话树-简洁」图标外圈状态环；后台任务完成时右上角显示小蓝点提醒，点按即消，当前任务配有轻柔浅色高亮。\n  - **内置双环配额**：直接读取同源配额接口，圆角双环直观呈现 5 小时/周额度，点按弹出详情并支持刷新。\n  - **底部操作与会话统计**：分割线下方集成上下文占用环按钮（点按弹出实时统计浮层：上下文进度条、输出速度、缓存命中、费用、额度），紧接桌面截图、语音输入与添加文件入口。\n- **双侧抽屉跟手手势与防闪烁**：左半屏全区域右滑（含按钮/工具卡片上方）即可顺滑呼出左侧会话栏，左滑依次展开右侧工具栏（预览 → 全屏 → 预览 → 关闭）；保留轻触防闪出保护与无缝手机端原生抽屉协同，消除关闭跳变。\n- **120Hz 渲染与输入法深度优化**：通过 `--dsh-backdrop-override: none` 全局关闭宿主 65+ 处高频模糊回读，移除抽屉整屏圆角遮罩与模糊阴影、首帧推迟重型 DOM 扫描、移除 `:root` 样式表重解析与容器查询重排、锁定 `100lvh` 雾蓝渐变画布，实机抽屉帧率较官方原版提升 2 倍以上、GPU 耗时砍半。\n\n## 实机测试说明\n本插件已在 **小米 18 Fold** 上针对外屏竖屏、内屏展开横屏、深浅色模式、软键盘升降、高频左右滑出双侧抽屉以及会话标签同步等场景完成实机 `dumpsys gfxinfo` 帧率实测，并配套 17 项 Playwright 自动化回归测试保障稳定性。"
       },
       "author": "UR-SillyB",
       "repository": "https://github.com/UR-SillyB/codexhost-wide-fold-ux",
@@ -5430,16 +5430,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.5/icon.png",
+      "icon": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.6/icon.png",
       "screenshots": [
-        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.5/screenshot-inner-landscape.jpg",
-        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.5/screenshot-outer-portrait.jpg"
+        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.6/screenshot-inner-landscape.jpg",
+        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.6/screenshot-outer-portrait.jpg"
       ],
-      "downloadUrl": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.5/wide-fold-ux.zip",
-      "sha256": "5f12427e40033eb2341edef49a2f213a833546b5a8a9e41ace52a7a4beae71df",
+      "downloadUrl": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.6/wide-fold-ux.zip",
+      "sha256": "f9070c0afcf00c43ceafa864be2a93b4d7d41f7168a56da14df2169657ecba65",
       "slots": [],
       "publishedAt": "2026-12-26T11:41:00Z",
-      "updatedAt": "2026-12-29T13:06:34Z",
+      "updatedAt": "2026-12-29T16:29:22Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -5448,6 +5448,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.6",
+          "publishedAt": "2026-12-29T16:29:22Z",
+          "notes": "## Wide Fold UX v1.1.6 · Stats Popover Cleanup & Accurate Rail Task Status\n\n- **Stats Popover Cleanup**:\n  - Removed the inline accent dot strip from the context stats popover (the 6 Mist Glass accent presets remain available in extension settings).\n- **Accurate Duo Rail Task Ring Status**:\n  - Prioritized live CodexHost DOM (`liveTabs` topbar strip and mounted `domRows` sidebar status) over stale `threads.watchTree` / `session.getActive().running` snapshots so completed tasks stop spinning immediately instead of staying stuck in `running`.\n  - Preserved delegated subagent `waiting` (approval/question) rollup onto mounted parent task rings via `childPending`.\n  - Hardened `taskObserver` row matching so sidebar status updates reliably trigger rail re-renders.\n- **Verified**: Added regression tests for stats popover cleanup, stale `running` override prevention, and subagent `waiting` rollup; all 17 Playwright regression suites pass (`layoutCount: 0`, zero `pageerror`), and independent code review passed with zero defects.",
+          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.1.6"
+        },
         {
           "version": "1.1.5",
           "publishedAt": "2026-12-29T13:06:34Z",
@@ -5471,12 +5477,6 @@
           "publishedAt": "2026-12-26T14:16:25Z",
           "notes": "## Wide Fold UX v1.1.1\n\n- Removed the Mist Glass accent color switcher strip from the Quota popover (kept in extension settings and the metrics popover for a cleaner quota view).\n- Verified with Playwright regression suites (`runtime`, `quota`, `stats`, `layout`).",
           "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.1.1"
-        },
-        {
-          "version": "1.1.0",
-          "publishedAt": "2026-12-26T14:13:30Z",
-          "notes": "## Wide Fold UX v1.1.0 · DSH Mist Glass\n\n### Visual & UI Overhaul (1:1 aligned with DSH Go Mist Glass)\n- **DSH Mist Glass Visual System** (`mistGlassTheme`, enabled by default) with automatic Light Mist & Dark Deep-Sea Slate calibration across Duo rail, Mist-fade topbar, concentric floating composer, bubbles, code wells, modals, and redesigned sidebar (stadium pill host tabs, pill New Session button, frosted quick dock, compact dashed group badge, Mist selected row, and floating bottom Host card).\n- **6 Low-Chroma OKLCH Accents** (`themeAccent`: **Mist**, **Daiqing**, **Dusk**, **Turquoise**, **Amber**, **Graphite**), switchable in settings or directly from the one-tap color strip inside the quota/metrics popovers.\n- **Refined Iconography**: Unified 20×20 rounded vector icons across the 48 px Duo rail and refreshed 512×512 Mist Glass extension icon (`assets/icon.png`).\n\n### Gesture & Navigation Fixes\n- **Full Left-Half Right-Swipe Support (`phoneLeftFallback`)**: Swiping right anywhere across the left half of the chat on phone screens (including over buttons, tool rows, links, or horizontal scrollers at `scrollLeft === 0`) now smoothly opens the sidebar without dead zones.\n- **Zero Close Snap-Back Jump**: Holds dragged frame coordinates inline before WAAPI handoff on `phoneBody` dismissal so the stage glides shut continuously.\n- **Preserves v1.0.3 Right-Sidebar Flash Guard**: Keeps `pendingRevertClose`, `RIGHT_OPEN_H_SLOP`, and off-screen `[right-dragging]` transform intact.\n\n### 120Hz Mobile GPU & IME Performance (Xiaomi 18 Fold `dumpsys gfxinfo` verified)\n- **Global Host Blur Kill-Switch**: Sets `--dsh-backdrop-override: none` and removes topbar `mask-image`, eliminating 65+ host `backdrop-filter` GPU readback passes (cutting IME GPU p99 in half from `15ms -> 8ms`).\n- **Lightweight Drawer Compositing**: Strips the full-screen `20px` rounded clip mask + `18px` full-height drop shadow on `[data-phone-stage][data-phone-stage-active=\"left\"]`, flattens decorative shadows during active glides, and defers non-visual DOM/localStorage scans past drawer frame 1 (drawer p99 `61ms -> 28ms`, **2.2× faster than vanilla WebView**).\n- **Zero-Reflow IME & Canvas**: Replaces `<style>.textContent` rewrites with diffed `root.style.setProperty`, scopes IME vars off `:root`, swaps `container-type: size` for `@media (max-height)`, locks Mist canvas to `background-size: 100% 100lvh`, and pauses background SVG animations during drawer glides.\n- **Verified**: All **17/17** automated Playwright regression suites passing.",
-          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.1.0"
         }
       ]
     }
