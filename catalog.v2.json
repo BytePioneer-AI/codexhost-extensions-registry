@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T09:17:51.392Z",
+  "generatedAt": "2026-12-29T09:23:36.549Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -965,7 +965,7 @@
       "author": "HanMo-max",
       "repository": "https://github.com/HanMo-max/claude-effort-slider",
       "stars": 5,
-      "downloads": 86,
+      "downloads": 87,
       "categories": [
         "interface",
         "appearance"
@@ -3787,7 +3787,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 10,
-      "downloads": 81,
+      "downloads": 82,
       "categories": [
         "workflow"
       ],
@@ -4476,7 +4476,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 6,
-      "downloads": 73,
+      "downloads": 74,
       "categories": [
         "interface"
       ],
@@ -4624,7 +4624,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27235,
+      "downloads": 27240,
       "categories": [
         "interface",
         "workflow"
