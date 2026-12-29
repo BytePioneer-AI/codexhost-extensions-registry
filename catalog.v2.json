@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T16:47:12.802Z",
+  "generatedAt": "2026-12-29T16:56:05.284Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3283,8 +3283,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 21,
-      "downloads": 817,
+      "stars": 22,
+      "downloads": 818,
       "categories": [
         "interface"
       ],
@@ -4966,8 +4966,8 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 27,
-      "downloads": 1307,
+      "stars": 28,
+      "downloads": 1308,
       "categories": [
         "workflow",
         "tools"
