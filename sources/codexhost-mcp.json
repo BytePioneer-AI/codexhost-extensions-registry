@@ -1,0 +1,6 @@
+{
+  "id": "codexhost-mcp",
+  "repository": "https://github.com/Tonystarkw12/codexhost-mcp-bridge",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
