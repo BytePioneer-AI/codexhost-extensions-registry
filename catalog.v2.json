@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T23:02:14.301Z",
+  "generatedAt": "2026-12-29T23:07:16.088Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4627,7 +4627,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27964,
+      "downloads": 28008,
       "categories": [
         "interface",
         "workflow"
@@ -4836,6 +4836,7 @@
       "author": "TabFold",
       "repository": "https://github.com/jolchmo/TabFold",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "appearance",
         "interface"
