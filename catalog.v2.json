@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T13:26:56.603Z",
+  "generatedAt": "2026-12-29T13:32:37.947Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1117,7 +1117,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 4,
-      "downloads": 72,
+      "downloads": 75,
       "categories": [
         "appearance",
         "interface"
@@ -3139,7 +3139,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 25,
-      "downloads": 1174,
+      "downloads": 1175,
       "categories": [
         "integrations",
         "tools",
