@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T05:57:23.615Z",
+  "generatedAt": "2026-12-29T06:02:24.573Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1041,7 +1041,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 27,
-      "downloads": 651,
+      "downloads": 652,
       "categories": [
         "appearance",
         "interface"
@@ -2370,7 +2370,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 266,
+      "downloads": 267,
       "categories": [
         "workflow",
         "tools"
@@ -2448,7 +2448,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 46,
-      "downloads": 1290,
+      "downloads": 1291,
       "categories": [
         "workflow",
         "tools",
@@ -3489,18 +3489,18 @@
     },
     {
       "id": "phone-tweaks",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "name": {
         "en": "Phone Tweaks",
         "zh-CN": "手机版优化"
       },
       "description": {
-        "en": "Mobile usability pack: compact sidebar rows, icon-only drawer logo row, hide the context-usage pill and the computer-switcher row, and long-press the header title for the session menu. Session-list auto-expand also works on desktop. Everything else is inactive in desktop browsers.",
-        "zh-CN": "移动端体验优化集合：侧边栏紧凑列表、抽屉 logo 行 icon 控件、隐藏上下文用量胶囊与远程电脑切换器入口、长按对话窗顶栏标题打开当前会话菜单。会话列表自动展开在桌面浏览器也生效。其余功能桌面不生效。"
+        "en": "Mobile usability pack: compact sidebar rows, icon-only drawer logo row, hide the context-usage pill, the computer-switcher row and the footer account row, and long-press the header title for the session menu. Session-list auto-expand also works on desktop. Everything else is inactive in desktop browsers.",
+        "zh-CN": "移动端体验优化集合：侧边栏紧凑列表、抽屉 logo 行 icon 控件、隐藏上下文用量胶囊、远程电脑切换器与底部账户行、长按对话窗顶栏标题打开当前会话菜单。会话列表自动展开在桌面浏览器也生效。其余功能桌面不生效。"
       },
       "details": {
-        "en": "# Phone Tweaks\n\nA usability pack. Everything stays inactive in desktop browsers except auto-expand, which also works there: no style injection, DOM observers, or gestures for the mobile-only features.\n\n- **Drawer logo row**: icon-only panel, settings and drawer-toggle controls.\n- **Compact sidebar rows**: denser session lists.\n- **Auto-expand session lists**: reveal every loaded session (mobile and desktop).\n- **Full-width composer**: stretch the input card edge-to-edge and remove its corners.\n- **Hide context pill**: remove the composer's context-usage ring.\n- **Hide computer switcher**: remove the drawer footer's remote-machine entry row (penguin badge + host name + chevron).\n- **Session menu**: long-press the conversation header title.\n\nEach feature has its own settings switch. No app code is patched.",
-        "zh-CN": "# 手机版优化\n\n移动端体验优化集合，会话列表自动展开在桌面浏览器也生效。桌面端其余功能完全禁用：不注入样式、不监听 DOM、不安装手势。\n\n- **抽屉 logo 行**：面板、设置和收起抽屉改为 icon 控件。\n- **紧凑侧边栏**：同屏显示更多会话。\n- **自动展开列表**：显示所有已加载会话（手机和桌面）。\n- **输入框贯通**：输入框卡片左右贴边并去除圆角。\n- **隐藏用量胶囊**：隐藏输入框上方的上下文占用圆环。\n- **隐藏远程电脑切换器**：去掉抽屉底部的远程机入口行（企鹅徽标 + 主机名 + 上下箭头）。\n- **会话菜单**：长按对话窗顶栏标题打开。\n\n每个功能有独立设置开关，不修改应用代码。"
+        "en": "# Phone Tweaks\n\nA usability pack. Everything stays inactive in desktop browsers except auto-expand, which also works there: no style injection, DOM observers, or gestures for the mobile-only features.\n\n- **Drawer logo row**: icon-only panel, settings and drawer-toggle controls.\n- **Compact sidebar rows**: denser session lists.\n- **Auto-expand session lists**: reveal every loaded session (mobile and desktop).\n- **Full-width composer**: stretch the input card edge-to-edge and remove its corners.\n- **Hide context pill**: remove the composer's context-usage ring.\n- **Hide computer switcher**: remove the drawer footer's remote-machine entry row (penguin badge + host name + chevron).\n- **Hide footer account row**: remove the drawer footer's bottom strip (account avatar + remote-access button); keep logoControls on or the phone has no settings entry.\n- **Session menu**: long-press the conversation header title.\n\nEach feature has its own settings switch. No app code is patched.",
+        "zh-CN": "# 手机版优化\n\n移动端体验优化集合，会话列表自动展开在桌面浏览器也生效。桌面端其余功能完全禁用：不注入样式、不监听 DOM、不安装手势。\n\n- **抽屉 logo 行**：面板、设置和收起抽屉改为 icon 控件。\n- **紧凑侧边栏**：同屏显示更多会话。\n- **自动展开列表**：显示所有已加载会话（手机和桌面）。\n- **输入框贯通**：输入框卡片左右贴边并去除圆角。\n- **隐藏用量胶囊**：隐藏输入框上方的上下文占用圆环。\n- **隐藏远程电脑切换器**：去掉抽屉底部的远程机入口行（企鹅徽标 + 主机名 + 上下箭头）。\n- **隐藏底部账户行**：去掉抽屉底部的账户条（账户头像 + 远程访问按钮）；建议同时开启 logo 行控件，否则手机端没有设置入口。\n- **会话菜单**：长按对话窗顶栏标题打开。\n\n每个功能有独立设置开关，不修改应用代码。"
       },
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
@@ -3510,12 +3510,12 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/a47edec779505be9c5197e9b730c31af34a077b0/assets/icon.png",
-      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v2.3.0/phone-tweaks-2.3.0.zip",
-      "sha256": "6f2f031400e1693f66b999e123410e1c6fbd98d2f367ec048e0429df1b76c83b",
+      "icon": "https://raw.githubusercontent.com/mrytsr/codexhost-phone-tweaks/579da9f69b0ed7200c22db31426eea8c0cfc9c4d/assets/icon.png",
+      "downloadUrl": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/download/v2.4.0/phone-tweaks-2.4.0.zip",
+      "sha256": "90d93ce7b7cb01f3615df502d4c507ff258031f35a5488d931b959034ce48328",
       "slots": [],
       "publishedAt": "2026-12-09T19:47:52Z",
-      "updatedAt": "2026-12-29T05:00:23Z",
+      "updatedAt": "2026-12-29T06:01:13Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -3524,6 +3524,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "2.4.0",
+          "publishedAt": "2026-12-29T06:01:13Z",
+          "notes": "在 CodexHost 插件市场搜索「手机版优化」或「Phone Tweaks」即可安装或更新（市场同步请见下方说明）。手动安装请下载下方的 `phone-tweaks-2.4.0.zip`。\n\n## 新增\n\n- **隐藏底部账户行**（`hideAccountRow`，默认开）：隐藏抽屉底部的账户条（账户头像 + 远程访问按钮，0.66 的 footArea 整条）。开启后手机端设置入口只剩 logo 行的齿轮，**建议保持「logo 行 icon 控件」开启**。\n\n> 注：插件中心暂时可能仍显示 2.2.0——市场索引已把本插件冻结在旧版本（见 [PR #209](https://github.com/BytePioneer-AI/codexhost-extensions-registry/pull/209)），解冻合并前请手动导入 zip 安装最新版。",
+          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.4.0"
+        },
         {
           "version": "2.3.0",
           "publishedAt": "2026-12-29T05:00:23Z",
@@ -3547,12 +3553,6 @@
           "publishedAt": "2026-12-15T16:40:12Z",
           "notes": "## 修复\n\n- 修复关闭 `composerFullBleed` 后，已排队的下一帧校准回调仍会把贯通样式写回的问题。\n- 现在关闭开关后输入框贯通会完全恢复默认样式。",
           "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.1.4"
-        },
-        {
-          "version": "2.1.3",
-          "publishedAt": "2026-12-15T13:09:04Z",
-          "notes": "## 修复\n\n- `hideContextPill`（隐藏上下文用量胶囊）现在完整接入插件设置。\n- `composerFullBleed`（输入框左右贯通）现在完整接入插件设置。\n- 关闭开关时立即移除对应样式和运行时校准监听；重新开启时恢复。\n- 保持整个插件仅移动端生效。",
-          "url": "https://github.com/mrytsr/codexhost-phone-tweaks/releases/tag/v2.1.3"
         }
       ]
     },
@@ -4294,7 +4294,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 1,
-      "downloads": 14,
+      "downloads": 15,
       "categories": [
         "appearance",
         "interface"
@@ -4495,7 +4495,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 26931,
+      "downloads": 26936,
       "categories": [
         "interface",
         "workflow"
@@ -4694,7 +4694,7 @@
     },
     {
       "id": "task-chimes",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "name": {
         "en": "Task Chimes",
         "zh-CN": "任务提示音"
@@ -4704,8 +4704,8 @@
         "zh-CN": "任务完成、失败、等审批或等你回答时，电脑会响起不同的提示音。可以只听主会话，也能单独给子任务留一声失败提醒。"
       },
       "details": {
-        "en": "## Hear when a task needs you\nMinimize CodexHost on Windows or macOS. A rising pair of notes signals completion, a falling pair signals failure. Approvals and questions have their own sounds.\n\n## Pick the chats and events\nChoose Main chats only to mute subtasks, native subagents and unidentified tasks. Want to hear subtask failures? Enable CodexHost subtasks, expand the row and select Failed. Global event switches apply to all groups.\n\n## Find the chat that rang\nGroup simultaneous alerts into one sound. Open Latest alert to see each task and review up to five batches. Hide chat titles when screen sharing. Previews leave this history intact.\n\n## Choose your sound\nTry Clear or Soft, import a WAV up to three seconds long or set quiet hours. Notifications play on the host computer even when you open settings on a phone.\n\nThe host may omit native subagent labels. New installs mute unidentified events, which can also silence a main chat. The extension reads no conversation content and leaves system volume unchanged.",
-        "zh-CN": "## 让声音告诉你什么时候回来\n在 Windows 或 Mac 上把 CodexHost 窗口最小化，任务结束或需要你操作时，主机仍能播放提示音。完成是向上的两声，失败是向下的两声。审批和提问也各有自己的声音。\n\n## 只听你关心的任务\n点「只提醒主会话」，子任务、原生子智能体和归属不明的任务就都静音了。想知道子任务有没有失败？打开「CodexHost 子任务」，展开这一行，只勾「运行失败」。在「什么时候响」里关掉的事件，对所有任务都静音。\n\n## 刚才是哪条会话响了？\n同时结束的任务可以合成一声。展开「最近提醒」能看到同一批的任务，也能回看最近 5 批。共享屏幕时可以隐藏标题。试听不会覆盖记录。\n\n## 声音和勿扰\n试听清透或柔和两套声音，也可以导入一段最长 3 秒的 WAV。设置跨夜勿扰后，早上不会补响。用手机打开设置时，声音仍从运行 CodexHost 的电脑播放。\n\n宿主可能没有提供完整的子智能体标记。新安装默认跳过归属不明的任务，因此也可能漏掉主会话。插件不读取对话正文，不修改系统音量。"
+        "en": "## Hear when a task needs you\nMinimize CodexHost on Windows or macOS. A rising pair of notes signals completion, a falling pair signals failure. Approvals and questions have their own sounds.\n\n## Pick the chats and events\nChoose Main chats only to mute subtasks, native subagents and unidentified tasks. Want to hear subtask failures? Enable CodexHost subtasks, expand the row and select Failed. Global event switches apply to all groups.\n\n## Find the chat that rang\nGroup simultaneous alerts into one sound. Open Latest alert to see each task and review up to five batches. Hide chat titles when screen sharing. Previews leave this history intact.\n\n## Choose your sound\nTry Clear or Soft, import a WAV up to three seconds long or set quiet hours. Notifications play on the host computer even when you open settings on a phone.\n\nThe host may omit native subagent labels. New installs mute unidentified events, which can also silence a main chat. Identity checks can wait briefly for late activity metadata before playing. The extension reads no conversation content and leaves system volume unchanged.",
+        "zh-CN": "## 让声音告诉你什么时候回来\n在 Windows 或 Mac 上把 CodexHost 窗口最小化，任务结束或需要你操作时，主机仍能播放提示音。完成是向上的两声，失败是向下的两声。审批和提问也各有自己的声音。\n\n## 只听你关心的任务\n点「只提醒主会话」，子任务、原生子智能体和归属不明的任务就都静音了。想知道子任务有没有失败？打开「CodexHost 子任务」，展开这一行，只勾「运行失败」。在「什么时候响」里关掉的事件，对所有任务都静音。\n\n## 刚才是哪条会话响了？\n同时结束的任务可以合成一声。展开「最近提醒」能看到同一批的任务，也能回看最近 5 批。共享屏幕时可以隐藏标题。试听不会覆盖记录。\n\n## 声音和勿扰\n试听清透或柔和两套声音，也可以导入一段最长 3 秒的 WAV。设置跨夜勿扰后，早上不会补响。用手机打开设置时，声音仍从运行 CodexHost 的电脑播放。\n\n宿主可能没有提供完整的子智能体标记。新安装默认跳过归属不明的任务，因此也可能漏掉主会话。身份信息稍晚到达时会短暂等待并重新核对。插件不读取对话正文，不修改系统音量。"
       },
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
@@ -4716,18 +4716,18 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.0/icon.png",
+      "icon": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.1/icon.png",
       "screenshots": [
-        "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.0/task-chimes-main.png",
-        "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.0/task-chimes-events.png",
-        "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.0/task-chimes-batch.png",
-        "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.0/task-chimes-mobile.png"
+        "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.1/task-chimes-main.png",
+        "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.1/task-chimes-events.png",
+        "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.1/task-chimes-batch.png",
+        "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.1/task-chimes-mobile.png"
       ],
-      "downloadUrl": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.0/task-chimes-0.6.0.zip",
-      "sha256": "8be9adb6073c59d4a8dab7c83511fe8d329ebfa7e2da8b5ca67d70ee322944f3",
+      "downloadUrl": "https://github.com/paiwoo/codexhost-task-chimes/releases/download/v0.6.1/task-chimes-0.6.1.zip",
+      "sha256": "4ad3df9e9545ba92b81c5816cad60cd496cb2a9543412253025f794bcfd7fa10",
       "slots": [],
       "publishedAt": "2026-12-14T20:14:47Z",
-      "updatedAt": "2026-12-19T09:26:35Z",
+      "updatedAt": "2026-12-29T06:01:22Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -4740,6 +4740,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.6.1",
+          "publishedAt": "2026-12-29T06:01:22Z",
+          "notes": "## Task Chimes 0.6.1 · 任务提示音\n\nThis release fixes a race where a newly created main chat could be consumed before its identity or thread tree arrived. The extension now holds unresolved activity briefly, re-checks identity and tree metadata, verifies the alert is still present immediately before playback, and keeps delegated tasks and native subagents silent according to the selected filters.\n\nIt also adds a privacy-preserving in-memory diagnostic view for the latest 12 alerts. It distinguishes received, filtered, queued, withdrawn, player success and player failure without storing conversation IDs, titles or content.\n\nValidated locally with node --test tests/*.test.mjs (64 passed, 0 failed) and python scripts/package.py. The ZIP SHA-256 is 4ad3df9e9545ba92b81c5816cad60cd496cb2a9543412253025f794bcfd7fa10.\n\n### 任务提示音 0.6.1\n\n- 修复身份或会话树稍晚到达导致主会话漏响的竞态。\n- 播放前再次确认提醒仍存在，委派子任务和原生子智能体继续按设置静音。\n- 增加最近 12 条提醒的内存诊断，不保存会话 ID、标题或正文。\n- 本地测试 64 项全部通过，打包通过.",
+          "url": "https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.6.1"
+        },
         {
           "version": "0.6.0",
           "publishedAt": "2026-12-19T09:26:35Z",
@@ -4763,12 +4769,6 @@
           "publishedAt": "2026-12-14T20:14:47Z",
           "notes": "安装包 `task-chimes-0.3.0.zip` 可直接导入 CodexHost，无需解压。\n\nSHA-256  `753eb75217ff20955d8589ed3e901ffd27a634570bf1ef6b429141577332f5a2`",
           "url": "https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.3.0"
-        },
-        {
-          "version": "0.2.0",
-          "publishedAt": "2026-12-14T19:13:09Z",
-          "notes": "CodexHost 跑任务时，你可以把窗口最小化。听到两声快速上行，表示这一轮已经完成。两声同音表示需要审批，三声上行表示等你回答，两声下行表示运行失败。\n\n下载 `task-chimes-0.2.0.zip`，在 CodexHost 的「插件」页面导入。打开「任务提示音」，先调低音量，再点「试听」。声音从运行 CodexHost 的 Windows 电脑播放。\n\n- 默认使用「清透」，戴耳机时可以试试「柔和」。每套都有四种提示音。切换风格时，已关闭或使用自定义声音的提醒保持原样。\n- 每种提醒都能单独试听或关闭。导入一段 3 秒以内的 PCM WAV 后，可以指定哪些提醒使用它。\n- 智能模式会跳过已识别的子会话完成音，保留失败、审批和提问提醒。支持合并同批提醒和定时勿扰。\n- 可与宠物伙伴一起用。隐藏宠物后，声音提醒仍可工作。\n\n从 0.1.0 更新后，旧版内置音效改用「清透」，保留音量、勿扰设置、已关闭的提醒和自定义音频。\n\n本版面向 Windows 主机，需支持 `ctx.activity.read()`。后台通过系统自带的 Windows PowerShell 和 .NET SoundPlayer 播放音频。首次启动跳过已有通知，未获取会话树时也可能听到子会话完成音。\n\n## English\n\nTask Chimes plays a different sound for completions, approval requests, questions and failures, even when CodexHost is minimized. Import `task-chimes-0.2.0.zip` from Plugins, open Task Chimes and preview a sound at low volume. Audio plays on the Windows host. Pet Companion is optional.\n\nChoose Clear or Soft. Each style includes four sounds. You can mute individual events or assign a short PCM WAV. Switching styles preserves muted and custom alerts. On upgrade, legacy built-in sounds switch to Clear. Smart mode skips completions from known child threads. Quiet hours and grouped alerts are available.\n\nThe host must support `ctx.activity.read()`. Playback uses Windows PowerShell and .NET SoundPlayer. Startup skips historical alerts. If the thread tree is unavailable, child completions may still play.\n\n## SHA-256\n\n`a7c6741f64ee120bce23c104f4d90d74f19af259ac2c2d13a8af7520b3f46578`  `task-chimes-0.2.0.zip`",
-          "url": "https://github.com/paiwoo/codexhost-task-chimes/releases/tag/v0.2.0"
         }
       ]
     },
