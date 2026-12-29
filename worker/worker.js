@@ -1550,13 +1550,20 @@ export default {
       }
     }
 
+function resolveRelayAdminUrl(env) {
+  const raw = typeof env?.RELAY_ADMIN_URL === "string" ? env.RELAY_ADMIN_URL.trim() : "";
+  if (!raw || !/^https:\/\/[^\s"'<>]+$/i.test(raw)) return "";
+  return raw;
+}
+
     if (pathname === "/dashboard" || pathname === "/dashboard/") {
       if (method !== "GET") return json({ error: "Method not allowed" }, 405);
       const configured = Boolean(env.DASHBOARD_TOKEN?.trim());
       const authenticated = configured
         ? await isDashboardAuthenticated(request, env.DASHBOARD_TOKEN)
         : false;
-      return new Response(renderDashboardHtml({ authenticated, configured }), {
+      const relayAdminUrl = authenticated ? resolveRelayAdminUrl(env) : "";
+      return new Response(renderDashboardHtml({ authenticated, configured, relayAdminUrl }), {
         status: 200,
         headers: {
           "Content-Type": "text/html; charset=utf-8",
@@ -1577,7 +1584,7 @@ export default {
         return json({ error: "Unauthorized" }, 401, { "Cache-Control": "no-store" });
       }
       const cookie = await createDashboardSessionCookie(secret, url.protocol === "https:");
-      return json({ ok: true }, 200, {
+      return json({ ok: true, relayAdminUrl: resolveRelayAdminUrl(env) }, 200, {
         "Cache-Control": "no-store",
         "Set-Cookie": cookie,
       });

@@ -1,6 +1,7 @@
 // Self-contained HTML/CSS/JS analytics dashboard for CodexHost (served at GET /dashboard).
 
-export function renderDashboardHtml({ authenticated, configured }) {
+export function renderDashboardHtml({ authenticated, configured, relayAdminUrl = "" }) {
+  const safeRelayAdminUrl = authenticated && typeof relayAdminUrl === "string" ? relayAdminUrl : "";
   return `<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -374,7 +375,7 @@ export function renderDashboardHtml({ authenticated, configured }) {
 <body>
   <div id="app"></div>
   <script>
-    const BOOT = ${JSON.stringify({ authenticated, configured })};
+    const BOOT = ${JSON.stringify({ authenticated, configured, relayAdminUrl: safeRelayAdminUrl }).replace(/</g, "\\u003c")};
     const CHANNEL_LABELS = {
       "official-relay": "官方加密中转 (relay.chost.dev)",
       "self-hosted-relay": "自建加密中转",
@@ -440,6 +441,7 @@ export function renderDashboardHtml({ authenticated, configured }) {
     let state = {
       authenticated: BOOT.authenticated,
       configured: BOOT.configured,
+      relayAdminUrl: BOOT.relayAdminUrl || "",
       days: 30,
       data: null,
       loading: false,
@@ -1222,12 +1224,14 @@ export function renderDashboardHtml({ authenticated, configured }) {
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ token }),
           });
+          const data = await res.json().catch(() => ({}));
           if (!res.ok) {
             state.error = "Token 无效，请重试";
             render();
             return;
           }
           state.authenticated = true;
+          state.relayAdminUrl = typeof data.relayAdminUrl === "string" ? data.relayAdminUrl : "";
           await loadData();
         });
       }
@@ -1286,6 +1290,7 @@ export function renderDashboardHtml({ authenticated, configured }) {
                   <a href="https://account.chost.dev/admin" rel="noopener"><i class="sw-ico" aria-hidden="true">👥</i>用户管理</a>
                   <a href="https://account.chost.dev/admin#artifacts" rel="noopener"><i class="sw-ico" aria-hidden="true">📦</i>产物分享</a>
                   <span class="active" aria-current="page"><i class="sw-ico" aria-hidden="true">📊</i>数据分析</span>
+                  \${state.relayAdminUrl ? '<a href="' + esc(state.relayAdminUrl) + '" target="_blank" rel="noopener noreferrer"><i class="sw-ico" aria-hidden="true">🛰️</i>中转管理</a>' : ""}
                 </nav>
                 <span class="pill">Cloudflare D1 · Zero-ID</span>
                 <span class="pill \${syncOk ? "ok" : "warn"}">\${esc(syncText)}</span>
