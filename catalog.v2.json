@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T02:07:08.121Z",
+  "generatedAt": "2026-12-29T02:26:57.972Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -167,7 +167,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
       "stars": 1,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "tools",
         "analytics"
@@ -774,7 +774,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 15,
-      "downloads": 121,
+      "downloads": 122,
       "categories": [
         "tools",
         "workflow"
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 30,
-      "downloads": 1084,
+      "downloads": 1088,
       "categories": [
         "interface",
         "workflow"
@@ -2010,7 +2010,7 @@
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
       "stars": 4,
-      "downloads": 23,
+      "downloads": 24,
       "categories": [
         "tools"
       ],
@@ -2370,7 +2370,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 258,
+      "downloads": 260,
       "categories": [
         "workflow",
         "tools"
@@ -2448,7 +2448,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 45,
-      "downloads": 1263,
+      "downloads": 1266,
       "categories": [
         "workflow",
         "tools",
@@ -2778,7 +2778,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 6,
-      "downloads": 92,
+      "downloads": 93,
       "categories": [
         "tools",
         "integrations"
@@ -3153,7 +3153,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 20,
-      "downloads": 806,
+      "downloads": 807,
       "categories": [
         "interface"
       ],
@@ -3229,8 +3229,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
-      "stars": 9,
-      "downloads": 119,
+      "stars": 10,
+      "downloads": 123,
       "categories": [
         "workflow",
         "tools",
@@ -3658,8 +3658,8 @@
       },
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
-      "stars": 9,
-      "downloads": 77,
+      "stars": 10,
+      "downloads": 79,
       "categories": [
         "workflow"
       ],
@@ -3719,7 +3719,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 21,
-      "downloads": 447,
+      "downloads": 449,
       "categories": [
         "workflow",
         "tools"
@@ -4215,7 +4215,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 18,
-      "downloads": 830,
+      "downloads": 831,
       "categories": [
         "workflow",
         "interface"
@@ -4347,8 +4347,8 @@
       },
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
-      "stars": 5,
-      "downloads": 72,
+      "stars": 6,
+      "downloads": 73,
       "categories": [
         "interface"
       ],
@@ -4413,7 +4413,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 58,
-      "downloads": 11896,
+      "downloads": 11897,
       "categories": [
         "interface",
         "workflow"
@@ -4496,7 +4496,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 26739,
+      "downloads": 26757,
       "categories": [
         "interface",
         "workflow"
