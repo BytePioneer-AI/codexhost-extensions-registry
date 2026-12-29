@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T17:03:38.430Z",
+  "generatedAt": "2026-12-29T17:07:22.981Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1404,7 +1404,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 5,
-      "downloads": 55,
+      "downloads": 56,
       "categories": [
         "interface",
         "workflow",
@@ -3284,7 +3284,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 22,
-      "downloads": 818,
+      "downloads": 819,
       "categories": [
         "interface"
       ],
@@ -4345,7 +4345,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 21,
-      "downloads": 868,
+      "downloads": 869,
       "categories": [
         "workflow",
         "interface"
@@ -4626,7 +4626,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27880,
+      "downloads": 27882,
       "categories": [
         "interface",
         "workflow"
