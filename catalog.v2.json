@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T13:56:59.631Z",
+  "generatedAt": "2026-12-29T14:02:09.925Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -232,7 +232,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 5,
-      "downloads": 39,
+      "downloads": 40,
       "categories": [
         "tools",
         "analytics"
@@ -560,7 +560,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-text-generator",
       "stars": 2,
-      "downloads": 11,
+      "downloads": 12,
       "categories": [
         "tools",
         "workflow"
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 33,
-      "downloads": 1148,
+      "downloads": 1149,
       "categories": [
         "interface",
         "workflow"
@@ -1659,7 +1659,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-dothings",
       "stars": 4,
-      "downloads": 89,
+      "downloads": 90,
       "categories": [
         "workflow",
         "tools"
@@ -2501,7 +2501,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 12,
-      "downloads": 277,
+      "downloads": 278,
       "categories": [
         "workflow",
         "tools"
@@ -2579,7 +2579,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 49,
-      "downloads": 1329,
+      "downloads": 1331,
       "categories": [
         "workflow",
         "tools",
@@ -3789,7 +3789,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 10,
-      "downloads": 86,
+      "downloads": 87,
       "categories": [
         "workflow"
       ],
@@ -4063,7 +4063,7 @@
       "author": "Deky0827",
       "repository": "https://github.com/Deky0827/codexhost-quota-waker",
       "stars": 3,
-      "downloads": 15,
+      "downloads": 16,
       "categories": [
         "tools",
         "workflow"
@@ -4699,7 +4699,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 931,
+      "downloads": 932,
       "categories": [
         "tools",
         "workflow"
