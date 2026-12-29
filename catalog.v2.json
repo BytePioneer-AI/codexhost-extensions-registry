@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T14:02:09.925Z",
+  "generatedAt": "2026-12-29T14:07:33.690Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -232,7 +232,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-api-relay-audit",
       "stars": 5,
-      "downloads": 40,
+      "downloads": 41,
       "categories": [
         "tools",
         "analytics"
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 33,
-      "downloads": 1149,
+      "downloads": 1150,
       "categories": [
         "interface",
         "workflow"
@@ -3438,7 +3438,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/openconnector",
       "stars": 1,
-      "downloads": 6,
+      "downloads": 7,
       "categories": [
         "tools",
         "integrations"
@@ -5266,7 +5266,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 6,
-      "downloads": 100,
+      "downloads": 101,
       "categories": [
         "tools",
         "workflow"
