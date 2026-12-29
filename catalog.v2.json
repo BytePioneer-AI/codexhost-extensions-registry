@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T07:47:35.486Z",
+  "generatedAt": "2026-12-29T07:55:56.387Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 33,
-      "downloads": 1127,
+      "downloads": 1128,
       "categories": [
         "interface",
         "workflow"
@@ -2448,7 +2448,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 47,
-      "downloads": 1303,
+      "downloads": 1305,
       "categories": [
         "workflow",
         "tools",
@@ -3008,7 +3008,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 24,
-      "downloads": 1157,
+      "downloads": 1158,
       "categories": [
         "integrations",
         "tools",
@@ -4214,7 +4214,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 19,
-      "downloads": 849,
+      "downloads": 850,
       "categories": [
         "workflow",
         "interface"
@@ -4412,7 +4412,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 58,
-      "downloads": 11911,
+      "downloads": 11912,
       "categories": [
         "interface",
         "workflow"
@@ -4495,7 +4495,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27061,
+      "downloads": 27077,
       "categories": [
         "interface",
         "workflow"
@@ -4570,7 +4570,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 877,
+      "downloads": 879,
       "categories": [
         "tools",
         "workflow"
@@ -5087,7 +5087,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 4,
-      "downloads": 26,
+      "downloads": 27,
       "categories": [
         "tools",
         "integrations",
