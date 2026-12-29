@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T13:02:04.899Z",
+  "generatedAt": "2026-12-29T13:07:55.171Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4626,7 +4626,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 27625,
+      "downloads": 27626,
       "categories": [
         "interface",
         "workflow"
@@ -5362,7 +5362,7 @@
     },
     {
       "id": "wide-fold-ux",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "name": {
         "en": "Wide Fold UX · DSH Mist Glass",
         "zh-CN": "阔折叠屏原生布局（DSH 雾蓝玻璃）"
@@ -5382,16 +5382,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.4/icon.png",
+      "icon": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.5/icon.png",
       "screenshots": [
-        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.4/screenshot-inner-landscape.jpg",
-        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.4/screenshot-outer-portrait.jpg"
+        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.5/screenshot-inner-landscape.jpg",
+        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.5/screenshot-outer-portrait.jpg"
       ],
-      "downloadUrl": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.4/wide-fold-ux.zip",
-      "sha256": "44adcdffe86d88cc59d8d22048aa4ac317df7955bcb8db42ea5cb072784a7e38",
+      "downloadUrl": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.5/wide-fold-ux.zip",
+      "sha256": "5f12427e40033eb2341edef49a2f213a833546b5a8a9e41ace52a7a4beae71df",
       "slots": [],
       "publishedAt": "2026-12-26T11:41:00Z",
-      "updatedAt": "2026-12-28T19:34:45Z",
+      "updatedAt": "2026-12-29T13:06:34Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -5400,6 +5400,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.5",
+          "publishedAt": "2026-12-29T13:06:34Z",
+          "notes": "## Wide Fold UX v1.1.5 · CodexHost 0.67.0 Compatibility\n\n- **CodexHost 0.67.0 CSS Module Compatibility** (backward-compatible with earlier builds):\n  - Added 0.67.0 hashes across model menu (`_menu_l6n4n_`, `_trigger_l6n4n_`), sidebar (`_sectionHeader_9fvwg_`, `_list_9fvwg_`, `_activitySlot_9fvwg_`, `_searchSlot_9fvwg_`, `_search_9fvwg_`, `_headerActions_9fvwg_`, `_sectionLabel_9fvwg_`, `_fade_9fvwg_`), topbar pills & controls (`_root_qc58f_`, `_pill_qc58f_`, `_iconWrap_17umj_`, `_toggle_1t1e0_`, `_addButton_16qra_`), and portal/composer hero (`_portal_118aq_`, `_hero_ayb7y_`, `_inputDisabled_ayb7y_`, `_composerHero_14or8_`).\n  - Restores unfolded crease-avoiding dual-pane model picker, Mist Glass sidebar & composer surfaces, and swipe exclusion on 0.67.0 menus.\n- **5-Button Sidebar Shortcut Dock**:\n  - Adapted compact width/line-height rules for CodexHost 0.67.0's 5-item shortcut dock so all five entries fit cleanly without wrapping or clipping.\n- **Right Sidebar Float & State Sync**:\n  - Added `contain: none` on `[data-rightbar-col]` when `[data-dockkit-host=\"float\"]` is open so floating tool panes render cleanly.\n  - Tightened `syncToolSizeButton` state synchronization when closing the right sidebar.\n- **Verified**: All 17 Playwright regression suites pass (`layoutCount: 0`, zero `pageerror`), multi-posture/dark-mode visual checks pass, and independent code review passed with zero defects.",
+          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.1.5"
+        },
         {
           "version": "1.1.4",
           "publishedAt": "2026-12-28T19:34:45Z",
@@ -5423,12 +5429,6 @@
           "publishedAt": "2026-12-26T14:13:30Z",
           "notes": "## Wide Fold UX v1.1.0 · DSH Mist Glass\n\n### Visual & UI Overhaul (1:1 aligned with DSH Go Mist Glass)\n- **DSH Mist Glass Visual System** (`mistGlassTheme`, enabled by default) with automatic Light Mist & Dark Deep-Sea Slate calibration across Duo rail, Mist-fade topbar, concentric floating composer, bubbles, code wells, modals, and redesigned sidebar (stadium pill host tabs, pill New Session button, frosted quick dock, compact dashed group badge, Mist selected row, and floating bottom Host card).\n- **6 Low-Chroma OKLCH Accents** (`themeAccent`: **Mist**, **Daiqing**, **Dusk**, **Turquoise**, **Amber**, **Graphite**), switchable in settings or directly from the one-tap color strip inside the quota/metrics popovers.\n- **Refined Iconography**: Unified 20×20 rounded vector icons across the 48 px Duo rail and refreshed 512×512 Mist Glass extension icon (`assets/icon.png`).\n\n### Gesture & Navigation Fixes\n- **Full Left-Half Right-Swipe Support (`phoneLeftFallback`)**: Swiping right anywhere across the left half of the chat on phone screens (including over buttons, tool rows, links, or horizontal scrollers at `scrollLeft === 0`) now smoothly opens the sidebar without dead zones.\n- **Zero Close Snap-Back Jump**: Holds dragged frame coordinates inline before WAAPI handoff on `phoneBody` dismissal so the stage glides shut continuously.\n- **Preserves v1.0.3 Right-Sidebar Flash Guard**: Keeps `pendingRevertClose`, `RIGHT_OPEN_H_SLOP`, and off-screen `[right-dragging]` transform intact.\n\n### 120Hz Mobile GPU & IME Performance (Xiaomi 18 Fold `dumpsys gfxinfo` verified)\n- **Global Host Blur Kill-Switch**: Sets `--dsh-backdrop-override: none` and removes topbar `mask-image`, eliminating 65+ host `backdrop-filter` GPU readback passes (cutting IME GPU p99 in half from `15ms -> 8ms`).\n- **Lightweight Drawer Compositing**: Strips the full-screen `20px` rounded clip mask + `18px` full-height drop shadow on `[data-phone-stage][data-phone-stage-active=\"left\"]`, flattens decorative shadows during active glides, and defers non-visual DOM/localStorage scans past drawer frame 1 (drawer p99 `61ms -> 28ms`, **2.2× faster than vanilla WebView**).\n- **Zero-Reflow IME & Canvas**: Replaces `<style>.textContent` rewrites with diffed `root.style.setProperty`, scopes IME vars off `:root`, swaps `container-type: size` for `@media (max-height)`, locks Mist canvas to `background-size: 100% 100lvh`, and pauses background SVG animations during drawer glides.\n- **Verified**: All **17/17** automated Playwright regression suites passing.",
           "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.1.0"
-        },
-        {
-          "version": "1.0.3",
-          "publishedAt": "2026-12-26T11:41:00Z",
-          "notes": "## Wide Fold UX v1.0.3\n\n- Fixed right-sidebar flashing after repeated left/right swipes or light leftward brushes:\n  - Fixed `[right-dragging]` base CSS transform from `translate3d(0,0,0)` to off-screen `translate3d(100%,0,0)`.\n  - Added silent async revert-close guard (`pendingRevertClose` with single-shot `closeSent`) so aborted light swipes never flash open when React commits late.\n  - Raised rightbar-open horizontal slop to 12 px and kept phone-shell `nativeTools` stable until native stage close finishes.",
-          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.0.3"
         }
       ]
     }
