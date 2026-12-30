@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T07:02:38.178Z",
+  "generatedAt": "2026-12-30T07:06:18.159Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -146,6 +146,76 @@
           "publishedAt": "2026-12-12T18:18:56Z",
           "notes": "首个公开版本，适用于 macOS 主机。下载 **account-switchboard.zip**，在 CodexHost 的插件管理页导入并启用。首次使用请点「刷新额度」，添加备用账号后在 Mac 终端独立登录。\n\n- 本机比较 Codex 和 Antigravity 额度，支持单账号刷新、保留线和按顺序推荐。\n- 快捷面板支持输入框下方或窗口右侧入口。日常查看使用缓存，切换前核对双方身份。\n- 已配对设备分别授权，失效的备用登录可以重新授权或移出列表。不会跨设备发送登录文件或重启共享宿主。\n\n安装前请阅读[权限与数据说明](https://github.com/jolchmo/codexhost-ext-switchboard/blob/v0.9.0/SECURITY.md)。本机需要对应的 CLI、文件登录和系统 Python 3，跨设备功能还需要已配对的密钥 SSH 连接。仅在 macOS 上使用 CodexHost Web 和隔离模拟账号测试。\n\n**ZIP SHA-256** `16bdbe1bdd8f94285e80a8f238f1f0d396b035eedc8bfcf687a01f401b6eeae3`\n\nAccount Switchboard for macOS hosts. Import the release ZIP, refresh on demand and confirm each switch. Sign in independently on paired devices. [Setup and limitations](https://github.com/jolchmo/codexhost-ext-switchboard/blob/v0.9.0/README.md).",
           "url": "https://github.com/jolchmo/codexhost-ext-switchboard/releases/tag/v0.9.0"
+        }
+      ]
+    },
+    {
+      "id": "agent-bridge",
+      "version": "1.1.6",
+      "name": {
+        "en": "Agent Bridge",
+        "zh-CN": "Agent Bridge"
+      },
+      "description": {
+        "en": "Connect cloud bots to CodexHost and manage subscriptions, AgentDock and public HTTPS.",
+        "zh-CN": "在 CodexHost 中选择 Dot、Muse 等云端 Bot，管理消息订阅、AgentDock 和公网 HTTPS 连接。"
+      },
+      "details": {
+        "en": "Choose **Sync agents** and restart CodexHost. The extension hosts the MCP bridge and reuses dot-bridge settings.\n\nIf AgentDock is missing, download the official portable build and let the extension manage it. Choose Tailscale Funnel, a Cloudflare quick tunnel, or a named tunnel for public access; update the connector URL in your cloud bots after switching. Remove agent entries before uninstalling. Subscriptions and sessions stay on this computer.",
+        "zh-CN": "在管理页点击 **同步到 Agent 列表**，再重启 CodexHost。扩展在本机托管 MCP 桥接，复用 dot-bridge 配置。\n\n未安装 AgentDock 时可一键下载官方便携版并由插件托管。公网通道可选 Tailscale Funnel、Cloudflare 临时隧道或固定域名，切换后请到云端 Bot 更新连接器地址。卸载前可在管理页移除 Agent 入口，订阅与会话保存在本机。"
+      },
+      "author": "hectorqin",
+      "repository": "https://github.com/hectorqin/codexhost-agent-bridge",
+      "stars": 5,
+      "categories": [
+        "integrations",
+        "tools"
+      ],
+      "trustTier": "community",
+      "downloadUrl": "https://github.com/hectorqin/codexhost-agent-bridge/releases/download/v1.1.6/agent-bridge.zip",
+      "sha256": "2ebd7e2382aaa8dea35cce1879c114bc8ce13943b7d8474eb091d385f23e50be",
+      "slots": [],
+      "publishedAt": "2026-12-30T06:52:59Z",
+      "updatedAt": "2026-12-30T06:52:59Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.1.6",
+          "publishedAt": "2026-12-30T06:52:59Z",
+          "notes": "**Full Changelog**: https://github.com/hectorqin/codexhost-agent-bridge/compare/v1.1.5...v1.1.6",
+          "url": "https://github.com/hectorqin/codexhost-agent-bridge/releases/tag/v1.1.6"
+        },
+        {
+          "version": "1.1.5",
+          "publishedAt": "2026-12-29T03:57:59Z",
+          "notes": "**Full Changelog**: https://github.com/hectorqin/codexhost-agent-bridge/compare/v1.1.4...v1.1.5",
+          "url": "https://github.com/hectorqin/codexhost-agent-bridge/releases/tag/v1.1.5"
+        },
+        {
+          "version": "1.1.4",
+          "publishedAt": "2026-12-28T09:36:46Z",
+          "notes": "**Full Changelog**: https://github.com/hectorqin/codexhost-agent-bridge/compare/v1.1.3...v1.1.4",
+          "url": "https://github.com/hectorqin/codexhost-agent-bridge/releases/tag/v1.1.4"
+        },
+        {
+          "version": "1.1.3",
+          "publishedAt": "2026-12-24T03:30:29Z",
+          "notes": "**Full Changelog**: https://github.com/hectorqin/codexhost-agent-bridge/compare/v1.1.2...v1.1.3",
+          "url": "https://github.com/hectorqin/codexhost-agent-bridge/releases/tag/v1.1.3"
+        },
+        {
+          "version": "1.1.2",
+          "publishedAt": "2026-12-24T03:19:46Z",
+          "notes": "**Full Changelog**: https://github.com/hectorqin/codexhost-agent-bridge/compare/v1.1.1...v1.1.2",
+          "url": "https://github.com/hectorqin/codexhost-agent-bridge/releases/tag/v1.1.2"
         }
       ]
     },
@@ -889,7 +959,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 34,
-      "downloads": 1179,
+      "downloads": 1182,
       "categories": [
         "interface",
         "workflow"
