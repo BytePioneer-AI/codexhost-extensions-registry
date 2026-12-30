@@ -1,0 +1,6 @@
+{
+  "id": "agent-bridge",
+  "repository": "https://github.com/hectorqin/codexhost-agent-bridge",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
