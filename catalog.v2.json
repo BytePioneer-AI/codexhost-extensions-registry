@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T15:13:09.765Z",
+  "generatedAt": "2026-12-30T15:17:05.659Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1167,7 +1167,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 27,
-      "downloads": 671,
+      "downloads": 672,
       "categories": [
         "appearance",
         "interface"
@@ -2707,7 +2707,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 50,
-      "downloads": 1393,
+      "downloads": 1394,
       "categories": [
         "workflow",
         "tools",
