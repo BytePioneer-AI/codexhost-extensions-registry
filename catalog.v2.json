@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T02:22:13.198Z",
+  "generatedAt": "2026-12-30T02:27:28.965Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1456,6 +1456,7 @@
       "author": "Tonystarkw12",
       "repository": "https://github.com/Tonystarkw12/codexhost-mcp-bridge",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "integrations",
         "tools",
@@ -2319,7 +2320,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
       "stars": 3,
-      "downloads": 47,
+      "downloads": 48,
       "categories": [
         "analytics",
         "interface"
@@ -4882,7 +4883,7 @@
       "author": "TabFold",
       "repository": "https://github.com/jolchmo/TabFold",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "appearance",
         "interface"
