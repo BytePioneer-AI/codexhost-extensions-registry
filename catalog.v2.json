@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T14:53:02.828Z",
+  "generatedAt": "2026-12-30T14:57:08.548Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1167,7 +1167,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 27,
-      "downloads": 670,
+      "downloads": 671,
       "categories": [
         "appearance",
         "interface"
@@ -3459,7 +3459,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 852,
+      "downloads": 853,
       "categories": [
         "interface"
       ],
