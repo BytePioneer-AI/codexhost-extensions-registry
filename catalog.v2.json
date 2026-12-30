@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T00:48:10.121Z",
+  "generatedAt": "2026-12-30T00:57:29.283Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1404,7 +1404,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 5,
-      "downloads": 56,
+      "downloads": 57,
       "categories": [
         "interface",
         "workflow",
@@ -2580,7 +2580,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 49,
-      "downloads": 1347,
+      "downloads": 1348,
       "categories": [
         "workflow",
         "tools",
@@ -4544,7 +4544,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 61,
-      "downloads": 11948,
+      "downloads": 11949,
       "categories": [
         "interface",
         "workflow"
@@ -4627,7 +4627,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28049,
+      "downloads": 28057,
       "categories": [
         "interface",
         "workflow"
