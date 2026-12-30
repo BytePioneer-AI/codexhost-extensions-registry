@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T14:47:28.437Z",
+  "generatedAt": "2026-12-30T14:53:02.828Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -960,7 +960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 35,
-      "downloads": 1228,
+      "downloads": 1229,
       "categories": [
         "interface",
         "workflow"
