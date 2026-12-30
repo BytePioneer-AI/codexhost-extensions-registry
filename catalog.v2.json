@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T18:37:03.815Z",
+  "generatedAt": "2026-12-30T18:46:08.175Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4606,7 +4606,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 4,
-      "downloads": 22,
+      "downloads": 23,
       "categories": [
         "appearance",
         "interface"
@@ -4880,7 +4880,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 39,
-      "downloads": 1009,
+      "downloads": 1010,
       "categories": [
         "tools",
         "workflow"
