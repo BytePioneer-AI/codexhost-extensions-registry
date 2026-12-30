@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T06:27:37.806Z",
+  "generatedAt": "2026-12-30T06:32:28.416Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1096,7 +1096,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 27,
-      "downloads": 664,
+      "downloads": 665,
       "categories": [
         "appearance",
         "interface"
@@ -3814,7 +3814,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 17,
-      "downloads": 408,
+      "downloads": 410,
       "categories": [
         "appearance",
         "interface",
@@ -4652,7 +4652,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 62,
-      "downloads": 11972,
+      "downloads": 11974,
       "categories": [
         "interface",
         "workflow"
@@ -4735,7 +4735,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28324,
+      "downloads": 28332,
       "categories": [
         "interface",
         "workflow"
