@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T08:47:00.567Z",
+  "generatedAt": "2026-12-30T08:57:07.890Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -167,6 +167,7 @@
       "author": "hectorqin",
       "repository": "https://github.com/hectorqin/codexhost-agent-bridge",
       "stars": 5,
+      "downloads": 1,
       "categories": [
         "integrations",
         "tools"
@@ -4805,7 +4806,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28451,
+      "downloads": 28453,
       "categories": [
         "interface",
         "workflow"
