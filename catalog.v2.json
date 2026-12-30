@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T23:32:27.952Z",
+  "generatedAt": "2026-12-30T23:37:37.182Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3267,7 +3267,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 27,
-      "downloads": 1221,
+      "downloads": 1222,
       "categories": [
         "integrations",
         "tools",
@@ -4526,7 +4526,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 23,
-      "downloads": 890,
+      "downloads": 891,
       "categories": [
         "workflow",
         "interface"
