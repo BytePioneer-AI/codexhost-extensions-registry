@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T13:57:22.933Z",
+  "generatedAt": "2026-12-30T14:08:03.280Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -771,7 +771,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 20,
-      "downloads": 996,
+      "downloads": 997,
       "categories": [
         "analytics",
         "interface"
@@ -960,7 +960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 35,
-      "downloads": 1224,
+      "downloads": 1225,
       "categories": [
         "interface",
         "workflow"
@@ -2629,7 +2629,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 14,
-      "downloads": 295,
+      "downloads": 296,
       "categories": [
         "workflow",
         "tools"
@@ -2707,7 +2707,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 50,
-      "downloads": 1392,
+      "downloads": 1393,
       "categories": [
         "workflow",
         "tools",
@@ -3267,7 +3267,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 27,
-      "downloads": 1218,
+      "downloads": 1219,
       "categories": [
         "integrations",
         "tools",
@@ -3459,7 +3459,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 848,
+      "downloads": 850,
       "categories": [
         "interface"
       ],
