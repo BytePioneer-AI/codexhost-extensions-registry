@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T09:42:33.705Z",
+  "generatedAt": "2026-12-30T09:47:25.466Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -167,7 +167,7 @@
       "author": "hectorqin",
       "repository": "https://github.com/hectorqin/codexhost-agent-bridge",
       "stars": 5,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "integrations",
         "tools"
@@ -960,7 +960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 35,
-      "downloads": 1210,
+      "downloads": 1213,
       "categories": [
         "interface",
         "workflow"
@@ -3660,8 +3660,8 @@
       },
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
-      "stars": 6,
-      "downloads": 143,
+      "stars": 7,
+      "downloads": 144,
       "categories": [
         "appearance",
         "workflow",
@@ -3885,7 +3885,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 17,
-      "downloads": 412,
+      "downloads": 413,
       "categories": [
         "appearance",
         "interface",
@@ -4605,7 +4605,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 4,
-      "downloads": 20,
+      "downloads": 21,
       "categories": [
         "appearance",
         "interface"
@@ -4806,7 +4806,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 34,
-      "downloads": 28508,
+      "downloads": 28514,
       "categories": [
         "interface",
         "workflow"
