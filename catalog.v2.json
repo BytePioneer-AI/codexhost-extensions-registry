@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T04:51:52.730Z",
+  "generatedAt": "2026-12-30T04:58:10.547Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1171,7 +1171,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 5,
-      "downloads": 85,
+      "downloads": 86,
       "categories": [
         "appearance",
         "interface"
@@ -4453,7 +4453,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 22,
-      "downloads": 881,
+      "downloads": 882,
       "categories": [
         "workflow",
         "interface"
@@ -4651,7 +4651,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 61,
-      "downloads": 11964,
+      "downloads": 11965,
       "categories": [
         "interface",
         "workflow"
@@ -4807,7 +4807,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 976,
+      "downloads": 977,
       "categories": [
         "tools",
         "workflow"
