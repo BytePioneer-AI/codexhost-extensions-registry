@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T02:33:02.782Z",
+  "generatedAt": "2026-12-30T02:36:55.932Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2503,7 +2503,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 13,
-      "downloads": 285,
+      "downloads": 286,
       "categories": [
         "workflow",
         "tools"
@@ -2581,7 +2581,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 49,
-      "downloads": 1354,
+      "downloads": 1355,
       "categories": [
         "workflow",
         "tools",
@@ -3141,7 +3141,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 25,
-      "downloads": 1190,
+      "downloads": 1191,
       "categories": [
         "integrations",
         "tools",
@@ -4591,7 +4591,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 61,
-      "downloads": 11956,
+      "downloads": 11957,
       "categories": [
         "interface",
         "workflow"
@@ -4674,7 +4674,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28134,
+      "downloads": 28135,
       "categories": [
         "interface",
         "workflow"
@@ -4747,7 +4747,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 964,
+      "downloads": 966,
       "categories": [
         "tools",
         "workflow"
@@ -5412,7 +5412,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 39,
+      "downloads": 40,
       "categories": [
         "appearance",
         "interface"
