@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T15:57:33.099Z",
+  "generatedAt": "2026-12-30T16:12:40.190Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1243,7 +1243,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 5,
-      "downloads": 94,
+      "downloads": 95,
       "categories": [
         "appearance",
         "interface"
