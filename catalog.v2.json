@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T13:42:06.298Z",
+  "generatedAt": "2026-12-30T13:52:43.221Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1243,7 +1243,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 5,
-      "downloads": 93,
+      "downloads": 94,
       "categories": [
         "appearance",
         "interface"
@@ -1530,7 +1530,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 7,
-      "downloads": 71,
+      "downloads": 72,
       "categories": [
         "interface",
         "workflow",
@@ -3267,7 +3267,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 27,
-      "downloads": 1217,
+      "downloads": 1218,
       "categories": [
         "integrations",
         "tools",
@@ -4302,7 +4302,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 77,
+      "downloads": 78,
       "categories": [
         "workflow"
       ],
@@ -4724,7 +4724,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 63,
-      "downloads": 11997,
+      "downloads": 11998,
       "categories": [
         "interface",
         "workflow"
@@ -4880,7 +4880,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 38,
-      "downloads": 1004,
+      "downloads": 1005,
       "categories": [
         "tools",
         "workflow"
@@ -5446,7 +5446,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 4,
-      "downloads": 31,
+      "downloads": 32,
       "categories": [
         "tools",
         "integrations",
