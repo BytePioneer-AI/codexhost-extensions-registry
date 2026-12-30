@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T12:27:32.143Z",
+  "generatedAt": "2026-12-30T12:32:47.831Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3267,7 +3267,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 27,
-      "downloads": 1215,
+      "downloads": 1216,
       "categories": [
         "integrations",
         "tools",
@@ -3459,7 +3459,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 834,
+      "downloads": 835,
       "categories": [
         "interface"
       ],
@@ -4724,7 +4724,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 63,
-      "downloads": 11995,
+      "downloads": 11996,
       "categories": [
         "interface",
         "workflow"
