@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T16:47:31.950Z",
+  "generatedAt": "2026-12-30T16:52:13.873Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -960,7 +960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 35,
-      "downloads": 1235,
+      "downloads": 1236,
       "categories": [
         "interface",
         "workflow"
@@ -3886,7 +3886,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 17,
-      "downloads": 413,
+      "downloads": 414,
       "categories": [
         "appearance",
         "interface",
@@ -3970,7 +3970,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 11,
-      "downloads": 109,
+      "downloads": 110,
       "categories": [
         "workflow"
       ],
