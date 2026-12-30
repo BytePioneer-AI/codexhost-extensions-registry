@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T10:42:09.091Z",
+  "generatedAt": "2026-12-30T10:47:50.818Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -770,7 +770,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 19,
+      "stars": 20,
       "downloads": 995,
       "categories": [
         "analytics",
@@ -1529,7 +1529,7 @@
       },
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
-      "stars": 6,
+      "stars": 7,
       "downloads": 67,
       "categories": [
         "interface",
@@ -2214,7 +2214,7 @@
       },
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
-      "stars": 4,
+      "stars": 5,
       "downloads": 28,
       "categories": [
         "tools"
@@ -2628,7 +2628,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
-      "stars": 13,
+      "stars": 14,
       "downloads": 293,
       "categories": [
         "workflow",
@@ -5148,7 +5148,7 @@
       },
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
-      "stars": 28,
+      "stars": 29,
       "downloads": 1314,
       "categories": [
         "workflow",
