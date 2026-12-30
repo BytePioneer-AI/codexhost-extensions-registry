@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T02:07:22.462Z",
+  "generatedAt": "2026-12-30T02:12:54.090Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4673,7 +4673,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28106,
+      "downloads": 28124,
       "categories": [
         "interface",
         "workflow"
@@ -4746,7 +4746,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 962,
+      "downloads": 963,
       "categories": [
         "tools",
         "workflow"
@@ -5237,7 +5237,6 @@
       },
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
-      "stars": 6,
       "downloads": 244,
       "categories": [
         "appearance",
@@ -5311,7 +5310,6 @@
       },
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
-      "stars": 4,
       "downloads": 30,
       "categories": [
         "tools",
@@ -5361,7 +5359,6 @@
       },
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
-      "stars": 6,
       "downloads": 101,
       "categories": [
         "tools",
@@ -5410,7 +5407,6 @@
       },
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
-      "stars": 0,
       "downloads": 39,
       "categories": [
         "appearance",
