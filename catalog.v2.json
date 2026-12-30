@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T02:52:36.074Z",
+  "generatedAt": "2026-12-30T02:57:37.313Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1117,7 +1117,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 5,
-      "downloads": 83,
+      "downloads": 85,
       "categories": [
         "appearance",
         "interface"
@@ -1404,7 +1404,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 5,
-      "downloads": 60,
+      "downloads": 61,
       "categories": [
         "interface",
         "workflow",
@@ -2503,7 +2503,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 13,
-      "downloads": 286,
+      "downloads": 287,
       "categories": [
         "workflow",
         "tools"
@@ -3141,7 +3141,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 25,
-      "downloads": 1192,
+      "downloads": 1193,
       "categories": [
         "integrations",
         "tools",
@@ -3535,7 +3535,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 6,
-      "downloads": 141,
+      "downloads": 142,
       "categories": [
         "appearance",
         "workflow",
@@ -3616,7 +3616,7 @@
       "author": "Paiven · dooublemai-boop",
       "repository": "https://github.com/paiwoo/codexhost-task-pet",
       "stars": 1,
-      "downloads": 6,
+      "downloads": 7,
       "categories": [
         "appearance",
         "workflow",
@@ -3684,7 +3684,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 71,
+      "downloads": 72,
       "categories": [
         "interface"
       ],
@@ -3837,7 +3837,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 11,
-      "downloads": 98,
+      "downloads": 99,
       "categories": [
         "workflow"
       ],
@@ -4591,7 +4591,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 61,
-      "downloads": 11957,
+      "downloads": 11958,
       "categories": [
         "interface",
         "workflow"
@@ -4674,7 +4674,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28146,
+      "downloads": 28151,
       "categories": [
         "interface",
         "workflow"
@@ -5313,7 +5313,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 4,
-      "downloads": 30,
+      "downloads": 31,
       "categories": [
         "tools",
         "integrations",
