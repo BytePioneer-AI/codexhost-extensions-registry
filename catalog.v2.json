@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T03:32:13.189Z",
+  "generatedAt": "2026-12-30T03:43:01.243Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 34,
-      "downloads": 1172,
+      "downloads": 1173,
       "categories": [
         "interface",
         "workflow"
@@ -2581,7 +2581,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 49,
-      "downloads": 1356,
+      "downloads": 1357,
       "categories": [
         "workflow",
         "tools",
@@ -3600,7 +3600,7 @@
     },
     {
       "id": "pet-companion-focus",
-      "version": "1.2.4",
+      "version": "1.2.8",
       "name": {
         "en": "Task Pet",
         "zh-CN": "任务宠物"
@@ -3623,17 +3623,17 @@
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.4/icon.png",
+      "icon": "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.8/icon.png",
       "screenshots": [
-        "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.4/task-pet-overview.png",
-        "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.4/task-pet-settings.png",
-        "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.4/task-pet-library.png"
+        "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.8/task-pet-overview.png",
+        "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.8/task-pet-settings.png",
+        "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.8/task-pet-library.png"
       ],
-      "downloadUrl": "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.4/pet-companion-focus-1.2.4.zip",
-      "sha256": "b7856e8e303723c5e2f92622e1b257d76bfd527f7d2c565726947d0b5698a496",
+      "downloadUrl": "https://github.com/paiwoo/codexhost-task-pet/releases/download/v1.2.8/pet-companion-focus-1.2.8.zip",
+      "sha256": "c9e340aa66c5119ce53e46d05d77d9520f839617fd146a0e945b247cef58f6f9",
       "slots": [],
       "publishedAt": "2026-12-18T12:05:19Z",
-      "updatedAt": "2026-12-19T09:47:59Z",
+      "updatedAt": "2026-12-30T03:41:22Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3646,6 +3646,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.2.8",
+          "publishedAt": "2026-12-30T03:41:22Z",
+          "notes": "- 修复已结束的 Codex 会话因旧页面状态再次显示为运行中的问题。以宿主报告的运行总数和明细为准，保留长时间运行的任务。\n- 浮窗正常获取状态时不再每隔 30 秒重新打开，调整大小时也不会重建窗口。失联后仍会尝试恢复。\n\n## 1.2.7\n\n- 打开会话时，如果保存已读记录较慢，页面同步会先返回，避免宿主因等待超时而关闭宠物。保存成功后才标为已读。\n\n## 1.2.6\n\n- 浮窗连接写入失败时，只断开出错的连接，其他窗口和任务状态服务继续运行。\n- 设置页分别提示连接中断和显示错误。状态恢复后，提示自动消失。",
+          "url": "https://github.com/paiwoo/codexhost-task-pet/releases/tag/v1.2.8"
+        },
         {
           "version": "1.2.4",
           "publishedAt": "2026-12-19T09:47:59Z",
@@ -4393,7 +4399,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 22,
-      "downloads": 878,
+      "downloads": 879,
       "categories": [
         "workflow",
         "interface"
@@ -4674,7 +4680,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28222,
+      "downloads": 28233,
       "categories": [
         "interface",
         "workflow"
@@ -4747,7 +4753,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 970,
+      "downloads": 971,
       "categories": [
         "tools",
         "workflow"
