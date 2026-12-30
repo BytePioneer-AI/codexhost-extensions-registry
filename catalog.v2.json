@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T03:03:54.291Z",
+  "generatedAt": "2026-12-30T03:14:33.881Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2503,7 +2503,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 13,
-      "downloads": 287,
+      "downloads": 288,
       "categories": [
         "workflow",
         "tools"
@@ -3409,7 +3409,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 11,
-      "downloads": 134,
+      "downloads": 135,
       "categories": [
         "workflow",
         "tools",
@@ -4591,7 +4591,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 61,
-      "downloads": 11958,
+      "downloads": 11959,
       "categories": [
         "interface",
         "workflow"
@@ -4674,7 +4674,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28151,
+      "downloads": 28183,
       "categories": [
         "interface",
         "workflow"
@@ -4747,7 +4747,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 968,
+      "downloads": 969,
       "categories": [
         "tools",
         "workflow"
