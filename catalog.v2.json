@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T04:02:43.448Z",
+  "generatedAt": "2026-12-30T04:06:36.961Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -753,6 +753,60 @@
           "publishedAt": "2026-11-26T03:31:12Z",
           "notes": "## What's Changed in v0.3.4\n\nFocused runtime performance, caching, rendering, and CSS optimization release with zero UI or data-honesty regressions.\n\n### Networking, Caching & Live Sync\n- **Overview batch coalescing & bounded LRU cache**: Batches overview `inspectUsage` updates (`120ms / 8 items`, concurrency 4) to reduce full-tree re-renders from up to 50 down to 6–7, and caches verified snapshots by `(sessionId, updatedAt, revision)` for 60s (never caching transient RPC failures) for instant 0-RPC Overview ↔ Inspector round trips.\n- **Session page cache & dormant background hooks**: Caches visited session list pages per revision and suspends Inspector `useUsage` / `useHistory` / SSE connections while browsing Overview.\n- **Incremental history short-circuit (`historySince`)**: Skips `session/page` fetches when `session/projections` reports an unchanged `asOfSeq`, separates explicit loads from live background sync, eliminates initial double `inspectUsage` on first SSE connect, switches NDJSON framing to linear O(n) scanning, and defers background refreshes while `document.visibilityState === 'hidden'`.\n\n### Rendering, Indexing & Algorithms\n- **Single-pass record pre-indexing**: Pre-parses `tool/call` JSON arguments, labels, and lowercased search text once per history window; shares deferred filtered results between `Inspector` and `RecordBrowser`.\n- **Fine-grained `React.memo` isolation**: Memoizes all Inspector cards, `RecordRow`, `FileRow`, `CommandRow` (with cached shell token highlighting), and `OverviewSessionCard`, and reuses `summary` across Inspector and diagnostic report export.\n- **Static SVG timeline & accessible SVG activity strip**: Caches the 200-bar static SVG timeline layer while updating only the cursor/highlight overlays, and consolidates the Performance card's up-to-200 `<button>` strip into a single keyboard-accessible SVG slider (`role=\"slider\"`).\n- **Fast paths**: Direct `indexOf` fast path in `findTextMatches` (retaining full Unicode case-expansion fallback), single-sort Treemap `packRects`, and O(1) Map lookup in `relatedSessions`.\n\n### CSS & Assets\n- **Minified CSS output**: Minifies both `web/style.css` (`79.8 KB → 67.2 KB`, `-15.8%`) and embedded CSS in `lib/client.js`.\n- **Rendering containment**: Adds `flex-shrink: 0` + `content-visibility: auto; contain-intrinsic-block-size: auto 31px` on collapsed scrollable list items and `contain: layout style` on Overview cards.\n\n### Package Checksum\n- `ch-context-0.3.4.zip` SHA-256: `7bf78124d0a79dd0c92d380522c6d995551429d941bac30e5a81aff1a4566e6c`",
           "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.3.4"
+        }
+      ]
+    },
+    {
+      "id": "chat-media-preview",
+      "version": "0.2.5",
+      "name": {
+        "en": "Chat Media Preview",
+        "zh-CN": "聊天媒体预览"
+      },
+      "description": {
+        "en": "Play local video and audio inside CodexHost Web chat on your computer or phone.",
+        "zh-CN": "在电脑和手机的 CodexHost 网页会话里直接播放本地视频和音频。"
+      },
+      "details": {
+        "en": "Inline local media with optional FFmpeg tools, adaptive MP4 segments, frame review, and server-generated waveforms.",
+        "zh-CN": "在 CodexHost 正文内预览本地音视频。FFmpeg 为可选组件，可在设置页检查和下载。支持分段播放、审片帧、缩略图、续播与播放诊断。"
+      },
+      "author": "JiuXia",
+      "repository": "https://github.com/djt889/codexhost-chat-media-preview",
+      "stars": 0,
+      "categories": [
+        "interface",
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/djt889/codexhost-chat-media-preview/releases/download/v0.2.5/icon.png",
+      "screenshots": [
+        "https://github.com/djt889/codexhost-chat-media-preview/releases/download/v0.2.5/player-desktop.jpg",
+        "https://github.com/djt889/codexhost-chat-media-preview/releases/download/v0.2.5/player-mobile.jpg",
+        "https://github.com/djt889/codexhost-chat-media-preview/releases/download/v0.2.5/settings-desktop.png",
+        "https://github.com/djt889/codexhost-chat-media-preview/releases/download/v0.2.5/settings-mobile.png"
+      ],
+      "downloadUrl": "https://github.com/djt889/codexhost-chat-media-preview/releases/download/v0.2.5/chat-media-preview.zip",
+      "sha256": "701d0096e9ac9f0a44b76b44d26130b39fe5709c06dc0a2e41545a6ce917b368",
+      "slots": [],
+      "publishedAt": "2026-12-30T03:53:33Z",
+      "updatedAt": "2026-12-30T03:53:33Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.2.5",
+          "publishedAt": "2026-12-30T03:53:33Z",
+          "notes": "在电脑或手机的 CodexHost Web 会话里直接播放本地视频和音频。支持封面、波形、分段播放、逐帧查看和续播。\n\n**安装**　下载 chat-media-preview.zip，在 CodexHost 插件中心导入并启用。无需单独下载图片或源码。\n\n**工具**　浏览器支持的格式可直接尝试播放。增强功能需要 FFmpeg 和 FFprobe，可在设置页检测。Windows x64 支持手动确认后下载，安装包不包含这两个程序。\n\n**本版更新**　加入原创图标与电脑、手机界面截图，改善音频播放键的对比度。\n\n[使用说明和界面截图](https://github.com/djt889/codexhost-chat-media-preview#readme)\n\nZIP SHA-256 `701d0096e9ac9f0a44b76b44d26130b39fe5709c06dc0a2e41545a6ce917b368`",
+          "url": "https://github.com/djt889/codexhost-chat-media-preview/releases/tag/v0.2.5"
         }
       ]
     },
@@ -4680,7 +4734,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28241,
+      "downloads": 28251,
       "categories": [
         "interface",
         "workflow"
@@ -5418,7 +5472,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 40,
+      "downloads": 41,
       "categories": [
         "appearance",
         "interface"
