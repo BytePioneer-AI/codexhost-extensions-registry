@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T02:41:58.004Z",
+  "generatedAt": "2026-12-30T02:47:03.153Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1404,7 +1404,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 5,
-      "downloads": 59,
+      "downloads": 60,
       "categories": [
         "interface",
         "workflow",
@@ -4674,7 +4674,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28145,
+      "downloads": 28146,
       "categories": [
         "interface",
         "workflow"
@@ -4747,7 +4747,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 966,
+      "downloads": 967,
       "categories": [
         "tools",
         "workflow"
