@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T16:12:40.190Z",
+  "generatedAt": "2026-12-30T16:17:36.685Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4807,7 +4807,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 34,
-      "downloads": 28656,
+      "downloads": 28664,
       "categories": [
         "interface",
         "workflow"
