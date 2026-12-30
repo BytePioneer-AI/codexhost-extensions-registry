@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T05:02:43.552Z",
+  "generatedAt": "2026-12-30T05:27:07.073Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -774,6 +774,7 @@
       "author": "JiuXia",
       "repository": "https://github.com/djt889/codexhost-chat-media-preview",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "interface",
         "tools"
@@ -1171,7 +1172,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 5,
-      "downloads": 86,
+      "downloads": 87,
       "categories": [
         "appearance",
         "interface"
@@ -4533,7 +4534,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 2,
-      "downloads": 17,
+      "downloads": 18,
       "categories": [
         "appearance",
         "interface"
@@ -4651,7 +4652,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 61,
-      "downloads": 11965,
+      "downloads": 11966,
       "categories": [
         "interface",
         "workflow"
@@ -4734,7 +4735,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28281,
+      "downloads": 28282,
       "categories": [
         "interface",
         "workflow"
@@ -4876,7 +4877,7 @@
       "author": "nisekoe",
       "repository": "https://github.com/nisekoe/codexhost-ext-smart-file-actions",
       "stars": 1,
-      "downloads": 7,
+      "downloads": 8,
       "categories": [
         "tools",
         "workflow"
