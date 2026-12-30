@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T03:52:28.476Z",
+  "generatedAt": "2026-12-30T04:02:43.448Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -622,7 +622,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 10,
-      "downloads": 165,
+      "downloads": 166,
       "categories": [
         "workflow"
       ],
@@ -3141,7 +3141,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 25,
-      "downloads": 1194,
+      "downloads": 1195,
       "categories": [
         "integrations",
         "tools",
@@ -4597,7 +4597,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 61,
-      "downloads": 11961,
+      "downloads": 11962,
       "categories": [
         "interface",
         "workflow"
@@ -4680,7 +4680,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28240,
+      "downloads": 28241,
       "categories": [
         "interface",
         "workflow"
@@ -5022,7 +5022,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 28,
-      "downloads": 1310,
+      "downloads": 1311,
       "categories": [
         "workflow",
         "tools"
