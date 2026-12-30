@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T11:07:20.732Z",
+  "generatedAt": "2026-12-30T11:12:24.281Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2707,7 +2707,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 50,
-      "downloads": 1383,
+      "downloads": 1384,
       "categories": [
         "workflow",
         "tools",
@@ -3267,7 +3267,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 27,
-      "downloads": 1212,
+      "downloads": 1213,
       "categories": [
         "integrations",
         "tools",
@@ -3443,7 +3443,7 @@
     },
     {
       "id": "model-tier-picker",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "name": {
         "en": "ThinkShift",
         "zh-CN": "思考换挡"
@@ -3464,18 +3464,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.7/icon.png",
+      "icon": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.8/icon.png",
       "screenshots": [
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.7/gpt-ultra-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.7/gpt-ultra-light-en.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.7/gemini-3-zh.png",
-        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.7/haiku-auto-en.png"
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.8/gpt-ultra-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.8/gpt-ultra-light-en.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.8/gemini-3-zh.png",
+        "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.8/haiku-auto-en.png"
       ],
-      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.7/model-tier-picker-0.2.7.zip",
-      "sha256": "a0bbfaa50a65f50ffe23b0fdeb6531dc44fc093a0f4b7690d8b2807e42590578",
+      "downloadUrl": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/download/v0.2.8/model-tier-picker-0.2.8.zip",
+      "sha256": "8905ebd547e5c23c6015a08fad205b8aac719d243a64880f77d6844818c482ce",
       "slots": [],
       "publishedAt": "2026-11-28T06:37:19Z",
-      "updatedAt": "2026-12-21T07:04:38Z",
+      "updatedAt": "2026-12-30T11:08:34Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3486,6 +3486,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "0.2.8",
+          "publishedAt": "2026-12-30T11:08:34Z",
+          "notes": "## 思考换挡 0.2.8\n\n- 修复 CodexHost 0.62.0 起每次换挡都闪一下的问题。提交档位时，宿主会把模型按钮末尾的箭头换成加载圈。0.62.0 改了加载圈的结构，插件认不出来，就整个撤掉再装回，中间露出原生「思考强度」列表，菜单和工具栏也跟着跳动。Windows、Mac 和手机都会出现，现在换挡时菜单保持不动。\n- 换挡时，滑杆和「自动」按钮不再短暂变淡，旁边打开的模型列表也不再整列变灰。\n- 换挡后焦点固定回到滑杆，可以接着用方向键调。以前有「自动」按钮时，焦点可能落在它上面。用鼠标或触屏换挡不再弹出蓝色焦点框，按键盘时照常显示。\n\n## ThinkShift 0.2.8\n\n- Fixed the picker flashing on every tier change since CodexHost 0.62.0. While a tier is being submitted, the host replaces the chevron at the end of the model button with a loading spinner. CodexHost 0.62.0 changed that spinner's markup, so the plugin no longer recognized the button: it removed itself and came back, exposing the native thinking list in between and making the menu and toolbar jump. This affected Windows, Mac and phones. The menu now stays put.\n- The slider and the Auto button no longer dim for a moment during a tier change, and an open model list beside them no longer turns gray.\n- Focus now always returns to the slider after a tier change, so the arrow keys keep working. With an Auto button present, focus could land there instead. Changing tiers with a mouse or by touch no longer raises the blue focus ring; it still appears for the keyboard.",
+          "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.8"
+        },
         {
           "version": "0.2.7",
           "publishedAt": "2026-12-21T07:04:38Z",
@@ -3509,12 +3515,6 @@
           "publishedAt": "2026-12-01T05:45:44Z",
           "notes": "## 思考换挡 0.2.4\n\n- 输入框上的模型按钮统一显示规范模型名。同一个模型不管来自 API、订阅还是代理，都显示同一个名字：例如 claude-opus-5-5、Claude Opus 5.5 和 anthropic/claude-opus-5-5 都显示为 Opus 5.5，gpt-6.2-astra 显示为 GPT-6.2 Astra，DeepSeek / DeepSeek-V4.1-Flash 显示为 DeepSeek V4.1 Flash。Fast、1M 等变体仍能区分。认不出的名字只去掉提供方路径。\n- 只改输入框上的显示。模型菜单、悬停提示、无障碍名称和本地档位记录继续用各来源的原名，不同来源的同名模型不共用档位。\n- 手机上模型名和档位改为上下两行：名字在上，档位小字在下。Codex 的工具栏多一个闪电按钮，原来的单行排法只给模型名留下约 10 像素，名字被挤成「6…」。改为两行后，宽 430 点的屏幕上，对照的六种组合名字都完整显示；宽 393 点且有闪电按钮时，名字仍会截断。工具栏高度和电脑布局不变。\n\n## ThinkShift 0.2.4\n\n- The composer model button now shows one canonical name per model, whatever the source: claude-opus-5-5, Claude Opus 5.5 and anthropic/claude-opus-5-5 all read Opus 5.5, gpt-6.2-astra reads GPT-6.2 Astra, and DeepSeek / DeepSeek-V4.1-Flash reads DeepSeek V4.1 Flash. Fast and 1M variants stay distinct. Names that match no known vendor only lose their provider path.\n- Only the composer label changes. Model menus, tooltips, accessible names and stored tiers keep each source's original name, so the same model from two sources never shares tiers.\n- On phones the model name and tier now sit in two rows: the name on top, a smaller tier badge below. Codex adds a Fast button to the toolbar, which left about 10px for the model name in one row and cut it to \"6…\". With two rows, all six tested combinations show their full names on a 430-point screen; on a 393-point screen with the Fast button the name still truncates. Toolbar height and the desktop layout are unchanged.",
           "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.4"
-        },
-        {
-          "version": "0.2.2",
-          "publishedAt": "2026-11-30T07:03:08Z",
-          "notes": "## 思考换挡 0.2.2\n\n- 修复手机上输入框的档位徽标被挤成半个字母的问题（例如 Max 只剩一截 M）。模型按钮放不下时，现在先缩短模型名，档位徽标保持完整。以 Claude Code 的 Max 为例，宽 384 点及以上的屏幕都能完整显示。更窄的屏幕上，徽标在按钮内加省略号，不会压到旁边的 Harness 按钮。\n- 手机上的模型名改为显示具体型号。插件去掉提供方路径和开头的厂商名，例如 claude-opus-5-5 显示为 opus-5-5，GPT-6.2-Astra 显示为 6.2-Astra。放不下时从末尾省略，型号的开头始终可见。宽 440 点的屏幕能完整显示 opus-5-5 和 Max。\n- 电脑上仍显示完整的模型名，按钮的悬停提示和无障碍名称不变。\n\n## ThinkShift 0.2.2\n\n- Fixed the composer tier badge being squeezed to a sliver on phones, with Max showing only part of the M. When the model button runs out of room, the model name now shortens first and the tier badge stays whole. With Claude Code's Max, screens 384 points wide and up show it in full. On narrower screens the badge ellipsizes inside the button instead of running into the Harness button.\n- On phones the model name now shows the specific model. The provider path and a leading vendor name are dropped, so claude-opus-5-5 reads opus-5-5 and GPT-6.2-Astra reads 6.2-Astra. When even that does not fit, it is cut from the end, so the start of the model name stays visible. A 440-point screen shows opus-5-5 and Max in full.\n- Desktop keeps the full model name, and the button's tooltip and accessible name are unchanged.",
-          "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.2"
         }
       ]
     },
@@ -5149,7 +5149,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 29,
-      "downloads": 1315,
+      "downloads": 1316,
       "categories": [
         "workflow",
         "tools"
