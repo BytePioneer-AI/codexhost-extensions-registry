@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T12:57:14.167Z",
+  "generatedAt": "2026-12-30T13:07:37.308Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1530,7 +1530,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 7,
-      "downloads": 70,
+      "downloads": 71,
       "categories": [
         "interface",
         "workflow",
@@ -3459,7 +3459,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 838,
+      "downloads": 839,
       "categories": [
         "interface"
       ],
