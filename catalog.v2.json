@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T01:38:17.761Z",
+  "generatedAt": "2026-12-30T01:42:15.607Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1117,7 +1117,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 5,
-      "downloads": 81,
+      "downloads": 82,
       "categories": [
         "appearance",
         "interface"
@@ -2424,7 +2424,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 56,
+      "downloads": 57,
       "categories": [
         "workflow",
         "tools",
@@ -2741,7 +2741,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 13,
-      "downloads": 107,
+      "downloads": 108,
       "categories": [
         "tools",
         "workflow"
@@ -3063,7 +3063,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 14,
-      "downloads": 305,
+      "downloads": 306,
       "categories": [
         "integrations",
         "tools"
@@ -3898,7 +3898,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 23,
-      "downloads": 465,
+      "downloads": 466,
       "categories": [
         "workflow",
         "tools"
