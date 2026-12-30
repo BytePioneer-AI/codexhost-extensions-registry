@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T14:37:26.965Z",
+  "generatedAt": "2026-12-30T14:42:49.928Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -237,7 +237,7 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
-      "stars": 1,
+      "stars": 2,
       "downloads": 17,
       "categories": [
         "tools",
@@ -2445,7 +2445,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-chat-usage",
-      "stars": 3,
+      "stars": 4,
       "downloads": 50,
       "categories": [
         "analytics",
@@ -4879,7 +4879,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 38,
+      "stars": 39,
       "downloads": 1005,
       "categories": [
         "tools",
