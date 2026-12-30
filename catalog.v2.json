@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T02:57:37.313Z",
+  "generatedAt": "2026-12-30T03:03:54.291Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 34,
-      "downloads": 1169,
+      "downloads": 1170,
       "categories": [
         "interface",
         "workflow"
@@ -4747,7 +4747,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 967,
+      "downloads": 968,
       "categories": [
         "tools",
         "workflow"
