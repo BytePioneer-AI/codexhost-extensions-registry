@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T09:57:08.762Z",
+  "generatedAt": "2026-12-30T10:02:25.070Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -167,7 +167,7 @@
       "author": "hectorqin",
       "repository": "https://github.com/hectorqin/codexhost-agent-bridge",
       "stars": 5,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "integrations",
         "tools"
