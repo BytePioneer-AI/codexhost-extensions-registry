@@ -1,0 +1,6 @@
+{
+  "id": "chat-media-preview",
+  "repository": "https://github.com/djt889/codexhost-chat-media-preview",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
