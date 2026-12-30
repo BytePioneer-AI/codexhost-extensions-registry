@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T19:27:12.090Z",
+  "generatedAt": "2026-12-30T19:52:21.649Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2787,8 +2787,8 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
-      "stars": 0,
-      "downloads": 171,
+      "stars": 1,
+      "downloads": 172,
       "categories": [
         "appearance",
         "interface",
@@ -3536,7 +3536,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 11,
-      "downloads": 140,
+      "downloads": 141,
       "categories": [
         "workflow",
         "tools",
