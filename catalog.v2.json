@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T18:52:09.898Z",
+  "generatedAt": "2026-12-30T19:27:12.090Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -418,7 +418,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-auto-archive",
       "stars": 12,
-      "downloads": 423,
+      "downloads": 424,
       "categories": [
         "workflow",
         "tools"
@@ -3037,7 +3037,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 7,
-      "downloads": 102,
+      "downloads": 103,
       "categories": [
         "tools",
         "integrations"
@@ -3817,7 +3817,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 76,
+      "downloads": 77,
       "categories": [
         "interface"
       ],
