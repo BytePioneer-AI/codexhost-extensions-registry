@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T17:17:21.369Z",
+  "generatedAt": "2026-12-30T17:37:13.482Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1243,7 +1243,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 5,
-      "downloads": 96,
+      "downloads": 97,
       "categories": [
         "appearance",
         "interface"
@@ -3817,7 +3817,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 75,
+      "downloads": 76,
       "categories": [
         "interface"
       ],
@@ -4807,7 +4807,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 34,
-      "downloads": 28672,
+      "downloads": 28673,
       "categories": [
         "interface",
         "workflow"
