@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T00:57:29.283Z",
+  "generatedAt": "2026-12-30T01:07:05.282Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -834,7 +834,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 34,
-      "downloads": 1160,
+      "downloads": 1161,
       "categories": [
         "interface",
         "workflow"
@@ -2661,7 +2661,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 0,
-      "downloads": 170,
+      "downloads": 171,
       "categories": [
         "appearance",
         "interface",
@@ -4426,7 +4426,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 2,
-      "downloads": 16,
+      "downloads": 17,
       "categories": [
         "appearance",
         "interface"
@@ -4700,7 +4700,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 37,
-      "downloads": 951,
+      "downloads": 952,
       "categories": [
         "tools",
         "workflow"
@@ -5365,7 +5365,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-washi-clay",
       "stars": 0,
-      "downloads": 38,
+      "downloads": 39,
       "categories": [
         "appearance",
         "interface"
