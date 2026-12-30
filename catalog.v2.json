@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T11:12:24.281Z",
+  "generatedAt": "2026-12-30T11:17:25.034Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2707,7 +2707,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 50,
-      "downloads": 1384,
+      "downloads": 1385,
       "categories": [
         "workflow",
         "tools",
@@ -4724,7 +4724,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 63,
-      "downloads": 11992,
+      "downloads": 11993,
       "categories": [
         "interface",
         "workflow"
@@ -4807,7 +4807,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 34,
-      "downloads": 28569,
+      "downloads": 28570,
       "categories": [
         "interface",
         "workflow"
@@ -4880,7 +4880,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 38,
-      "downloads": 1001,
+      "downloads": 1002,
       "categories": [
         "tools",
         "workflow"
@@ -5149,7 +5149,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 29,
-      "downloads": 1316,
+      "downloads": 1317,
       "categories": [
         "workflow",
         "tools"
