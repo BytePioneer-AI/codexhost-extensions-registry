@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T01:32:32.163Z",
+  "generatedAt": "2026-12-30T01:35:48.752Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3264,6 +3264,52 @@
           "publishedAt": "2026-12-06T05:24:28Z",
           "notes": "在 CodexHost 插件市场搜索「移动端体验优化」或「Mobile UX」即可安装。手动安装请下载下方的 `mobile-ux-1.0.0.zip`。\n\n- 从手机顶部的标签切换会话。快速翻看较早的消息时，输入框停在底部。\n- 从侧栏打开会话、文件夹或分区操作。菜单贴着屏幕底边，滑动时标题和返回键保持可见。\n- 在 iPhone 主屏幕 PWA 中打字时，输入框跟随键盘。手机设置按分组逐级打开。\n\nFor CodexHost Web on phones. The composer stays within reach while you scroll, and session actions open from the bottom of the screen.",
           "url": "https://github.com/yuanruoyu515/codexhost-mobile-ux/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "model-providers",
+      "version": "2.0.1",
+      "name": {
+        "en": "Model Providers",
+        "zh-CN": "模型供应商"
+      },
+      "description": {
+        "en": "Add HTTPS gateways, choose models in the desktop model menu and tune reasoning per model.",
+        "zh-CN": "管理 HTTPS 网关，在桌面端模型菜单选择供应商，逐个设置思考强度。"
+      },
+      "details": {
+        "en": "For local Codex chats on macOS. Use Responses-compatible gateways. Review an editable summary before continuing with a different provider in an independent chat. Keys are stored locally in user-only plaintext files. The settings panel is in Chinese.",
+        "zh-CN": "适用于 macOS 上的本机 Codex 聊天。可从兼容 Responses API 的网关获取模型，也可手动添加。跨供应商时可编辑摘要，确认后在独立的新聊天中继续。密钥以明文保存在仅当前用户可读的本地文件中。无需单独安装适配程序。"
+      },
+      "author": "addedf",
+      "repository": "https://github.com/addedf/codexhost-model-providers",
+      "stars": 0,
+      "categories": [
+        "integrations",
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/addedf/codexhost-model-providers/releases/download/v2.0.1/icon.png",
+      "downloadUrl": "https://github.com/addedf/codexhost-model-providers/releases/download/v2.0.1/model-providers.zip",
+      "sha256": "1b15dce124c0c3cc15dd0f111450e076e0589838cf98820ba9972552bd6ff9d9",
+      "slots": [],
+      "publishedAt": "2026-12-30T01:02:15Z",
+      "updatedAt": "2026-12-30T01:02:15Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop"
+      ],
+      "apis": {
+        "desktop": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "2.0.1",
+          "publishedAt": "2026-12-30T01:02:15Z",
+          "notes": "## 模型供应商 2.0.1\n\n[下载 model-providers.zip](https://github.com/addedf/codexhost-model-providers/releases/download/v2.0.1/model-providers.zip) · [安装、升级与使用说明](https://github.com/addedf/codexhost-model-providers/tree/v2.0.1#安装和使用)\n\n在 macOS 的 CodexHost 桌面增强模式中，打开 **设置 → 插件 → 导入插件**，选择完整 ZIP 并启用。无需另装 Python、代理或适配器。\n\n- 在「模型供应商」添加自己的 HTTPS 网关和 API 密钥。支持兼容 Responses API 的服务，可以获取模型列表或手动输入模型 ID，逐个选择思考档位。\n- 选择本机项目，在完整模型菜单按「模型 · 供应商」切换。全局默认供应商保持不变。\n- 跨供应商时先在本机整理可编辑摘要。确认后创建独立聊天，发送首条消息时才将摘要交给目标模型。两条聊天可以分别删除。旧分支保留原来的引用关系。\n- 请在确认前移除敏感信息。只有点击「用原模型总结」才会额外请求原供应商生成摘要，可能计费。密钥存储在本机用户专用明文文件中。\n\n**从预览版升级**　预览包显示为 2.0.0。优先使用插件中心的更新入口。若 0.66.0 不允许重复导入，请等任务结束，普通卸载旧插件并保留数据，再导入新版 ZIP。重新导入会自动启用插件。\n\n实测范围为 Apple Silicon macOS、隔离的原版 CodexHost 0.66.0、桌面应用自带 CLI 和本地模拟网关。菜单测试使用 Chromium 模拟聊天界面。未在日常桌面窗口或真实付费网关验收。\n\n**English** — Import model-providers.zip in CodexHost Desktop on macOS. Add your trusted HTTPS Responses API endpoint and choose models by provider. Review the editable summary before switching to an independent chat. The settings panel is in Chinese.",
+          "url": "https://github.com/addedf/codexhost-model-providers/releases/tag/v2.0.1"
         }
       ]
     },
