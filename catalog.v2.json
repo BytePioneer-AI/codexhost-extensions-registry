@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T13:39:23.739Z",
+  "generatedAt": "2026-12-30T13:42:06.298Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -900,7 +900,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 16,
-      "downloads": 126,
+      "downloads": 127,
       "categories": [
         "tools",
         "workflow"
@@ -3459,7 +3459,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 845,
+      "downloads": 847,
       "categories": [
         "interface"
       ],
