@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T09:02:54.529Z",
+  "generatedAt": "2026-12-30T09:12:08.606Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -960,7 +960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 34,
-      "downloads": 1206,
+      "downloads": 1207,
       "categories": [
         "interface",
         "workflow"
@@ -1243,7 +1243,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 5,
-      "downloads": 91,
+      "downloads": 92,
       "categories": [
         "appearance",
         "interface"
@@ -1530,7 +1530,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 6,
-      "downloads": 66,
+      "downloads": 67,
       "categories": [
         "interface",
         "workflow",
@@ -2707,7 +2707,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 50,
-      "downloads": 1378,
+      "downloads": 1379,
       "categories": [
         "workflow",
         "tools",
@@ -3267,7 +3267,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 26,
-      "downloads": 1209,
+      "downloads": 1210,
       "categories": [
         "integrations",
         "tools",
@@ -3969,7 +3969,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 11,
-      "downloads": 107,
+      "downloads": 108,
       "categories": [
         "workflow"
       ],
@@ -4723,7 +4723,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 62,
-      "downloads": 11987,
+      "downloads": 11988,
       "categories": [
         "interface",
         "workflow"
@@ -4806,7 +4806,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 33,
-      "downloads": 28468,
+      "downloads": 28470,
       "categories": [
         "interface",
         "workflow"
@@ -4879,7 +4879,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 38,
-      "downloads": 996,
+      "downloads": 997,
       "categories": [
         "tools",
         "workflow"
