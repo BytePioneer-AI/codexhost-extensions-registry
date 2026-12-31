@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T10:03:06.134Z",
+  "generatedAt": "2026-12-31T10:12:18.249Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1036,7 +1036,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1296,
+      "downloads": 1297,
       "categories": [
         "interface",
         "workflow"
@@ -3548,7 +3548,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 904,
+      "downloads": 905,
       "categories": [
         "interface"
       ],
@@ -4059,7 +4059,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 13,
-      "downloads": 125,
+      "downloads": 126,
       "categories": [
         "workflow"
       ],
@@ -4896,7 +4896,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29048,
+      "downloads": 29053,
       "categories": [
         "interface",
         "workflow"
@@ -5244,7 +5244,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 30,
-      "downloads": 1322,
+      "downloads": 1323,
       "categories": [
         "workflow",
         "tools"
