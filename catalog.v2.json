@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T12:09:49.904Z",
+  "generatedAt": "2026-12-31T12:12:32.597Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -771,7 +771,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 20,
-      "downloads": 1001,
+      "downloads": 1002,
       "categories": [
         "analytics",
         "interface"
@@ -2707,7 +2707,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 14,
-      "downloads": 306,
+      "downloads": 307,
       "categories": [
         "workflow",
         "tools"
@@ -4968,7 +4968,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 40,
-      "downloads": 1038,
+      "downloads": 1039,
       "categories": [
         "tools",
         "workflow"
@@ -5590,7 +5590,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit",
       "stars": 6,
-      "downloads": 101,
+      "downloads": 102,
       "categories": [
         "tools",
         "workflow"
