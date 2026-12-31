@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T14:51:59.776Z",
+  "generatedAt": "2026-12-31T14:57:20.759Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -845,7 +845,7 @@
       "author": "laylee533",
       "repository": "https://github.com/laylee533/otto-island",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "workflow",
         "interface"
@@ -2709,7 +2709,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 14,
-      "downloads": 308,
+      "downloads": 309,
       "categories": [
         "workflow",
         "tools"
@@ -2787,7 +2787,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 52,
-      "downloads": 1425,
+      "downloads": 1426,
       "categories": [
         "workflow",
         "tools",
@@ -3978,7 +3978,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 17,
-      "downloads": 417,
+      "downloads": 418,
       "categories": [
         "appearance",
         "interface",
@@ -4897,7 +4897,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29076,
+      "downloads": 29077,
       "categories": [
         "interface",
         "workflow"
@@ -5105,6 +5105,7 @@
       },
       "author": "TabFold",
       "repository": "https://github.com/jolchmo/TabFold",
+      "stars": 1,
       "downloads": 4,
       "categories": [
         "appearance",
