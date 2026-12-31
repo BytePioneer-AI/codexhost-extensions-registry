@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T09:18:01.184Z",
+  "generatedAt": "2026-12-31T09:22:42.803Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -99,7 +99,7 @@
       "author": "jolchmo",
       "repository": "https://github.com/jolchmo/codexhost-ext-switchboard",
       "stars": 1,
-      "downloads": 14,
+      "downloads": 15,
       "categories": [
         "workflow",
         "tools"
@@ -2706,7 +2706,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 14,
-      "downloads": 305,
+      "downloads": 306,
       "categories": [
         "workflow",
         "tools"
@@ -2784,7 +2784,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 52,
-      "downloads": 1418,
+      "downloads": 1420,
       "categories": [
         "workflow",
         "tools",
@@ -3344,7 +3344,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 29,
-      "downloads": 1241,
+      "downloads": 1242,
       "categories": [
         "integrations",
         "tools",
@@ -4059,7 +4059,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 13,
-      "downloads": 124,
+      "downloads": 125,
       "categories": [
         "workflow"
       ],
@@ -4813,7 +4813,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 66,
-      "downloads": 12034,
+      "downloads": 12035,
       "categories": [
         "interface",
         "workflow"
@@ -5244,7 +5244,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 30,
-      "downloads": 1321,
+      "downloads": 1322,
       "categories": [
         "workflow",
         "tools"
