@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T14:02:19.041Z",
+  "generatedAt": "2026-12-31T14:12:29.091Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3551,7 +3551,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 909,
+      "downloads": 910,
       "categories": [
         "interface"
       ],
@@ -4970,7 +4970,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 40,
-      "downloads": 1040,
+      "downloads": 1041,
       "categories": [
         "tools",
         "workflow"
