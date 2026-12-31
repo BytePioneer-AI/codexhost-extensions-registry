@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T14:49:42.817Z",
+  "generatedAt": "2026-12-31T14:51:59.776Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -5105,7 +5105,6 @@
       },
       "author": "TabFold",
       "repository": "https://github.com/jolchmo/TabFold",
-      "stars": 1,
       "downloads": 4,
       "categories": [
         "appearance",
