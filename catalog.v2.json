@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T16:17:03.358Z",
+  "generatedAt": "2026-12-31T16:22:16.072Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -844,7 +844,7 @@
       },
       "author": "laylee533",
       "repository": "https://github.com/laylee533/otto-island",
-      "stars": 1,
+      "stars": 0,
       "downloads": 3,
       "categories": [
         "workflow",
@@ -4897,7 +4897,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29084,
+      "downloads": 29085,
       "categories": [
         "interface",
         "workflow"
@@ -4970,7 +4970,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 40,
-      "downloads": 1043,
+      "downloads": 1044,
       "categories": [
         "tools",
         "workflow"
