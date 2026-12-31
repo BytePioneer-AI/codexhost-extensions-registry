@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T15:52:18.123Z",
+  "generatedAt": "2026-12-31T15:57:26.571Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2787,7 +2787,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 52,
-      "downloads": 1432,
+      "downloads": 1433,
       "categories": [
         "workflow",
         "tools",
@@ -3347,7 +3347,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 29,
-      "downloads": 1245,
+      "downloads": 1246,
       "categories": [
         "integrations",
         "tools",
