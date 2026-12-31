@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T00:07:42.927Z",
+  "generatedAt": "2026-12-31T00:11:56.134Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3267,7 +3267,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 27,
-      "downloads": 1222,
+      "downloads": 1223,
       "categories": [
         "integrations",
         "tools",
@@ -4032,7 +4032,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 24,
-      "downloads": 470,
+      "downloads": 471,
       "categories": [
         "workflow",
         "tools"
@@ -4526,7 +4526,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 23,
-      "downloads": 891,
+      "downloads": 892,
       "categories": [
         "workflow",
         "interface"
@@ -4724,7 +4724,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 63,
-      "downloads": 12006,
+      "downloads": 12007,
       "categories": [
         "interface",
         "workflow"
@@ -4880,7 +4880,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 39,
-      "downloads": 1012,
+      "downloads": 1013,
       "categories": [
         "tools",
         "workflow"
