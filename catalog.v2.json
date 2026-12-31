@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T13:32:33.251Z",
+  "generatedAt": "2026-12-31T13:47:46.992Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1041,7 +1041,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1302,
+      "downloads": 1303,
       "categories": [
         "interface",
         "workflow"
@@ -2709,7 +2709,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 14,
-      "downloads": 307,
+      "downloads": 308,
       "categories": [
         "workflow",
         "tools"
@@ -2787,7 +2787,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 52,
-      "downloads": 1422,
+      "downloads": 1423,
       "categories": [
         "workflow",
         "tools",
@@ -3551,7 +3551,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 908,
+      "downloads": 909,
       "categories": [
         "interface"
       ],
@@ -4970,7 +4970,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 40,
-      "downloads": 1039,
+      "downloads": 1040,
       "categories": [
         "tools",
         "workflow"
