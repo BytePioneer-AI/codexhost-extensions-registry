@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T23:02:12.637Z",
+  "generatedAt": "2026-12-31T23:07:04.895Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -631,7 +631,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-text-generator",
       "stars": 2,
-      "downloads": 12,
+      "downloads": 13,
       "categories": [
         "tools",
         "workflow"
@@ -4062,7 +4062,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 13,
-      "downloads": 128,
+      "downloads": 129,
       "categories": [
         "workflow"
       ],
@@ -4814,7 +4814,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 66,
-      "downloads": 12052,
+      "downloads": 12053,
       "categories": [
         "interface",
         "workflow"
@@ -4897,7 +4897,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29100,
+      "downloads": 29122,
       "categories": [
         "interface",
         "workflow"
@@ -5542,7 +5542,7 @@
       "author": "xiaero",
       "repository": "https://github.com/xiaero/codexhost-ui-designer-ardot",
       "stars": 4,
-      "downloads": 33,
+      "downloads": 34,
       "categories": [
         "tools",
         "integrations",
