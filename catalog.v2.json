@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T16:57:00.292Z",
+  "generatedAt": "2026-12-31T17:02:13.824Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2295,7 +2295,7 @@
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
       "stars": 5,
-      "downloads": 36,
+      "downloads": 37,
       "categories": [
         "tools"
       ],
@@ -2631,7 +2631,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 58,
+      "downloads": 59,
       "categories": [
         "workflow",
         "tools",
