@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T19:47:27.805Z",
+  "generatedAt": "2026-12-31T19:52:11.549Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -238,7 +238,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
       "stars": 2,
-      "downloads": 19,
+      "downloads": 20,
       "categories": [
         "tools",
         "analytics"
@@ -1251,7 +1251,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 28,
-      "downloads": 686,
+      "downloads": 687,
       "categories": [
         "appearance",
         "interface"
@@ -1327,7 +1327,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 5,
-      "downloads": 105,
+      "downloads": 106,
       "categories": [
         "appearance",
         "interface"
@@ -2101,7 +2101,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 2,
-      "downloads": 145,
+      "downloads": 146,
       "categories": [
         "interface",
         "tools"
@@ -2631,7 +2631,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 4,
-      "downloads": 60,
+      "downloads": 61,
       "categories": [
         "workflow",
         "tools",
@@ -3628,7 +3628,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 12,
-      "downloads": 150,
+      "downloads": 151,
       "categories": [
         "workflow",
         "tools",
@@ -3909,7 +3909,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 81,
+      "downloads": 82,
       "categories": [
         "interface"
       ],
@@ -4122,7 +4122,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 24,
-      "downloads": 477,
+      "downloads": 478,
       "categories": [
         "workflow",
         "tools"
@@ -4696,7 +4696,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 5,
-      "downloads": 26,
+      "downloads": 27,
       "categories": [
         "appearance",
         "interface"
@@ -5245,7 +5245,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 31,
-      "downloads": 1326,
+      "downloads": 1327,
       "categories": [
         "workflow",
         "tools"
