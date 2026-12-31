@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T02:52:00.434Z",
+  "generatedAt": "2026-12-31T02:57:49.038Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -693,7 +693,7 @@
       "author": "merfmerfeg",
       "repository": "https://github.com/merfmerfeg/codexhost-crew",
       "stars": 10,
-      "downloads": 166,
+      "downloads": 167,
       "categories": [
         "workflow"
       ],
@@ -960,7 +960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1254,
+      "downloads": 1256,
       "categories": [
         "interface",
         "workflow"
@@ -3038,7 +3038,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 7,
-      "downloads": 105,
+      "downloads": 106,
       "categories": [
         "tools",
         "integrations"
@@ -3466,7 +3466,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 882,
+      "downloads": 883,
       "categories": [
         "interface"
       ],
@@ -4814,7 +4814,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 34,
-      "downloads": 28851,
+      "downloads": 28852,
       "categories": [
         "interface",
         "workflow"
