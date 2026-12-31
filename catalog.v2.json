@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T12:37:20.233Z",
+  "generatedAt": "2026-12-31T12:47:02.321Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3115,7 +3115,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 7,
-      "downloads": 106,
+      "downloads": 107,
       "categories": [
         "tools",
         "integrations"
@@ -3549,7 +3549,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 905,
+      "downloads": 906,
       "categories": [
         "interface"
       ],
@@ -4895,7 +4895,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29062,
+      "downloads": 29063,
       "categories": [
         "interface",
         "workflow"
