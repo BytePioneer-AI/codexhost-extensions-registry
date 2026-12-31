@@ -1,0 +1,6 @@
+{
+  "id": "vibe-director",
+  "repository": "https://github.com/VibeAPI/Vibe-Director",
+  "trustTier": "community",
+  "allowChildProcess": true
+}
