@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T20:42:08.452Z",
+  "generatedAt": "2026-12-31T20:47:30.434Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -981,7 +981,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 16,
-      "downloads": 130,
+      "downloads": 131,
       "categories": [
         "tools",
         "workflow"
@@ -3628,7 +3628,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 12,
-      "downloads": 151,
+      "downloads": 152,
       "categories": [
         "workflow",
         "tools",
@@ -4616,7 +4616,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 23,
-      "downloads": 904,
+      "downloads": 905,
       "categories": [
         "workflow",
         "interface"
