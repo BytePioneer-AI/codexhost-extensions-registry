@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T12:07:27.135Z",
+  "generatedAt": "2026-12-31T12:09:49.904Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -829,7 +829,7 @@
     },
     {
       "id": "ch-progress-island",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "name": {
         "en": "Otto Island",
         "zh-CN": "Otto Island"
@@ -839,8 +839,8 @@
         "zh-CN": "在屏幕顶部查看本机会话进度，直接发消息、回答问题，一键回到 CH 处理审批。"
       },
       "details": {
-        "en": "Dock on macOS or Windows. See agent icons, local progress and plan steps. Reply on a card or search recent threads with Ctrl + Shift + Space in CH. Use Option + Space with the macOS top-edge panel. The CH CLI queues messages when busy by default. Choose Steer now to adjust a running task. Approvals open in CH.",
-        "zh-CN": "macOS 和 Windows 支持贴顶显示，查看 Agent 图标、进度和计划步骤。点击卡片上的回复按钮或在 CH 内按 Ctrl + Shift + 空格搜索最近会话。macOS 贴顶模式还可用 ⌥ 空格。通过 CH 命令行发送，默认忙时排队，可选择立即调整。权限审批回到 CH 处理。"
+        "en": "Dock on macOS or Windows. See agent icons, local progress and plan steps. Reply on a card or use the pencil to search recent threads. Record your own shortcuts in Quick message for CH and the macOS top-edge panel. The CH CLI queues messages when busy by default. Choose Steer now to adjust a running task. Approvals open in CH.",
+        "zh-CN": "macOS 和 Windows 支持贴顶显示，查看 Agent 图标、进度和计划步骤。点击卡片回复或点铅笔搜索最近会话。在快速消息里点「快捷键」，可分别录制 CH 内和 macOS 全局快捷键。通过 CH 命令行发送，默认忙时排队，可选择立即调整。权限审批回到 CH 处理。"
       },
       "author": "laylee533",
       "repository": "https://github.com/laylee533/otto-island",
@@ -851,16 +851,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/laylee533/otto-island/releases/download/v1.6.0/icon.png",
+      "icon": "https://github.com/laylee533/otto-island/releases/download/v1.6.1/icon.png",
       "screenshots": [
-        "https://github.com/laylee533/otto-island/releases/download/v1.6.0/overview-zh.png",
-        "https://github.com/laylee533/otto-island/releases/download/v1.6.0/overview-en.png"
+        "https://github.com/laylee533/otto-island/releases/download/v1.6.1/overview-zh.png",
+        "https://github.com/laylee533/otto-island/releases/download/v1.6.1/overview-en.png"
       ],
-      "downloadUrl": "https://github.com/laylee533/otto-island/releases/download/v1.6.0/ch-progress-island.zip",
-      "sha256": "ddf62e18aa63f0cbbb7bd70b640936771537a233a05616a6f65b3a1edbf6f866",
+      "downloadUrl": "https://github.com/laylee533/otto-island/releases/download/v1.6.1/ch-progress-island.zip",
+      "sha256": "c98ae235fa2265c27af9b551990fa566afdb08aea0d958ad39f9058c5a23f5b9",
       "slots": [],
       "publishedAt": "2026-12-31T04:25:32Z",
-      "updatedAt": "2026-12-31T11:22:57Z",
+      "updatedAt": "2026-12-31T12:06:07Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -872,6 +872,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.6.1",
+          "publishedAt": "2026-12-31T12:06:07Z",
+          "notes": "在 CodexHost 插件市场搜索 **Otto Island** 即可更新，也可下载 **ch-progress-island.zip** 导入 CH。旧版选择的快捷键和关闭状态都会沿用。\n\n## 自定义快速消息快捷键\n\n点岛上的铅笔，打开 **快速消息 → 快捷键**。点击要修改的组合，直接按下新组合，再点「保存」。按 Esc 取消录制。两项可以分别关闭，也可以点「恢复默认」后保存。\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.1/assets/shortcuts-zh.png\" width=\"408\" alt=\"分别录制 macOS 全局与 CH 窗口内快捷键\"></p>\n\n- **macOS 全局**　开启贴顶显示时可用，默认 ⌥ 空格。岛内保存前会检查系统注册结果。若组合已被占用，请换一个，原快捷键仍可用。\n- **CH 窗口内**　默认 Ctrl Shift 空格，Windows 也可用。两个快捷键需要使用不同的组合。\n- **手动填写**　在 CH 插件详情的设置里也可填入 `Cmd+Shift+K` 或 `Ctrl+Alt+I`，填 `off` 关闭。使用 Ctrl、Alt（Option）或 Cmd（Win）中的至少一个，可加 Shift，再搭配字母、数字、空格、方向键、F1–F20 等主键。字母按物理键位识别。\n\n已验证中英文录制界面、快捷键冲突处理、改键后旧组合释放、恢复默认和 CH 配置同步。macOS 已验证原生注册和模拟事件，锁屏下未实测物理按键，Windows 待实机验证。 [中文说明](https://github.com/laylee533/otto-island/blob/v1.6.1/README.md)\n\n---\n\nUpdate **Otto Island** in CodexHost or import **ch-progress-island.zip** into CH. Existing shortcut choices, including Off, carry over.\n\n## Customize quick message shortcuts\n\nClick the pencil, then choose **Quick message → Shortcuts**. Click a binding, press the new combination and choose Save. Escape cancels recording. Disable either shortcut independently or choose Restore defaults and save.\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.1/assets/shortcuts-en.png\" width=\"408\" alt=\"Record separate shortcuts for macOS and for the CH window\"></p>\n\n- **macOS global** works with top-edge docking and defaults to Option Space. The recorder checks availability before saving. If macOS reports a conflict, the previous shortcut stays active.\n- **Inside CH** defaults to Ctrl Shift Space and works on Windows too. Choose a different combination for each shortcut.\n- **Manual entry** is available in the CH plugin settings. Enter a combination such as `Cmd+Shift+K` or `Ctrl+Alt+I`, or enter `off` to disable it. Combine at least one of Ctrl, Alt (Option) or Cmd (Win) with a letter, digit, Space, arrow key or F1–F20. Shift is optional. Letters use physical key positions.\n\nTests covered both languages, conflict detection, releasing the old binding, resetting to defaults and CH settings updates. macOS tests used native registration and simulated events. Physical keys on an unlocked Mac and Windows hardware still need verification. [English guide](https://github.com/laylee533/otto-island/blob/v1.6.1/README.en.md)\n\nSHA-256 `c98ae235fa2265c27af9b551990fa566afdb08aea0d958ad39f9058c5a23f5b9`",
+          "url": "https://github.com/laylee533/otto-island/releases/tag/v1.6.1"
+        },
         {
           "version": "1.6.0",
           "publishedAt": "2026-12-31T11:22:57Z",
@@ -895,12 +901,6 @@
           "publishedAt": "2026-12-31T07:54:16Z",
           "notes": "## 中文\n\n[下载插件 ZIP](https://github.com/laylee533/ch-progress-island/releases/download/v1.4.0/ch-progress-island.zip) · [安装与性能实测](https://github.com/laylee533/ch-progress-island/blob/v1.4.0/README.md)\n\n在 CodexHost 桌面客户端进入「插件 → 导入插件」，选择 ch-progress-island.zip。macOS 与 Windows 共用一个安装包。\n\n- **看过就收起**　从 CH 主界面打开已完成的本机会话，或者点击岛上的卡片回到原会话，岛会移除对应的完成卡片。其他会话照常显示。留在同一会话等待回复时，仍能看到快速回复预览。\n- **Windows 贴顶**　默认贴在屏幕顶部中央，收起尺寸 286 × 30 逻辑像素，悬停查看详情。关闭「在 macOS 和 Windows 贴顶显示」可切回拖动模式。补充 Windows 默认安装目录的 CLI 查找。\n- **伸缩与扫光**　悬停后沿顶边展开，移开后收回。执行中的文字有一道柔和扫光，完成后停止。支持系统减少动态效果。\n- **本地处理**　前台会话切换只向本机插件后台提交会话 ID。进度和回复预览可在设置里关闭。\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.4.0/assets/native-zh-expanded.png\" alt=\"macOS 贴顶面板示例\">\n\n在 M4、macOS 27.3、CH 0.70.0 上采样 31.74 秒，一个真实会话收起运行时后台与面板 CPU 平均各占单核 0.063%，平均 RSS 分别 51.7 与 32.4 MiB。标准浮窗模拟 8 个并行会话，首卡片记录 60/60 次更新，P95 157 ms。Windows 分支在 macOS Chromium 中模拟 150% 缩放验证。Windows 实机、顶部任务栏层级与多屏混合缩放待验证。\n\n## English\n\n[Download ZIP](https://github.com/laylee533/ch-progress-island/releases/download/v1.4.0/ch-progress-island.zip) · [Installation and benchmarks](https://github.com/laylee533/ch-progress-island/blob/v1.4.0/README.en.md)\n\nChoose ch-progress-island.zip under **CodexHost Desktop → Plugins → Import plugin**. One package covers macOS and Windows.\n\n- **Dismiss on open**　Open a completed local thread in CH or select its card to dismiss that result. Other sessions stay visible. If you stay in the thread while it finishes, you still get a short reply preview.\n- **Windows docking**　The island docks at the top center at 286 × 30 logical pixels. Hover for details or disable docking to drag it. Reply lookup now checks the default Windows installation directory.\n- **Motion**　The island expands from the top edge and retracts smoothly. A soft highlight sweeps across running labels until completion. Both effects honor reduced motion.\n- **Local processing**　Foreground session switches send only the thread ID to the local extension backend. Turn progress and reply previews off in settings if preferred.\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.4.0/assets/native-en-expanded.png\" alt=\"macOS panel with sample sessions\">\n\nM4, macOS 27.3, CH 0.70.0, 31.74 seconds with one live session collapsed. Backend and panel each averaged 0.063% of a core with 51.7 and 32.4 MiB mean RSS respectively. In an eight-session standard window simulation, the first card registered all 60 updates at 157 ms P95. The Windows path was simulated in Chromium on macOS at 150% scaling. Windows hardware, top taskbar stacking and mixed-DPI monitors still need device testing.\n\nSHA-256  `ae19e133a726fff79104df04509d4bab49733968c9213e42ae1bb00d3e64d529`",
           "url": "https://github.com/laylee533/otto-island/releases/tag/v1.4.0"
-        },
-        {
-          "version": "1.3.0",
-          "publishedAt": "2026-12-31T07:27:56Z",
-          "notes": "## 中文\n\n[下载 ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.3.0/ch-progress-island.zip) · [安装说明和性能实测](https://github.com/laylee533/ch-progress-island/blob/v1.3.0/README.md)\n\n在 CodexHost 桌面客户端的「插件 → 导入插件」中选择 ZIP。macOS 默认把会话岛贴在主屏上沿。悬停看多个会话，点卡片回到原会话。一个安装包包含原生面板和可拖动的标准浮窗，免装 Kitty Tools、Swift 工具链，免配 Hooks。\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.3.0/assets/native-zh-expanded.png\" alt=\"原生贴顶面板的三个示例会话\">\n\n- **快速回复**　即使任务在两次活动检查之间就结束，收到完成通知后也会尝试补全标题和最终回复。悬停查看，摘要到达后保留约 12 秒。已用 DeepSeek Harness 短回复验证。\n- **按需运行**　macOS 用系统 osascript 运行随包 AppKit 面板，空闲或禁用后退出。插件设置可切回标准浮窗。\n- **本机预览**　优先使用本轮 Codex 记录，结果缺失时通过本机 CH 命令行读取最新回复。关闭预览后仅用宿主活动摘要。\n- **升级**　若手动安装过 v1.2.0 的 Swift 面板，可在旧源码目录运行一次 `bash macOS/install.sh --uninstall` 清理旧登录项。只导入过 ZIP 的用户直接更新即可。\n\nM4、macOS 27.3、CH 0.70.0，一个真实会话收起运行 32.08 秒，后台和面板平均各占单核 0.062%，平均 RSS 分别 55.5 和 40.8 MiB。CH 主窗口、GPU 和短时命令行另计。标准浮窗 8 会话模拟测试中，首卡片 60 次更新全部显示，写入到 DOM 变化 P95 为 156 ms。Windows、Linux 和内建刘海主屏待实机验证。\n\n## English\n\n[Download ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.3.0/ch-progress-island.zip) · [Setup and measurements](https://github.com/laylee533/ch-progress-island/blob/v1.3.0/README.en.md)\n\nChoose the ZIP in **CodexHost Desktop → Plugins → Import plugin**. On macOS the island docks against the top of the primary screen. Hover to check multiple threads and click a card to return. One ZIP includes the native panel and the standard draggable window. No Kitty Tools, Swift toolchain or hook setup required.\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.3.0/assets/native-en-expanded.png\" alt=\"Native top-edge panel with three sample sessions\">\n\n- **Quick replies**　A completion notification can now recover the title and answer even if the whole turn finished between activity checks. Hover to read the excerpt for about 12 seconds after it arrives. Tested with short DeepSeek Harness replies.\n- **On demand**　The system osascript runtime hosts the bundled AppKit panel and exits when idle or disabled. Choose the standard window in settings if preferred.\n- **Local previews**　The extension uses the current Codex turn first, then the local CH CLI for missing replies. Disable previews for activity summaries only.\n- **Upgrading**　If you installed the separate v1.2.0 Swift panel, run `bash macOS/install.sh --uninstall` once in the old source directory to remove its login item. ZIP-only users can update directly.\n\nOn M4, macOS 27.3 and CH 0.70.0, with one live session collapsed for 32.08 s, the backend and panel each averaged 0.062% of one core. Mean RSS was 55.5 and 40.8 MiB respectively, excluding the CH main window, GPU and temporary CLI. In an eight-session standard-window simulation, the first card displayed all 60 updates with 156 ms write-to-DOM P95. Windows, Linux and a built-in notched primary screen still need device testing.\n\nSHA-256  `13e1b505298b51b21fee892612f32f4c9bc1256de308bf29c8a389b82efdbe94`",
-          "url": "https://github.com/laylee533/otto-island/releases/tag/v1.3.0"
         }
       ],
       "featured": true,
@@ -3345,7 +3345,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 29,
-      "downloads": 1243,
+      "downloads": 1244,
       "categories": [
         "integrations",
         "tools",
