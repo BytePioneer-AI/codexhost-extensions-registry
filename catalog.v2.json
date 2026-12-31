@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T01:52:11.215Z",
+  "generatedAt": "2026-12-31T01:56:58.078Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1167,7 +1167,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 27,
-      "downloads": 674,
+      "downloads": 675,
       "categories": [
         "appearance",
         "interface"
@@ -2707,7 +2707,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 50,
-      "downloads": 1402,
+      "downloads": 1403,
       "categories": [
         "workflow",
         "tools",
@@ -3465,7 +3465,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 873,
+      "downloads": 875,
       "categories": [
         "interface"
       ],
@@ -4532,7 +4532,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 23,
-      "downloads": 893,
+      "downloads": 894,
       "categories": [
         "workflow",
         "interface"
@@ -4813,7 +4813,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 34,
-      "downloads": 28783,
+      "downloads": 28798,
       "categories": [
         "interface",
         "workflow"
@@ -4886,7 +4886,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 39,
-      "downloads": 1020,
+      "downloads": 1022,
       "categories": [
         "tools",
         "workflow"
