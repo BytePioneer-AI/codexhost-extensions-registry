@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T09:37:35.465Z",
+  "generatedAt": "2026-12-31T09:45:11.710Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -829,7 +829,7 @@
     },
     {
       "id": "ch-progress-island",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "name": {
         "en": "Otto Island",
         "zh-CN": "Otto Island"
@@ -839,8 +839,8 @@
         "zh-CN": "在桌面浮窗里查看本机任务，悬停阅读 Codex 实时进度，优先处理等待审批和回答的会话，点击卡片直达原会话。"
       },
       "details": {
-        "en": "Dock on macOS or Windows. Preview new turns and completed replies, rotate between sessions and hover to pause. Optional mini mode shrinks the island after 15 quiet seconds. Previews use local Codex activity, available plan steps and the CH CLI for missing replies. macOS runs the bundled AppKit panel on demand.",
-        "zh-CN": "macOS 和 Windows 支持贴顶显示。新一轮开始和完成时可自动弹出，多会话轮换，悬停暂停倒计时。可选迷你模式在 15 秒无更新后缩小。预览使用本机 Codex 记录与可用的计划步骤，缺少回复时通过 CH 命令行补读。macOS 按需启动内置 AppKit 面板。"
+        "en": "Dock on macOS or Windows. Identify agents by their icons. Preview turn starts, replies and failures. Hover to pause rotation and result expiry. Optional mini mode shrinks the island after 15 quiet seconds. Previews use local Codex activity, plan steps and the CH CLI for missing replies. macOS runs the bundled AppKit panel on demand.",
+        "zh-CN": "macOS 和 Windows 支持贴顶显示。卡片显示 Agent 图标，新一轮开始、完成或失败时可自动弹出。多会话轮换，悬停暂停倒计时。可选迷你模式在 15 秒无更新后缩小。预览使用本机 Codex 记录与可用的计划步骤，缺少回复时通过 CH 命令行补读。macOS 按需启动内置 AppKit 面板。"
       },
       "author": "laylee533",
       "repository": "https://github.com/laylee533/otto-island",
@@ -850,16 +850,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/laylee533/otto-island/releases/download/v1.5.0/icon.png",
+      "icon": "https://github.com/laylee533/otto-island/releases/download/v1.5.1/icon.png",
       "screenshots": [
-        "https://github.com/laylee533/otto-island/releases/download/v1.5.0/overview-zh.png",
-        "https://github.com/laylee533/otto-island/releases/download/v1.5.0/overview-en.png"
+        "https://github.com/laylee533/otto-island/releases/download/v1.5.1/overview-zh.png",
+        "https://github.com/laylee533/otto-island/releases/download/v1.5.1/overview-en.png"
       ],
-      "downloadUrl": "https://github.com/laylee533/otto-island/releases/download/v1.5.0/ch-progress-island.zip",
-      "sha256": "5b0c081d9137673dd40df232e742b96ad89a2c1ab9c8b89e24f2a1eae7953606",
+      "downloadUrl": "https://github.com/laylee533/otto-island/releases/download/v1.5.1/ch-progress-island.zip",
+      "sha256": "76a87c0124bfbf4a8cd79ee7ae7f5a46efc0bb1f3410a431c8709882ac057582",
       "slots": [],
       "publishedAt": "2026-12-31T04:25:32Z",
-      "updatedAt": "2026-12-31T09:13:22Z",
+      "updatedAt": "2026-12-31T09:42:58Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -871,6 +871,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.5.1",
+          "publishedAt": "2026-12-31T09:42:58Z",
+          "notes": "## Otto Island · 简体中文\n\n- **失败提醒直达对应会话**　执行失败时，顶栏、默认卡片和点击目标都使用同一个会话 ID。多个会话同时结束时，最新失败优先显示约 4 秒。悬停后该会话排在首位。开始、完成和失败共用插件设置里的自动弹出开关。\n- **按图标区分 Agent**　展开卡片后，标题左侧显示 Codex、Claude Code、DeepSeek 等 Agent 的图标。图标取自本机 CodexHost，按 Harness ID 缓存。缺少图标时显示名称首字母。\n\n<img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.5.1/assets/overview-zh.png\" width=\"656\" alt=\"按图标区分 Claude Code、Codex 和 DeepSeek 会话\">\n\n在 CodexHost 插件市场更新 Otto Island，或在桌面端的「插件 → 导入插件」中选择下方的 **ch-progress-island.zip**。已在 macOS 原生面板和标准浮窗回放失败、并发完成、悬停与点击跳转。Windows 贴顶使用 Chromium 模拟验证。8 个模拟会话并发时，首张卡片收到 60/60 次更新，已监听文件写入至页面更新的中位延迟为 154 ms，P95 为 157 ms。[安装与设置](https://github.com/laylee533/otto-island/blob/v1.5.1/README.md)\n\n## Otto Island · English\n\n- **Open the thread that failed.** The headline, default card and click target follow the same session ID. When several turns finish together, the latest failure takes priority for about 4 seconds. Hover to keep it first in the list. One setting controls automatic previews for starts, completions and failures.\n- **Identify agents by icon.** Expanded cards show Codex, Claude Code, DeepSeek and other agent icons next to the title. The extension caches local CodexHost icons by harness ID and falls back to the agent’s initial when available.\n\n<img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.5.1/assets/overview-en.png\" width=\"656\" alt=\"Claude Code, Codex and DeepSeek icons in the session list\">\n\nUpdate Otto Island in the CodexHost marketplace or import **ch-progress-island.zip** under **Plugins → Import plugin** on desktop. Failure, concurrent completion, hover and navigation were tested in the native macOS panel and the standard window. Windows docking was simulated in Chromium. With eight simulated sessions the first card received 60/60 updates. Median latency from a watched file write to the DOM update was 154 ms, P95 157 ms. [Installation and settings](https://github.com/laylee533/otto-island/blob/v1.5.1/README.en.md)\n\n**ZIP SHA-256** `76a87c0124bfbf4a8cd79ee7ae7f5a46efc0bb1f3410a431c8709882ac057582`",
+          "url": "https://github.com/laylee533/otto-island/releases/tag/v1.5.1"
+        },
         {
           "version": "1.5.0",
           "publishedAt": "2026-12-31T09:13:22Z",
@@ -894,12 +900,6 @@
           "publishedAt": "2026-12-31T06:52:20Z",
           "notes": "## 会话岛 1.2.0\n\n修复了部分续接会话只有标题、缺少进度和用时的问题。新版本按本机 Codex 索引定位带双标识的记录，并在本轮起点超出日志读取范围时查询轮次历史。标准浮窗也去掉了顶部留白。\n\n**macOS 原生贴顶模式**　收起时贴合主屏顶边，悬停向下展开，移开后收起。外接主屏实测 Y = 0、高 30 点。两会话收起采样 30.4 秒，后台和面板合计平均约占单核 CPU 的 0.13%，平均 RSS 分别为 59.4 与 42.0 MiB。测试机为 Apple M4、macOS 27.3、CH 0.69.0。\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.2.0/assets/native-zh-expanded.png\" alt=\"原生面板示例\">\n\n1. 在 CH 市场更新插件，或导入 [ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.2.0/ch-progress-island.zip)。标准 ZIP 提供可拖动的 CH 浮窗。\n2. 如需覆盖 macOS 菜单栏的贴顶模式，解压 [v1.2.0 源码](https://github.com/laylee533/ch-progress-island/archive/refs/tags/v1.2.0.zip)，在仓库根目录执行 `bash macOS/install.sh`。需带 Swift 6 的 Xcode Command Line Tools。安装程序在本机编译原生面板，并配置当前用户登录时启动。[中文安装与卸载说明](https://github.com/laylee533/ch-progress-island/blob/v1.2.0/README.md)\n\n## Session Island 1.2.0\n\nResumed Codex threads now show progress and elapsed time when the log name carries both a thread ID and a rollout ID. The plugin consults the local turn index when the current turn starts outside the log tail. The standard panel also drops its top margin.\n\n**Native macOS panel**　The optional panel sits flush with the primary screen edge and expands down on hover. On an external display it measured 30 points high at Y = 0. With two active sessions collapsed for 30.4 seconds, the backend and panel averaged 0.13% of one CPU core combined and 59.4 and 42.0 MiB RSS respectively on Apple M4, macOS 27.3 and CH 0.69.0.\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.2.0/assets/native-en-expanded.png\" alt=\"Native panel with sample sessions\">\n\n1. Update in the CH marketplace or import [ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.2.0/ch-progress-island.zip) for the draggable CH window.\n2. For the macOS menu bar overlay, extract the [v1.2.0 source](https://github.com/laylee533/ch-progress-island/archive/refs/tags/v1.2.0.zip) and run `bash macOS/install.sh` in the repository root. This requires Xcode Command Line Tools with Swift 6, builds the panel locally and starts it at login for the current user. [Installation and removal](https://github.com/laylee533/ch-progress-island/blob/v1.2.0/README.en.md)",
           "url": "https://github.com/laylee533/otto-island/releases/tag/v1.2.0"
-        },
-        {
-          "version": "1.1.0",
-          "publishedAt": "2026-12-31T04:25:32Z",
-          "notes": "## 会话岛 · 简体中文\n\n把指针放到桌面顶部的会话岛，就能看到哪个任务还在运行、哪个任务正等你回答。点击对应卡片，直接回到原会话处理。\n\n<img width=\"432\" alt=\"会话岛多任务预览\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.1.0/assets/overview-zh.png\">\n\n**安装**　下载 [ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.1.0/ch-progress-island.zip)，在 CodexHost 桌面端进入「插件 → 导入插件」，选择 ZIP 并启用。启动一个本机任务后即可看到浮窗。独立运行，免装 Kitty Tools 和额外运行时。\n\n- 拖动左侧三条短线调整位置。悬停展开列表，移开收起，最后一条结果过期后关闭浮窗。\n- 支持中文和英文、可选提示音、本机 Codex 进度摘录与计时。可在设置中关闭进度文件读取。\n- 测试环境为 Apple M4、24 GiB、macOS 27.3、CH 0.69.0。单个真实会话收起时，30.55 秒内后台与浮窗平均合计约占单核 CPU 的 0.07%，平均 RSS 分别为 59.1 和 96.8 MiB。\n- 8 会话模拟压测中，首张卡片收到了全部 60 次更新，写入到 DOM 更新的 P95 为 158 ms。首次发现会话另计。Windows 和 Linux 尚待实机验证。\n\n[中文指南、测试方法与数据访问说明](https://github.com/laylee533/ch-progress-island/blob/v1.1.0/README.md)\n\n## Session Island · English\n\nHover to see which local tasks are running and which need your input. Click a card to return to its conversation in CodexHost.\n\n<img width=\"432\" alt=\"Three sessions in Session Island\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.1.0/assets/overview-en.png\">\n\n**Install**　Download [ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.1.0/ch-progress-island.zip), choose **Plugins → Import plugin** in CodexHost Desktop, then enable Session Island. Start a local task to see the panel. The ZIP runs with the bundled runtime, without Kitty Tools.\n\n- Drag the three bars to reposition the panel. Hover to expand and move away to collapse. The window closes after the last result expires.\n- Choose English or Simplified Chinese, toggle short alerts and control local Codex progress previews. Disable previews to use only the host activity summary.\n- Measured on Apple M4, 24 GiB, macOS 27.3 and CH 0.69.0. With one real session collapsed, the backend and renderer together averaged about 0.07% of a single CPU core over 30.55 s. Mean RSS was 59.1 and 96.8 MiB respectively.\n- In the eight-session simulation, the first card received all 60 updates with 158 ms P95 write-to-DOM latency. Initial discovery is measured separately from streamed updates. Windows and Linux still need device testing.\n\n[English guide, benchmark scope and local data access](https://github.com/laylee533/ch-progress-island/blob/v1.1.0/README.en.md)",
-          "url": "https://github.com/laylee533/otto-island/releases/tag/v1.1.0"
         }
       ]
     },
@@ -2228,7 +2228,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codexhost-plugin-git-chopsticks",
       "stars": 10,
-      "downloads": 88,
+      "downloads": 89,
       "categories": [
         "tools",
         "workflow"
@@ -2292,7 +2292,7 @@
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
       "stars": 5,
-      "downloads": 33,
+      "downloads": 34,
       "categories": [
         "tools"
       ],
@@ -4896,7 +4896,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29035,
+      "downloads": 29038,
       "categories": [
         "interface",
         "workflow"
