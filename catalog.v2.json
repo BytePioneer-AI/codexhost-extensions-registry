@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T03:12:41.030Z",
+  "generatedAt": "2026-12-31T03:17:39.939Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1168,7 +1168,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 27,
-      "downloads": 675,
+      "downloads": 676,
       "categories": [
         "appearance",
         "interface"
@@ -3267,7 +3267,7 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 27,
+      "stars": 28,
       "downloads": 1231,
       "categories": [
         "integrations",
