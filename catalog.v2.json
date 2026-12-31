@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T20:12:19.450Z",
+  "generatedAt": "2026-12-31T20:32:09.067Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1041,7 +1041,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1313,
+      "downloads": 1315,
       "categories": [
         "interface",
         "workflow"
