@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T06:26:58.614Z",
+  "generatedAt": "2026-12-31T06:36:40.864Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2758,7 +2758,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 50,
-      "downloads": 1409,
+      "downloads": 1410,
       "categories": [
         "workflow",
         "tools",
@@ -5581,6 +5581,81 @@
           "publishedAt": "2026-11-30T14:04:52Z",
           "notes": "# Changelog\n\n## V1.0 (1.0.0) - 2026-11-30\n\n### Highlights\n- **GCP Billing Credits Tracker ($100 / $300 Multi-Grant Guard)**:\n  - One-click open GCP Billing Credits in the OS default browser (reusing existing Google login session).\n  - Smart clipboard parser supporting both Tab-separated and multi-line English/Chinese GCP Billing Credits tables, accurately separating multiple grants (e.g. monthly $100 API credit + $300 Welcome credit) with strict calendar date validation.\n  - Multi-grant manual calibration editor & optional isolated-profile headless CDP sync (supports Microsoft Edge and Google Chrome).\n- **Antigravity Dual-Pool Telemetry & 5h Rolling Wakeup**:\n  - Reads live local Antigravity Language Server RPC when available, and seamlessly aggregates CodexHost's native `usage-statistics/v8/antigravity.json` (5h & 7d rolling turns, tokens, cache hit ratio, and top models) for pure `agy` CLI setups.\n  - One-click and optional daily scheduled 5h rolling-window wakeup via `agy --model <model> --effort low --disable-slash-commands --print`.\n- **Multi-Pool Quick Launch & Burn Advisor**:\n  - Direct launch buttons and clear usage guides for GCP Credits, AI Studio (with exact Pacific midnight reset countdown), Google Colab L4, and Google Flow / Labs FX.\n  - Burn Advisor calculating daily spend targets before expiry and model routing suggestions.\n- **Draggable & Edge-Tucking Floating Widget**:\n  - Free-drag capsule with edge snapping, 34px translucent ear-tuck mode (peeks on hover), and inward-opening quick panel.",
           "url": "https://github.com/shaunsheepzzz/codexhost-ext-ultra-quota-cockpit/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "vibe-director",
+      "version": "0.8.1",
+      "name": {
+        "en": "Vibe Director",
+        "zh-CN": "Vibe审片导演台"
+      },
+      "description": {
+        "en": "Download or install the optional screenwriting skill, configure six production tools, and review storyboards and renders.",
+        "zh-CN": "可单独下载或安装剧本编导 Skill，也可配置视频制作与六项 MCP 工具。先审分镜，再绑定成片，逐镜意见可按项目版本读取。"
+      },
+      "details": {
+        "en": "Open a .vibe.json storyboard before rendering, review source excerpts and previews, and attach a matching movie to continue the same review. Legacy video and source markers remain supported.",
+        "zh-CN": "直接打开 .vibe.json 查看剧本、预览与代码摘录，未出片也能批注。绑定同版成片后继续审查单帧、镜头、整章或自选段。保留旧视频、镜头标记及明确确认后回传。"
+      },
+      "author": "VibeAPI",
+      "repository": "https://github.com/VibeAPI/Vibe-Director",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "tools"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/VibeAPI/Vibe-Director/releases/download/v0.8.1/icon.png",
+      "screenshots": [
+        "https://github.com/VibeAPI/Vibe-Director/releases/download/v0.8.1/preview.jpg",
+        "https://github.com/VibeAPI/Vibe-Director/releases/download/v0.8.1/review.jpg"
+      ],
+      "downloadUrl": "https://github.com/VibeAPI/Vibe-Director/releases/download/v0.8.1/vibe-director-v0.8.1.zip",
+      "sha256": "ce11a9157c7dea7bda9863290a64aaa5f426bdf05d8d5ee5ddca08f28f4a505d",
+      "slots": [],
+      "publishedAt": "2026-12-31T06:09:04Z",
+      "updatedAt": "2026-12-31T06:09:04Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.8.1",
+          "publishedAt": "2026-12-31T06:09:04Z",
+          "notes": "**Vibe 审片导演台 v0.8.1**\n\n在下方 Assets 下载 `vibe-director-v0.8.1.zip`，进入 CodexHost 插件中心，选择「导入插件」并启用。\n\n- 修复扩展市场无法从多个 ZIP 中识别安装包的问题。Release 仅发布一个插件 ZIP。\n- 剧本编导 Skill 仍随插件提供。在「AI 工作流 → 剧本编导 Skill」中可下载独立 ZIP 或离线安装。\n- 用《季汉·三造大汉》第一期展示分镜预览和同版成片批注。安装包仅包含界面截图，未附带视频和分镜包。\n\n![第 2 镜「白衣渡江」的分镜预览](https://github.com/VibeAPI/Vibe-Director/releases/download/v0.8.1/preview.jpg)\n\n![第 67 镜「火起」的成片批注](https://github.com/VibeAPI/Vibe-Director/releases/download/v0.8.1/review.jpg)",
+          "url": "https://github.com/VibeAPI/Vibe-Director/releases/tag/v0.8.1"
+        },
+        {
+          "version": "0.8.0",
+          "publishedAt": "2026-12-24T10:20:39Z",
+          "notes": "**Vibe Director 0.8.0 · 可选剧本编导 Skill**\n\n下载 `vibe-director-v0.8.0.zip` 导入 CodexHost 插件中心。只需要编导 Skill 可单独下载 `story-continuity.zip`，该文件不是插件安装包。在「AI 工作流」选择需要的工具。视频配置需要 Node.js 22+、Codex CLI；MP4 校验使用 ffprobe。\n\n- 新增「剧本编导 Skill」：可只下载 ZIP，或离线安装后在新会话中调用 `$story-continuity`。支持因果审稿、伏笔、蒙太奇与多线叙事。\n- 与视频工具独立，不自动安装，不覆盖或移除用户已有的编导目录。\n- 发行包内置视频交付 Skill 与六项 MCP 工具，支持创建分镜包、校验、定位、读取意见和打开分镜或成片。\n- 先打开 `.vibe.json`，再绑定同版视频；支持单帧、本镜头、本章和自选段。\n- 插件与 MCP 审片页按项目和版本共享本地意见。回传会话仍需预览确认。静态页面和纯视频意见仍独立保存。\n- 移除插件前可从「AI 工作流」移除配置，保留审片记录。\n\n许可：MITNC-1.0，见 LICENSE。",
+          "url": "https://github.com/VibeAPI/Vibe-Director/releases/tag/v0.8.0"
+        },
+        {
+          "version": "0.7.0",
+          "publishedAt": "2026-12-23T08:39:46Z",
+          "notes": "**Vibe Director 0.7.0 · AI 工作流与逐镜审片**\n\n下载 `vibe-director-v0.7.0.zip` 导入 CodexHost 插件中心。在「AI 工作流」选择「安装并启用」，新开会话使用。配置需要 Node.js 22+、Codex CLI；MP4 校验使用 ffprobe。\n\n- 发行包内置视频交付 Skill 与六项 MCP 工具，支持创建分镜包、校验、定位、读取意见和打开分镜或成片。\n- 先打开 `.vibe.json`，再绑定同版视频；支持单帧、本镜头、本章和自选段。\n- 插件与 MCP 审片页按项目和版本共享本地意见。回传会话仍需预览确认。静态页面和纯视频意见仍独立保存。\n- 移除插件前可从「AI 工作流」移除配置，保留审片记录。\n\n许可：MITNC-1.0，见 LICENSE。",
+          "url": "https://github.com/VibeAPI/Vibe-Director/releases/tag/v0.7.0"
+        },
+        {
+          "version": "0.5.0",
+          "publishedAt": "2026-12-22T08:09:46Z",
+          "notes": "**Vibe Director · Vibe Coding 视频生成与评审**\n\n从 Assets 下载 `vibe-director-v0.5.0.zip`，在插件中心导入。独立浏览器模式请使用源代码中的 `index.html`，详见 README。\n\n- 关联分镜 JSON 和含 `@vibe-shot` 注释的 Python / JS / TS 源码，查看批注对应的文件和位置。\n- 已保存的待处理意见可预览并确认发送给选定的 CodexHost 会话。发送会启动新一轮；宿主接收并不表示已修改。没有自动发送。\n- IndexedDB 存储客户端批注及镜头映射；SQLite 记录回传状态和去重摘要。可配置静默、轻提醒、强提醒。\n- 发行包新增 Node 后端，使用 CodexHost CLI 列出会话及发送已确认的回执。视频与源码文件不上传。macOS 现有分镜服务保持可用。\n- 许可：MITNC-1.0（MIT + NO CLAUDE），见 LICENSE。",
+          "url": "https://github.com/VibeAPI/Vibe-Director/releases/tag/v0.5.0"
+        },
+        {
+          "version": "0.4.0",
+          "publishedAt": "2026-12-22T07:30:56Z",
+          "notes": "下载 **`vibe-director-vX.Y.Z.zip`**（文件名中的 X.Y.Z 是版本号），在 CodexHost → 插件中心 → 导入插件中安装。无需 npm 或本地服务。\n\n- 打开本地视频，按单帧或 I/O 区间记录审片意见。\n- 点击时间码回看，标记已解决或重新打开。\n- 在当前客户端保存意见，导出 Markdown 或 JSON。\n\n该公开版使用通用视频审片页，和早期本机分镜版使用同一插件 ID。导入会替换旧插件页；项目分镜编辑仍可通过原独立启动器使用。ZIP 不含私人素材和项目专用渲染器。\n\n`icon.png` 和 `preview.jpg` 为市场展示资源；`SHA256SUMS.txt` 可用于校验下载。请勿把 GitHub 自动生成的 Source code 当作插件导入。",
+          "url": "https://github.com/VibeAPI/Vibe-Director/releases/tag/v0.4.0"
         }
       ]
     },
