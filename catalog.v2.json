@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T18:12:31.185Z",
+  "generatedAt": "2026-12-31T18:17:45.014Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -771,7 +771,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 20,
-      "downloads": 1003,
+      "downloads": 1004,
       "categories": [
         "analytics",
         "interface"
@@ -4061,7 +4061,7 @@
       },
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
-      "stars": 12,
+      "stars": 13,
       "downloads": 126,
       "categories": [
         "workflow"
