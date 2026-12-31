@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T07:12:14.558Z",
+  "generatedAt": "2026-12-31T07:17:17.477Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -5067,7 +5067,7 @@
     },
     {
       "id": "tabfold",
-      "version": "1.8.6",
+      "version": "1.8.7",
       "name": {
         "en": "TabFold",
         "zh-CN": "叠页 TabFold"
@@ -5085,17 +5085,17 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/jolchmo/TabFold/releases/download/v1.8.6/icon.png",
+      "icon": "https://github.com/jolchmo/TabFold/releases/download/v1.8.7/icon.png",
       "screenshots": [
-        "https://github.com/jolchmo/TabFold/releases/download/v1.8.6/tabs.png",
-        "https://github.com/jolchmo/TabFold/releases/download/v1.8.6/preview.png",
-        "https://github.com/jolchmo/TabFold/releases/download/v1.8.6/colors.png"
+        "https://github.com/jolchmo/TabFold/releases/download/v1.8.7/tabs.png",
+        "https://github.com/jolchmo/TabFold/releases/download/v1.8.7/preview.png",
+        "https://github.com/jolchmo/TabFold/releases/download/v1.8.7/colors.png"
       ],
-      "downloadUrl": "https://github.com/jolchmo/TabFold/releases/download/v1.8.6/TabFold.zip",
-      "sha256": "cb4dd31009037564dabbb5ec629e2c324b3690d82a29a270676c1b84f97c3bed",
+      "downloadUrl": "https://github.com/jolchmo/TabFold/releases/download/v1.8.7/TabFold.zip",
+      "sha256": "238e88ec0043ac705000ca74f3e9846e5d4f9c860316e2c54d53bdbc72fccb6b",
       "slots": [],
       "publishedAt": "2026-12-29T15:48:40Z",
-      "updatedAt": "2026-12-29T15:48:40Z",
+      "updatedAt": "2026-12-31T07:14:20Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -5106,6 +5106,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.8.7",
+          "publishedAt": "2026-12-31T07:14:20Z",
+          "notes": "### 修复远端群聊切换时的页面跳动\n\n- 当侧栏仅显示本机或某台远端设备时，TabFold 会临时切换到「全部」，按群聊 ID 打开目标，再恢复原来的筛选和折叠状态。\n- 等待远端群聊加载时保留标签。若目标不可用，保留当前页面，不再触发整页刷新。\n- 连续点击多个群聊时，以最后一次选择为准。\n\n已通过 60 项自动化测试，包括远端延迟加载、快速连续切换及目标群聊缺失场景。远端场景使用浏览器模拟验证。\n\n### 安装\n\n下载下方的 `TabFold.zip`，在 CodexHost 插件管理中导入并启用，然后刷新页面。通过插件市场安装的用户可在市场同步后直接更新。",
+          "url": "https://github.com/jolchmo/TabFold/releases/tag/v1.8.7"
+        },
         {
           "version": "1.8.6",
           "publishedAt": "2026-12-29T15:48:40Z",
