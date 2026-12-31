@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T01:47:23.940Z",
+  "generatedAt": "2026-12-31T01:52:11.215Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -354,7 +354,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 3,
-      "downloads": 57,
+      "downloads": 58,
       "categories": [
         "workflow",
         "tools",
@@ -577,7 +577,7 @@
       "author": "Star-Ring",
       "repository": "https://github.com/Star-Ring/better-plugins",
       "stars": 5,
-      "downloads": 27,
+      "downloads": 28,
       "categories": [
         "interface",
         "workflow"
@@ -900,7 +900,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 16,
-      "downloads": 127,
+      "downloads": 128,
       "categories": [
         "tools",
         "workflow"
@@ -2868,7 +2868,7 @@
       "author": "shaunsheepzzz",
       "repository": "https://github.com/shaunsheepzzz/codexhost-ext-history-search",
       "stars": 13,
-      "downloads": 108,
+      "downloads": 109,
       "categories": [
         "tools",
         "workflow"
@@ -4308,7 +4308,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 81,
+      "downloads": 82,
       "categories": [
         "workflow"
       ],
