@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T14:12:29.091Z",
+  "generatedAt": "2026-12-31T14:24:45.759Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -829,7 +829,7 @@
     },
     {
       "id": "ch-progress-island",
-      "version": "1.6.3",
+      "version": "1.6.4",
       "name": {
         "en": "Otto Island",
         "zh-CN": "Otto Island"
@@ -839,8 +839,8 @@
         "zh-CN": "贴顶查看多会话进度，用自定义快捷键搜索会话、追加消息，直接在岛上回答问题。"
       },
       "details": {
-        "en": "On macOS and Windows, hover to see each agent’s latest action, elapsed time and plan steps. Click ↩ to reply. CH queues messages when busy, or you can choose Steer now. Answer questions on the island and open approvals in CH.\n\nClick the pencil or press Ctrl+Shift+Space in CH to search up to 50 recent local sessions. Press Enter to select the first match. In the message box, Enter adds a line and Cmd+Enter or Ctrl+Enter sends.\n\nOpen Quick message → Shortcuts to record your own combination. The macOS top-edge panel also supports a global shortcut, Option+Space by default. Disable either shortcut independently or restore the defaults.",
-        "zh-CN": "macOS 和 Windows 支持贴顶显示。悬停查看每个 Agent 的最新操作、用时和计划步骤。点 ↩ 追加消息，忙时默认排队，也可选择「立即调整」。待回答时可在岛上选择或输入答案，权限审批点「前往审批」回到 CH 处理。\n\n点铅笔或在 CH 内按 Ctrl+Shift+空格，搜索最近 50 个本机会话。搜索框按回车选中首条结果，消息框按回车换行，按 ⌘+回车或 Ctrl+回车发送。\n\n打开「快速消息 → 快捷键」，点击要修改的组合，按下新组合后保存。macOS 贴顶模式还支持全局唤起，默认 ⌥ 空格。两个快捷键可以分别关闭，也可恢复默认。"
+        "en": "On macOS and Windows, hover to see each agent’s latest action, elapsed time and plan steps. Click ↩ to reply and Back to return to the list. CH queues messages when busy, or you can choose Steer now. Answer questions on the island and open approvals in CH.\n\nClick ＋ Quick message below the session list or press Ctrl+Shift+Space in CH to search up to 50 recent local sessions. Press Enter to select the first match. In the message box, Enter adds a line and Cmd+Enter or Ctrl+Enter sends.\n\nOpen Quick message → Shortcuts to record your own combination. The macOS top-edge panel also supports a global shortcut, Option+Space by default. Disable either shortcut independently or restore the defaults.",
+        "zh-CN": "macOS 和 Windows 支持贴顶显示。悬停查看每个 Agent 的最新操作、用时和计划步骤。点 ↩ 追加消息，左下角可切换「忙时排队」和「立即调整」。点「返回」回到原列表。待回答时可在岛上选择或输入答案，权限审批点「前往审批」回到 CH 处理。\n\n点列表底部的「＋ 快速消息」或在 CH 内按 Ctrl+Shift+空格，搜索最近 50 个本机会话。搜索框按回车选中首条结果，消息框按回车换行，按 ⌘+回车或 Ctrl+回车发送。\n\n打开「快速消息 → 快捷键」，点击要修改的组合，按下新组合后保存。macOS 贴顶模式还支持全局唤起，默认 ⌥ 空格。两个快捷键可以分别关闭，也可恢复默认。"
       },
       "author": "laylee533",
       "repository": "https://github.com/laylee533/otto-island",
@@ -851,18 +851,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/laylee533/otto-island/releases/download/v1.6.3/icon.png",
+      "icon": "https://github.com/laylee533/otto-island/releases/download/v1.6.4/icon.png",
       "screenshots": [
-        "https://github.com/laylee533/otto-island/releases/download/v1.6.3/overview-zh.png",
-        "https://github.com/laylee533/otto-island/releases/download/v1.6.3/conversation-zh.png",
-        "https://github.com/laylee533/otto-island/releases/download/v1.6.3/overview-en.png",
-        "https://github.com/laylee533/otto-island/releases/download/v1.6.3/conversation-en.png"
+        "https://github.com/laylee533/otto-island/releases/download/v1.6.4/overview-zh.png",
+        "https://github.com/laylee533/otto-island/releases/download/v1.6.4/conversation-zh.png",
+        "https://github.com/laylee533/otto-island/releases/download/v1.6.4/overview-en.png",
+        "https://github.com/laylee533/otto-island/releases/download/v1.6.4/conversation-en.png"
       ],
-      "downloadUrl": "https://github.com/laylee533/otto-island/releases/download/v1.6.3/ch-progress-island.zip",
-      "sha256": "52fee51f0a25f264752f0e6661262485d64a787bd4dc17264915a356bbe2487d",
+      "downloadUrl": "https://github.com/laylee533/otto-island/releases/download/v1.6.4/ch-progress-island.zip",
+      "sha256": "094c96ad10bd6e2c7fc9a33ebe1965541a802c74f22370a27d9a57edbee5853c",
       "slots": [],
       "publishedAt": "2026-12-31T04:25:32Z",
-      "updatedAt": "2026-12-31T13:09:48Z",
+      "updatedAt": "2026-12-31T14:21:46Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -874,6 +874,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.6.4",
+          "publishedAt": "2026-12-31T14:21:46Z",
+          "notes": "## 中文\n\n- 展开会话列表，点底部的「＋ 快速消息」即可搜索最近的会话。收起时入口随列表淡出，标题区域留给 Otto Island 和任务状态。\n- 点卡片上的 ↩，列表会保留到输入框就绪，再平滑切换到回复页。系统开启「减少动态效果」时可直接切换。\n- 点左上角「返回」回到之前的列表位置。从搜索结果进入时也会保留关键词。有草稿时会先询问是否放弃。\n- 左下角的深色菜单可选「忙时排队」或「立即调整」。支持方向键，按 Esc 优先收起菜单。回车换行，⌘ / Ctrl + 回车发送。\n\n在 CodexHost 插件市场搜索 **Otto Island** 进行安装或更新，也可以在下方下载 `ch-progress-island.zip` 导入。沿用原插件 ID。\n\n![会话列表和快捷键](https://raw.githubusercontent.com/laylee533/otto-island/v1.6.4/assets/overview-zh.png)\n![追加消息和回答问题](https://raw.githubusercontent.com/laylee533/otto-island/v1.6.4/assets/conversation-zh.png)\n\n## English\n\n- Open **+ Quick message** at the bottom of the expanded list to search recent sessions. The button fades out with the list as the island collapses.\n- Tap ↩ on a card. The list stays visible until the message box is ready, then the panel resizes smoothly. The transition respects Reduce Motion.\n- Use **Back** to return to the same list position or search results. Otto Island asks before discarding a draft.\n- Choose **Queue if busy** or **Steer now** from the dark menu at the lower left. Use the arrow keys to navigate and Esc to dismiss the menu. Enter adds a line. Cmd/Ctrl + Enter sends.\n\nSearch for **Otto Island** in the CodexHost marketplace or import the attached `ch-progress-island.zip`. The extension keeps its existing ID.\n\n![Sessions and shortcuts](https://raw.githubusercontent.com/laylee533/otto-island/v1.6.4/assets/overview-en.png)\n![Replies and questions](https://raw.githubusercontent.com/laylee533/otto-island/v1.6.4/assets/conversation-en.png)\n\n本次验证使用 macOS 原生面板与隔离会话，Windows 贴顶模式通过 Chromium 模拟验证。 / Tested with isolated sessions on the native macOS panel and a Chromium simulation of Windows docking.",
+          "url": "https://github.com/laylee533/otto-island/releases/tag/v1.6.4"
+        },
         {
           "version": "1.6.3",
           "publishedAt": "2026-12-31T13:09:48Z",
@@ -897,12 +903,6 @@
           "publishedAt": "2026-12-31T11:22:57Z",
           "notes": "在 CodexHost 桌面插件市场搜索 **Otto Island** 即可安装或更新。手动安装请下载 **ch-progress-island.zip**，在 CH 的「插件 → 导入插件」中选择 ZIP。已有设置会继续生效。\n\n## 在岛上继续聊天\n\n| 追加消息 | 回答问题 |\n| --- | --- |\n| <img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.0/assets/reply-zh.png\" width=\"408\" alt=\"向订单搜索会话发送一条忙时排队的消息\"> | <img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.0/assets/question-zh.png\" width=\"408\" alt=\"选择增量迁移或填写其他答案\"> |\n\n- **回复当前任务**　点运行中或已完成卡片上的 ↩，输入补充要求，按 ⌘ Enter 或 Ctrl Enter 发送。编辑期间会话固定，其他任务的提醒不会改变收件人。按 Esc 可关闭，有草稿时先确认是否放弃。\n- **主动找会话**　点展开面板右上角的铅笔，或在 CH 窗口内按 Ctrl Shift 空格。macOS 贴顶时还可全局按 ⌥ 空格。即使岛已隐藏，也能用快捷键按标题、项目或 Agent 搜索最近的本机会话，最多 50 个。确认项目名后选中会话即可接着聊。\n- **决定何时发送**　默认「忙时排队」。会话空闲时立即发送，忙时由 CH 保存，等待当前任务及已有追加消息处理完。选择「立即调整」可在执行中补充指令，部分 Agent 会停止当前任务再按新消息执行。若提交结果未知，先在 CH 核对后再决定是否重发。\n- **回答问题**　会话进入待处理时自动展开。点「回答」填写单选、多选或文字，可一起提交同一组问题。多选依赖 CH 返回明确标记。需要多选却只显示单选时，点「前往会话」在 CH 里处理。提交前会重新核对问题，避免回答已失效的请求。\n- **处理审批**　点「前往审批」直达原会话，在 CH 查看操作详情并决定是否批准。密码等标为敏感的输入也由 CH 处理。\n\n**占用与流畅度**　M4、macOS 27.3、CH 0.70.0，一个会话运行，贴顶收起并开启全局快捷键，首次编辑前采样 34.64 秒。后台平均 CPU 0.115%、RSS 58.3 MiB，面板平均 CPU 0.029%、RSS 65.6 MiB。RSS 含共享页，另计 CH 主窗口、GPU、WebKit 子进程和临时命令行。编辑器按需加载。八路模拟会话两轮测试各捕获首张卡片 60/60 次更新，中位延迟 156–157 ms。\n\n消息发送与回答经 CH CLI 对接隔离测试服务验证。macOS 已测热键注册和模拟唤起，物理按键和系统输入焦点仍需解锁实测。Windows 贴顶及缩放经模拟验证。 [中文使用说明](https://github.com/laylee533/otto-island/blob/v1.6.0/README.md)\n\n---\n\nSearch for **Otto Island** in CodexHost Desktop to install or update. For a manual installation, download **ch-progress-island.zip** and select **Plugins → Import plugin**. Existing settings carry over.\n\n## Continue a conversation from the island\n\n| Send a follow-up | Answer a question |\n| --- | --- |\n| <img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.0/assets/reply-en.png\" width=\"408\" alt=\"Follow up on order search with Queue if busy selected\"> | <img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.0/assets/question-en.png\" width=\"408\" alt=\"Choose an incremental migration or write a custom answer\"> |\n\n- **Reply to a task.** Click ↩ on a running or completed card. Press ⌘ Enter or Ctrl Enter to send. The editor keeps the same recipient even if another session raises an alert. Escape closes the editor and asks before discarding a draft.\n- **Reach a recent session.** Click the pencil on the expanded island or press Ctrl Shift Space in CH. The macOS top-edge panel also supports Option Space globally. The shortcuts work while the island is hidden. Search up to 50 recent local sessions by title, project or agent. Check the project when two titles match.\n- **Choose when to send.** The default, “Queue if busy”, sends immediately when free. Otherwise CH holds the message until the current task and queued follow-ups finish. “Steer now” adjusts the running task. Some agents stop the current task and restart with the new message. If delivery is uncertain, check CH before resending.\n- **Answer questions.** Input requests open the island. Click “Answer” to choose an option, select several or type a response. Submit a group of questions together. Multiple selection depends on the flag supplied by CH. If an agent offers several choices but the island only allows one, use “Open in CH”. The extension checks that the request is still pending before submission.\n- **Review approvals.** Click the approval button to open the original thread in CH, review the action and decide there. Fields marked as secret also stay in CH.\n\n**Performance**　M4, macOS 27.3, CH 0.70.0, one active session, collapsed panel, global shortcut on, 34.64 seconds before first edit. Backend averages were 0.115% CPU and 58.3 MiB RSS. The macOS panel averaged 0.029% and 65.6 MiB. RSS includes shared pages. These figures exclude CH, the GPU, WebKit helpers and temporary CLI calls. The editor loads on demand. Two runs with eight simulated sessions each captured 60/60 first-card updates with a median latency of 156–157 ms.…",
           "url": "https://github.com/laylee533/otto-island/releases/tag/v1.6.0"
-        },
-        {
-          "version": "1.5.1",
-          "publishedAt": "2026-12-31T09:42:58Z",
-          "notes": "## Otto Island · 简体中文\n\n- **失败提醒直达对应会话**　执行失败时，顶栏、默认卡片和点击目标都使用同一个会话 ID。多个会话同时结束时，最新失败优先显示约 4 秒。悬停后该会话排在首位。开始、完成和失败共用插件设置里的自动弹出开关。\n- **按图标区分 Agent**　展开卡片后，标题左侧显示 Codex、Claude Code、DeepSeek 等 Agent 的图标。图标取自本机 CodexHost，按 Harness ID 缓存。缺少图标时显示名称首字母。\n\n<img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.5.1/assets/overview-zh.png\" width=\"656\" alt=\"按图标区分 Claude Code、Codex 和 DeepSeek 会话\">\n\n在 CodexHost 插件市场更新 Otto Island，或在桌面端的「插件 → 导入插件」中选择下方的 **ch-progress-island.zip**。已在 macOS 原生面板和标准浮窗回放失败、并发完成、悬停与点击跳转。Windows 贴顶使用 Chromium 模拟验证。8 个模拟会话并发时，首张卡片收到 60/60 次更新，已监听文件写入至页面更新的中位延迟为 154 ms，P95 为 157 ms。[安装与设置](https://github.com/laylee533/otto-island/blob/v1.5.1/README.md)\n\n## Otto Island · English\n\n- **Open the thread that failed.** The headline, default card and click target follow the same session ID. When several turns finish together, the latest failure takes priority for about 4 seconds. Hover to keep it first in the list. One setting controls automatic previews for starts, completions and failures.\n- **Identify agents by icon.** Expanded cards show Codex, Claude Code, DeepSeek and other agent icons next to the title. The extension caches local CodexHost icons by harness ID and falls back to the agent’s initial when available.\n\n<img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.5.1/assets/overview-en.png\" width=\"656\" alt=\"Claude Code, Codex and DeepSeek icons in the session list\">\n\nUpdate Otto Island in the CodexHost marketplace or import **ch-progress-island.zip** under **Plugins → Import plugin** on desktop. Failure, concurrent completion, hover and navigation were tested in the native macOS panel and the standard window. Windows docking was simulated in Chromium. With eight simulated sessions the first card received 60/60 updates. Median latency from a watched file write to the DOM update was 154 ms, P95 157 ms. [Installation and settings](https://github.com/laylee533/otto-island/blob/v1.5.1/README.en.md)\n\n**ZIP SHA-256** `76a87c0124bfbf4a8cd79ee7ae7f5a46efc0bb1f3410a431c8709882ac057582`",
-          "url": "https://github.com/laylee533/otto-island/releases/tag/v1.5.1"
         }
       ],
       "featured": true,
