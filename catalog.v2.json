@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T07:07:33.894Z",
+  "generatedAt": "2026-12-31T07:12:14.558Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1587,7 +1587,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 8,
-      "downloads": 78,
+      "downloads": 79,
       "categories": [
         "interface",
         "workflow",
@@ -2763,8 +2763,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 51,
-      "downloads": 1410,
+      "stars": 52,
+      "downloads": 1412,
       "categories": [
         "workflow",
         "tools",
@@ -3324,7 +3324,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 29,
-      "downloads": 1237,
+      "downloads": 1238,
       "categories": [
         "integrations",
         "tools",
@@ -4033,7 +4033,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 12,
-      "downloads": 120,
+      "downloads": 121,
       "categories": [
         "workflow"
       ],
@@ -4589,7 +4589,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 23,
-      "downloads": 897,
+      "downloads": 898,
       "categories": [
         "workflow",
         "interface"
@@ -4786,8 +4786,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 65,
-      "downloads": 12026,
+      "stars": 66,
+      "downloads": 12029,
       "categories": [
         "interface",
         "workflow"
@@ -4943,7 +4943,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 40,
-      "downloads": 1030,
+      "downloads": 1031,
       "categories": [
         "tools",
         "workflow"
