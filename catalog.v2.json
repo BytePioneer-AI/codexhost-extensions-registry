@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T09:15:31.099Z",
+  "generatedAt": "2026-12-31T09:18:01.184Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1320,7 +1320,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 5,
-      "downloads": 102,
+      "downloads": 103,
       "categories": [
         "appearance",
         "interface"
@@ -4969,7 +4969,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 40,
-      "downloads": 1034,
+      "downloads": 1035,
       "categories": [
         "tools",
         "workflow"
