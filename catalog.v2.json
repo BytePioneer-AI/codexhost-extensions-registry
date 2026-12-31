@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T08:02:27.600Z",
+  "generatedAt": "2026-12-31T08:12:05.305Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -970,7 +970,7 @@
       "author": "aabiberyi-prog",
       "repository": "https://github.com/aabiberyi-prog/codexhost-chat-quick-open",
       "stars": 16,
-      "downloads": 129,
+      "downloads": 130,
       "categories": [
         "tools",
         "workflow"
@@ -1238,7 +1238,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 27,
-      "downloads": 680,
+      "downloads": 681,
       "categories": [
         "appearance",
         "interface"
@@ -1601,7 +1601,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 8,
-      "downloads": 80,
+      "downloads": 81,
       "categories": [
         "interface",
         "workflow",
@@ -2778,7 +2778,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 52,
-      "downloads": 1414,
+      "downloads": 1415,
       "categories": [
         "workflow",
         "tools",
@@ -4379,7 +4379,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 83,
+      "downloads": 84,
       "categories": [
         "workflow"
       ],
@@ -4884,7 +4884,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 35,
-      "downloads": 28995,
+      "downloads": 29025,
       "categories": [
         "interface",
         "workflow"
