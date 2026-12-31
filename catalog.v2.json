@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T05:32:29.301Z",
+  "generatedAt": "2026-12-31T05:37:50.892Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4715,8 +4715,8 @@
       },
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
-      "stars": 6,
-      "downloads": 76,
+      "stars": 7,
+      "downloads": 77,
       "categories": [
         "interface"
       ],
