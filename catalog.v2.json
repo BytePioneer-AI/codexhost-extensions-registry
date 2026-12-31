@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T07:42:45.317Z",
+  "generatedAt": "2026-12-31T07:47:32.977Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1022,7 +1022,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1290,
+      "downloads": 1291,
       "categories": [
         "interface",
         "workflow"
@@ -3528,7 +3528,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 897,
+      "downloads": 900,
       "categories": [
         "interface"
       ],
@@ -3605,7 +3605,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 11,
-      "downloads": 146,
+      "downloads": 147,
       "categories": [
         "workflow",
         "tools",
@@ -4675,7 +4675,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 5,
-      "downloads": 25,
+      "downloads": 26,
       "categories": [
         "appearance",
         "interface"
@@ -4793,7 +4793,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 66,
-      "downloads": 12031,
+      "downloads": 12032,
       "categories": [
         "interface",
         "workflow"
@@ -4876,7 +4876,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 35,
-      "downloads": 28992,
+      "downloads": 28994,
       "categories": [
         "interface",
         "workflow"
