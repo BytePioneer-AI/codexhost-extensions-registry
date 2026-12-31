@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T09:07:34.550Z",
+  "generatedAt": "2026-12-31T09:12:58.464Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1030,7 +1030,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1293,
+      "downloads": 1294,
       "categories": [
         "interface",
         "workflow"
@@ -2700,7 +2700,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 14,
-      "downloads": 304,
+      "downloads": 305,
       "categories": [
         "workflow",
         "tools"
@@ -2778,7 +2778,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 52,
-      "downloads": 1417,
+      "downloads": 1418,
       "categories": [
         "workflow",
         "tools",
@@ -3542,7 +3542,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 901,
+      "downloads": 902,
       "categories": [
         "interface"
       ],
@@ -4609,7 +4609,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 23,
-      "downloads": 898,
+      "downloads": 899,
       "categories": [
         "workflow",
         "interface"
