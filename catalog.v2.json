@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T06:47:32.611Z",
+  "generatedAt": "2026-12-31T06:52:17.403Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1010,7 +1010,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1284,
+      "downloads": 1285,
       "categories": [
         "interface",
         "workflow"
@@ -4781,7 +4781,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 64,
-      "downloads": 12023,
+      "downloads": 12025,
       "categories": [
         "interface",
         "workflow"
@@ -4864,7 +4864,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 35,
-      "downloads": 28984,
+      "downloads": 28986,
       "categories": [
         "interface",
         "workflow"
@@ -5126,7 +5126,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 3,
-      "downloads": 52,
+      "downloads": 53,
       "categories": [
         "workflow",
         "tools"
