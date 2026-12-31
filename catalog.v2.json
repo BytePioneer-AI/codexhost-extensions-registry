@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T02:37:20.058Z",
+  "generatedAt": "2026-12-31T02:42:09.851Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -960,7 +960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1250,
+      "downloads": 1251,
       "categories": [
         "interface",
         "workflow"
@@ -2216,7 +2216,7 @@
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
       "stars": 5,
-      "downloads": 31,
+      "downloads": 32,
       "categories": [
         "tools"
       ],
@@ -3466,7 +3466,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 881,
+      "downloads": 882,
       "categories": [
         "interface"
       ],
@@ -4309,7 +4309,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 3,
-      "downloads": 82,
+      "downloads": 83,
       "categories": [
         "workflow"
       ],
@@ -4814,7 +4814,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 34,
-      "downloads": 28849,
+      "downloads": 28851,
       "categories": [
         "interface",
         "workflow"
