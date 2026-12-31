@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T01:12:08.660Z",
+  "generatedAt": "2026-12-31T01:17:11.069Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -960,7 +960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 36,
-      "downloads": 1241,
+      "downloads": 1242,
       "categories": [
         "interface",
         "workflow"
@@ -1530,7 +1530,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 7,
-      "downloads": 74,
+      "downloads": 75,
       "categories": [
         "interface",
         "workflow",
@@ -3267,7 +3267,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 27,
-      "downloads": 1226,
+      "downloads": 1228,
       "categories": [
         "integrations",
         "tools",
@@ -3459,7 +3459,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 868,
+      "downloads": 869,
       "categories": [
         "interface"
       ],
@@ -3970,7 +3970,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 11,
-      "downloads": 113,
+      "downloads": 114,
       "categories": [
         "workflow"
       ],
@@ -4880,7 +4880,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 39,
-      "downloads": 1017,
+      "downloads": 1018,
       "categories": [
         "tools",
         "workflow"
