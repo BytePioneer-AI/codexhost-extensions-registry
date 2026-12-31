@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T15:12:10.978Z",
+  "generatedAt": "2026-12-31T15:17:49.822Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2370,8 +2370,8 @@
       },
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
-      "stars": 2,
-      "downloads": 172,
+      "stars": 3,
+      "downloads": 173,
       "categories": [
         "appearance",
         "interface"
@@ -2787,7 +2787,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 52,
-      "downloads": 1427,
+      "downloads": 1428,
       "categories": [
         "workflow",
         "tools",
@@ -4616,7 +4616,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 23,
-      "downloads": 899,
+      "downloads": 900,
       "categories": [
         "workflow",
         "interface"
@@ -4897,7 +4897,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29078,
+      "downloads": 29079,
       "categories": [
         "interface",
         "workflow"
