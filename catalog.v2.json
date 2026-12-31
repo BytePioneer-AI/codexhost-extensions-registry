@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T04:27:24.834Z",
+  "generatedAt": "2026-12-31T04:35:49.935Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -824,6 +824,56 @@
           "publishedAt": "2026-11-26T03:31:12Z",
           "notes": "## What's Changed in v0.3.4\n\nFocused runtime performance, caching, rendering, and CSS optimization release with zero UI or data-honesty regressions.\n\n### Networking, Caching & Live Sync\n- **Overview batch coalescing & bounded LRU cache**: Batches overview `inspectUsage` updates (`120ms / 8 items`, concurrency 4) to reduce full-tree re-renders from up to 50 down to 6–7, and caches verified snapshots by `(sessionId, updatedAt, revision)` for 60s (never caching transient RPC failures) for instant 0-RPC Overview ↔ Inspector round trips.\n- **Session page cache & dormant background hooks**: Caches visited session list pages per revision and suspends Inspector `useUsage` / `useHistory` / SSE connections while browsing Overview.\n- **Incremental history short-circuit (`historySince`)**: Skips `session/page` fetches when `session/projections` reports an unchanged `asOfSeq`, separates explicit loads from live background sync, eliminates initial double `inspectUsage` on first SSE connect, switches NDJSON framing to linear O(n) scanning, and defers background refreshes while `document.visibilityState === 'hidden'`.\n\n### Rendering, Indexing & Algorithms\n- **Single-pass record pre-indexing**: Pre-parses `tool/call` JSON arguments, labels, and lowercased search text once per history window; shares deferred filtered results between `Inspector` and `RecordBrowser`.\n- **Fine-grained `React.memo` isolation**: Memoizes all Inspector cards, `RecordRow`, `FileRow`, `CommandRow` (with cached shell token highlighting), and `OverviewSessionCard`, and reuses `summary` across Inspector and diagnostic report export.\n- **Static SVG timeline & accessible SVG activity strip**: Caches the 200-bar static SVG timeline layer while updating only the cursor/highlight overlays, and consolidates the Performance card's up-to-200 `<button>` strip into a single keyboard-accessible SVG slider (`role=\"slider\"`).\n- **Fast paths**: Direct `indexOf` fast path in `findTextMatches` (retaining full Unicode case-expansion fallback), single-sort Treemap `packRects`, and O(1) Map lookup in `relatedSessions`.\n\n### CSS & Assets\n- **Minified CSS output**: Minifies both `web/style.css` (`79.8 KB → 67.2 KB`, `-15.8%`) and embedded CSS in `lib/client.js`.\n- **Rendering containment**: Adds `flex-shrink: 0` + `content-visibility: auto; contain-intrinsic-block-size: auto 31px` on collapsed scrollable list items and `contain: layout style` on Overview cards.\n\n### Package Checksum\n- `ch-context-0.3.4.zip` SHA-256: `7bf78124d0a79dd0c92d380522c6d995551429d941bac30e5a81aff1a4566e6c`",
           "url": "https://github.com/ABC-xiaoxuan/ch-context/releases/tag/v0.3.4"
+        }
+      ]
+    },
+    {
+      "id": "ch-progress-island",
+      "version": "1.1.0",
+      "name": {
+        "en": "Session Island",
+        "zh-CN": "会话岛"
+      },
+      "description": {
+        "en": "Follow local CodexHost sessions in a floating pill. Hover for live Codex progress, spot requests for input and jump back to a thread.",
+        "zh-CN": "在桌面浮窗里查看本机任务，悬停阅读 Codex 实时进度，优先处理等待审批和回答的会话，点击卡片直达原会话。"
+      },
+      "details": {
+        "en": "The panel appears with active work and closes its renderer after the last result expires. Drag the three bars to move it. Short chimes are optional. Requires the CodexHost desktop shell. Tested on macOS with CodexHost 0.69.0. Progress previews read the local Codex index and recent session records for active threads. Disable previews in plugin settings to use only the host activity summary.",
+        "zh-CN": "任务开始时浮窗自动出现，结果提示结束后释放渲染进程。拖动左侧三条短线调整位置，提示音可关闭。需要 CodexHost 桌面壳，已在 macOS 的 0.69.0 版验证。进度预览读取本机 Codex 索引和活跃会话近期记录，关闭预览后仅使用宿主活动摘要。"
+      },
+      "author": "laylee533",
+      "repository": "https://github.com/laylee533/ch-progress-island",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "interface"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/laylee533/ch-progress-island/releases/download/v1.1.0/icon.png",
+      "screenshots": [
+        "https://github.com/laylee533/ch-progress-island/releases/download/v1.1.0/overview-zh.png",
+        "https://github.com/laylee533/ch-progress-island/releases/download/v1.1.0/overview-en.png"
+      ],
+      "downloadUrl": "https://github.com/laylee533/ch-progress-island/releases/download/v1.1.0/ch-progress-island.zip",
+      "sha256": "9dd6b73ddff945a1bbdd4f26c5c6aff9407717ada4d161a9d421ee894144653d",
+      "slots": [],
+      "publishedAt": "2026-12-31T04:25:32Z",
+      "updatedAt": "2026-12-31T04:25:32Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "1.1.0",
+          "publishedAt": "2026-12-31T04:25:32Z",
+          "notes": "## 会话岛 · 简体中文\n\n把指针放到桌面顶部的会话岛，就能看到哪个任务还在运行、哪个任务正等你回答。点击对应卡片，直接回到原会话处理。\n\n<img width=\"432\" alt=\"会话岛多任务预览\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.1.0/assets/overview-zh.png\">\n\n**安装**　下载 [ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.1.0/ch-progress-island.zip)，在 CodexHost 桌面端进入「插件 → 导入插件」，选择 ZIP 并启用。启动一个本机任务后即可看到浮窗。独立运行，免装 Kitty Tools 和额外运行时。\n\n- 拖动左侧三条短线调整位置。悬停展开列表，移开收起，最后一条结果过期后关闭浮窗。\n- 支持中文和英文、可选提示音、本机 Codex 进度摘录与计时。可在设置中关闭进度文件读取。\n- 测试环境为 Apple M4、24 GiB、macOS 27.3、CH 0.69.0。单个真实会话收起时，30.55 秒内后台与浮窗平均合计约占单核 CPU 的 0.07%，平均 RSS 分别为 59.1 和 96.8 MiB。\n- 8 会话模拟压测中，首张卡片收到了全部 60 次更新，写入到 DOM 更新的 P95 为 158 ms。首次发现会话另计。Windows 和 Linux 尚待实机验证。\n\n[中文指南、测试方法与数据访问说明](https://github.com/laylee533/ch-progress-island/blob/v1.1.0/README.md)\n\n## Session Island · English\n\nHover to see which local tasks are running and which need your input. Click a card to return to its conversation in CodexHost.\n\n<img width=\"432\" alt=\"Three sessions in Session Island\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.1.0/assets/overview-en.png\">\n\n**Install**　Download [ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.1.0/ch-progress-island.zip), choose **Plugins → Import plugin** in CodexHost Desktop, then enable Session Island. Start a local task to see the panel. The ZIP runs with the bundled runtime, without Kitty Tools.\n\n- Drag the three bars to reposition the panel. Hover to expand and move away to collapse. The window closes after the last result expires.\n- Choose English or Simplified Chinese, toggle short alerts and control local Codex progress previews. Disable previews to use only the host activity summary.\n- Measured on Apple M4, 24 GiB, macOS 27.3 and CH 0.69.0. With one real session collapsed, the backend and renderer together averaged about 0.07% of a single CPU core over 30.55 s. Mean RSS was 59.1 and 96.8 MiB respectively.\n- In the eight-session simulation, the first card received all 60 updates with 158 ms P95 write-to-DOM latency. Initial discovery is measured separately from streamed updates. Windows and Linux still need device testing.\n\n[English guide, benchmark scope and local data access](https://github.com/laylee533/ch-progress-island/blob/v1.1.0/README.en.md)",
+          "url": "https://github.com/laylee533/ch-progress-island/releases/tag/v1.1.0"
         }
       ]
     },
