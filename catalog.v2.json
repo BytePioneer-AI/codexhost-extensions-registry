@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T00:47:19.055Z",
+  "generatedAt": "2026-12-31T00:52:26.703Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4723,7 +4723,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 63,
+      "stars": 64,
       "downloads": 12008,
       "categories": [
         "interface",
