@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T06:52:17.403Z",
+  "generatedAt": "2026-12-31T06:54:25.740Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -829,7 +829,7 @@
     },
     {
       "id": "ch-progress-island",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "name": {
         "en": "Session Island",
         "zh-CN": "会话岛"
@@ -839,8 +839,8 @@
         "zh-CN": "在桌面浮窗里查看本机任务，悬停阅读 Codex 实时进度，优先处理等待审批和回答的会话，点击卡片直达原会话。"
       },
       "details": {
-        "en": "The panel appears with active work and closes its renderer after the last result expires. Drag the three bars to move it. Short chimes are optional. Requires the CodexHost desktop shell. Tested on macOS with CodexHost 0.69.0. Progress previews read the local Codex index and recent session records for active threads. Disable previews in plugin settings to use only the host activity summary.",
-        "zh-CN": "任务开始时浮窗自动出现，结果提示结束后释放渲染进程。拖动左侧三条短线调整位置，提示音可关闭。需要 CodexHost 桌面壳，已在 macOS 的 0.69.0 版验证。进度预览读取本机 Codex 索引和活跃会话近期记录，关闭预览后仅使用宿主活动摘要。"
+        "en": "Hover to expand, click a card to open its thread. The standard window is draggable. For true top-edge placement above the macOS menu bar, install the optional native panel from the repository. Requires CodexHost Desktop. Local progress previews use the Codex index, turn history and recent records for active sessions. Switch previews off to use only the host activity summary.",
+        "zh-CN": "悬停展开，点击卡片直达会话。标准浮窗可拖动。要在 macOS 菜单栏上方贴合屏幕顶边，请按仓库说明安装可选的原生面板。需要 CodexHost 桌面壳。预览会读取本机 Codex 索引、轮次历史和活跃会话近期记录。关闭预览后仅使用宿主活动摘要。"
       },
       "author": "laylee533",
       "repository": "https://github.com/laylee533/ch-progress-island",
@@ -850,16 +850,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/laylee533/ch-progress-island/releases/download/v1.1.0/icon.png",
+      "icon": "https://github.com/laylee533/ch-progress-island/releases/download/v1.2.0/icon.png",
       "screenshots": [
-        "https://github.com/laylee533/ch-progress-island/releases/download/v1.1.0/overview-zh.png",
-        "https://github.com/laylee533/ch-progress-island/releases/download/v1.1.0/overview-en.png"
+        "https://github.com/laylee533/ch-progress-island/releases/download/v1.2.0/overview-zh.png",
+        "https://github.com/laylee533/ch-progress-island/releases/download/v1.2.0/overview-en.png"
       ],
-      "downloadUrl": "https://github.com/laylee533/ch-progress-island/releases/download/v1.1.0/ch-progress-island.zip",
-      "sha256": "9dd6b73ddff945a1bbdd4f26c5c6aff9407717ada4d161a9d421ee894144653d",
+      "downloadUrl": "https://github.com/laylee533/ch-progress-island/releases/download/v1.2.0/ch-progress-island.zip",
+      "sha256": "b98377d499abb859456092d36ccd9ef67ebc0a392be9997a94ec6b24df19ee8c",
       "slots": [],
       "publishedAt": "2026-12-31T04:25:32Z",
-      "updatedAt": "2026-12-31T04:25:32Z",
+      "updatedAt": "2026-12-31T06:52:20Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -869,6 +869,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.2.0",
+          "publishedAt": "2026-12-31T06:52:20Z",
+          "notes": "## 会话岛 1.2.0\n\n修复了部分续接会话只有标题、缺少进度和用时的问题。新版本按本机 Codex 索引定位带双标识的记录，并在本轮起点超出日志读取范围时查询轮次历史。标准浮窗也去掉了顶部留白。\n\n**macOS 原生贴顶模式**　收起时贴合主屏顶边，悬停向下展开，移开后收起。外接主屏实测 Y = 0、高 30 点。两会话收起采样 30.4 秒，后台和面板合计平均约占单核 CPU 的 0.13%，平均 RSS 分别为 59.4 与 42.0 MiB。测试机为 Apple M4、macOS 27.3、CH 0.69.0。\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.2.0/assets/native-zh-expanded.png\" alt=\"原生面板示例\">\n\n1. 在 CH 市场更新插件，或导入 [ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.2.0/ch-progress-island.zip)。标准 ZIP 提供可拖动的 CH 浮窗。\n2. 如需覆盖 macOS 菜单栏的贴顶模式，解压 [v1.2.0 源码](https://github.com/laylee533/ch-progress-island/archive/refs/tags/v1.2.0.zip)，在仓库根目录执行 `bash macOS/install.sh`。需带 Swift 6 的 Xcode Command Line Tools。安装程序在本机编译原生面板，并配置当前用户登录时启动。[中文安装与卸载说明](https://github.com/laylee533/ch-progress-island/blob/v1.2.0/README.md)\n\n## Session Island 1.2.0\n\nResumed Codex threads now show progress and elapsed time when the log name carries both a thread ID and a rollout ID. The plugin consults the local turn index when the current turn starts outside the log tail. The standard panel also drops its top margin.\n\n**Native macOS panel**　The optional panel sits flush with the primary screen edge and expands down on hover. On an external display it measured 30 points high at Y = 0. With two active sessions collapsed for 30.4 seconds, the backend and panel averaged 0.13% of one CPU core combined and 59.4 and 42.0 MiB RSS respectively on Apple M4, macOS 27.3 and CH 0.69.0.\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.2.0/assets/native-en-expanded.png\" alt=\"Native panel with sample sessions\">\n\n1. Update in the CH marketplace or import [ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.2.0/ch-progress-island.zip) for the draggable CH window.\n2. For the macOS menu bar overlay, extract the [v1.2.0 source](https://github.com/laylee533/ch-progress-island/archive/refs/tags/v1.2.0.zip) and run `bash macOS/install.sh` in the repository root. This requires Xcode Command Line Tools with Swift 6, builds the panel locally and starts it at login for the current user. [Installation and removal](https://github.com/laylee533/ch-progress-island/blob/v1.2.0/README.en.md)",
+          "url": "https://github.com/laylee533/ch-progress-island/releases/tag/v1.2.0"
+        },
         {
           "version": "1.1.0",
           "publishedAt": "2026-12-31T04:25:32Z",
@@ -4781,7 +4787,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 64,
-      "downloads": 12025,
+      "downloads": 12024,
       "categories": [
         "interface",
         "workflow"
@@ -4864,7 +4870,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 35,
-      "downloads": 28986,
+      "downloads": 28985,
       "categories": [
         "interface",
         "workflow"
