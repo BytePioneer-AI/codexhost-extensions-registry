@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T01:17:11.069Z",
+  "generatedAt": "2026-12-31T01:22:55.776Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1530,7 +1530,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 7,
-      "downloads": 75,
+      "downloads": 76,
       "categories": [
         "interface",
         "workflow",
@@ -3459,7 +3459,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 869,
+      "downloads": 870,
       "categories": [
         "interface"
       ],
@@ -4880,7 +4880,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 39,
-      "downloads": 1018,
+      "downloads": 1019,
       "categories": [
         "tools",
         "workflow"
