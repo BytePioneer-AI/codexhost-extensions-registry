@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T14:42:31.257Z",
+  "generatedAt": "2026-12-31T14:49:42.817Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -829,18 +829,18 @@
     },
     {
       "id": "ch-progress-island",
-      "version": "1.6.4",
+      "version": "1.7.0",
       "name": {
         "en": "Otto Island",
         "zh-CN": "Otto Island"
       },
       "description": {
-        "en": "Track CodexHost sessions at the top of your screen. Use custom shortcuts to find a thread, send a reply or answer a question.",
-        "zh-CN": "贴顶查看多会话进度，用自定义快捷键搜索会话、追加消息，直接在岛上回答问题。"
+        "en": "Track CodexHost sessions at the top of your screen. Start a new session with a custom shortcut, reply to a task or answer a question.",
+        "zh-CN": "贴顶查看多会话进度，用自定义快捷键开启新会话，在岛上回复和回答问题。"
       },
       "details": {
-        "en": "On macOS and Windows, hover to see each agent’s latest action, elapsed time and plan steps. Click ↩ to reply and Back to return to the list. CH queues messages when busy, or you can choose Steer now. Answer questions on the island and open approvals in CH.\n\nClick ＋ Quick message below the session list or press Ctrl+Shift+Space in CH to search up to 50 recent local sessions. Press Enter to select the first match. In the message box, Enter adds a line and Cmd+Enter or Ctrl+Enter sends.\n\nOpen Quick message → Shortcuts to record your own combination. The macOS top-edge panel also supports a global shortcut, Option+Space by default. Disable either shortcut independently or restore the defaults.",
-        "zh-CN": "macOS 和 Windows 支持贴顶显示。悬停查看每个 Agent 的最新操作、用时和计划步骤。点 ↩ 追加消息，左下角可切换「忙时排队」和「立即调整」。点「返回」回到原列表。待回答时可在岛上选择或输入答案，权限审批点「前往审批」回到 CH 处理。\n\n点列表底部的「＋ 快速消息」或在 CH 内按 Ctrl+Shift+空格，搜索最近 50 个本机会话。搜索框按回车选中首条结果，消息框按回车换行，按 ⌘+回车或 Ctrl+回车发送。\n\n打开「快速消息 → 快捷键」，点击要修改的组合，按下新组合后保存。macOS 贴顶模式还支持全局唤起，默认 ⌥ 空格。两个快捷键可以分别关闭，也可恢复默认。"
+        "en": "On macOS and Windows, hover to see each agent’s latest action, elapsed time and plan steps. Click ↩ to reply and Back to return to the list. CH queues messages when busy, or you can choose Steer now. Answer questions on the island and open approvals in CH.\n\nClick ＋ New session or press Ctrl+Shift+Space in CH. Write the first message and send with Cmd+Enter or Ctrl+Enter. Enter adds a line. CH opens the new session in a separate workspace with the agent shown below the message.\n\nOpen New session → Shortcuts to record your own combination. The macOS top-edge panel also supports a global shortcut, Option+Space by default. Disable either shortcut independently or restore the defaults.",
+        "zh-CN": "macOS 和 Windows 支持贴顶显示。悬停查看每个 Agent 的最新操作、用时和计划步骤。点 ↩ 追加消息，左下角可切换「忙时排队」和「立即调整」。点「返回」回到原列表。待回答时可在岛上选择或输入答案，权限审批点「前往审批」回到 CH 处理。\n\n点「＋ 新会话」或在 CH 内按 Ctrl+Shift+空格，直接输入第一条消息。回车换行，⌘+回车或 Ctrl+回车发送。发送后使用左下角显示的 Agent 创建独立工作目录并在 CH 打开新会话。\n\n打开「新会话 → 快捷键」，点击要修改的组合，按下新组合后保存。macOS 贴顶模式还支持全局唤起，默认 ⌥ 空格。两个快捷键可以分别关闭，也可恢复默认。"
       },
       "author": "laylee533",
       "repository": "https://github.com/laylee533/otto-island",
@@ -851,18 +851,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/laylee533/otto-island/releases/download/v1.6.4/icon.png",
+      "icon": "https://github.com/laylee533/otto-island/releases/download/v1.7.0/icon.png",
       "screenshots": [
-        "https://github.com/laylee533/otto-island/releases/download/v1.6.4/overview-zh.png",
-        "https://github.com/laylee533/otto-island/releases/download/v1.6.4/conversation-zh.png",
-        "https://github.com/laylee533/otto-island/releases/download/v1.6.4/overview-en.png",
-        "https://github.com/laylee533/otto-island/releases/download/v1.6.4/conversation-en.png"
+        "https://github.com/laylee533/otto-island/releases/download/v1.7.0/overview-zh.png",
+        "https://github.com/laylee533/otto-island/releases/download/v1.7.0/conversation-zh.png",
+        "https://github.com/laylee533/otto-island/releases/download/v1.7.0/overview-en.png",
+        "https://github.com/laylee533/otto-island/releases/download/v1.7.0/conversation-en.png"
       ],
-      "downloadUrl": "https://github.com/laylee533/otto-island/releases/download/v1.6.4/ch-progress-island.zip",
-      "sha256": "094c96ad10bd6e2c7fc9a33ebe1965541a802c74f22370a27d9a57edbee5853c",
+      "downloadUrl": "https://github.com/laylee533/otto-island/releases/download/v1.7.0/ch-progress-island.zip",
+      "sha256": "cd5013d1a7bc2be0a73d61a7488019becaa39f03a0f28f63bf191a09cc555e2f",
       "slots": [],
       "publishedAt": "2026-12-31T04:25:32Z",
-      "updatedAt": "2026-12-31T14:21:46Z",
+      "updatedAt": "2026-12-31T14:47:41Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -874,6 +874,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.7.0",
+          "publishedAt": "2026-12-31T14:47:41Z",
+          "notes": "## 中文\n\n点列表底部的 **＋ 新会话**，直接输入第一条消息。也可以在 CH 内按 **Ctrl + Shift + 空格**，或在 macOS 贴顶模式下按 **⌥ 空格**。\n\n- 输入框左下角显示 CH 保存的新会话 Agent。回车换行，⌘ / Ctrl + 回车发送。发送时会在独立工作目录启动任务并在 CH 打开新会话。\n- 发送前点「返回」即可回到原来的列表位置。去右上角改快捷键后，回来可以接着写草稿。\n- 想继续已有任务，点卡片上的 ↩。回复仍可选「忙时排队」和「立即调整」。\n\n在 CodexHost 插件市场搜索 **Otto Island** 即可安装或更新，也可以直接导入下方的 `ch-progress-island.zip`。\n\n![会话列表和新会话输入框](https://raw.githubusercontent.com/laylee533/otto-island/v1.7.0/assets/overview-zh.png)\n\n## English\n\nClick **＋ New session** below the cards to write your first message. You can also press **Ctrl + Shift + Space** inside CH or **Option + Space** with macOS top-edge docking enabled.\n\n- The lower left shows the agent from your CH new session preferences. Enter adds a line. Cmd/Ctrl + Enter starts a task in its own folder and opens the session in CH.\n- **Back** returns to your position in the session list. Your draft is preserved while you edit shortcuts.\n- Click ↩ on an existing card to follow up. You can still queue a reply or steer a running task.\n\nSearch for **Otto Island** in the CodexHost marketplace or import the attached `ch-progress-island.zip`.\n\n![Sessions and the new composer](https://raw.githubusercontent.com/laylee533/otto-island/v1.7.0/assets/overview-en.png)\n\n验证使用 macOS 原生面板、连接隔离服务的 CH 命令行和模拟 Windows 贴顶窗口。 / Tested on the native macOS panel with the CH CLI connected to an isolated service. Windows docking was simulated in Chromium.",
+          "url": "https://github.com/laylee533/otto-island/releases/tag/v1.7.0"
+        },
         {
           "version": "1.6.4",
           "publishedAt": "2026-12-31T14:21:46Z",
@@ -897,12 +903,6 @@
           "publishedAt": "2026-12-31T12:06:07Z",
           "notes": "在 CodexHost 插件市场搜索 **Otto Island** 即可更新，也可下载 **ch-progress-island.zip** 导入 CH。旧版选择的快捷键和关闭状态都会沿用。\n\n## 自定义快速消息快捷键\n\n点岛上的铅笔，打开 **快速消息 → 快捷键**。点击要修改的组合，直接按下新组合，再点「保存」。按 Esc 取消录制。两项可以分别关闭，也可以点「恢复默认」后保存。\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.1/assets/shortcuts-zh.png\" width=\"408\" alt=\"分别录制 macOS 全局与 CH 窗口内快捷键\"></p>\n\n- **macOS 全局**　开启贴顶显示时可用，默认 ⌥ 空格。岛内保存前会检查系统注册结果。若组合已被占用，请换一个，原快捷键仍可用。\n- **CH 窗口内**　默认 Ctrl Shift 空格，Windows 也可用。两个快捷键需要使用不同的组合。\n- **手动填写**　在 CH 插件详情的设置里也可填入 `Cmd+Shift+K` 或 `Ctrl+Alt+I`，填 `off` 关闭。使用 Ctrl、Alt（Option）或 Cmd（Win）中的至少一个，可加 Shift，再搭配字母、数字、空格、方向键、F1–F20 等主键。字母按物理键位识别。\n\n已验证中英文录制界面、快捷键冲突处理、改键后旧组合释放、恢复默认和 CH 配置同步。macOS 已验证原生注册和模拟事件，锁屏下未实测物理按键，Windows 待实机验证。 [中文说明](https://github.com/laylee533/otto-island/blob/v1.6.1/README.md)\n\n---\n\nUpdate **Otto Island** in CodexHost or import **ch-progress-island.zip** into CH. Existing shortcut choices, including Off, carry over.\n\n## Customize quick message shortcuts\n\nClick the pencil, then choose **Quick message → Shortcuts**. Click a binding, press the new combination and choose Save. Escape cancels recording. Disable either shortcut independently or choose Restore defaults and save.\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.1/assets/shortcuts-en.png\" width=\"408\" alt=\"Record separate shortcuts for macOS and for the CH window\"></p>\n\n- **macOS global** works with top-edge docking and defaults to Option Space. The recorder checks availability before saving. If macOS reports a conflict, the previous shortcut stays active.\n- **Inside CH** defaults to Ctrl Shift Space and works on Windows too. Choose a different combination for each shortcut.\n- **Manual entry** is available in the CH plugin settings. Enter a combination such as `Cmd+Shift+K` or `Ctrl+Alt+I`, or enter `off` to disable it. Combine at least one of Ctrl, Alt (Option) or Cmd (Win) with a letter, digit, Space, arrow key or F1–F20. Shift is optional. Letters use physical key positions.\n\nTests covered both languages, conflict detection, releasing the old binding, resetting to defaults and CH settings updates. macOS tests used native registration and simulated events. Physical keys on an unlocked Mac and Windows hardware still need verification. [English guide](https://github.com/laylee533/otto-island/blob/v1.6.1/README.en.md)\n\nSHA-256 `c98ae235fa2265c27af9b551990fa566afdb08aea0d958ad39f9058c5a23f5b9`",
           "url": "https://github.com/laylee533/otto-island/releases/tag/v1.6.1"
-        },
-        {
-          "version": "1.6.0",
-          "publishedAt": "2026-12-31T11:22:57Z",
-          "notes": "在 CodexHost 桌面插件市场搜索 **Otto Island** 即可安装或更新。手动安装请下载 **ch-progress-island.zip**，在 CH 的「插件 → 导入插件」中选择 ZIP。已有设置会继续生效。\n\n## 在岛上继续聊天\n\n| 追加消息 | 回答问题 |\n| --- | --- |\n| <img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.0/assets/reply-zh.png\" width=\"408\" alt=\"向订单搜索会话发送一条忙时排队的消息\"> | <img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.0/assets/question-zh.png\" width=\"408\" alt=\"选择增量迁移或填写其他答案\"> |\n\n- **回复当前任务**　点运行中或已完成卡片上的 ↩，输入补充要求，按 ⌘ Enter 或 Ctrl Enter 发送。编辑期间会话固定，其他任务的提醒不会改变收件人。按 Esc 可关闭，有草稿时先确认是否放弃。\n- **主动找会话**　点展开面板右上角的铅笔，或在 CH 窗口内按 Ctrl Shift 空格。macOS 贴顶时还可全局按 ⌥ 空格。即使岛已隐藏，也能用快捷键按标题、项目或 Agent 搜索最近的本机会话，最多 50 个。确认项目名后选中会话即可接着聊。\n- **决定何时发送**　默认「忙时排队」。会话空闲时立即发送，忙时由 CH 保存，等待当前任务及已有追加消息处理完。选择「立即调整」可在执行中补充指令，部分 Agent 会停止当前任务再按新消息执行。若提交结果未知，先在 CH 核对后再决定是否重发。\n- **回答问题**　会话进入待处理时自动展开。点「回答」填写单选、多选或文字，可一起提交同一组问题。多选依赖 CH 返回明确标记。需要多选却只显示单选时，点「前往会话」在 CH 里处理。提交前会重新核对问题，避免回答已失效的请求。\n- **处理审批**　点「前往审批」直达原会话，在 CH 查看操作详情并决定是否批准。密码等标为敏感的输入也由 CH 处理。\n\n**占用与流畅度**　M4、macOS 27.3、CH 0.70.0，一个会话运行，贴顶收起并开启全局快捷键，首次编辑前采样 34.64 秒。后台平均 CPU 0.115%、RSS 58.3 MiB，面板平均 CPU 0.029%、RSS 65.6 MiB。RSS 含共享页，另计 CH 主窗口、GPU、WebKit 子进程和临时命令行。编辑器按需加载。八路模拟会话两轮测试各捕获首张卡片 60/60 次更新，中位延迟 156–157 ms。\n\n消息发送与回答经 CH CLI 对接隔离测试服务验证。macOS 已测热键注册和模拟唤起，物理按键和系统输入焦点仍需解锁实测。Windows 贴顶及缩放经模拟验证。 [中文使用说明](https://github.com/laylee533/otto-island/blob/v1.6.0/README.md)\n\n---\n\nSearch for **Otto Island** in CodexHost Desktop to install or update. For a manual installation, download **ch-progress-island.zip** and select **Plugins → Import plugin**. Existing settings carry over.\n\n## Continue a conversation from the island\n\n| Send a follow-up | Answer a question |\n| --- | --- |\n| <img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.0/assets/reply-en.png\" width=\"408\" alt=\"Follow up on order search with Queue if busy selected\"> | <img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.0/assets/question-en.png\" width=\"408\" alt=\"Choose an incremental migration or write a custom answer\"> |\n\n- **Reply to a task.** Click ↩ on a running or completed card. Press ⌘ Enter or Ctrl Enter to send. The editor keeps the same recipient even if another session raises an alert. Escape closes the editor and asks before discarding a draft.\n- **Reach a recent session.** Click the pencil on the expanded island or press Ctrl Shift Space in CH. The macOS top-edge panel also supports Option Space globally. The shortcuts work while the island is hidden. Search up to 50 recent local sessions by title, project or agent. Check the project when two titles match.\n- **Choose when to send.** The default, “Queue if busy”, sends immediately when free. Otherwise CH holds the message until the current task and queued follow-ups finish. “Steer now” adjusts the running task. Some agents stop the current task and restart with the new message. If delivery is uncertain, check CH before resending.\n- **Answer questions.** Input requests open the island. Click “Answer” to choose an option, select several or type a response. Submit a group of questions together. Multiple selection depends on the flag supplied by CH. If an agent offers several choices but the island only allows one, use “Open in CH”. The extension checks that the request is still pending before submission.\n- **Review approvals.** Click the approval button to open the original thread in CH, review the action and decide there. Fields marked as secret also stay in CH.\n\n**Performance**　M4, macOS 27.3, CH 0.70.0, one active session, collapsed panel, global shortcut on, 34.64 seconds before first edit. Backend averages were 0.115% CPU and 58.3 MiB RSS. The macOS panel averaged 0.029% and 65.6 MiB. RSS includes shared pages. These figures exclude CH, the GPU, WebKit helpers and temporary CLI calls. The editor loads on demand. Two runs with eight simulated sessions each captured 60/60 first-card updates with a median latency of 156–157 ms.…",
-          "url": "https://github.com/laylee533/otto-island/releases/tag/v1.6.0"
         }
       ],
       "featured": true,
@@ -2787,7 +2787,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 52,
-      "downloads": 1424,
+      "downloads": 1425,
       "categories": [
         "workflow",
         "tools",
