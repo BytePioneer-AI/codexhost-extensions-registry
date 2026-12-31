@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T09:27:42.615Z",
+  "generatedAt": "2026-12-31T09:32:23.182Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3625,7 +3625,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 11,
-      "downloads": 147,
+      "downloads": 148,
       "categories": [
         "workflow",
         "tools",
