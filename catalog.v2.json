@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T03:37:25.706Z",
+  "generatedAt": "2026-12-31T03:44:40.942Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -960,7 +960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1264,
+      "downloads": 1265,
       "categories": [
         "interface",
         "workflow"
@@ -3466,7 +3466,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 885,
+      "downloads": 886,
       "categories": [
         "interface"
       ],
@@ -3977,7 +3977,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 11,
-      "downloads": 119,
+      "downloads": 120,
       "categories": [
         "workflow"
       ],
@@ -4731,7 +4731,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 64,
-      "downloads": 12017,
+      "downloads": 12019,
       "categories": [
         "interface",
         "workflow"
@@ -4814,7 +4814,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 35,
-      "downloads": 28878,
+      "downloads": 28890,
       "categories": [
         "interface",
         "workflow"
@@ -5379,7 +5379,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-theme-background",
       "stars": 6,
-      "downloads": 244,
+      "downloads": 245,
       "categories": [
         "appearance",
         "interface"
