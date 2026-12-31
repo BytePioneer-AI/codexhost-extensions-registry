@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T07:52:59.079Z",
+  "generatedAt": "2026-12-31T07:56:50.990Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -829,7 +829,7 @@
     },
     {
       "id": "ch-progress-island",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "name": {
         "en": "Session Island",
         "zh-CN": "会话岛"
@@ -839,8 +839,8 @@
         "zh-CN": "在桌面浮窗里查看本机任务，悬停阅读 Codex 实时进度，优先处理等待审批和回答的会话，点击卡片直达原会话。"
       },
       "details": {
-        "en": "Hover to expand and click to reopen a thread. Includes a macOS AppKit panel run by the system JavaScript runtime. The standard draggable window is also available. Previews read local Codex progress and request completed replies through the CodexHost CLI. Disable previews to use only the activity summary.",
-        "zh-CN": "悬停展开，点击直达会话。内置 macOS 原生贴顶面板，由系统 JavaScript 运行时按需启动。可切回标准拖动浮窗。预览读取本机 Codex 进度，并通过 CH 命令行读取已完成会话的回复摘要。关闭预览后仅使用活动摘要。"
+        "en": "Dock at the top on macOS or Windows. Hover to see progress. Opening a completed session dismisses its card. Includes a macOS AppKit panel hosted by the system JavaScript runtime. Previews use local Codex progress and the CodexHost CLI for missing replies. Disable previews to use activity summaries only.",
+        "zh-CN": "macOS 和 Windows 支持贴顶显示，悬停展开进度，在 CH 打开已完成的会话后自动移除对应卡片。macOS 通过系统 JavaScript 运行时按需启动 AppKit 面板。预览读取本机 Codex 进度，缺少回复时通过 CH 命令行补读。关闭预览后仅使用活动摘要。"
       },
       "author": "laylee533",
       "repository": "https://github.com/laylee533/ch-progress-island",
@@ -850,25 +850,33 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/laylee533/ch-progress-island/releases/download/v1.3.0/icon.png",
+      "icon": "https://github.com/laylee533/ch-progress-island/releases/download/v1.4.0/icon.png",
       "screenshots": [
-        "https://github.com/laylee533/ch-progress-island/releases/download/v1.3.0/overview-zh.png",
-        "https://github.com/laylee533/ch-progress-island/releases/download/v1.3.0/overview-en.png"
+        "https://github.com/laylee533/ch-progress-island/releases/download/v1.4.0/overview-zh.png",
+        "https://github.com/laylee533/ch-progress-island/releases/download/v1.4.0/overview-en.png"
       ],
-      "downloadUrl": "https://github.com/laylee533/ch-progress-island/releases/download/v1.3.0/ch-progress-island.zip",
-      "sha256": "13e1b505298b51b21fee892612f32f4c9bc1256de308bf29c8a389b82efdbe94",
+      "downloadUrl": "https://github.com/laylee533/ch-progress-island/releases/download/v1.4.0/ch-progress-island.zip",
+      "sha256": "ae19e133a726fff79104df04509d4bab49733968c9213e42ae1bb00d3e64d529",
       "slots": [],
       "publishedAt": "2026-12-31T04:25:32Z",
-      "updatedAt": "2026-12-31T07:27:56Z",
+      "updatedAt": "2026-12-31T07:54:16Z",
       "format": "codexhost",
       "targets": [
         "desktop",
         "web"
       ],
       "apis": {
+        "desktop": 1,
+        "web": 1,
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.4.0",
+          "publishedAt": "2026-12-31T07:54:16Z",
+          "notes": "## 中文\n\n[下载插件 ZIP](https://github.com/laylee533/ch-progress-island/releases/download/v1.4.0/ch-progress-island.zip) · [安装与性能实测](https://github.com/laylee533/ch-progress-island/blob/v1.4.0/README.md)\n\n在 CodexHost 桌面客户端进入「插件 → 导入插件」，选择 ch-progress-island.zip。macOS 与 Windows 共用一个安装包。\n\n- **看过就收起**　从 CH 主界面打开已完成的本机会话，或者点击岛上的卡片回到原会话，岛会移除对应的完成卡片。其他会话照常显示。留在同一会话等待回复时，仍能看到快速回复预览。\n- **Windows 贴顶**　默认贴在屏幕顶部中央，收起尺寸 286 × 30 逻辑像素，悬停查看详情。关闭「在 macOS 和 Windows 贴顶显示」可切回拖动模式。补充 Windows 默认安装目录的 CLI 查找。\n- **伸缩与扫光**　悬停后沿顶边展开，移开后收回。执行中的文字有一道柔和扫光，完成后停止。支持系统减少动态效果。\n- **本地处理**　前台会话切换只向本机插件后台提交会话 ID。进度和回复预览可在设置里关闭。\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.4.0/assets/native-zh-expanded.png\" alt=\"macOS 贴顶面板示例\">\n\n在 M4、macOS 27.3、CH 0.70.0 上采样 31.74 秒，一个真实会话收起运行时后台与面板 CPU 平均各占单核 0.063%，平均 RSS 分别 51.7 与 32.4 MiB。标准浮窗模拟 8 个并行会话，首卡片记录 60/60 次更新，P95 157 ms。Windows 分支在 macOS Chromium 中模拟 150% 缩放验证。Windows 实机、顶部任务栏层级与多屏混合缩放待验证。\n\n## English\n\n[Download ZIP](https://github.com/laylee533/ch-progress-island/releases/download/v1.4.0/ch-progress-island.zip) · [Installation and benchmarks](https://github.com/laylee533/ch-progress-island/blob/v1.4.0/README.en.md)\n\nChoose ch-progress-island.zip under **CodexHost Desktop → Plugins → Import plugin**. One package covers macOS and Windows.\n\n- **Dismiss on open**　Open a completed local thread in CH or select its card to dismiss that result. Other sessions stay visible. If you stay in the thread while it finishes, you still get a short reply preview.\n- **Windows docking**　The island docks at the top center at 286 × 30 logical pixels. Hover for details or disable docking to drag it. Reply lookup now checks the default Windows installation directory.\n- **Motion**　The island expands from the top edge and retracts smoothly. A soft highlight sweeps across running labels until completion. Both effects honor reduced motion.\n- **Local processing**　Foreground session switches send only the thread ID to the local extension backend. Turn progress and reply previews off in settings if preferred.\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.4.0/assets/native-en-expanded.png\" alt=\"macOS panel with sample sessions\">\n\nM4, macOS 27.3, CH 0.70.0, 31.74 seconds with one live session collapsed. Backend and panel each averaged 0.063% of a core with 51.7 and 32.4 MiB mean RSS respectively. In an eight-session standard window simulation, the first card registered all 60 updates at 157 ms P95. The Windows path was simulated in Chromium on macOS at 150% scaling. Windows hardware, top taskbar stacking and mixed-DPI monitors still need device testing.\n\nSHA-256  `ae19e133a726fff79104df04509d4bab49733968c9213e42ae1bb00d3e64d529`",
+          "url": "https://github.com/laylee533/ch-progress-island/releases/tag/v1.4.0"
+        },
         {
           "version": "1.3.0",
           "publishedAt": "2026-12-31T07:27:56Z",
