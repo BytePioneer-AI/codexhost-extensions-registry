@@ -1,5 +1,6 @@
 {
   "id": "ch-progress-island",
   "repository": "https://github.com/laylee533/ch-progress-island",
-  "trustTier": "community"
+  "trustTier": "community",
+  "allowChildProcess": true
 }
