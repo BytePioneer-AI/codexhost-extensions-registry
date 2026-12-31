@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T01:56:58.078Z",
+  "generatedAt": "2026-12-31T02:07:04.267Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -944,40 +944,41 @@
     },
     {
       "id": "chatgpt-codex-tabs",
-      "version": "1.13.0",
+      "version": "1.14.1",
       "name": {
-        "en": "Codex Tabs",
-        "zh-CN": "Codex 标签栏"
+        "en": "TabPond",
+        "zh-CN": "TabPond"
       },
       "description": {
-        "en": "Browser-style tabs above the chat, with subthreads in a small island under their parent tab. Works in the Codex desktop app and in CodexHost's own app and Web UI.",
-        "zh-CN": "在对话上方加一排浏览器式标签，子对话收进父标签下方的小岛。Codex 桌面版和 CodexHost 自己的桌面版、网页版都能用。"
+        "en": "Browser-style tabs for CodexHost (desktop app and Web UI) and the Codex desktop app, with project groups and a floating subthread island.",
+        "zh-CN": "给 CodexHost（桌面版和网页版）和 Codex 桌面版加一排浏览器式标签，支持项目分组与子对话悬浮小岛。"
       },
       "details": {
-        "en": "Open a thread and it gets a tab. Press ⌘1 to ⌘8 to switch, ⌘9 for the last tab. Drag tabs to reorder them; the order survives restarts. Right-click a tab to close it, the others, the ones to its right, or all tabs. Closing a tab never deletes or archives the thread. If a tab's thread was archived or deleted, the tab says so on its own page, and an archived thread comes back with one click. Each tab shows the same state as the sidebar: a spinner while the thread runs, orange when it needs you, red on an error, and a dot for a finished thread you haven't read yet (blue in Codex, green in CodexHost). The labels follow the app's language.\n\nThe duck button next to + opens the tab bar's settings. Group by project puts each project's tabs together in that project's color, like tab groups in Chrome. Click a group's name to fold it into one label with its tab count and the most urgent state; right-click the name to pick one of nine colors, close the group or, in CodexHost's Web UI, start a new chat in that project. Your saved tab order stays as it was. The same panel turns agent icons, ⌘1–⌘9 and drag-to-pop-out on or off, and picks the bar's language. The bar follows the app between light and dark.\n\nEach tab carries its agent's logo. Thread options… in the tab menu opens the sidebar's own thread menu next to it: pin, rename, move to a section, fork, archive and the rest.\n\nNew in 1.13: subthreads (delegations and context handoffs in CodexHost) no longer take a second row. They live in a small glass island that hangs under their parent tab and floats over the conversation, so the bar stays one row tall and the chat doesn't move. The parent tab shows a count and the most urgent state among its subthreads; click the count to open the island and again to close it. Opened subthreads are tabs inside the island. Unopened ones wait in a stack at its left end, each bubble showing its agent's logo ringed in its state color; press the stack to list them all and pick one. The island leaves when its parent leaves the bar (a folded project, a closed or popped-out tab), and opening or closing can be reversed halfway. ⌘1–⌘9 only count main tabs. Closing a subthread puts it back in the stack, closing the parent closes the group, and dragging inside the island reorders subthreads.\n\nDragging was rewritten: a dropped tab settles without overshooting, a project group moves as one block, and if you grab a tab while the others are still sliding they carry on from where they are.\n\nGroup chats get tabs too. A group's tab shows the same state as its sidebar row, Group chat options… in the tab menu opens its menu (pin, rename, delete), and a deleted group's tab says so on its own page. Group chats stay in the main window: they can't be popped out.\n\nYou can move a tab into its own window: drag it off the bar, or right-click it and choose Open in new window. In the Codex desktop app the thread opens in a new app window. In CodexHost's Web UI the window shows just that thread, and Move back to main window sits in the conversation header to return it to the bar. In a browser this opens a popup window. CodexHost's desktop app does not let pages open windows, so there the plugin's small backend opens them, on macOS and Windows.\n\nOn CodexHost's phone remote (phones, PWA, Android app, or narrow phone layout), the plugin stays off so CodexHost's built-in mobile switcher stays unobstructed.\n\nIf you installed the LaunchAgent version from the repository before, you can remove it with python3 uninstall.py. Left in place, it steps aside while this extension is on.",
-        "zh-CN": "打开一个对话，它就有了自己的标签。⌘1 到 ⌘8 切换，⌘9 跳到最后一个。拖动标签可以调整顺序，重启后顺序还在。右键标签可以关闭它、关闭其他、关闭右侧或关闭所有标签。关标签不会删除或归档对话。标签对应的对话被归档或删除了，点开会看到一页说明；归档的对话点一下就能取消归档。标签上的状态和侧栏一致：运行中转圈，等你处理是橙点，出错是红点，跑完还没看的对话有个小点（Codex 里是蓝色，CodexHost 里是绿色）。界面文字跟随应用语言。\n\n「+」左边的小鸭子按钮是标签栏设置。打开“按项目分组”，同一项目的标签会排在一起，用这个项目的颜色，和 Chrome 的标签分组一样。点组名，整组收成一个小标签，显示有几个标签和最紧急的状态；右键组名可以从九种颜色里换一种、关掉整组；在 CodexHost 网页版里还能直接在这个项目里新建对话。你存下的标签顺序不会变。这里还能开关 Agent 图标、⌘1–⌘9 和拖出新窗口，也能单独给标签栏选语言。标签栏会跟着 App 切换浅色和深色。\n\n标签上带着各自 Agent 的图标。右键菜单里的“对话选项…”会在旁边打开侧栏原本的对话菜单，置顶、重命名、移动到分区、分叉、归档都在里面。\n\n1.13 新功能：子对话（CodexHost 里的委派和上下文交接）不再占第二行，而是收进一个毛玻璃小岛。小岛挂在父标签正下方，浮在对话上面，标签栏始终只有一行高，对话也不会被往下推。父标签上显示子对话的数量和其中最紧急的状态；点数字展开小岛，再点一下收起。打开过的子对话是小岛里的标签；没打开的在左端叠成一摞，每个头像是它的 Agent 图标，外圈颜色就是状态，点这摞头像能列出全部，选一个就打开。父标签离开标签栏时（项目组收起、标签关掉或拆到新窗口），小岛也跟着收起；展开和收起做到一半都能反悔。⌘1–⌘9 只数主标签。关掉子对话标签，它会回到头像堆里；关掉父标签，整组一起关；在小岛里拖动可以给子对话排序。\n\n拖动也重写了：松手时标签直接落位，不会冲过头；项目组整组一起移动；其他标签还没滑完时再抓一个标签，它们会从当前位置接着滑。\n\n群聊也有自己的标签。标签上的状态和侧栏里的群聊行一致，右键菜单的“群聊选项…”能打开它的菜单（置顶、重命名、删除）。群聊被删了，点开标签会看到一页说明。群聊只能留在主窗口，不能拆成单独的窗口。\n\n标签可以拆成单独的窗口：把它拖出标签栏，或者右键选“在新窗口中打开”。Codex 桌面版会在一个新的 App 窗口里打开这个对话。CodexHost 网页版里，新窗口只显示这一个对话，对话标题栏右上角的“放回主窗口”按钮能把它放回标签栏。浏览器里会开一个弹出窗口。CodexHost 自己的桌面版不让网页开新窗口，插件带的小后端会替它开（macOS 和 Windows 都支持）。\n\n在 CodexHost 手机遥控端（手机浏览器、PWA、Android 客户端以及手机窄屏布局）本插件会自动禁用，不干扰官方自带的移动端切换体验。\n\n如果之前装过仓库里的 LaunchAgent 版，可以用 python3 uninstall.py 卸掉。不卸也行，这个扩展开着时它会自动让开。"
+        "en": "TabPond (formerly Codex Tabs) is a browser-style tab bar built primarily for CodexHost (desktop app and Web UI), where new features land first; the Codex desktop app stays supported and updated too.\n\nOpen a thread and it gets a tab. Press ⌘1 to ⌘8 to switch, ⌘9 for the last tab. Drag tabs to reorder them; the order survives restarts. Right-click a tab to close it, the others, the ones to its right, or all tabs. Closing a tab never deletes or archives the thread. If a tab's thread was archived or deleted, the tab says so on its own page, and an archived thread comes back with one click. Each tab shows the same state as the sidebar: a spinner while the thread runs, orange when it needs you, red on an error, and a dot for a finished thread you haven't read yet (blue in Codex, green in CodexHost). The labels follow the app's language.\n\nThe duck button next to + opens the tab bar's settings. Group by project puts each project's tabs together in that project's color, like tab groups in Chrome. Click a group's name to fold it into one label with its tab count and the most urgent state; right-click the name to pick one of nine colors, close the group or, in CodexHost's Web UI, start a new chat in that project. Your saved tab order stays as it was. The same panel turns agent icons, ⌘1–⌘9 and drag-to-pop-out on or off, and picks the bar's language. The bar follows the app between light and dark.\n\nEach tab carries its agent's logo. Thread options… in the tab menu opens the sidebar's own thread menu next to it: pin, rename, move to a section, fork, archive and the rest.\n\nNew in 1.14: drag an opened subthread up from the island to make it a main tab, or right-click it and choose Move to main row. Move back under parent thread puts it back. Pop-out windows work again in current CodexHost: the desktop app on macOS and Windows opens its own native window, and if a window can't open the tab stays put and says why.\n\nSubthreads (delegations and context handoffs in CodexHost) don't take a second row. They live in a small glass island that hangs under their parent tab and floats over the conversation, so the bar stays one row tall and the chat doesn't move. The parent tab shows a count and the most urgent state among its subthreads; click the count to open the island and again to close it. Opened subthreads are tabs inside the island. Unopened ones wait in a stack at its left end, each bubble showing its agent's logo ringed in its state color; press the stack to list them all and pick one. The island leaves when its parent leaves the bar (a folded project, a closed or popped-out tab), and opening or closing can be reversed halfway. ⌘1–⌘9 only count main tabs. Closing a subthread puts it back in the stack, closing the parent closes the group, and dragging inside the island reorders subthreads.\n\nDragging was rewritten: a dropped tab settles without overshooting, a project group moves as one block, and if you grab a tab while the others are still sliding they carry on from where they are.\n\nGroup chats get tabs too. A group's tab shows the same state as its sidebar row, Group chat options… in the tab menu opens its menu (pin, rename, delete), and a deleted group's tab says so on its own page. Group chats stay in the main window: they can't be popped out.\n\nYou can move a tab into its own window: drag it off the bar, or right-click it and choose Open in new window. In the Codex desktop app the thread opens in a new app window. In CodexHost's Web UI the window shows just that thread, and Move back to main window sits in the conversation header to return it to the bar. In a browser this opens a popup window. In CodexHost's desktop app (macOS and Windows) it opens a native CodexHost window directly.\n\nOn CodexHost's phone remote (phones, PWA, Android app, or narrow phone layout), the plugin stays off so CodexHost's built-in mobile switcher stays unobstructed.\n\nIf you installed the LaunchAgent version from the repository before, you can remove it with python3 uninstall.py. Left in place, it steps aside while this extension is on.",
+        "zh-CN": "TabPond（原名 Codex 标签栏）是给 CodexHost（桌面版和网页版）做的浏览器式标签栏插件，新功能都先做在 CodexHost 里，Codex 桌面版照常可用并保持更新。\n\n打开一个对话，它就有了自己的标签。⌘1 到 ⌘8 切换，⌘9 跳到最后一个。拖动标签可以调整顺序，重启后顺序还在。右键标签可以关闭它、关闭其他、关闭右侧或关闭所有标签。关标签不会删除或归档对话。标签对应的对话被归档或删除了，点开会看到一页说明；归档的对话点一下就能取消归档。标签上的状态和侧栏一致：运行中转圈，等你处理是橙点，出错是红点，跑完还没看的对话有个小点（Codex 里是蓝色，CodexHost 里是绿色）。界面文字跟随应用语言。\n\n「+」左边的小鸭子按钮是标签栏设置。打开“按项目分组”，同一项目的标签会排在一起，用这个项目的颜色，和 Chrome 的标签分组一样。点组名，整组收成一个小标签，显示有几个标签和最紧急的状态；右键组名可以从九种颜色里换一种、关掉整组；在 CodexHost 网页版里还能直接在这个项目里新建对话。你存下的标签顺序不会变。这里还能开关 Agent 图标、⌘1–⌘9 和拖出新窗口，也能单独给标签栏选语言。标签栏会跟着 App 切换浅色和深色。\n\n标签上带着各自 Agent 的图标。右键菜单里的“对话选项…”会在旁边打开侧栏原本的对话菜单，置顶、重命名、移动到分区、分叉、归档都在里面。\n\n1.14 新功能：把小岛里打开过的子对话往上拖，它就成了第一层的标签；右键选“移到第一层”也行，想放回去就选“放回父对话下”。拆成独立窗口在新版 CodexHost 里修好了：macOS 和 Windows 桌面版直接开原生窗口；窗口没打开时，标签会留在原处并说明原因。\n\n子对话（CodexHost 里的委派和上下文交接）不占第二行，而是收进一个毛玻璃小岛。小岛挂在父标签正下方，浮在对话上面，标签栏始终只有一行高，对话也不会被往下推。父标签上显示子对话的数量和其中最紧急的状态；点数字展开小岛，再点一下收起。打开过的子对话是小岛里的标签；没打开的在左端叠成一摞，每个头像是它的 Agent 图标，外圈颜色就是状态，点这摞头像能列出全部，选一个就打开。父标签离开标签栏时（项目组收起、标签关掉或拆到新窗口），小岛也跟着收起；展开和收起做到一半都能反悔。⌘1–⌘9 只数主标签。关掉子对话标签，它会回到头像堆里；关掉父标签，整组一起关；在小岛里拖动可以给子对话排序。\n\n拖动也重写了：松手时标签直接落位，不会冲过头；项目组整组一起移动；其他标签还没滑完时再抓一个标签，它们会从当前位置接着滑。\n\n群聊也有自己的标签。标签上的状态和侧栏里的群聊行一致，右键菜单的“群聊选项…”能打开它的菜单（置顶、重命名、删除）。群聊被删了，点开标签会看到一页说明。群聊只能留在主窗口，不能拆成单独的窗口。\n\n标签可以拆成单独的窗口：把它拖出标签栏，或者右键选“在新窗口中打开”。Codex 桌面版会在一个新的 App 窗口里打开这个对话。CodexHost 网页版里，新窗口只显示这一个对话，对话标题栏右上角的“放回主窗口”按钮能把它放回标签栏。浏览器里会开一个弹出窗口。CodexHost 桌面版（macOS 和 Windows）会直接开一个原生窗口。\n\n在 CodexHost 手机遥控端（手机浏览器、PWA、Android 客户端以及手机窄屏布局）本插件会自动禁用，不干扰官方自带的移动端切换体验。\n\n如果之前装过仓库里的 LaunchAgent 版，可以用 python3 uninstall.py 卸掉。不卸也行，这个扩展开着时它会自动让开。"
       },
       "author": "yuanruoyu515",
-      "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
+      "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1243,
+      "downloads": 1244,
       "categories": [
         "interface",
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.13.0/icon.png",
+      "icon": "https://github.com/yuanruoyu515/tabpond/releases/download/v1.14.1/icon.png",
       "screenshots": [
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.13.0/store-1.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.13.0/store-2.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.13.0/store-3.png",
-        "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.13.0/store-4.png"
+        "https://github.com/yuanruoyu515/tabpond/releases/download/v1.14.1/store-1.png",
+        "https://github.com/yuanruoyu515/tabpond/releases/download/v1.14.1/store-2.png",
+        "https://github.com/yuanruoyu515/tabpond/releases/download/v1.14.1/store-3.png",
+        "https://github.com/yuanruoyu515/tabpond/releases/download/v1.14.1/store-4.png"
       ],
-      "downloadUrl": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/download/v1.13.0/chatgpt-codex-tabs.zip",
-      "sha256": "a53f57cb08e03a27036ec98fe454245bdf816ee09f93cc66439d3effdbb1a908",
+      "downloadUrl": "https://github.com/yuanruoyu515/tabpond/releases/download/v1.14.1/chatgpt-codex-tabs.zip",
+      "sha256": "fd8c9a4cf8421abb0bb3c0a3026f833af8f1eba8a1cd153671d2070159d7dbad",
       "slots": [],
       "publishedAt": "2026-12-02T14:50:16Z",
-      "updatedAt": "2026-12-30T06:48:57Z",
+      "updatedAt": "2026-12-31T02:02:50Z",
+      "minCodexHostVersion": "0.69.0",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -990,34 +991,34 @@
       },
       "changelog": [
         {
+          "version": "1.14.1",
+          "publishedAt": "2026-12-31T02:02:50Z",
+          "notes": "# v1.14.1\n\n- The name is **TabPond** in every language. The Chinese name from 1.14.0 is gone.\n- The duck settings panel is titled TabPond, and the GitHub and Threads links at the bottom sit side by side.\n\nEverything new in this series, including moving subthreads to the main row and the pop-out window fix, is in the [1.14.0 notes](https://github.com/yuanruoyu515/tabpond/releases/tag/v1.14.0).\n\n---\n\n# v1.14.1（中文）\n\n- 名字在所有语言里都叫 **TabPond**，1.14.0 里的中文名去掉了。\n- 小鸭子设置面板的标题改成 TabPond，最下面的 GitHub 和 Threads 链接并排放。\n\n把子对话移到第一层、修好独立窗口这些改动，见 [1.14.0 的说明](https://github.com/yuanruoyu515/tabpond/releases/tag/v1.14.0)。",
+          "url": "https://github.com/yuanruoyu515/tabpond/releases/tag/v1.14.1"
+        },
+        {
+          "version": "1.14.0",
+          "publishedAt": "2026-12-31T01:47:54Z",
+          "notes": "# v1.14.0\n\nCodex Tabs is now **TabPond**. The extension id and your saved tabs and settings stay the same, so this is a normal update.\n\n## New\n\n- **Move a subthread to the main row (CodexHost).** Drag an opened subthread up from the island and drop it where you want it. You can also right-click it and choose **Move to main row**; **Move back under parent thread** undoes it. Only the tab bar changes: CodexHost still knows it as a subthread. Closing the tab puts the thread back in its parent's stack.\n- **Author links.** The duck settings panel now ends with links to my GitHub and Threads.\n\n## Fixed\n\n- **Pop-out windows in current CodexHost.** The thread was squeezed into a narrow strip on the left; it fills the window again. The CodexHost desktop app on macOS and Windows now opens its own native window instead of going through osascript, Edge or Chrome.\n- If a window can't open, or the browser blocks it, the tab stays where it is and a short message says why.\n\n## Good to know\n\n- CodexHost desktop apps from before the Electron shell can no longer pop tabs out. Use CodexHost 0.69.0 or later.\n- In the CodexHost desktop app a popped-out window opens centered, not where you dropped the tab. CodexHost doesn't let extensions choose the position yet.\n- The Windows path is covered by tests and by reading CodexHost's source.\n\n## Install\n\n- **CodexHost plugin market:** look for **TabPond**. The repository was renamed too, so this version appears once the registry has the new address.\n- **Direct import:** download `chatgpt-codex-tabs.zip` below and import it in CodexHost.\n- **Without CodexHost:** download `chatgpt-codex-tabs-standalone.tar.gz` and follow the README.\n\n---\n\n# v1.14.0（中文）\n\nCodex 标签栏改名叫 **TabPond** 了。扩展 id 没变，你存下的标签和设置都还在，照常更新就行。\n\n## 新功能\n\n- **把子对话移到第一层（CodexHost）。**把小岛里打开过的子对话往上拖，放到想要的位置。右键选「移到第一层」也行，想放回去就选「放回父对话下」。变的只有标签栏，在 CodexHost 里它还是子对话。关掉这个标签，它会回到父对话的头像堆里。\n- **作者链接。**小鸭子设置面板最下面多了我的 GitHub 和 Threads。\n\n## 修复\n\n- **新版 CodexHost 里的独立窗口。**之前对话被挤在左边一条窄栏里，现在铺满窗口。CodexHost 桌面版在 macOS 和 Windows 上直接开自己的原生窗口，不再借 osascript、Edge 或 Chrome。\n- 窗口没打开，或者被浏览器拦下时，标签留在原处，并提示原因。\n\n## 需要知道的\n\n- 改用 Electron 之前的 CodexHost 桌面版不能再拆出窗口，请用 CodexHost 0.69.0 或更新的版本。\n- 在 CodexHost 桌面版里，拆出的窗口会居中打开，不会落在松手的位置：CodexHost 目前不让插件指定位置。\n- Windows 上的开窗靠测试和核对 CodexHost 源码验证。\n\n## 安装\n\n- **CodexHost 插件市场：**找 **TabPond**。仓库也改了名，要等市场登记换成新地址后才会出现这一版。\n- **直接导入：**下载下面的 `chatgpt-codex-tabs.zip`，在 CodexHost 里导入。\n- **不用 CodexHost：**下载 `chatgpt-codex-tabs-standalone.tar.gz`，按 README 安装。",
+          "url": "https://github.com/yuanruoyu515/tabpond/releases/tag/v1.14.0"
+        },
+        {
           "version": "1.13.0",
           "publishedAt": "2026-12-30T06:48:57Z",
           "notes": "# v1.13.0\n\n## New\n\n- **Subthread island (CodexHost).** Delegations and context handoffs no longer take a second row. They sit in a small glass island that hangs under their parent tab and floats over the conversation, so the bar stays one row tall and the chat doesn't move.\n  - The parent tab shows how many subthreads it has and the most urgent state among them. The island opens only when you click that count, and closes when you click it again.\n  - Subthreads you haven't opened wait in a stack at the island's left end: up to three bubbles with each thread's agent logo, ringed in its state color, then +N. Press the stack to list them all; each row leads with the logo and carries the state as a small badge. Pick one and it opens in its place in the island.\n  - The island goes away when its parent leaves the bar: its project is folded, or the tab is closed or popped out. It follows the parent while you drag it.\n  - Opening and closing are animated and can be reversed halfway. With Reduce motion there is no animation.\n  - `⌘1`–`⌘9` still count main tabs only. Closing a subthread tab puts it back in the stack; dragging inside the island reorders subthreads and the order is saved.\n- **New chat in this project (CodexHost Web).** Right-click a project group's name to start a chat in that workspace. The command shows only when the bar can find that workspace's own New Session button, and it is hidden if the New Session shortcut is cleared in CodexHost.\n\n## Changes\n\n- Dragging was rewritten. A dropped tab settles from where it is drawn, without overshooting. A project group moves as one block, and if you grab a tab while the others are still sliding, they carry on from where they are.\n- A blank draft joins the project CodexHost reports for it, never the one guessed from the menu you clicked.\n\n1.11 and 1.12 were not released on their own; their changes ship here.\n\n## Install\n\n- **CodexHost plugin market:** **Codex Tabs** shows 1.13.0 once the registry next syncs, usually within minutes. Click Refresh in Plugins to check.\n- **Direct import:** download `chatgpt-codex-tabs.zip` below and import it in CodexHost.\n- **Without CodexHost:** download `chatgpt-codex-tabs-standalone.tar.gz` and follow the README. The subthread island needs CodexHost.\n\n---\n\n# v1.13.0（中文）\n\n## 新功能\n\n- **子对话小岛（CodexHost）。**委派和上下文交接出来的子对话不再占第二行，而是收进一个毛玻璃小岛。小岛挂在父标签正下方，浮在对话上面，标签栏始终只有一行高，对话也不会被往下推。\n  - 父标签上显示子对话的数量，以及其中最紧急的状态。只有点这个数字，小岛才会展开；再点一下就收起。\n  - 还没打开的子对话叠在小岛左端：最多露出三个头像，每个是那个对话的 Agent 图标，外圈颜色就是状态，再多的显示 +N。点这摞头像会列出全部，每一行前面是 Agent 图标，状态画成图标上的小角标。选一个，它就在小岛里原来的位置打开。\n  - 父标签离开标签栏时，小岛跟着收起：项目组被收起，或者父标签被关掉、拆到新窗口。拖动父标签时，小岛跟着走。\n  - 展开和收起都有动画，做到一半可以反悔。打开「减少动态效果」后没有动画。\n  - `⌘1`–`⌘9` 仍然只数主标签。关掉子对话标签，它会回到头像堆里；在小岛里拖动可以给子对话排序，顺序会保存。\n- **在此项目中新建对话（CodexHost 网页版）。**右键项目组的组名，就能在这个工作区里开新对话。只有标签栏能在侧栏里找到这个工作区自己的「新会话」按钮时才显示这一项；在 CodexHost 里清空「新会话」快捷键后，这一项也会隐藏。\n\n## 改动\n\n- 拖动重写了。松手时标签从当前画面上的位置落下，不会冲过头。项目组整组一起移动；其他标签还没滑完时再抓一个标签，它们会从当前位置接着滑。\n- 空白草稿归到 CodexHost 为它报告的项目，不再按你点的菜单去猜。\n\n1.11 和 1.12 没有单独发布，改动都在这一版里。\n\n## 安装\n\n- **CodexHost 插件市场：**registry 下一次同步后（一般几分钟内），**Codex 标签栏**会显示 1.13.0。可以在「插件」里点刷新看看。\n- **直接导入：**下载下面的 `chatgpt-codex-tabs.zip`，在 CodexHost 里导入。\n- **不用 CodexHost：**下载 `chatgpt-codex-tabs-standalone.tar.gz`，按 README 安装。子对话小岛需要 CodexHost。",
-          "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.13.0"
+          "url": "https://github.com/yuanruoyu515/tabpond/releases/tag/v1.13.0"
         },
         {
           "version": "1.10.1",
           "publishedAt": "2026-12-28T20:07:09Z",
           "notes": "## New\n\n- **Project groups.** Turn on **Group by project** in the tab bar settings and each project's tabs sit together in that project's color, like tab groups in Chrome. The color comes from the project and stays the same; right-click a group's name to pick one of nine, fold or unfold the group, or close every tab in it. A folded group shows its tab count and the most urgent state. Membership comes only from the sidebar (project lists in the Codex desktop app, workspaces in CodexHost), and a thread the bar can't place stays ungrouped. Off by default; your saved tab order never changes.\n- **Settings.** The duck next to `+` opens the tab bar settings: project groups, agent icons, `⌘1`–`⌘9`, drag-to-pop-out, and the bar's language (follow the app, or pick one of 20). The defaults behave like 1.9.0.\n\n## Changes\n\n- The bar, its menus and the settings follow the app between light and dark as soon as it switches.\n- Inside a group, the selected tab no longer draws a ring of its own, and the group keeps a single underline.\n- Contrast: inactive tab titles in the Codex desktop app, group labels in all nine colors (at least 4.5:1), and the status dot on a folded group. With Reduce transparency or Increase contrast, menus and settings get a solid background.\n\n1.10.0 was not released on its own; its changes ship here.\n\n## Install\n\n- **CodexHost plugin market:** **Codex Tabs** updates when the registry next syncs; click Refresh in Plugins to see 1.10.1.\n- **Direct import:** download `chatgpt-codex-tabs.zip` below and import it in CodexHost.\n- **Without CodexHost:** download `chatgpt-codex-tabs-standalone.tar.gz`, see the README.",
-          "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.10.1"
+          "url": "https://github.com/yuanruoyu515/tabpond/releases/tag/v1.10.1"
         },
         {
           "version": "1.9.0",
           "publishedAt": "2026-12-19T05:06:44Z",
           "notes": "## New\n\n- **Downward second-row subthread expansion (CodexHost):** Subthread groups now expand downward into a dedicated second row (`Row 2`) under the main tab bar instead of crowding `Row 1`. `Row 1` stays strictly main tabs, so `⌘1`–`⌘9` never shift when subthreads expand.\n- **Live subthread discovery & bubbles:** Open main tabs automatically discover live subthreads from the sidebar and `watchTree` even before you click them open. Main tabs immediately show the subthread count badge and most urgent status dot, and `Row 2` renders unopened subthreads as dashed clickable bubbles. Closing an opened subthread demotes it back to a bubble instead of hiding it permanently.\n- **Row 2 drag reordering & keyboard navigation:** Drag subthreads within `Row 2` to reorder siblings (persisted across reloads without promoting discovered bubbles or triggering `MAX_TABS` eviction), and navigate between `Row 1` and `Row 2` with `ArrowUp` / `ArrowDown`.\n- **Automatic disable on CodexHost phone remote:** On phones (iPhone/iPod, Android Mobile, `navigator.userAgentData.mobile`, and the Android app) the plugin installs nothing at all (zero DOM, listeners, or observers). Desktop pages narrowed into CodexHost's `< 640 px` `data-phone` layout cleanly dispose the bar and restore it when widened, leaving mobile switching to CodexHost's built-in UI.\n\n## Fixes\n\n- **Popped-out window \"Move back to main window\" overlap:** Moved `#ruoyu-chat-tabs-back` in-flow into the conversation header's trailing controls (`.headerUtilities` / before `[data-conversation-header-corner]`) instead of fixed `right: 52px`, so it never overlaps header icons or the right sidebar and stays hidden until the header renders. Popped-out windows now open at least `640 px` wide.\n- **Floating summary island clearance:** Shifted `[data-floating-summary-island]` cleanly below both `Row 1` and `Row 2` (and isolated offsets from `[data-phone]`).\n\n## Docs & Store\n\n- Updated `README.md`, `README.zh-CN.md`, and `codexhost/manifest.json` (`en` / `zh-CN`) for 1.9.0 and added a new `Row 2` subthread showcase screenshot (`web-subthreads.png`).\n\n## Install\n\n- **CodexHost plugin market:** **Codex Tabs** syncs automatically in the registry within a few minutes; click Refresh in Plugins to see 1.9.0.\n- **Direct import:** Download `chatgpt-codex-tabs.zip` below and import it in CodexHost.\n- **Without CodexHost:** Download `chatgpt-codex-tabs-standalone.tar.gz`, see the README.",
-          "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.9.0"
-        },
-        {
-          "version": "1.8.0",
-          "publishedAt": "2026-12-18T16:08:52Z",
-          "notes": "## New\n\n- Subthread tabs group under their main thread in CodexHost (Web UI and Desktop app), instead of piling up flat on the right side of the bar (#2).\n- Switching to another main thread hides the previous group's subthread tabs; returning to the original main thread restores them.\n- Groups start collapsed. The main thread's tab shows a subthread count badge and the most urgent state dot among hidden subthreads (`waiting` > `error` > `running` > `done`). Click the badge to expand the group into a connected band, or expand/collapse the parent row in the sidebar to sync the tab bar immediately.\n- Parent-child lineage reads sidebar row attributes (`data-thread-parent`, `data-thread-depth`, `aria-expanded`) first and falls back to `api.threads.watchTree` (`parents` for delegations and `handoffs` for context handoffs) and persisted tab lineage.\n- Clear group rules for actions: closing a main thread tab closes its group (menu adds **Close all tabs** and adapts to **Close tab and its subthreads**); **Close other tabs** keeps the tab, its ancestors and descendants; **Close tabs to the right** and `⌘1–⌘9` follow the tabs currently shown; dragging a main tab moves its group while dragging a subthread reorders within its group; popping out a main thread removes its group from the bar.\n\n## Notes\n\n- CodexHost 0.49 keeps native Subagents in its right-sidebar viewer rather than the sidebar tree or `watchTree`, so native Subagents are not grouped here.\n- Main threads without subthreads, group chats, draft tabs and the Codex desktop app keep their existing behavior.\n\n## Install\n\n- CodexHost plugin market: **Codex Tabs** updates after manual review of the release in the registry.\n- Or import `chatgpt-codex-tabs.zip` below in CodexHost.\n- Without CodexHost: `chatgpt-codex-tabs-standalone.tar.gz`, see the README.",
-          "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.8.0"
-        },
-        {
-          "version": "1.7.1",
-          "publishedAt": "2026-12-18T01:39:28Z",
-          "notes": "## Fixes\n\n- Switching tabs and starting a new chat with `+` keep working in newer ChatGPT / Codex Desktop builds (26.1212+) when the sidebar is hidden (`⇧⌘S`). Navigation now uses the app's `navigate-to-route` message instead of the `open-in-main-window` IPC that newer builds ignore.\n- Active tab highlighting stays in sync while the sidebar is hidden or collapsed, by reading the active page's route from React Router instead of relying only on visible sidebar rows. The bar also hides on `/settings` using that route.\n- Threads created in the current session upgrade from `client-new-thread:` IDs to their real conversation IDs as soon as the sidebar row or CodexHost exposes one, and keep that mapping when the sidebar is hidden.\n\nThanks to @xzxxn777 for tracking this down and contributing #3.\n\n## Install\n\n- CodexHost plugin market: Codex Tabs updates itself the next time the market syncs.\n- Or import `chatgpt-codex-tabs.zip` below in CodexHost.\n- Without CodexHost: `chatgpt-codex-tabs-standalone.tar.gz`, see the README.",
-          "url": "https://github.com/yuanruoyu515/chatgpt-codex-tabs/releases/tag/v1.7.1"
+          "url": "https://github.com/yuanruoyu515/tabpond/releases/tag/v1.9.0"
         }
       ]
     },
@@ -2629,7 +2630,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 14,
-      "downloads": 300,
+      "downloads": 301,
       "categories": [
         "workflow",
         "tools"
@@ -3465,7 +3466,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 875,
+      "downloads": 877,
       "categories": [
         "interface"
       ],
@@ -3823,7 +3824,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 77,
+      "downloads": 78,
       "categories": [
         "interface"
       ],
@@ -4532,7 +4533,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 23,
-      "downloads": 894,
+      "downloads": 895,
       "categories": [
         "workflow",
         "interface"
@@ -4813,7 +4814,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 34,
-      "downloads": 28798,
+      "downloads": 28807,
       "categories": [
         "interface",
         "workflow"
