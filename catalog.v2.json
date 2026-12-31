@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T14:57:20.759Z",
+  "generatedAt": "2026-12-31T14:59:28.838Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -845,7 +845,7 @@
       "author": "laylee533",
       "repository": "https://github.com/laylee533/otto-island",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 1,
       "categories": [
         "workflow",
         "interface"
