@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T14:59:28.838Z",
+  "generatedAt": "2026-12-31T15:02:10.691Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -845,7 +845,7 @@
       "author": "laylee533",
       "repository": "https://github.com/laylee533/otto-island",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "workflow",
         "interface"
@@ -1041,7 +1041,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1305,
+      "downloads": 1306,
       "categories": [
         "interface",
         "workflow"
@@ -2295,7 +2295,7 @@
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
       "stars": 5,
-      "downloads": 35,
+      "downloads": 36,
       "categories": [
         "tools"
       ],
@@ -2787,7 +2787,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 52,
-      "downloads": 1426,
+      "downloads": 1427,
       "categories": [
         "workflow",
         "tools",
@@ -3551,7 +3551,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 910,
+      "downloads": 911,
       "categories": [
         "interface"
       ],
