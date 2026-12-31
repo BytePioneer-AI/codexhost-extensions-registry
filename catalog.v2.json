@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T06:36:40.864Z",
+  "generatedAt": "2026-12-31T06:42:07.106Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -167,7 +167,7 @@
       "author": "hectorqin",
       "repository": "https://github.com/hectorqin/codexhost-agent-bridge",
       "stars": 5,
-      "downloads": 5,
+      "downloads": 6,
       "categories": [
         "integrations",
         "tools"
@@ -3719,7 +3719,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 7,
-      "downloads": 145,
+      "downloads": 146,
       "categories": [
         "appearance",
         "workflow",
