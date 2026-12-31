@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T10:17:09.980Z",
+  "generatedAt": "2026-12-31T10:25:22.820Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -901,7 +901,9 @@
           "notes": "## 会话岛 1.2.0\n\n修复了部分续接会话只有标题、缺少进度和用时的问题。新版本按本机 Codex 索引定位带双标识的记录，并在本轮起点超出日志读取范围时查询轮次历史。标准浮窗也去掉了顶部留白。\n\n**macOS 原生贴顶模式**　收起时贴合主屏顶边，悬停向下展开，移开后收起。外接主屏实测 Y = 0、高 30 点。两会话收起采样 30.4 秒，后台和面板合计平均约占单核 CPU 的 0.13%，平均 RSS 分别为 59.4 与 42.0 MiB。测试机为 Apple M4、macOS 27.3、CH 0.69.0。\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.2.0/assets/native-zh-expanded.png\" alt=\"原生面板示例\">\n\n1. 在 CH 市场更新插件，或导入 [ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.2.0/ch-progress-island.zip)。标准 ZIP 提供可拖动的 CH 浮窗。\n2. 如需覆盖 macOS 菜单栏的贴顶模式，解压 [v1.2.0 源码](https://github.com/laylee533/ch-progress-island/archive/refs/tags/v1.2.0.zip)，在仓库根目录执行 `bash macOS/install.sh`。需带 Swift 6 的 Xcode Command Line Tools。安装程序在本机编译原生面板，并配置当前用户登录时启动。[中文安装与卸载说明](https://github.com/laylee533/ch-progress-island/blob/v1.2.0/README.md)\n\n## Session Island 1.2.0\n\nResumed Codex threads now show progress and elapsed time when the log name carries both a thread ID and a rollout ID. The plugin consults the local turn index when the current turn starts outside the log tail. The standard panel also drops its top margin.\n\n**Native macOS panel**　The optional panel sits flush with the primary screen edge and expands down on hover. On an external display it measured 30 points high at Y = 0. With two active sessions collapsed for 30.4 seconds, the backend and panel averaged 0.13% of one CPU core combined and 59.4 and 42.0 MiB RSS respectively on Apple M4, macOS 27.3 and CH 0.69.0.\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.2.0/assets/native-en-expanded.png\" alt=\"Native panel with sample sessions\">\n\n1. Update in the CH marketplace or import [ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.2.0/ch-progress-island.zip) for the draggable CH window.\n2. For the macOS menu bar overlay, extract the [v1.2.0 source](https://github.com/laylee533/ch-progress-island/archive/refs/tags/v1.2.0.zip) and run `bash macOS/install.sh` in the repository root. This requires Xcode Command Line Tools with Swift 6, builds the panel locally and starts it at login for the current user. [Installation and removal](https://github.com/laylee533/ch-progress-island/blob/v1.2.0/README.en.md)",
           "url": "https://github.com/laylee533/otto-island/releases/tag/v1.2.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 5
     },
     {
       "id": "chat-media-preview",
@@ -1096,7 +1098,9 @@
           "notes": "## New\n\n- **Downward second-row subthread expansion (CodexHost):** Subthread groups now expand downward into a dedicated second row (`Row 2`) under the main tab bar instead of crowding `Row 1`. `Row 1` stays strictly main tabs, so `⌘1`–`⌘9` never shift when subthreads expand.\n- **Live subthread discovery & bubbles:** Open main tabs automatically discover live subthreads from the sidebar and `watchTree` even before you click them open. Main tabs immediately show the subthread count badge and most urgent status dot, and `Row 2` renders unopened subthreads as dashed clickable bubbles. Closing an opened subthread demotes it back to a bubble instead of hiding it permanently.\n- **Row 2 drag reordering & keyboard navigation:** Drag subthreads within `Row 2` to reorder siblings (persisted across reloads without promoting discovered bubbles or triggering `MAX_TABS` eviction), and navigate between `Row 1` and `Row 2` with `ArrowUp` / `ArrowDown`.\n- **Automatic disable on CodexHost phone remote:** On phones (iPhone/iPod, Android Mobile, `navigator.userAgentData.mobile`, and the Android app) the plugin installs nothing at all (zero DOM, listeners, or observers). Desktop pages narrowed into CodexHost's `< 640 px` `data-phone` layout cleanly dispose the bar and restore it when widened, leaving mobile switching to CodexHost's built-in UI.\n\n## Fixes\n\n- **Popped-out window \"Move back to main window\" overlap:** Moved `#ruoyu-chat-tabs-back` in-flow into the conversation header's trailing controls (`.headerUtilities` / before `[data-conversation-header-corner]`) instead of fixed `right: 52px`, so it never overlaps header icons or the right sidebar and stays hidden until the header renders. Popped-out windows now open at least `640 px` wide.\n- **Floating summary island clearance:** Shifted `[data-floating-summary-island]` cleanly below both `Row 1` and `Row 2` (and isolated offsets from `[data-phone]`).\n\n## Docs & Store\n\n- Updated `README.md`, `README.zh-CN.md`, and `codexhost/manifest.json` (`en` / `zh-CN`) for 1.9.0 and added a new `Row 2` subthread showcase screenshot (`web-subthreads.png`).\n\n## Install\n\n- **CodexHost plugin market:** **Codex Tabs** syncs automatically in the registry within a few minutes; click Refresh in Plugins to see 1.9.0.\n- **Direct import:** Download `chatgpt-codex-tabs.zip` below and import it in CodexHost.\n- **Without CodexHost:** Download `chatgpt-codex-tabs-standalone.tar.gz`, see the README.",
           "url": "https://github.com/yuanruoyu515/tabpond/releases/tag/v1.9.0"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 4
     },
     {
       "id": "claude-brand",
@@ -1362,9 +1366,7 @@
           "notes": "**Full Changelog**: https://github.com/JraveCary/ch-claude-ui/commits/v1.6.45",
           "url": "https://github.com/JraveCary/ch-claude-ui/releases/tag/v1.6.45"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 5
+      ]
     },
     {
       "id": "claude-vps-sessions",
@@ -1637,9 +1639,7 @@
           "notes": "Initial public GitHub release of **CodexHost Infinite Canvas (无限画布)** v0.7.10.\n\n### Highlights\n- Free 2D Infinite Canvas + customizable Split-Screen Grid (presets & custom 1–4 × 1–5 grids with draggable splitters and multi-page horizontal scroll).\n- Live embedded CodexHost sessions with shared bottom/floating composer dock, focus isolation, independent unsent drafts, and native menu/model-picker stacking.\n- Temporary side-by-side file reading view, quick session jump popover, adjustable font size (Aa), and mobile responsive layout.\n- Regions, Collections, Sticky Notes, read-only File Preview cards, delegation edges, minimap, PNG export, and configurable warm-pool / staggered-boot controls.\n\n### Install\n- In CodexHost **Extensions / 插件中心**, choose **Install from GitHub** and enter \\linxbxxh/codexhost-infinite-canvas\\, or import \\codexhost-infinite-canvas-0.7.10.zip\\ directly.",
           "url": "https://github.com/linxbxxh/codexhost-infinite-canvas/releases/tag/v0.7.10"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 6
+      ]
     },
     {
       "id": "codexhost-mcp",
@@ -4099,9 +4099,7 @@
           "notes": "CodexHost Project Board extension 1.0.0",
           "url": "https://github.com/liuxxxu/codexhost-project-board/releases/tag/v1.0.0"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 4
+      ]
     },
     {
       "id": "prompt-enhancement",
