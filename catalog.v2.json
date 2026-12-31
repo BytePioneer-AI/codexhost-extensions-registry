@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T14:24:45.759Z",
+  "generatedAt": "2026-12-31T14:29:30.888Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2279,7 +2279,7 @@
     },
     {
       "id": "git-workbench",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "name": {
         "en": "Git Workbench",
         "zh-CN": "Git 工作台"
@@ -2295,23 +2295,23 @@
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
       "stars": 5,
-      "downloads": 34,
+      "downloads": 35,
       "categories": [
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/a208376d92312eccd6b95ba12afac1c9db9e5163/assets/icon.png",
+      "icon": "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/ecb94e357052b99bfc22afcc13429c81bb000dd8/assets/icon.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/a208376d92312eccd6b95ba12afac1c9db9e5163/assets/history.png",
-        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/a208376d92312eccd6b95ba12afac1c9db9e5163/assets/changes.png",
-        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/a208376d92312eccd6b95ba12afac1c9db9e5163/assets/blame.png",
-        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/a208376d92312eccd6b95ba12afac1c9db9e5163/assets/ai-diff.png"
+        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/ecb94e357052b99bfc22afcc13429c81bb000dd8/assets/history.png",
+        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/ecb94e357052b99bfc22afcc13429c81bb000dd8/assets/changes.png",
+        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/ecb94e357052b99bfc22afcc13429c81bb000dd8/assets/blame.png",
+        "https://raw.githubusercontent.com/Qiu30/codexhost-git-workbench/ecb94e357052b99bfc22afcc13429c81bb000dd8/assets/ai-diff.png"
       ],
-      "downloadUrl": "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.3/git-workbench-1.0.3.zip",
-      "sha256": "62081d3fbe12136313bece163dc7d5c726824e808a249878ce2ba68482da3f18",
+      "downloadUrl": "https://github.com/Qiu30/codexhost-git-workbench/releases/download/v1.0.4/git-workbench-1.0.4.zip",
+      "sha256": "934a9a1bebdcc2be39881890da2a4dd6331bb1ef50be17bc04484ede67e57376",
       "slots": [],
       "publishedAt": "2026-12-22T15:33:24Z",
-      "updatedAt": "2026-12-26T05:01:38Z",
+      "updatedAt": "2026-12-31T14:26:51Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -2321,6 +2321,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.0.4",
+          "publishedAt": "2026-12-31T14:26:51Z",
+          "notes": "- **群聊支持与多目录切换**：在 CodexHost 群聊中自动识别当前房间与本地成员目录，支持完整提交历史、本地变更、提交、双侧 Blame 与分支同步；多 worktree 群聊自动提供原生目录切换器（单目录零额外 UI），支持成员目录移除回退提示、切群状态隔离、事件驱动刷新与局域网 HTTP 环境兼容，以及未配直连 AI 时定向填入群聊主输入框。\n- **桌面端快捷收起**：非 Diff 审查态下将顶栏中间整块空白区扩展为一键收起热区，并支持向下拖拽顶边低于阈值自动收起（保留原展开高度）。\n- **移动端体验与日志排版优化**：将折叠态与高度迁至浏览器本地存储并按 600px 断点动态隔离（不再与 PC 互相覆盖），手机端每次加载默认收起并消除首帧闪烁；新增顶栏下滑与顶边快速轻甩直接收起手势；补齐提交日期、标签计数与增删统计禁止换行，手机端使用紧凑日期并优化分支图与标签宽度，保持单行清晰可读。",
+          "url": "https://github.com/Qiu30/codexhost-git-workbench/releases/tag/v1.0.4"
+        },
         {
           "version": "1.0.3",
           "publishedAt": "2026-12-26T05:01:38Z",
@@ -2344,12 +2350,6 @@
           "publishedAt": "2026-12-22T15:33:24Z",
           "notes": "在 CodexHost 的 CH Web 底部面板查看 Git 历史、本地变更与每轮 AI 改动。点击并排 Diff 两侧的 Blame 标注，可以跳转到对应提交。\n\n**安装**　从下方下载 `git-workbench-1.0.0.zip`，在插件中心选择「导入插件」。也可以选择 GitHub，输入 `Qiu30/codexhost-git-workbench`。请跳过 GitHub 自动生成的 Source code 压缩包。\n\n**本版变化**　新增图标、四张界面截图和中英文使用说明，补齐作者、仓库地址及插件详情。Git 操作与 Diff 功能沿用 v0.7.0。\n\n**适用范围**　本地仓库功能依赖 Host 所在机器的 Git，需要支持 `git cat-file --batch-command -z`。远程会话仅支持查看该轮 AI 改动。\n\n[查看界面与操作说明](https://github.com/Qiu30/codexhost-git-workbench/blob/v1.0.0/README.md) · [比较 v0.7.0 与 v1.0.0](https://github.com/Qiu30/codexhost-git-workbench/compare/v0.7.0...v1.0.0)\n\n---\n\nReview Git history, local changes and per-turn AI edits in CH Web. Click a Blame annotation on either side of a diff to open its commit.\n\nImport the packaged ZIP or enter `Qiu30/codexhost-git-workbench` in the CodexHost plugin center. This release adds an icon, four screenshots, bilingual documentation and plugin metadata. The Git and diff behavior is unchanged from v0.7.0. Local repository features require Git on the host. Remote sessions support per-turn AI edits only.\n\nZIP SHA-256 `fa851ef11efd346ebb0259fe15ab4dd3d597164388665b0a458e8e7f99020fb3`",
           "url": "https://github.com/Qiu30/codexhost-git-workbench/releases/tag/v1.0.0"
-        },
-        {
-          "version": "0.7.0",
-          "publishedAt": "2026-12-22T15:08:20Z",
-          "notes": "在 CodexHost 插件中心通过 GitHub 导入 `Qiu30/codexhost-git-workbench`，或下载下方的 `git-workbench-0.7.0.zip` 本地安装。请勿使用 GitHub 自动生成的 Source code 压缩包。\n\n### 本次更新\n\n- 点击会话改动卡片里的文件名或打开按钮，即可在底部工作台按轮次查看 AI 改动。可在工作台设置里选择是否自动展开或最大化。\n- 远程会话也能查看本轮 AI 改动。提交历史、本地变更和 Blame 仍只适用于本地仓库。\n- 在本地变更或历史提交的并排 Diff 中开启 Blame，可同时查看两侧的作者和日期。悬停查看提交摘要，点击标注可跳转到对应提交。\n- 加快 Diff 切换，减少窗口重新获得焦点时的重复刷新。内容未变时保留当前预览和 Blame，长提交列表与文件树滚动时复用已有行。\n\n本地 Git 预览需要支持 `git cat-file --batch-command -z` 的 Git 版本。\n\nSHA-256 `caeb096ec325e1b1434631b3caec0e059a9e6328c9eaa8300368a3005b7406d7`",
-          "url": "https://github.com/Qiu30/codexhost-git-workbench/releases/tag/v0.7.0"
         }
       ]
     },
@@ -4897,7 +4897,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29065,
+      "downloads": 29075,
       "categories": [
         "interface",
         "workflow"
