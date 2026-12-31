@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T05:02:40.681Z",
+  "generatedAt": "2026-12-31T05:07:26.668Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1010,7 +1010,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1273,
+      "downloads": 1274,
       "categories": [
         "interface",
         "workflow"
@@ -3318,7 +3318,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 28,
-      "downloads": 1235,
+      "downloads": 1236,
       "categories": [
         "integrations",
         "tools",
@@ -4864,7 +4864,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 35,
-      "downloads": 28972,
+      "downloads": 28976,
       "categories": [
         "interface",
         "workflow"
