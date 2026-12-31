@@ -2,5 +2,7 @@
   "id": "ch-progress-island",
   "repository": "https://github.com/laylee533/otto-island",
   "trustTier": "community",
-  "allowChildProcess": true
+  "allowChildProcess": true,
+  "featured": true,
+  "featuredOrder": 5
 }

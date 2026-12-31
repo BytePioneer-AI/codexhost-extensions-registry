@@ -4,5 +4,7 @@
   "asset": "chatgpt-codex-tabs.zip",
   "trustTier": "community",
   "minCodexHostVersion": "0.69.0",
-  "allowChildProcess": true
+  "allowChildProcess": true,
+  "featured": true,
+  "featuredOrder": 4
 }
