@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T08:52:52.465Z",
+  "generatedAt": "2026-12-31T09:03:02.532Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2700,7 +2700,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 14,
-      "downloads": 303,
+      "downloads": 304,
       "categories": [
         "workflow",
         "tools"
@@ -2778,7 +2778,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 52,
-      "downloads": 1415,
+      "downloads": 1416,
       "categories": [
         "workflow",
         "tools",
@@ -3338,7 +3338,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 29,
-      "downloads": 1240,
+      "downloads": 1241,
       "categories": [
         "integrations",
         "tools",
@@ -3969,7 +3969,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 17,
-      "downloads": 415,
+      "downloads": 416,
       "categories": [
         "appearance",
         "interface",
@@ -4890,7 +4890,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 35,
-      "downloads": 29030,
+      "downloads": 29032,
       "categories": [
         "interface",
         "workflow"
