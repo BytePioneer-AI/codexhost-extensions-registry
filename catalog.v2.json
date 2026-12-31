@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T01:43:04.537Z",
+  "generatedAt": "2026-12-31T01:47:23.940Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1530,7 +1530,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 7,
-      "downloads": 76,
+      "downloads": 77,
       "categories": [
         "interface",
         "workflow",
@@ -3267,7 +3267,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 27,
-      "downloads": 1229,
+      "downloads": 1230,
       "categories": [
         "integrations",
         "tools",
@@ -3465,7 +3465,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 871,
+      "downloads": 873,
       "categories": [
         "interface"
       ],
@@ -3542,7 +3542,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 11,
-      "downloads": 142,
+      "downloads": 143,
       "categories": [
         "workflow",
         "tools",
@@ -3976,7 +3976,7 @@
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
       "stars": 11,
-      "downloads": 117,
+      "downloads": 118,
       "categories": [
         "workflow"
       ],
@@ -4730,7 +4730,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 64,
-      "downloads": 12013,
+      "downloads": 12014,
       "categories": [
         "interface",
         "workflow"
@@ -4886,7 +4886,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 39,
-      "downloads": 1019,
+      "downloads": 1020,
       "categories": [
         "tools",
         "workflow"
