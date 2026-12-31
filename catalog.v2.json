@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T07:17:17.477Z",
+  "generatedAt": "2026-12-31T07:22:48.728Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1016,7 +1016,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1286,
+      "downloads": 1289,
       "categories": [
         "interface",
         "workflow"
@@ -3522,7 +3522,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 893,
+      "downloads": 897,
       "categories": [
         "interface"
       ],
@@ -4870,7 +4870,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 35,
-      "downloads": 28987,
+      "downloads": 28991,
       "categories": [
         "interface",
         "workflow"
