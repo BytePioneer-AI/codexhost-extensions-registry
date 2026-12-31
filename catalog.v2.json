@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T08:12:05.305Z",
+  "generatedAt": "2026-12-31T08:17:42.359Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3467,7 +3467,7 @@
     },
     {
       "id": "model-providers",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "name": {
         "en": "Model Providers",
         "zh-CN": "模型供应商"
@@ -3489,12 +3489,12 @@
         "tools"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/addedf/codexhost-model-providers/releases/download/v2.0.2/icon.png",
-      "downloadUrl": "https://github.com/addedf/codexhost-model-providers/releases/download/v2.0.2/model-providers.zip",
-      "sha256": "987ee3cedf8a8298b8de25fd893c3ebd684e0a9ee29593041bcfbe88aedc0000",
+      "icon": "https://github.com/addedf/codexhost-model-providers/releases/download/v2.0.3/icon.png",
+      "downloadUrl": "https://github.com/addedf/codexhost-model-providers/releases/download/v2.0.3/model-providers.zip",
+      "sha256": "b4982eb66f8fe04f7f2fb581ac195792c700da011c36553753beb24671689d91",
       "slots": [],
       "publishedAt": "2026-12-30T01:02:15Z",
-      "updatedAt": "2026-12-31T01:26:47Z",
+      "updatedAt": "2026-12-31T08:15:06Z",
       "format": "codexhost",
       "targets": [
         "desktop"
@@ -3504,6 +3504,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "2.0.3",
+          "publishedAt": "2026-12-31T08:15:06Z",
+          "notes": "## 模型供应商 2.0.3\n\n- 修复同名模型在内置账号和外接网关同时打勾的问题。菜单按当前聊天绑定的供应商和模型显示选中项，输入框底部同步显示「模型 · 供应商」。无法确认路由时，插件不会猜测供应商。\n- 新聊天支持先贴图、输入文字，再选外接模型。有项目和无项目均可使用，切换不会自动发送。桌面端暂时无法带入草稿时，原输入框会保留内容。\n\n在 CodexHost 插件中心刷新并更新「模型供应商」，或下载下方的 **model-providers.zip** 导入。升级保留已有配置，图片识别能力取决于所选模型和网关。\n\n适用于 macOS 本机聊天。使用可信网关，下一次发送时目标网关可能收到先前的消息、图片和工具输出。插件使用本机回环服务，密钥以仅当前用户可读的明文文件保存。\n\n[使用说明与兼容范围](https://github.com/addedf/codexhost-model-providers/blob/v2.0.3/README.md)",
+          "url": "https://github.com/addedf/codexhost-model-providers/releases/tag/v2.0.3"
+        },
         {
           "version": "2.0.2",
           "publishedAt": "2026-12-31T01:26:47Z",
