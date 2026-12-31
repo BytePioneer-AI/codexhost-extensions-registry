@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T09:35:29.319Z",
+  "generatedAt": "2026-12-31T09:37:35.465Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4121,7 +4121,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 24,
-      "downloads": 473,
+      "downloads": 474,
       "categories": [
         "workflow",
         "tools"
@@ -4813,7 +4813,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 66,
-      "downloads": 12036,
+      "downloads": 12037,
       "categories": [
         "interface",
         "workflow"
@@ -4895,7 +4895,7 @@
       },
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
-      "stars": 35,
+      "stars": 36,
       "downloads": 29035,
       "categories": [
         "interface",
@@ -5104,8 +5104,8 @@
       },
       "author": "TabFold",
       "repository": "https://github.com/jolchmo/TabFold",
-      "stars": 0,
-      "downloads": 2,
+      "stars": 1,
+      "downloads": 3,
       "categories": [
         "appearance",
         "interface"
