@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T19:42:04.960Z",
+  "generatedAt": "2026-12-31T19:47:27.805Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -845,7 +845,7 @@
       "author": "laylee533",
       "repository": "https://github.com/laylee533/otto-island",
       "stars": 0,
-      "downloads": 3,
+      "downloads": 4,
       "categories": [
         "workflow",
         "interface"
@@ -1041,7 +1041,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1312,
+      "downloads": 1313,
       "categories": [
         "interface",
         "workflow"
@@ -3551,7 +3551,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 917,
+      "downloads": 918,
       "categories": [
         "interface"
       ],
@@ -4616,7 +4616,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 23,
-      "downloads": 903,
+      "downloads": 904,
       "categories": [
         "workflow",
         "interface"
@@ -4814,7 +4814,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 66,
-      "downloads": 12050,
+      "downloads": 12051,
       "categories": [
         "interface",
         "workflow"
@@ -4897,7 +4897,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29088,
+      "downloads": 29089,
       "categories": [
         "interface",
         "workflow"
@@ -4970,7 +4970,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 39,
-      "downloads": 1046,
+      "downloads": 1047,
       "categories": [
         "tools",
         "workflow"
