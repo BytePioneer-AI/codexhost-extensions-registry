@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T04:35:49.935Z",
+  "generatedAt": "2026-12-31T04:37:58.281Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1218,7 +1218,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 27,
-      "downloads": 678,
+      "downloads": 679,
       "categories": [
         "appearance",
         "interface"
@@ -2839,7 +2839,7 @@
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
       "stars": 1,
-      "downloads": 172,
+      "downloads": 173,
       "categories": [
         "appearance",
         "interface",
