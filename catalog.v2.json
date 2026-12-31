@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T17:56:55.103Z",
+  "generatedAt": "2026-12-31T18:02:09.951Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1251,7 +1251,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 27,
-      "downloads": 684,
+      "downloads": 685,
       "categories": [
         "appearance",
         "interface"
@@ -3346,8 +3346,8 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 29,
-      "downloads": 1250,
+      "stars": 30,
+      "downloads": 1251,
       "categories": [
         "integrations",
         "tools",
@@ -3627,8 +3627,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
-      "stars": 11,
-      "downloads": 149,
+      "stars": 12,
+      "downloads": 150,
       "categories": [
         "workflow",
         "tools",
@@ -4122,7 +4122,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 24,
-      "downloads": 475,
+      "downloads": 476,
       "categories": [
         "workflow",
         "tools"
