@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T11:17:44.905Z",
+  "generatedAt": "2026-12-31T11:25:24.984Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -829,18 +829,18 @@
     },
     {
       "id": "ch-progress-island",
-      "version": "1.5.1",
+      "version": "1.6.0",
       "name": {
         "en": "Otto Island",
         "zh-CN": "Otto Island"
       },
       "description": {
-        "en": "Follow local CodexHost sessions in a floating pill. Hover for live Codex progress, spot requests for input and jump back to a thread.",
-        "zh-CN": "在桌面浮窗里查看本机任务，悬停阅读 Codex 实时进度，优先处理等待审批和回答的会话，点击卡片直达原会话。"
+        "en": "Follow local CodexHost sessions, send follow-ups, answer questions and open approval requests from the top of your screen.",
+        "zh-CN": "在屏幕顶部查看本机会话进度，直接发消息、回答问题，一键回到 CH 处理审批。"
       },
       "details": {
-        "en": "Dock on macOS or Windows. Identify agents by their icons. Preview turn starts, replies and failures. Hover to pause rotation and result expiry. Optional mini mode shrinks the island after 15 quiet seconds. Previews use local Codex activity, plan steps and the CH CLI for missing replies. macOS runs the bundled AppKit panel on demand.",
-        "zh-CN": "macOS 和 Windows 支持贴顶显示。卡片显示 Agent 图标，新一轮开始、完成或失败时可自动弹出。多会话轮换，悬停暂停倒计时。可选迷你模式在 15 秒无更新后缩小。预览使用本机 Codex 记录与可用的计划步骤，缺少回复时通过 CH 命令行补读。macOS 按需启动内置 AppKit 面板。"
+        "en": "Dock on macOS or Windows. See agent icons, local progress and plan steps. Reply on a card or search recent threads with Ctrl + Shift + Space in CH. Use Option + Space with the macOS top-edge panel. The CH CLI queues messages when busy by default. Choose Steer now to adjust a running task. Approvals open in CH.",
+        "zh-CN": "macOS 和 Windows 支持贴顶显示，查看 Agent 图标、进度和计划步骤。点击卡片上的回复按钮或在 CH 内按 Ctrl + Shift + 空格搜索最近会话。macOS 贴顶模式还可用 ⌥ 空格。通过 CH 命令行发送，默认忙时排队，可选择立即调整。权限审批回到 CH 处理。"
       },
       "author": "laylee533",
       "repository": "https://github.com/laylee533/otto-island",
@@ -850,16 +850,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/laylee533/otto-island/releases/download/v1.5.1/icon.png",
+      "icon": "https://github.com/laylee533/otto-island/releases/download/v1.6.0/icon.png",
       "screenshots": [
-        "https://github.com/laylee533/otto-island/releases/download/v1.5.1/overview-zh.png",
-        "https://github.com/laylee533/otto-island/releases/download/v1.5.1/overview-en.png"
+        "https://github.com/laylee533/otto-island/releases/download/v1.6.0/overview-zh.png",
+        "https://github.com/laylee533/otto-island/releases/download/v1.6.0/overview-en.png"
       ],
-      "downloadUrl": "https://github.com/laylee533/otto-island/releases/download/v1.5.1/ch-progress-island.zip",
-      "sha256": "76a87c0124bfbf4a8cd79ee7ae7f5a46efc0bb1f3410a431c8709882ac057582",
+      "downloadUrl": "https://github.com/laylee533/otto-island/releases/download/v1.6.0/ch-progress-island.zip",
+      "sha256": "ddf62e18aa63f0cbbb7bd70b640936771537a233a05616a6f65b3a1edbf6f866",
       "slots": [],
       "publishedAt": "2026-12-31T04:25:32Z",
-      "updatedAt": "2026-12-31T09:42:58Z",
+      "updatedAt": "2026-12-31T11:22:57Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -871,6 +871,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.6.0",
+          "publishedAt": "2026-12-31T11:22:57Z",
+          "notes": "在 CodexHost 桌面插件市场搜索 **Otto Island** 即可安装或更新。手动安装请下载 **ch-progress-island.zip**，在 CH 的「插件 → 导入插件」中选择 ZIP。已有设置会继续生效。\n\n## 在岛上继续聊天\n\n| 追加消息 | 回答问题 |\n| --- | --- |\n| <img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.0/assets/reply-zh.png\" width=\"408\" alt=\"向订单搜索会话发送一条忙时排队的消息\"> | <img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.0/assets/question-zh.png\" width=\"408\" alt=\"选择增量迁移或填写其他答案\"> |\n\n- **回复当前任务**　点运行中或已完成卡片上的 ↩，输入补充要求，按 ⌘ Enter 或 Ctrl Enter 发送。编辑期间会话固定，其他任务的提醒不会改变收件人。按 Esc 可关闭，有草稿时先确认是否放弃。\n- **主动找会话**　点展开面板右上角的铅笔，或在 CH 窗口内按 Ctrl Shift 空格。macOS 贴顶时还可全局按 ⌥ 空格。即使岛已隐藏，也能用快捷键按标题、项目或 Agent 搜索最近的本机会话，最多 50 个。确认项目名后选中会话即可接着聊。\n- **决定何时发送**　默认「忙时排队」。会话空闲时立即发送，忙时由 CH 保存，等待当前任务及已有追加消息处理完。选择「立即调整」可在执行中补充指令，部分 Agent 会停止当前任务再按新消息执行。若提交结果未知，先在 CH 核对后再决定是否重发。\n- **回答问题**　会话进入待处理时自动展开。点「回答」填写单选、多选或文字，可一起提交同一组问题。多选依赖 CH 返回明确标记。需要多选却只显示单选时，点「前往会话」在 CH 里处理。提交前会重新核对问题，避免回答已失效的请求。\n- **处理审批**　点「前往审批」直达原会话，在 CH 查看操作详情并决定是否批准。密码等标为敏感的输入也由 CH 处理。\n\n**占用与流畅度**　M4、macOS 27.3、CH 0.70.0，一个会话运行，贴顶收起并开启全局快捷键，首次编辑前采样 34.64 秒。后台平均 CPU 0.115%、RSS 58.3 MiB，面板平均 CPU 0.029%、RSS 65.6 MiB。RSS 含共享页，另计 CH 主窗口、GPU、WebKit 子进程和临时命令行。编辑器按需加载。八路模拟会话两轮测试各捕获首张卡片 60/60 次更新，中位延迟 156–157 ms。\n\n消息发送与回答经 CH CLI 对接隔离测试服务验证。macOS 已测热键注册和模拟唤起，物理按键和系统输入焦点仍需解锁实测。Windows 贴顶及缩放经模拟验证。 [中文使用说明](https://github.com/laylee533/otto-island/blob/v1.6.0/README.md)\n\n---\n\nSearch for **Otto Island** in CodexHost Desktop to install or update. For a manual installation, download **ch-progress-island.zip** and select **Plugins → Import plugin**. Existing settings carry over.\n\n## Continue a conversation from the island\n\n| Send a follow-up | Answer a question |\n| --- | --- |\n| <img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.0/assets/reply-en.png\" width=\"408\" alt=\"Follow up on order search with Queue if busy selected\"> | <img src=\"https://raw.githubusercontent.com/laylee533/otto-island/v1.6.0/assets/question-en.png\" width=\"408\" alt=\"Choose an incremental migration or write a custom answer\"> |\n\n- **Reply to a task.** Click ↩ on a running or completed card. Press ⌘ Enter or Ctrl Enter to send. The editor keeps the same recipient even if another session raises an alert. Escape closes the editor and asks before discarding a draft.\n- **Reach a recent session.** Click the pencil on the expanded island or press Ctrl Shift Space in CH. The macOS top-edge panel also supports Option Space globally. The shortcuts work while the island is hidden. Search up to 50 recent local sessions by title, project or agent. Check the project when two titles match.\n- **Choose when to send.** The default, “Queue if busy”, sends immediately when free. Otherwise CH holds the message until the current task and queued follow-ups finish. “Steer now” adjusts the running task. Some agents stop the current task and restart with the new message. If delivery is uncertain, check CH before resending.\n- **Answer questions.** Input requests open the island. Click “Answer” to choose an option, select several or type a response. Submit a group of questions together. Multiple selection depends on the flag supplied by CH. If an agent offers several choices but the island only allows one, use “Open in CH”. The extension checks that the request is still pending before submission.\n- **Review approvals.** Click the approval button to open the original thread in CH, review the action and decide there. Fields marked as secret also stay in CH.\n\n**Performance**　M4, macOS 27.3, CH 0.70.0, one active session, collapsed panel, global shortcut on, 34.64 seconds before first edit. Backend averages were 0.115% CPU and 58.3 MiB RSS. The macOS panel averaged 0.029% and 65.6 MiB. RSS includes shared pages. These figures exclude CH, the GPU, WebKit helpers and temporary CLI calls. The editor loads on demand. Two runs with eight simulated sessions each captured 60/60 first-card updates with a median latency of 156–157 ms.…",
+          "url": "https://github.com/laylee533/otto-island/releases/tag/v1.6.0"
+        },
         {
           "version": "1.5.1",
           "publishedAt": "2026-12-31T09:42:58Z",
@@ -894,12 +900,6 @@
           "publishedAt": "2026-12-31T07:27:56Z",
           "notes": "## 中文\n\n[下载 ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.3.0/ch-progress-island.zip) · [安装说明和性能实测](https://github.com/laylee533/ch-progress-island/blob/v1.3.0/README.md)\n\n在 CodexHost 桌面客户端的「插件 → 导入插件」中选择 ZIP。macOS 默认把会话岛贴在主屏上沿。悬停看多个会话，点卡片回到原会话。一个安装包包含原生面板和可拖动的标准浮窗，免装 Kitty Tools、Swift 工具链，免配 Hooks。\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.3.0/assets/native-zh-expanded.png\" alt=\"原生贴顶面板的三个示例会话\">\n\n- **快速回复**　即使任务在两次活动检查之间就结束，收到完成通知后也会尝试补全标题和最终回复。悬停查看，摘要到达后保留约 12 秒。已用 DeepSeek Harness 短回复验证。\n- **按需运行**　macOS 用系统 osascript 运行随包 AppKit 面板，空闲或禁用后退出。插件设置可切回标准浮窗。\n- **本机预览**　优先使用本轮 Codex 记录，结果缺失时通过本机 CH 命令行读取最新回复。关闭预览后仅用宿主活动摘要。\n- **升级**　若手动安装过 v1.2.0 的 Swift 面板，可在旧源码目录运行一次 `bash macOS/install.sh --uninstall` 清理旧登录项。只导入过 ZIP 的用户直接更新即可。\n\nM4、macOS 27.3、CH 0.70.0，一个真实会话收起运行 32.08 秒，后台和面板平均各占单核 0.062%，平均 RSS 分别 55.5 和 40.8 MiB。CH 主窗口、GPU 和短时命令行另计。标准浮窗 8 会话模拟测试中，首卡片 60 次更新全部显示，写入到 DOM 变化 P95 为 156 ms。Windows、Linux 和内建刘海主屏待实机验证。\n\n## English\n\n[Download ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.3.0/ch-progress-island.zip) · [Setup and measurements](https://github.com/laylee533/ch-progress-island/blob/v1.3.0/README.en.md)\n\nChoose the ZIP in **CodexHost Desktop → Plugins → Import plugin**. On macOS the island docks against the top of the primary screen. Hover to check multiple threads and click a card to return. One ZIP includes the native panel and the standard draggable window. No Kitty Tools, Swift toolchain or hook setup required.\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.3.0/assets/native-en-expanded.png\" alt=\"Native top-edge panel with three sample sessions\">\n\n- **Quick replies**　A completion notification can now recover the title and answer even if the whole turn finished between activity checks. Hover to read the excerpt for about 12 seconds after it arrives. Tested with short DeepSeek Harness replies.\n- **On demand**　The system osascript runtime hosts the bundled AppKit panel and exits when idle or disabled. Choose the standard window in settings if preferred.\n- **Local previews**　The extension uses the current Codex turn first, then the local CH CLI for missing replies. Disable previews for activity summaries only.\n- **Upgrading**　If you installed the separate v1.2.0 Swift panel, run `bash macOS/install.sh --uninstall` once in the old source directory to remove its login item. ZIP-only users can update directly.\n\nOn M4, macOS 27.3 and CH 0.70.0, with one live session collapsed for 32.08 s, the backend and panel each averaged 0.062% of one core. Mean RSS was 55.5 and 40.8 MiB respectively, excluding the CH main window, GPU and temporary CLI. In an eight-session standard-window simulation, the first card displayed all 60 updates with 156 ms write-to-DOM P95. Windows, Linux and a built-in notched primary screen still need device testing.\n\nSHA-256  `13e1b505298b51b21fee892612f32f4c9bc1256de308bf29c8a389b82efdbe94`",
           "url": "https://github.com/laylee533/otto-island/releases/tag/v1.3.0"
-        },
-        {
-          "version": "1.2.0",
-          "publishedAt": "2026-12-31T06:52:20Z",
-          "notes": "## 会话岛 1.2.0\n\n修复了部分续接会话只有标题、缺少进度和用时的问题。新版本按本机 Codex 索引定位带双标识的记录，并在本轮起点超出日志读取范围时查询轮次历史。标准浮窗也去掉了顶部留白。\n\n**macOS 原生贴顶模式**　收起时贴合主屏顶边，悬停向下展开，移开后收起。外接主屏实测 Y = 0、高 30 点。两会话收起采样 30.4 秒，后台和面板合计平均约占单核 CPU 的 0.13%，平均 RSS 分别为 59.4 与 42.0 MiB。测试机为 Apple M4、macOS 27.3、CH 0.69.0。\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.2.0/assets/native-zh-expanded.png\" alt=\"原生面板示例\">\n\n1. 在 CH 市场更新插件，或导入 [ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.2.0/ch-progress-island.zip)。标准 ZIP 提供可拖动的 CH 浮窗。\n2. 如需覆盖 macOS 菜单栏的贴顶模式，解压 [v1.2.0 源码](https://github.com/laylee533/ch-progress-island/archive/refs/tags/v1.2.0.zip)，在仓库根目录执行 `bash macOS/install.sh`。需带 Swift 6 的 Xcode Command Line Tools。安装程序在本机编译原生面板，并配置当前用户登录时启动。[中文安装与卸载说明](https://github.com/laylee533/ch-progress-island/blob/v1.2.0/README.md)\n\n## Session Island 1.2.0\n\nResumed Codex threads now show progress and elapsed time when the log name carries both a thread ID and a rollout ID. The plugin consults the local turn index when the current turn starts outside the log tail. The standard panel also drops its top margin.\n\n**Native macOS panel**　The optional panel sits flush with the primary screen edge and expands down on hover. On an external display it measured 30 points high at Y = 0. With two active sessions collapsed for 30.4 seconds, the backend and panel averaged 0.13% of one CPU core combined and 59.4 and 42.0 MiB RSS respectively on Apple M4, macOS 27.3 and CH 0.69.0.\n\n<img width=\"432\" src=\"https://raw.githubusercontent.com/laylee533/ch-progress-island/v1.2.0/assets/native-en-expanded.png\" alt=\"Native panel with sample sessions\">\n\n1. Update in the CH marketplace or import [ch-progress-island.zip](https://github.com/laylee533/ch-progress-island/releases/download/v1.2.0/ch-progress-island.zip) for the draggable CH window.\n2. For the macOS menu bar overlay, extract the [v1.2.0 source](https://github.com/laylee533/ch-progress-island/archive/refs/tags/v1.2.0.zip) and run `bash macOS/install.sh` in the repository root. This requires Xcode Command Line Tools with Swift 6, builds the panel locally and starts it at login for the current user. [Installation and removal](https://github.com/laylee533/ch-progress-island/blob/v1.2.0/README.en.md)",
-          "url": "https://github.com/laylee533/otto-island/releases/tag/v1.2.0"
         }
       ],
       "featured": true,
@@ -1038,7 +1038,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1300,
+      "downloads": 1301,
       "categories": [
         "interface",
         "workflow"
