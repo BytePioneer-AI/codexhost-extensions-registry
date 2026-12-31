@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T16:22:16.072Z",
+  "generatedAt": "2026-12-31T16:28:10.512Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1040,7 +1040,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
-      "stars": 37,
+      "stars": 36,
       "downloads": 1308,
       "categories": [
         "interface",
@@ -1250,7 +1250,7 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 28,
+      "stars": 27,
       "downloads": 683,
       "categories": [
         "appearance",
@@ -1611,7 +1611,7 @@
       },
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
-      "stars": 8,
+      "stars": 7,
       "downloads": 81,
       "categories": [
         "interface",
@@ -2786,8 +2786,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 52,
-      "downloads": 1436,
+      "stars": 51,
+      "downloads": 1437,
       "categories": [
         "workflow",
         "tools",
@@ -3346,7 +3346,7 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 30,
+      "stars": 29,
       "downloads": 1248,
       "categories": [
         "integrations",
@@ -3550,7 +3550,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 25,
+      "stars": 24,
       "downloads": 913,
       "categories": [
         "interface"
@@ -3583,30 +3583,6 @@
           "publishedAt": "2026-12-30T11:08:34Z",
           "notes": "## 思考换挡 0.2.8\n\n- 修复 CodexHost 0.62.0 起每次换挡都闪一下的问题。提交档位时，宿主会把模型按钮末尾的箭头换成加载圈。0.62.0 改了加载圈的结构，插件认不出来，就整个撤掉再装回，中间露出原生「思考强度」列表，菜单和工具栏也跟着跳动。Windows、Mac 和手机都会出现，现在换挡时菜单保持不动。\n- 换挡时，滑杆和「自动」按钮不再短暂变淡，旁边打开的模型列表也不再整列变灰。\n- 换挡后焦点固定回到滑杆，可以接着用方向键调。以前有「自动」按钮时，焦点可能落在它上面。用鼠标或触屏换挡不再弹出蓝色焦点框，按键盘时照常显示。\n\n## ThinkShift 0.2.8\n\n- Fixed the picker flashing on every tier change since CodexHost 0.62.0. While a tier is being submitted, the host replaces the chevron at the end of the model button with a loading spinner. CodexHost 0.62.0 changed that spinner's markup, so the plugin no longer recognized the button: it removed itself and came back, exposing the native thinking list in between and making the menu and toolbar jump. This affected Windows, Mac and phones. The menu now stays put.\n- The slider and the Auto button no longer dim for a moment during a tier change, and an open model list beside them no longer turns gray.\n- Focus now always returns to the slider after a tier change, so the arrow keys keep working. With an Auto button present, focus could land there instead. Changing tiers with a mouse or by touch no longer raises the blue focus ring; it still appears for the keyboard.",
           "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.8"
-        },
-        {
-          "version": "0.2.7",
-          "publishedAt": "2026-12-21T07:04:38Z",
-          "notes": "## 思考换挡 0.2.7\n\n- 修复 CodexHost 0.51.0 起打开模型菜单不显示滑杆、仍是原生「思考强度」列表的问题（[#2](https://github.com/sduhantao-maker/codexhost-thinkshift/issues/2)）。0.51.0 在档位列表和模型列表开头各加了一个空的滑动高亮指示条，插件现在会跳过它，滑杆和模型列表样式恢复正常。\n- 适配 CodexHost 0.52.0 的手机工具栏：宿主把角色按钮固定在发送按钮旁，只显示头像。插件不再改动这个角色按钮，模型按钮按实际剩余宽度显示名字和档位。\n- 感谢 @zhouxin916336322-glitch 的详细报告和准确定位。\n\n## ThinkShift 0.2.7\n\n- Fixed the slider missing from the model menu since CodexHost 0.51.0, which still opened the native thinking list ([#2](https://github.com/sduhantao-maker/codexhost-thinkshift/issues/2)). CodexHost 0.51.0 starts the tier list and the model list with an empty sliding highlight indicator. The plugin now skips it, so the slider and the model list styles are back.\n- Adapted to the CodexHost 0.52.0 phone toolbar, which pins the Role button beside the send button and shows only its avatar. The plugin leaves that Role button alone, and the model button sizes its name and tier to the space actually left.\n- Thanks to @zhouxin916336322-glitch for the detailed report and accurate diagnosis.",
-          "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.7"
-        },
-        {
-          "version": "0.2.6",
-          "publishedAt": "2026-12-03T08:59:42Z",
-          "notes": "## 思考换挡 0.2.6\n\n- 修复 Web 模型列表的两处显示问题（[#1](https://github.com/sduhantao-maker/codexhost-thinkshift/issues/1)）：\n  - 选中行的高亮原来只盖住模型名，右侧星标另有一块浅色底。现在选中和悬停的底色铺满整行，星标和模型名在同一块高亮里。\n  - 搜索框的占位文字原来贴着左边缘。现在搜索框保留左右留白，不再被宿主样式清零。\n\n## ThinkShift 0.2.6\n\n- Fixed two display problems in the Web model list ([#1](https://github.com/sduhantao-maker/codexhost-thinkshift/issues/1)):\n  - The selected row's highlight covered only the model name, and the star on the right sat on a separate lighter patch. Selected and hover fills now span the whole row, so the star shares the name's highlight.\n  - The search placeholder touched the left edge of the field. The search field now keeps its side padding, and the host's styles no longer reset it.",
-          "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.6"
-        },
-        {
-          "version": "0.2.5",
-          "publishedAt": "2026-12-03T08:05:52Z",
-          "notes": "## 思考换挡 0.2.5\n\n- 适配 codexhost 0.33.0 的“角色”。对话绑定角色后，输入框原来只剩宿主原样的模型名。现在电脑和手机上的信号格、规范模型名、档位徽标和滑杆都恢复正常。\n- 手机工具栏按实际剩余空间自动排版。\n  - 先保证模型名完整。必要时去掉信号格，档位徽标仍显示档位。\n  - 再让角色按钮依次让位：去掉头像，改用简称（例如“总控工程师”显示为“总控”），最后截断。角色按钮不会只剩头像。\n  - 有空余时补回箭头。\n  - 空间再小，模型按钮也至少保留信号格，保证点得到。\n- 角色按钮的悬停提示和无障碍名称保持完整角色名。电脑端单行布局不变，Codex Desktop 不受影响。\n\n## ThinkShift 0.2.5\n\n- Supports Roles in codexhost 0.33.0. When a conversation was bound to a Role, the composer fell back to the host's plain model name. Signal bars, canonical model names, tier badges and the slider now work again on desktop and phones.\n- The phone toolbar now lays itself out from the space actually left.\n  - The model keeps its full name first. The signal bars drop only when needed, and the tier badge still shows the tier.\n  - The Role button then gives way in steps: it drops its avatar, switches to a short name (such as “总控” for “总控工程师”), and finally truncates. It never shrinks to an avatar alone.\n  - The chevron returns when room is left.\n  - Even in the narrowest space, the model button keeps its signal bars so it stays tappable.\n- The Role button keeps its full name in its tooltip and accessible name. Desktop keeps its single row, and Codex Desktop is unchanged.",
-          "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.5"
-        },
-        {
-          "version": "0.2.4",
-          "publishedAt": "2026-12-01T05:45:44Z",
-          "notes": "## 思考换挡 0.2.4\n\n- 输入框上的模型按钮统一显示规范模型名。同一个模型不管来自 API、订阅还是代理，都显示同一个名字：例如 claude-opus-5-5、Claude Opus 5.5 和 anthropic/claude-opus-5-5 都显示为 Opus 5.5，gpt-6.2-astra 显示为 GPT-6.2 Astra，DeepSeek / DeepSeek-V4.1-Flash 显示为 DeepSeek V4.1 Flash。Fast、1M 等变体仍能区分。认不出的名字只去掉提供方路径。\n- 只改输入框上的显示。模型菜单、悬停提示、无障碍名称和本地档位记录继续用各来源的原名，不同来源的同名模型不共用档位。\n- 手机上模型名和档位改为上下两行：名字在上，档位小字在下。Codex 的工具栏多一个闪电按钮，原来的单行排法只给模型名留下约 10 像素，名字被挤成「6…」。改为两行后，宽 430 点的屏幕上，对照的六种组合名字都完整显示；宽 393 点且有闪电按钮时，名字仍会截断。工具栏高度和电脑布局不变。\n\n## ThinkShift 0.2.4\n\n- The composer model button now shows one canonical name per model, whatever the source: claude-opus-5-5, Claude Opus 5.5 and anthropic/claude-opus-5-5 all read Opus 5.5, gpt-6.2-astra reads GPT-6.2 Astra, and DeepSeek / DeepSeek-V4.1-Flash reads DeepSeek V4.1 Flash. Fast and 1M variants stay distinct. Names that match no known vendor only lose their provider path.\n- Only the composer label changes. Model menus, tooltips, accessible names and stored tiers keep each source's original name, so the same model from two sources never shares tiers.\n- On phones the model name and tier now sit in two rows: the name on top, a smaller tier badge below. Codex adds a Fast button to the toolbar, which left about 10px for the model name in one row and cut it to \"6…\". With two rows, all six tested combinations show their full names on a 430-point screen; on a 393-point screen with the Fast button the name still truncates. Toolbar height and the desktop layout are unchanged.",
-          "url": "https://github.com/sduhantao-maker/codexhost-thinkshift/releases/tag/v0.2.4"
         }
       ]
     },
@@ -4061,7 +4037,7 @@
       },
       "author": "liuxxxu",
       "repository": "https://github.com/liuxxxu/codexhost-project-board",
-      "stars": 13,
+      "stars": 12,
       "downloads": 126,
       "categories": [
         "workflow"
@@ -4813,7 +4789,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 67,
+      "stars": 66,
       "downloads": 12043,
       "categories": [
         "interface",
@@ -4969,7 +4945,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 40,
+      "stars": 39,
       "downloads": 1044,
       "categories": [
         "tools",
