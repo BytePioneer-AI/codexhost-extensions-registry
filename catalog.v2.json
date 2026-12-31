@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T02:42:09.851Z",
+  "generatedAt": "2026-12-31T02:47:58.939Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -960,7 +960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1251,
+      "downloads": 1252,
       "categories": [
         "interface",
         "workflow"
@@ -3038,7 +3038,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 7,
-      "downloads": 104,
+      "downloads": 105,
       "categories": [
         "tools",
         "integrations"
