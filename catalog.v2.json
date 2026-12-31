@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T15:47:16.726Z",
+  "generatedAt": "2026-12-31T15:52:18.123Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2787,7 +2787,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 52,
-      "downloads": 1431,
+      "downloads": 1432,
       "categories": [
         "workflow",
         "tools",
@@ -3190,7 +3190,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-mcp-gateway",
       "stars": 2,
-      "downloads": 86,
+      "downloads": 87,
       "categories": [
         "integrations",
         "tools",
@@ -3270,7 +3270,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 14,
-      "downloads": 307,
+      "downloads": 308,
       "categories": [
         "integrations",
         "tools"
@@ -3347,7 +3347,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 29,
-      "downloads": 1244,
+      "downloads": 1245,
       "categories": [
         "integrations",
         "tools",
@@ -3550,7 +3550,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
-      "stars": 24,
+      "stars": 25,
       "downloads": 912,
       "categories": [
         "interface"
@@ -4897,7 +4897,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29082,
+      "downloads": 29084,
       "categories": [
         "interface",
         "workflow"
@@ -4970,7 +4970,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 40,
-      "downloads": 1041,
+      "downloads": 1042,
       "categories": [
         "tools",
         "workflow"
@@ -5165,7 +5165,7 @@
       "author": "Paiven",
       "repository": "https://github.com/paiwoo/codexhost-task-chimes",
       "stars": 3,
-      "downloads": 53,
+      "downloads": 54,
       "categories": [
         "workflow",
         "tools"
