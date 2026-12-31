@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T05:37:50.892Z",
+  "generatedAt": "2026-12-31T05:57:47.737Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -167,7 +167,7 @@
       "author": "hectorqin",
       "repository": "https://github.com/hectorqin/codexhost-agent-bridge",
       "stars": 5,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "integrations",
         "tools"
@@ -1010,7 +1010,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1278,
+      "downloads": 1279,
       "categories": [
         "interface",
         "workflow"
@@ -1294,7 +1294,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 5,
-      "downloads": 100,
+      "downloads": 101,
       "categories": [
         "appearance",
         "interface"
@@ -3516,7 +3516,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 891,
+      "downloads": 892,
       "categories": [
         "interface"
       ],
@@ -5649,7 +5649,7 @@
     },
     {
       "id": "wide-fold-ux",
-      "version": "1.1.6",
+      "version": "1.1.7",
       "name": {
         "en": "Wide Fold UX · DSH Mist Glass",
         "zh-CN": "阔折叠屏原生布局（DSH 雾蓝玻璃）"
@@ -5669,16 +5669,16 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.6/icon.png",
+      "icon": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.7/icon.png",
       "screenshots": [
-        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.6/screenshot-inner-landscape.jpg",
-        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.6/screenshot-outer-portrait.jpg"
+        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.7/screenshot-inner-landscape.jpg",
+        "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.7/screenshot-outer-portrait.jpg"
       ],
-      "downloadUrl": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.6/wide-fold-ux.zip",
-      "sha256": "f9070c0afcf00c43ceafa864be2a93b4d7d41f7168a56da14df2169657ecba65",
+      "downloadUrl": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/download/v1.1.7/wide-fold-ux.zip",
+      "sha256": "658c7560f3d239b48a755b67b35253570584cd0b9951d66e48087ccae552ceaa",
       "slots": [],
       "publishedAt": "2026-12-26T11:41:00Z",
-      "updatedAt": "2026-12-29T16:29:22Z",
+      "updatedAt": "2026-12-31T05:55:42Z",
       "format": "codexhost",
       "targets": [
         "web"
@@ -5687,6 +5687,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.1.7",
+          "publishedAt": "2026-12-31T05:55:42Z",
+          "notes": "## Wide Fold UX v1.1.7 · CodexHost 0.68.x–0.70.0 Compatibility\n\n- **Unfolded Touch `data-phone` Layout Adaptation (CodexHost 0.68.1+)**:\n  - Distinguished narrow `phoneShell` (`<640px`) from unfolded touch `host-phone` (`≥640px`) so split/overlay sidebars, drawer toggles, and right-sidebar gestures continue working smoothly when CodexHost mounts `[data-phone-drawer]` / `[data-phone-stage]` on wide touch screens.\n  - Added `window` capture `touchstart` guard on unfolded `data-phone` screens to prevent host gesture/reflow competition (keeping vertical scroll reads at `0` and preserving native scrolling & phone `<640px` gestures).\n  - Canceled competing host WAAPI drawer animations during plugin-driven drags to eliminate 1-frame snap jumps, constrained `[data-rightbar-col]` grid positioning during `overlay-rightbar`, and protected split-sidebar mode against `Escape` closing the column while preserving search-box Escape clearing.\n- **CodexHost 0.68.x–0.70.0 CSS Module Compatibility** (backward-compatible with earlier builds):\n  - Added `_l9imt_` (sidebar list/search/section header/fade), `_wn0gi_` (sidebar root/toggle), and `_10dub_` (0.70.0 dual-column model menu `_menuTwoCol_10dub_` / `_trigger_10dub_`) alongside 0.70.0 `_fana6_` test fixture updates.\n- **Verified**: All 17 Playwright regression suites pass on CodexHost 0.70.0 (`layoutCount: 0`, `reads: 0`, zero `pageerror`), multi-posture/dark-mode visual checks pass, and independent code review passed with zero P0/P1/P2 defects.",
+          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.1.7"
+        },
         {
           "version": "1.1.6",
           "publishedAt": "2026-12-29T16:29:22Z",
@@ -5710,12 +5716,6 @@
           "publishedAt": "2026-12-27T14:59:29Z",
           "notes": "## Wide Fold UX v1.1.2 · CodexHost 0.64.0 Compatibility\n\n- **Full CodexHost 0.64.0 CSS Module Compatibility** (backward-compatible with 0.62.x):\n  - Updated selectors for sidebar shell (`_6lxy2_`), session list (`_5ysh_`), session rows (`_tpp8r_`), conversation scroll/to-bottom (`_w9rso_`), segmented host filter tabs (`_vv7vf_`), menu portal (`_1o6ec_`), screenshot trigger (`_w53x0_`), and voice trigger (`_xtmb3_`).\n  - Fixes invisible white-on-white \"New Session\" button text, vertically stacked 5-item shortcut dock, host filter pill styling, and menu portal clamping on CodexHost 0.64.0.\n- **Fixed Live Metrics Dock Replacement Detection**:\n  - In CodexHost 0.64.0+, `[data-composer-dock]` lives inside `_dockSurface_` (a sibling of `_cardStack_`). Added `dockParent` observation in `composerPathObserver` so Duo rail stats always update immediately when React replaces the dock.\n- **New UI Polish & Spacing**:\n  - Styled the new 0.64.0 hero workspace top rail (`[data-composer-top-bar]`) with matching Mist Glass surface and hairline border.\n  - Scoped Mist Glass \"New Session\" white text safely to expanded redesigned sidebar pills, centered the pill label cleanly, and recalibrated `virtual-spacer` trim (`-22px`) to preserve the `12px` bottom gap.\n- **Verified**: All **17/17** Playwright regression suites passing against CodexHost 0.64.0.",
           "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.1.2"
-        },
-        {
-          "version": "1.1.1",
-          "publishedAt": "2026-12-26T14:16:25Z",
-          "notes": "## Wide Fold UX v1.1.1\n\n- Removed the Mist Glass accent color switcher strip from the Quota popover (kept in extension settings and the metrics popover for a cleaner quota view).\n- Verified with Playwright regression suites (`runtime`, `quota`, `stats`, `layout`).",
-          "url": "https://github.com/UR-SillyB/codexhost-wide-fold-ux/releases/tag/v1.1.1"
         }
       ]
     }
