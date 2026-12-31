@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T23:57:34.581Z",
+  "generatedAt": "2026-12-31T00:02:46.830Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -960,7 +960,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/chatgpt-codex-tabs",
       "stars": 35,
-      "downloads": 1236,
+      "downloads": 1237,
       "categories": [
         "interface",
         "workflow"
@@ -3459,7 +3459,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 860,
+      "downloads": 861,
       "categories": [
         "interface"
       ],
