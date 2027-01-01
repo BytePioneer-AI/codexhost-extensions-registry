@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T10:57:35.941Z",
+  "generatedAt": "2027-01-01T11:10:40.081Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3051,7 +3051,7 @@
     },
     {
       "id": "lanink-draft",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "name": {
         "en": "LanInk Draft",
         "zh-CN": "轻录 · 手机写入草稿"
@@ -3061,8 +3061,8 @@
         "zh-CN": "手机扫码打字或听写，写入本机 CH Web 单聊和群聊草稿。支持断线重连，不占用剪贴板，不自动发送。HTTP 明文传输，仅限可信局域网。"
       },
       "details": {
-        "en": "### Type on your phone, review on your computer\n\n1. In local CH Web, open a chat or group and click the phone widget on the right. The QR code lasts two minutes.\n2. Scan from a phone on the same trusted LAN. Type or dictate with the phone keyboard. No CodexHost sign-in on the phone is required.\n3. Focus the target composer and tap 写入电脑 on your phone. Review the draft and send it yourself. Focus a different chat to switch targets.\n\n### Reconnection\n\nKeep the original phone tab and receiving window open. Returning to the page or reconnecting to the network triggers a retry. Amber means waiting, green means connected. Scan again after eight continuous hours offline, stopping reception, restarting the host or losing the pairing credentials. Changes to either IP, the port or the network may also require pairing again.\n\n### Limits\n\n- Local CH Web only. One phone, up to 4,000 UTF-16 code units per write. No system clipboard access or audio recording.\n- The local Node backend opens a temporary LAN port. HTTP is unencrypted. Use a trusted network, keep the QR code private and avoid sensitive text.\n- No automatic resends. Rendered Markdown in a single chat can make a successful write look unconfirmed. Check the draft before retrying.",
-        "zh-CN": "### 手机输入，电脑确认\n\n1. 在电脑本机的 CH Web 打开单聊或群聊，点右侧手机挂件。二维码 2 分钟有效。\n2. 用同一可信局域网的手机扫码，在浏览器里打字或用输入法听写。无需在手机登录 CodexHost。\n3. 点中电脑上的目标聊天框，再点手机的「写入电脑」。文字插到光标处，消息由你确认发送。换会话时点中新的输入框即可。\n\n### 自动重连\n\n保留原手机标签页和电脑接收窗口。网络恢复或手机回到前台时会自动重试。黄点表示等待配对或重连，绿点表示已连接。连续离线 8 小时、手动停止接收、重启宿主或配对凭据丢失后需重扫。两端 IP、电脑端口或网络变化也可能需要重新配对。\n\n### 使用边界\n\n- 仅支持本机 CH Web。一次配对一部手机，每次最多 4000 个 UTF-16 代码单元。插件不读取或修改系统剪贴板，不录音。\n- 需要电脑开放临时局域网端口。HTTP 明文传输，仅在可信网络使用，勿分享二维码或输入敏感信息。\n- 断线不会自动重发。单聊渲染 Markdown 时可能已写入却提示结果不明，先检查电脑草稿再决定是否重发。"
+        "en": "### Type on your phone, review on your computer\n\n1. In local CH Web, open a chat or group and click the phone widget on the right. The QR code lasts two minutes.\n2. Scan from a phone on the same trusted LAN. Type or dictate with the phone keyboard. No CodexHost sign-in on the phone is required.\n3. Focus the target composer and tap 写入电脑 on your phone. Review the draft and send it yourself. Focus a different chat to switch targets.\n4. 回车写入 is on by default. Enter or the keyboard send key writes to the draft. Use Shift + Enter for a new line or switch it off for this tab. Support for automatic dictation actions depends on your keyboard and browser.\n\n### Reconnection\n\nKeep the original phone tab and receiving window open. Returning to the page or reconnecting to the network triggers a retry. The desktop widget is yellow while disconnected and green when connected. Scan again after eight continuous hours offline, stopping reception, restarting the host or losing the pairing credentials. Changes to either IP, the port or the network may also require pairing again.\n\n### Limits\n\n- Local CH Web only. One phone, up to 4,000 UTF-16 code units per write. No system clipboard access or audio recording.\n- The local Node backend opens a temporary LAN port. HTTP is unencrypted. Use a trusted network, keep the QR code private and avoid sensitive text.\n- No automatic resends. Rendered Markdown in a single chat can make a successful write look unconfirmed. Check the draft before retrying.",
+        "zh-CN": "### 手机输入，电脑确认\n\n1. 在电脑本机的 CH Web 打开单聊或群聊，点右侧手机挂件。二维码 2 分钟有效。\n2. 用同一可信局域网的手机扫码，在浏览器里打字或用输入法听写。无需在手机登录 CodexHost。\n3. 点中电脑上的目标聊天框，再点手机的「写入电脑」。文字插到光标处，消息由你确认发送。换会话时点中新的输入框即可。\n4. 「回车写入」默认开启。键盘发送键或回车可写入草稿，按 Shift + Enter 或关闭开关即可换行。输入法能否自动触发取决于设备和浏览器。\n\n### 自动重连\n\n保留原手机标签页和电脑接收窗口。网络恢复或手机回到前台时会自动重试。电脑挂件黄底表示未连接或等待重连，绿底表示已连接。连续离线 8 小时、手动停止接收、重启宿主或配对凭据丢失后需重扫。两端 IP、电脑端口或网络变化也可能需要重新配对。\n\n### 使用边界\n\n- 仅支持本机 CH Web。一次配对一部手机，每次最多 4000 个 UTF-16 代码单元。插件不读取或修改系统剪贴板，不录音。\n- 需要电脑开放临时局域网端口。HTTP 明文传输，仅在可信网络使用，勿分享二维码或输入敏感信息。\n- 断线不会自动重发。单聊渲染 Markdown 时可能已写入却提示结果不明，先检查电脑草稿再决定是否重发。"
       },
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-lanink",
@@ -3073,16 +3073,16 @@
         "workflow"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/hhucz/codexhost-lanink/releases/download/v0.5.1/icon.png",
+      "icon": "https://github.com/hhucz/codexhost-lanink/releases/download/v0.5.2/icon.png",
       "screenshots": [
-        "https://github.com/hhucz/codexhost-lanink/releases/download/v0.5.1/widget-preview.png",
-        "https://github.com/hhucz/codexhost-lanink/releases/download/v0.5.1/phone-preview.png"
+        "https://github.com/hhucz/codexhost-lanink/releases/download/v0.5.2/widget-preview.png",
+        "https://github.com/hhucz/codexhost-lanink/releases/download/v0.5.2/phone-preview.png"
       ],
-      "downloadUrl": "https://github.com/hhucz/codexhost-lanink/releases/download/v0.5.1/codexhost-lanink-0.5.1.zip",
-      "sha256": "d630b7b8efb214b6b869f3fea2992dcee0cf97846b7e896dbc92854e8d8f718d",
+      "downloadUrl": "https://github.com/hhucz/codexhost-lanink/releases/download/v0.5.2/codexhost-lanink-0.5.2.zip",
+      "sha256": "fdbd70ae7330ec7cab9a15422ba109209b548991508e5169bbfa83c336e7279d",
       "slots": [],
       "publishedAt": "2027-01-01T07:23:15Z",
-      "updatedAt": "2027-01-01T07:23:15Z",
+      "updatedAt": "2027-01-01T11:08:24Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -3094,6 +3094,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.5.2",
+          "publishedAt": "2027-01-01T11:08:24Z",
+          "notes": "## 手机上按回车，文字写入电脑草稿\n\n- 默认开启「回车写入」。手机键盘的回车或发送键可以把文字写入电脑当前单聊或群聊的草稿，消息仍由你在电脑确认发送。按 Shift + Enter，或关闭「回车写入」即可换行。开关选择保存在当前手机标签页中。\n- 改善听写结束时补标点、输入法重复通知同一段文字导致的误提示。豆包「说完即发」能否触发取决于输入法和浏览器。如果只填入了文字，可以点「写入电脑」。\n- 电脑右侧手机挂件改为整块变色。黄底表示未连接、等待配对或重连，绿底表示已连接。写入前仍需点中电脑目标输入框。\n\n## 安装与重连\n\n在本机 CH Web 插件中心搜索「轻录」更新，或导入附件中的 **codexhost-lanink-0.5.2.zip**。更新前先保留未写入的文字，插件重新加载后需重新扫码。\n\n- 仅在可信的同一局域网内使用，连接采用明文 HTTP。二维码有效期 2 分钟，一次配对一个手机页面。两端均不读写系统剪贴板。\n- 手机短暂切换应用或断网后，回到原标签页会自动重连。请保留电脑接收窗口和原地址。连续 8 小时未成功连接、主动停止、宿主重启或配对凭据丢失后需要重新扫码。\n- 断线不会自动重发。未收到成功回执时请先核对电脑草稿，避免重复写入。刷新或关闭手机页面可能丢失草稿。\n\n[使用说明与排障](https://github.com/hhucz/codexhost-lanink/blob/v0.5.2/README.md)\n\n安装包 SHA-256 `fdbd70ae7330ec7cab9a15422ba109209b548991508e5169bbfa83c336e7279d`",
+          "url": "https://github.com/hhucz/codexhost-lanink/releases/tag/v0.5.2"
+        },
         {
           "version": "0.5.1",
           "publishedAt": "2027-01-01T07:23:15Z",
