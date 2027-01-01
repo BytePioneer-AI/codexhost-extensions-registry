@@ -1,5 +1,6 @@
 {
   "id": "pr-watch",
   "repository": "https://github.com/paiwoo/codexhost-pr-watch",
-  "trustTier": "community"
+  "trustTier": "community",
+  "allowChildProcess": true
 }
