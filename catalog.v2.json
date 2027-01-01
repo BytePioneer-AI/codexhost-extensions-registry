@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T20:52:41.576Z",
+  "generatedAt": "2027-01-01T20:59:48.119Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4924,7 +4924,7 @@
     },
     {
       "id": "session-status-plus",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "name": {
         "en": "Session Status Plus",
         "zh-CN": "会话状态增强"
@@ -4934,8 +4934,8 @@
         "zh-CN": "在侧栏突出运行中、待确认和未读会话，支持三种提示样式。"
       },
       "details": {
-        "en": "Choose **A Icons**, **B Icons + tint** (default) or **C Text labels** in plugin settings. Web and Desktop share this preference on the same Host.\n\nA blue ring means work is in progress. An orange exclamation mark calls for approval, plan review or an answer. A green dot marks unread conversations, including those marked manually. Read items return to normal.\n\nFollows the host theme and reduced motion preference. No backend or access to message content is needed.",
-        "zh-CN": "在插件设置里选择 **A 强化图标**、**B 图标 + 浅色背景**（默认）或 **C 文字标签**。连接同一 Host 的 Web 和 Desktop 共用设置。\n\n蓝色进度环表示正在运行。橙色感叹号表示需要你批准操作、审阅计划或回答问题。绿色圆点表示未读，也包括手动标为未读的会话。读完后恢复原样。\n\n跟随宿主深浅色，支持减少动态效果。无需后端，不读取对话正文。"
+        "en": "All three styles highlight the current conversation with an accent outline and a bold title, even when idle.\n\nChoose **A Icons**, **B Icons + tint** (default) or **C Text labels** in plugin settings. Web and Desktop share this preference on the same Host.\n\nA blue ring means work is in progress. An orange exclamation mark calls for approval, plan review or an answer. A green dot marks unread conversations, including those marked manually. The unread indicator clears when read.\n\nFollows the host theme and reduced motion preference. No backend or access to message content is needed.",
+        "zh-CN": "当前会话用主题色描边和加粗标题标出，空闲时也能看清。\n\n在插件设置里选择 **A 强化图标**、**B 图标 + 浅色背景**（默认）或 **C 文字标签**。连接同一 Host 的 Web 和 Desktop 共用设置。\n\n蓝色进度环表示正在运行。橙色感叹号表示需要你批准操作、审阅计划或回答问题。绿色圆点表示未读，也包括手动标为未读的会话。读完后未读提示消失。\n\n跟随宿主深浅色，支持减少动态效果。无需后端，不读取对话正文。"
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
@@ -4946,17 +4946,17 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.3/icon.png",
+      "icon": "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.4/icon.png",
       "screenshots": [
-        "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.3/themes.png",
-        "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.3/styles.png",
-        "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.3/settings.png"
+        "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.4/themes.png",
+        "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.4/styles.png",
+        "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.4/settings.png"
       ],
-      "downloadUrl": "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.3/SessionStatusPlus-v1.0.3.zip",
-      "sha256": "215534b76d65b2863cdd20d8ba565210fd7a26341c5d3704da89e34ef12bca4e",
+      "downloadUrl": "https://github.com/zxd-666/codexhost-session-status-plus/releases/download/v1.0.4/SessionStatusPlus-v1.0.4.zip",
+      "sha256": "79bb873f1f78d1595540beeb1836d7489025fc16c94215cc43eed42f2ceb099d",
       "slots": [],
       "publishedAt": "2026-12-24T14:22:00Z",
-      "updatedAt": "2026-12-24T14:22:00Z",
+      "updatedAt": "2027-01-01T20:57:37Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -4967,6 +4967,12 @@
         "web": 1
       },
       "changelog": [
+        {
+          "version": "1.0.4",
+          "publishedAt": "2027-01-01T20:57:37Z",
+          "notes": "### 更容易找到当前会话\n\n- 当前会话增加 2px 主题色描边，标题加粗。读完消息、任务结束后，选中提示依然保留。\n- 切换会话时，描边跟随移动。运行中、待确认、未读的颜色和图标保持原样。\n- A、B、C 三种样式均生效，无需重新设置。\n\n在 CodexHost 0.71.0 的 CH Web 验证了置顶和普通会话切换、浅色和深色模式。Desktop 已通过模拟接口测试，尚未实机验证。\n\n### Find the selected conversation\n\nAll three styles now give the selected conversation a 2px accent outline and a bold title, even when it is idle or read. The highlight follows your selection without changing the existing status indicators or preferences.",
+          "url": "https://github.com/zxd-666/codexhost-session-status-plus/releases/tag/v1.0.4"
+        },
         {
           "version": "1.0.3",
           "publishedAt": "2026-12-24T14:22:00Z",
