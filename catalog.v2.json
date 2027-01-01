@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T09:27:03.080Z",
+  "generatedAt": "2027-01-01T09:32:13.729Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2101,7 +2101,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 3,
-      "downloads": 147,
+      "downloads": 148,
       "categories": [
         "interface",
         "tools"
@@ -2370,7 +2370,7 @@
       },
       "author": "anlostsheep",
       "repository": "https://github.com/anlostsheep/codexhost-ext-github-primer-themes",
-      "stars": 3,
+      "stars": 4,
       "downloads": 175,
       "categories": [
         "appearance",
@@ -2631,7 +2631,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 5,
-      "downloads": 63,
+      "downloads": 64,
       "categories": [
         "workflow",
         "tools",
@@ -3322,7 +3322,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
       "stars": 15,
-      "downloads": 309,
+      "downloads": 310,
       "categories": [
         "integrations",
         "tools"
@@ -5297,7 +5297,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 32,
-      "downloads": 1330,
+      "downloads": 1331,
       "categories": [
         "workflow",
         "tools"
