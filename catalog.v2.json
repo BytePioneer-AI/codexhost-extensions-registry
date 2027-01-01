@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T22:32:11.572Z",
+  "generatedAt": "2027-01-01T22:37:34.462Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -354,7 +354,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-archived-sessions",
       "stars": 3,
-      "downloads": 60,
+      "downloads": 61,
       "categories": [
         "workflow",
         "tools",
@@ -770,8 +770,8 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
-      "stars": 21,
-      "downloads": 1012,
+      "stars": 22,
+      "downloads": 1013,
       "categories": [
         "analytics",
         "interface"
@@ -2844,7 +2844,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 16,
-      "downloads": 341,
+      "downloads": 342,
       "categories": [
         "workflow",
         "tools"
@@ -4105,7 +4105,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
       "stars": 1,
-      "downloads": 84,
+      "downloads": 85,
       "categories": [
         "interface"
       ],
@@ -5064,7 +5064,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 69,
-      "downloads": 12080,
+      "downloads": 12081,
       "categories": [
         "interface",
         "workflow"
