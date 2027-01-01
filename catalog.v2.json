@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T15:27:20.354Z",
+  "generatedAt": "2027-01-01T15:45:49.305Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2771,14 +2771,14 @@
     },
     {
       "id": "group-task-board",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "name": {
         "en": "Group Task Board (MCP)",
         "zh-CN": "群聊任务协同看板 (MCP)"
       },
       "description": {
-        "en": "Shared Group Chat task board & local MCP server for CodexHost v0.45–v0.70+: Lightweight Mode, persisted member reply-failure health, opt-in background delegation, deliverable preview & conflict protection.",
-        "zh-CN": "面向 CodexHost v0.45–v0.70+ 的群聊任务协同看板与本地 MCP 服务：适配轻量协作与成员回复故障态感知，支持后台委派与外脑报告联动、交付预览与按需自动派发。"
+        "en": "Shared Group Chat task board & local MCP server for CodexHost v0.45–v0.70+: role groups, member availability drain, structured handoff, optional auto-failover, background delegation & deliverable preview.",
+        "zh-CN": "面向 CodexHost v0.45–v0.70+ 的群聊任务协同看板与本地 MCP 服务：支持角色组与替补池、成员停用排空、结构化交接与可选自动故障转移、后台委派与交付预览。"
       },
       "details": {
         "en": "Decouples **CodexHost Multi-Harness Group Chat** discussion (message timeline) from live execution state (shared task board) across **Codex Desktop** and **CH Web** — fully adapted for **CodexHost v0.45–v0.70+** (persisted member `replyFailure` health badges & healthy-first candidate ranking, Codex Desktop custom surface background inheritance, Lightweight Mode routing & `recipientMemberIds`, explicit named dispatch client token `hostClientToken` for v0.65+ group posting, opt-in **Background Delegation** with `group-knowledge-base` staging report handoff, structured `systemNotice` / `schedule` / `uiCardId` parsing, native subagent activity aggregation, interactive Q&A receipts, per-member worktree cwd matching, Desktop Shell in-place navigation via `ctx.windows.showHost`, 2 MiB IPC guard & private whisper isolation).\n\n## Key Features\n\n- **CodexHost v0.70+ Member Health & Lightweight Mode Adaptation**: Parses persisted member `replyFailure` (`count` / `triggerSeq`) to display compact failure badges on roster chips, warn in assignee selectors, expose `reply_failures:N` in MCP room context, and rank healthy idle candidates ahead of failing seats; recognizes room `lightweightMode` / `lightweightActive` and `recipientMemberIds`; inherits Codex Desktop `--codexhost-resolved-surface-bg`; supports explicit named `dispatch` client tokens (`hostClientToken` or `CODEXHOST_CLIENT_TOKEN`) paired with `external-client-endpoint.json` for v0.65+ group posting.\n- **Opt-In Background Delegation (`group_task_delegate`)**: Toggle **Background delegation** on from the sidebar or command page (mutually exclusive with Auto-Dispatch) to run independent tasks in isolated child sessions outside the group chat. Reuses each member's harness, role, and workspace, serializes writable tasks per overlapping workspace while allowing read-only runs in parallel (up to 4 concurrent runs), persists state across restarts with idempotent `requestId`, saves full reports into sibling `group-knowledge-base` staging (with local `reports/` fallback), and wakes the room leader once with a concise receipt when the batch finishes.\n- **Three Collaboration Modes (Manual Default + Auto-Dispatch / Background Delegation)**: Defaults to lightweight **Manual Collaboration** (8 core MCP tools); toggle **Auto-Dispatch Collaboration** (10 MCP tools: busy-member queue, idle auto-dispatch, atomic `group_task_claim` & `group_task_dispatch`) or **Background Delegation** (9 MCP tools: adds `group_task_delegate`) hot without restarting MCP.\n- **In-Place Right Sidebar & Cross-Room Command Page**: Native **Task Board** tab in the Group Chat right sidebar with dynamic badge counts, smart room/thread binding, quick-create from chat messages, inline quick-reassign, plus a cross-room overview page aggregating **Needs you**, **Active / Blocked**, and **Queued / Claimable** queues.\n- **Prerequisites, Priorities & Built-In Artifact Previewer**: Multi-row `blockedBy` prerequisites, Markdown detail preview, optimistic `revision` conflict protection, and a read-only **Artifact Previewer** for Markdown, code/text, images, audio/video, directories, and external URLs.\n- **Built-In Standard Local MCP Server**: Runs on `127.0.0.1:39741` (hot-reconfigurable), exposing **Streamable HTTP (`/mcp`)**, **Legacy SSE (`/sse`)**, and an auto-generated zero-dependency **stdio bridge** (`mcp-stdio-bridge.mjs`).\n\n## Privacy & Security\n\n- **100% local & zero dependencies**: Pure Node built-ins, loopback-only (`127.0.0.1`) with `Host`/`Origin` DNS-rebinding checks and optional `Bearer Token`.\n- **Explicit Host client auth**: Respects CodexHost v0.65+ external client boundaries (`codexhost client add group-task-board --scope dispatch`) without bypassing Host access controls.",
@@ -2794,17 +2794,17 @@
         "integrations"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.10.0/icon.png",
+      "icon": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.11.0/icon.png",
       "screenshots": [
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.10.0/screenshot-sidebar.png",
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.10.0/screenshot-detail.png",
-        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.10.0/screenshot-page.png"
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.11.0/screenshot-sidebar.png",
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.11.0/screenshot-detail.png",
+        "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.11.0/screenshot-page.png"
       ],
-      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.10.0/group-task-board-v1.10.0.zip",
-      "sha256": "c3c2057c55781a13ff90eca649ca8359bf41a8dfd4191f9bd596fcc8f931a115",
+      "downloadUrl": "https://github.com/lonehsigle/codexhost-group-task-board/releases/download/v1.11.0/group-task-board-v1.11.0.zip",
+      "sha256": "e036d362e159bcaa5bd28ba0d8ecbb6e31ed244b2503d54ce0b220b56db02603",
       "slots": [],
       "publishedAt": "2026-12-05T17:24:29Z",
-      "updatedAt": "2026-12-31T14:32:05Z",
+      "updatedAt": "2027-01-01T15:42:49Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -2816,6 +2816,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "1.11.0",
+          "publishedAt": "2027-01-01T15:42:49Z",
+          "notes": "## v1.11.0 更新内容\n\n在看板插件内部新增完整的协作干预与角色替补能力（无需修改 CodexHost 本体），避免任务分配给某个成员后因配额耗尽、限流、连续回复失败或移出/禁言导致任务卡死：\n\n### 1. 有序自定义角色组 + 同 `roleSlug` 自动替补池\n- 按群聊独立创建、编辑、排序（主力 → 替补优先级）与删除自定义角色组，删除时自动清理任务悬挂绑定。\n- 零配置自动识别同群共享相同 CodexHost `roleSlug`（≥2 名成员）的隐式替补池。\n- 新建/编辑任务支持绑定替补角色组；仅选角色组未指定具体成员时自动挑选组内最健康成员。\n\n### 2. 成员可用性干预与一键批量排空\n- 融合 CodexHost 原生状态（`removed`、`muted`、`v0.70` 持久化 `replyFailure >= 2`、`isRemote`）与看板内人工标记「暂不可用 / 恢复可用」（仅作用于看板，不改群设置）。\n- 支持「停用并批量转交（`member.drain`）」，一键将故障成员名下未完成任务按角色组批量交接给健康替补。\n\n### 3. 结构化接力交接与交接轨迹\n- 跨群指挥台新增「待交接干预」队列与一键转交；群看板顶部展示待交接提醒横幅，故障卡片标注「需交接」角标与「转交替补」入口。\n- 交接单自动附带前任进展、失败报错、已有产物、跨工作区（`cwd`）核对提醒与补充说明；转交前自动取消活跃后台运行防双写；支持「转交并立即唤醒继续 / 后台续跑」或「仅改派并置回待办」。\n- 遇 CodexHost `v0.65+` `local-cli` 发群受限时保留改派结果并提供「一键复制交接消息」提示；任务详情页完整保留「交接轨迹（`handoffHistory`）」。\n\n### 4. 可选自动故障转移（默认关闭）\n- 新增设置项 `autoFailoverOnUnavailable`（默认 `false`，开启自动派发协作或后台委派时可选开启）。\n- 严格限定在同角色组健康替补间自动切换，单任务最多自动转移 2 次（超限自动标 `blocked` + `needsHuman` 防死循环）；后台失败切换时自动注入交接上下文到新会话 Prompt。\n\n### 5. MCP 协议零工具膨胀\n- 保持 8/9/10 个工具总数不变：`group_room_context` 透出成员不可用标注、角色组替补链与待交接任务；`group_task_create` 支持 `roleGroup`；`group_task_update` 支持 `handoff: true`；`group_task_get` 透出交接轨迹。\n\n### 校验信息\n- 单元测试：`61/61` 通过（`npm test`）\n- 打包校验：`group-task-board-v1.11.0.zip` (`sha256: e036d362e159bcaa5bd28ba0d8ecbb6e31ed244b2503d54ce0b220b56db02603`)",
+          "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.11.0"
+        },
         {
           "version": "1.10.0",
           "publishedAt": "2026-12-31T14:32:05Z",
@@ -2839,12 +2845,6 @@
           "publishedAt": "2026-12-22T08:41:09Z",
           "notes": "## v1.7.1 — 顶部工具栏与搜索区默认折叠\n\n### 核心更新\n- **新增顶栏折叠/展开按钮，辅助控制与输入区默认折叠**：\n  - 在顶栏 `MCP` 徽章与刷新按钮之间新增折叠/展开图标按钮（支持展开时箭头 `180°` 平滑旋转与双语无障碍提示）。\n  - 默认收起顶部辅助操作（`发群公告` / `回到当前群`、`自动派发协作`开关、群领队与成员筛选 HUD、统计汇总栏）以及列表页的新建任务框与搜索框，打开看板即刻为筛选胶囊与任务列表释放更大垂直可视空间。\n  - 收起期间完整保留未提交的新建草稿、搜索关键字与成员筛选状态；当折叠区内存在激活搜索/成员筛选/草稿时，顶栏折叠按钮右上角自动显示强调色小圆点提醒；草稿切群、外部更新与错误横幅等高优先级提示始终保持可见。\n- **双端视觉样式统一**：右侧栏（`web/style.css`）与跨群管理页（`page/style.css`）同步补齐折叠态发丝分割线与间距节奏。\n\n### 资产校验\n- 插件包：`group-task-board-v1.7.1.zip`（`627,691 bytes`，SHA-256: `3233021c06ce4cfcf2deb791c6047a2f307260dd283a620df36f33eed946d265`）\n- 验证状态：31/31 单元测试通过，`npm run pack` v0.55 Schema 门禁通过，真实浏览器默认折叠/展开/搜索保留交互与视觉实测通过。",
           "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.7.1"
-        },
-        {
-          "version": "1.7.0",
-          "publishedAt": "2026-12-22T07:47:33Z",
-          "notes": "## v1.7.0 — 全面适配最新版 CodexHost (v0.50–v0.55.0，兼容 v0.45–v0.55+)\n\n### 核心更新\n- **原生子智能体（Subagent）活动态聚合与防过早派发**：\n  - 接入 CodexHost `v0.52+` `ctx.activity.read()` 新增的 `parentThreadId` / `agentNickname` / `agentRole` 身份信息，自动将成员派发出的活跃子智能体聚合到父成员运行态（`activeSubagents` / `activeSubagentCount`）。\n  - 父 Thread 暂为空闲但仍有子代理处于 `running` 或 `waiting` 时，成员有效运行态准确维持忙/待审批态；前端成员胶囊新增 `+N` 子代理徽章与悬停角色详情，MCP `group_room_context` 同步标注 `subagents:N`。\n  - 自动派发器新增感知宿主 `pendingWakes`，避免向已有宿主待唤醒队列的成员重复发 `@`。\n- **v0.50+ 群交互式问答回执与多 Worktree 工作区回退**：\n  - `readGroupMessages` 完整解析群聊交互式问题卡片回执（`interactionAnswer`），在正文为空时自动生成可读摘要（`[Q&A · <memberName>] ...`），避免「从群消息建单」和任务详情「来源群消息」出现空白；同步保留 `avatar`、`pendingWakes`、`steeredSeqs`、`triggerSeq`、`mentionAll`、`threadCreatedByRoom`。\n  - `cwd` 群聊定位与 `artifact.preview` 相对路径预览自动纳入任务负责人及活跃本地成员的独立 `member.cwd`（Worktree / `cwdPinned`）。\n- **Desktop Shell 原地免刷新导航（`ctx.windows.showHost`）**：\n  - 后端新增 `host.navigate` RPC 与安全路由构造器（严格限定根相对路径 `/?session=...` / `/?room=...`），在独立管理页（`page`）自动作为成员「过程 ↗」与群看板「打开群聊 ↗」的页内免刷新跳转能力，并探测暴露 `hasWatchUnreadApi` / `hasNotificationsApi` / `canOpenHostRoute`。\n- **反色主题嵌套修复与 CH Web / 移动端布局精修**：\n  - 彻底修复操作系统暗色 + CodexHost 显式亮色（`data-cx-color-scheme=\"light\"` / `data-color-scheme=\"light\"`）时内部 `.gtb-shell` 被误覆写为暗色的 CSS 优先级缺陷。\n  - 收敛 CH Web 独立管理页（`data-host-target=\"web\"`）外层 padding，避免与宿主 `HostExtensionPageView` 产生双重留白；强化 `<780px` 单列堆叠与触控设备（`pointer: coarse`）交互尺寸。\n  - `scripts/pack.mjs` 打包门禁同步对齐 CodexHost `v0.55.0` 官方 `hostExtensionManifestV2Schema`（支持可选 `permissions` 校验；本包保持不声明 `permissions` 以兼容 v0.45–v0.49 老宿主）。\n\n### 资产校验\n- 插件包：`group-task-board-v1.7.0.zip`（`626,656 bytes`，SHA-256: `63f2008557ef062d52c02f129b755d9bc05987a5b5605cb0687735f3bac049d6`）\n- 验证状态：30/30 单元测试通过，`npm run pack` v0.55 Schema 门禁通过，真实浏览器（系统暗色反色亮灯、子代理徽章、问答回执、Desktop 原地导航、CH Web 紧凑留白与 `390×844` 移动端视口）全链路实测零报错通过。",
-          "url": "https://github.com/lonehsigle/codexhost-group-task-board/releases/tag/v1.7.0"
         }
       ],
       "featured": true,
