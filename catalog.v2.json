@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T00:26:58.852Z",
+  "generatedAt": "2027-01-01T00:46:58.539Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2709,7 +2709,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 14,
-      "downloads": 318,
+      "downloads": 319,
       "categories": [
         "workflow",
         "tools"
@@ -4970,7 +4970,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 39,
-      "downloads": 1051,
+      "downloads": 1052,
       "categories": [
         "tools",
         "workflow"
