@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T11:26:58.176Z",
+  "generatedAt": "2027-01-01T11:32:30.649Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -771,7 +771,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 21,
-      "downloads": 1007,
+      "downloads": 1008,
       "categories": [
         "analytics",
         "interface"
@@ -5700,6 +5700,7 @@
       "author": "VibeAPI",
       "repository": "https://github.com/VibeAPI/Vibe-Director",
       "stars": 0,
+      "downloads": 1,
       "categories": [
         "workflow",
         "tools"
