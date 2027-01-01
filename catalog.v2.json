@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T15:45:49.305Z",
+  "generatedAt": "2027-01-01T15:48:42.577Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2787,7 +2787,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 53,
-      "downloads": 1483,
+      "downloads": 1485,
       "categories": [
         "workflow",
         "tools",
@@ -3406,7 +3406,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 32,
-      "downloads": 1268,
+      "downloads": 1269,
       "categories": [
         "integrations",
         "tools",
@@ -3610,7 +3610,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 25,
-      "downloads": 934,
+      "downloads": 935,
       "categories": [
         "interface"
       ],
@@ -4875,7 +4875,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 69,
-      "downloads": 12073,
+      "downloads": 12074,
       "categories": [
         "interface",
         "workflow"
@@ -4956,7 +4956,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29363,
+      "downloads": 29364,
       "categories": [
         "interface",
         "workflow"
