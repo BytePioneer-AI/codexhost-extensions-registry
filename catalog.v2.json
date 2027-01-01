@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T10:22:10.771Z",
+  "generatedAt": "2027-01-01T10:47:13.280Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2786,7 +2786,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 52,
+      "stars": 53,
       "downloads": 1475,
       "categories": [
         "workflow",
@@ -3399,7 +3399,7 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 31,
+      "stars": 32,
       "downloads": 1261,
       "categories": [
         "integrations",
@@ -4950,7 +4950,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29350,
+      "downloads": 29351,
       "categories": [
         "interface",
         "workflow"
@@ -5022,7 +5022,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 41,
+      "stars": 42,
       "downloads": 1062,
       "categories": [
         "tools",
