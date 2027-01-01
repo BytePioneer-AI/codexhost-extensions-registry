@@ -1,5 +1,7 @@
 {
   "id": "pet-companion",
   "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
-  "trustTier": "community"
+  "trustTier": "community",
+  "featured": true,
+  "featuredOrder": 3
 }
