@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T11:22:25.431Z",
+  "generatedAt": "2027-01-01T11:24:45.483Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1251,7 +1251,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 29,
-      "downloads": 692,
+      "downloads": 693,
       "categories": [
         "appearance",
         "interface"
@@ -1327,7 +1327,7 @@
       "author": "CodexHost Claude UI",
       "repository": "https://github.com/JraveCary/ch-claude-ui",
       "stars": 5,
-      "downloads": 106,
+      "downloads": 108,
       "categories": [
         "appearance",
         "interface"
@@ -3067,7 +3067,7 @@
       "author": "hhucz",
       "repository": "https://github.com/hhucz/codexhost-lanink",
       "stars": 0,
-      "downloads": 1,
+      "downloads": 2,
       "categories": [
         "tools",
         "workflow"
@@ -3097,7 +3097,7 @@
         {
           "version": "0.5.3",
           "publishedAt": "2027-01-01T11:20:47Z",
-          "notes": "**轻录是 CodexHost 插件，让你用手机当麦克风，在电脑上语音输入。** 豆包等手机输入法把语音转成文字，轻录通过局域网将文字写入电脑上当前的单聊或群聊草稿。轻录不传输音频，也不会添加系统麦克风设备。消息仍由你在电脑上确认发送。\n\n## 配合豆包输入法\n\n- **说完即发**。轻录默认开启「回车写入」，支持豆包的「说完即发」。在豆包里开启后，如果浏览器能收到回车或换行动作，轻录会等文字稳定后写入电脑草稿。若文字只出现在手机上，点「写入电脑」即可。\n- **气声或小声听写**。豆包可能等你说完才整理出整段文字，听写时看不到实时转写。建议先关闭轻录的「回车写入」，等文稿完整显示后，在手机上审阅、修改，再手动点「写入电脑」。\n\n## 安装与重连\n\n本次仅更新插件介绍和听写指南。**已安装 0.5.2 的用户已有上述功能，无需为此升级。**\n\n在本机 CH Web 插件中心搜索「轻录」，或导入附件 **codexhost-lanink-0.5.3.zip**。点右侧手机挂件，用手机扫码配对。请在可信的同一局域网内使用，HTTP 明文传输，勿分享二维码。\n\n手机短暂切换应用或断网后，回到原标签页会自动重连，断线期间不会自动重发文字。连续离线 8 小时、手动停止、重启宿主、重新加载插件或配对凭据丢失后需重新扫码。\n\n[使用说明与排障](https://github.com/hhucz/codexhost-lanink/blob/v0.5.3/README.md)\n\n安装包 SHA-256 `e35ade4b6406da5df9f340e27505a64850763b269be9af276fdba50f2e0f8f42`",
+          "notes": "**轻录是 CodexHost 插件，让你用手机当麦克风，在电脑上语音输入。** 豆包等手机输入法把语音转成文字，轻录通过局域网将文字写入电脑上当前的单聊或群聊草稿。轻录不传输音频，也不会添加系统麦克风设备。消息仍由你在电脑上确认发送。\n\n**电脑接收端仅支持本机 CH Web。** 插件中心因悬浮挂件显示双平台标签，独立的 Codex Desktop 不支持接收。手机端用 iPhone 或 Android 浏览器扫码打开输入页即可，无需登录 CodexHost。\n\n## 配合豆包输入法\n\n- **说完即发**。轻录默认开启「回车写入」，支持豆包的「说完即发」。在豆包里开启后，如果浏览器能收到回车或换行动作，轻录会等文字稳定后写入电脑草稿。若文字只出现在手机上，点「写入电脑」即可。\n- **气声或小声听写**。豆包可能等你说完才整理出整段文字，听写时看不到实时转写。建议先关闭轻录的「回车写入」，等文稿完整显示后，在手机上审阅、修改，再手动点「写入电脑」。\n\n## 安装与重连\n\n本次仅更新插件介绍和听写指南。**已安装 0.5.2 的用户已有上述功能，无需为此升级。**\n\n在本机 CH Web 插件中心搜索「轻录」，或导入附件 **codexhost-lanink-0.5.3.zip**。点右侧手机挂件，用手机扫码配对。请在可信的同一局域网内使用，HTTP 明文传输，勿分享二维码。\n\n手机短暂切换应用或断网后，回到原标签页会自动重连，断线期间不会自动重发文字。连续离线 8 小时、手动停止、重启宿主、重新加载插件或配对凭据丢失后需重新扫码。\n\n[使用说明与排障](https://github.com/hhucz/codexhost-lanink/blob/main/README.md)\n\n安装包 SHA-256 `e35ade4b6406da5df9f340e27505a64850763b269be9af276fdba50f2e0f8f42`",
           "url": "https://github.com/hhucz/codexhost-lanink/releases/tag/v0.5.3"
         },
         {
