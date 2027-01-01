@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T17:36:59.176Z",
+  "generatedAt": "2027-01-01T17:42:36.639Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2710,7 +2710,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 5,
-      "downloads": 66,
+      "downloads": 68,
       "categories": [
         "workflow",
         "tools",
@@ -2788,7 +2788,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 16,
-      "downloads": 335,
+      "downloads": 336,
       "categories": [
         "workflow",
         "tools"
@@ -4580,7 +4580,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 4,
-      "downloads": 87,
+      "downloads": 88,
       "categories": [
         "workflow"
       ],
@@ -5431,7 +5431,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 32,
-      "downloads": 1333,
+      "downloads": 1334,
       "categories": [
         "workflow",
         "tools"
