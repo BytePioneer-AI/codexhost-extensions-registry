@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T16:17:43.678Z",
+  "generatedAt": "2027-01-01T16:22:20.010Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1041,7 +1041,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 37,
-      "downloads": 1339,
+      "downloads": 1340,
       "categories": [
         "interface",
         "workflow"
@@ -5029,7 +5029,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 42,
-      "downloads": 1072,
+      "downloads": 1073,
       "categories": [
         "tools",
         "workflow"
