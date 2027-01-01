@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T09:16:57.235Z",
+  "generatedAt": "2027-01-01T09:27:03.080Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2100,7 +2100,7 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
-      "stars": 2,
+      "stars": 3,
       "downloads": 147,
       "categories": [
         "interface",
@@ -2630,7 +2630,7 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
-      "stars": 4,
+      "stars": 5,
       "downloads": 63,
       "categories": [
         "workflow",
@@ -3321,7 +3321,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
-      "stars": 14,
+      "stars": 15,
       "downloads": 309,
       "categories": [
         "integrations",
