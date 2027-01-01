@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T16:42:50.272Z",
+  "generatedAt": "2027-01-01T16:50:53.252Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1788,6 +1788,85 @@
       ]
     },
     {
+      "id": "composer-trio",
+      "version": "0.7.8",
+      "name": {
+        "en": "Next Line · Follow-up Suggestions",
+        "zh-CN": "下一句 · 智能追问"
+      },
+      "description": {
+        "en": "Suggest 1–5 follow-ups in Codex Desktop and Codex Host. Includes prompt previews, editable templates and keyboard shortcuts.",
+        "zh-CN": "在 Codex 桌面和 Codex Host 中，根据最近几轮对话推荐下一句。点击星光查看 1–5 条建议，一键填入、换批或回退。支持模板预览和自定义快捷键。"
+      },
+      "details": {
+        "en": "Click the sparkle to fill a follow-up without sending. Configure models, history, shortcuts and templates. Requires a Responses-compatible service. Context and preferences are sent to that provider and may incur charges.",
+        "zh-CN": "点击输入框旁的星光，选择一条建议填入，检查后自行发送。齿轮可调整上下文、模型、数量、字数及快捷键。悬停或聚焦模板即可预览，删除的内置模板可恢复。\n\n支持经 Host 加载的 Codex Desktop、CH Web 与独立桌面壳。需要兼容 Responses API 的服务。生成时上下文和偏好会发送至配置的服务，可能产生费用。详见 README。"
+      },
+      "author": "jayzqj",
+      "repository": "https://github.com/jayzqj/codexhost-composer-trio",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "tools",
+        "interface"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.8/icon.png",
+      "screenshots": [
+        "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.8/preview-0.png",
+        "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.8/preview-1.png",
+        "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.8/preview-2.png",
+        "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.8/preview-3.png"
+      ],
+      "downloadUrl": "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.8/composer-trio-0.7.8.zip",
+      "sha256": "3948f6d37b54fd182ce9ec9f1c49ee9f5f17495d39678f7e2f372d9e546b0695",
+      "slots": [],
+      "publishedAt": "2027-01-01T16:27:01Z",
+      "updatedAt": "2027-01-01T16:27:01Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "desktop": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.7.8",
+          "publishedAt": "2027-01-01T16:27:01Z",
+          "notes": "新增四张界面预览，展示追问建议、草稿确认、预测偏好及快捷键。示例对话为虚构内容。下载下方 composer-trio-0.7.8.zip，在插件中心导入。",
+          "url": "https://github.com/jayzqj/codexhost-composer-trio/releases/tag/v0.7.8"
+        },
+        {
+          "version": "0.7.7",
+          "publishedAt": "2027-01-01T16:17:27Z",
+          "notes": "输入框有草稿时，直接在追问列表底部确认替换，保留三条建议并支持改选。Esc 取消，替换不会自动发送。下载下方 composer-trio-0.7.7.zip，在插件中心导入。",
+          "url": "https://github.com/jayzqj/codexhost-composer-trio/releases/tag/v0.7.7"
+        },
+        {
+          "version": "0.7.6",
+          "publishedAt": "2027-01-01T16:10:19Z",
+          "notes": "删除模板时保留原面板，在面板内弹出确认卡。取消时保留编辑内容，支持 Esc 取消和列表滚动位置恢复。下载下方 composer-trio-0.7.6.zip，在插件中心导入。",
+          "url": "https://github.com/jayzqj/codexhost-composer-trio/releases/tag/v0.7.6"
+        },
+        {
+          "version": "0.7.5",
+          "publishedAt": "2027-01-01T16:06:53Z",
+          "notes": "星光提示在图标上方显示，已绑定的快捷键以独立标签显示，未绑定时隐藏。下载下方 composer-trio-0.7.5.zip，在插件中心导入。",
+          "url": "https://github.com/jayzqj/codexhost-composer-trio/releases/tag/v0.7.5"
+        },
+        {
+          "version": "0.7.4",
+          "publishedAt": "2027-01-01T16:03:14Z",
+          "notes": "增强追问列表选中行的底色、侧边条和图标对比度，鼠标和方向键共用同一高亮，适配深浅色及高对比度模式。下载下方 composer-trio-0.7.4.zip，在插件中心导入。",
+          "url": "https://github.com/jayzqj/codexhost-composer-trio/releases/tag/v0.7.4"
+        }
+      ]
+    },
+    {
       "id": "daymark-calendar",
       "version": "1.0.5",
       "name": {
@@ -2631,7 +2710,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 5,
-      "downloads": 65,
+      "downloads": 66,
       "categories": [
         "workflow",
         "tools",
@@ -2709,7 +2788,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 16,
-      "downloads": 334,
+      "downloads": 335,
       "categories": [
         "workflow",
         "tools"
@@ -2787,7 +2866,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 53,
-      "downloads": 1494,
+      "downloads": 1496,
       "categories": [
         "workflow",
         "tools",
@@ -4022,6 +4101,54 @@
       ]
     },
     {
+      "id": "pr-watch",
+      "version": "0.6.0",
+      "name": {
+        "en": "Contribution Watch",
+        "zh-CN": "贡献跟进"
+      },
+      "description": {
+        "en": "Track issues, PR reviews and releases. Archive finished work and send new feedback to a trusted chat.",
+        "zh-CN": "跟进工单回复、PR 评审与发版。已结束的贡献自动归档，可将新反馈交给指定会话持续分析。"
+      },
+      "details": {
+        "en": "Chat analysis is opt-in and may use model credits. A shared daily allowance resets at local midnight. You can adjust or remove it. Existing permissions remain limited.",
+        "zh-CN": "会话分析需单独授权，可能消耗模型额度。每天默认共享 20 批，午夜恢复，可调整或不限批数。原有授权范围不变。"
+      },
+      "author": "Paiven",
+      "repository": "https://github.com/paiwoo/codexhost-pr-watch",
+      "stars": 0,
+      "categories": [
+        "workflow",
+        "integrations"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/paiwoo/codexhost-pr-watch/releases/download/v0.6.0/icon.png",
+      "downloadUrl": "https://github.com/paiwoo/codexhost-pr-watch/releases/download/v0.6.0/pr-watch-0.6.0.zip",
+      "sha256": "2708cdd1d88d9fa61e08216fab4bbce0d39166669ad53dbdf9a23ef01f49e288",
+      "slots": [],
+      "publishedAt": "2027-01-01T16:13:12Z",
+      "updatedAt": "2027-01-01T16:13:12Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "widget": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.6.0",
+          "publishedAt": "2027-01-01T16:13:12Z",
+          "notes": "## 贡献跟进 0.6.0\n\n在 CodexHost 里查看 GitHub Issue 回复、PR 评审和发版情况。只跟踪时不调用模型。需要会话协助时，可以单独开启长期只读提醒或分析，随时停止。\n\n- 每日默认共享 20 批，按 Host 本地时间零点恢复。达到限额后保留待办，恢复时重新核对。批数可调整，也可选择不限。会话可能消耗模型额度。\n- 已关闭或确认发版的 PR 自动归档，可搜索历史记录。主窗口会提示授权耗尽、检查异常和投递受阻。\n- 授权前核对本人公开 PR。普通访客留言链接不会附在专属 PR 分析请求里。自动返修仍需单独确认，最多 3 次，授权范围包括向 PR 来源分支普通推送。\n\n## 安装\n\n在 CodexHost 插件中心选择从 GitHub 安装，填入 [paiwoo/codexhost-pr-watch](https://github.com/paiwoo/codexhost-pr-watch)。也可以下载附件 `pr-watch-0.6.0.zip` 手动导入。请先在 Host 所在电脑登录 GitHub CLI。升级会保留旧授权的剩余次数，已用完的授权需要重新确认。\n\n后端通过本机 `gh api` 读取 GitHub，并在明确授权后通过 `codexhost thread send` 投递到本机会话。请只选择可信会话，接收方的现有工具权限仍然有效。详见[使用说明](https://github.com/paiwoo/codexhost-pr-watch/blob/v0.6.0/README.md)。\n\n## English\n\nTrack GitHub issues, reviews and releases in CodexHost. Chat alerts and analysis are opt-in. The shared daily limit resets at local midnight. Ongoing grants are read-only. Fixes and normal pushes to the PR source branch require separate, limited approval. Install from the GitHub repository or import the packaged ZIP below.\n\n**SHA-256**\n`2708cdd1d88d9fa61e08216fab4bbce0d39166669ad53dbdf9a23ef01f49e288`",
+          "url": "https://github.com/paiwoo/codexhost-pr-watch/releases/tag/v0.6.0"
+        }
+      ]
+    },
+    {
       "id": "prism-facets",
       "version": "1.2.9",
       "name": {
@@ -4956,7 +5083,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29437,
+      "downloads": 29439,
       "categories": [
         "interface",
         "workflow"
