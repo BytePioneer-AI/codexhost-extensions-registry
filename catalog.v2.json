@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T19:47:19.139Z",
+  "generatedAt": "2027-01-01T20:17:20.217Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -238,7 +238,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-agent-doctor",
       "stars": 2,
-      "downloads": 21,
+      "downloads": 22,
       "categories": [
         "tools",
         "analytics"
@@ -1718,7 +1718,7 @@
       "author": "Tonystarkw12",
       "repository": "https://github.com/Tonystarkw12/codexhost-mcp-bridge",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "integrations",
         "tools",
@@ -2844,7 +2844,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 16,
-      "downloads": 339,
+      "downloads": 340,
       "categories": [
         "workflow",
         "tools"
@@ -2922,7 +2922,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 53,
-      "downloads": 1505,
+      "downloads": 1506,
       "categories": [
         "workflow",
         "tools",
@@ -3311,7 +3311,7 @@
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
       "stars": 7,
-      "downloads": 112,
+      "downloads": 113,
       "categories": [
         "tools",
         "integrations"
