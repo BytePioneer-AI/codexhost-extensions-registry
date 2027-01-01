@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T07:46:54.771Z",
+  "generatedAt": "2027-01-01T07:49:30.103Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3046,6 +3046,58 @@
           "publishedAt": "2026-12-03T12:50:37Z",
           "notes": "## Codex 风格模型选择器 0.3.0\n\n把 CodexHost 外部 Harness（Claude Code 等）会话的模型菜单换成 Codex 原生样式的弹层：思考强度滑杆与模型列表在同一个弹层里切换。\n\n### 功能\n- 默认显示思考强度滑杆（从低到高排列，最高档紫色）；点模型名切换到模型列表，选中后回到滑杆。\n- 支持拖动、点刻度、方向键、Home/End、滚轮；键盘调整停顿约 320 ms 后只提交一次。\n- Fast 开关移入弹层，开启后触发按钮显示闪电。\n- 模型列表收藏置顶，超过 8 个模型显示搜索框，保留刷新按钮。\n- 纯前端扩展：读取 CodexHost 自带模型控件并点击其选项，选择、收藏与错误提示仍由 CodexHost 负责；原生 Codex 会话不受影响。\n\n### 安装\n- 插件市场上架后可直接在「设置 → 插件」安装；\n- 或下载下方 `intelligence-picker-0.3.0.zip`，在 Desktop「设置 → 插件 → 导入」或 Web「插件」工作区选择该 .zip 导入并启用。\n\n> 与 ThinkShift（model-tier-picker）会接管同一个按钮，请勿同时启用。\n\n---\n\n## Codex-style Model Picker 0.3.0\n\nReplaces the External Harness model menu with Codex's popover: a Thinking slider and a Model list in one place. Install it from the marketplace, or import `intelligence-picker-0.3.0.zip` from Settings → Extensions. Do not enable it together with ThinkShift (model-tier-picker).\n\nTested with CodexHost 0.33.0.",
           "url": "https://github.com/BeiLuoqu/codexhost-intelligence-picker/releases/tag/v0.3.0"
+        }
+      ]
+    },
+    {
+      "id": "lanink-draft",
+      "version": "0.5.1",
+      "name": {
+        "en": "LanInk Draft",
+        "zh-CN": "轻录 · 手机写入草稿"
+      },
+      "description": {
+        "en": "Type or dictate on your phone and insert text into a focused chat or group draft in local CH Web. Auto-reconnect on a trusted LAN over plain HTTP.",
+        "zh-CN": "手机扫码打字或听写，写入本机 CH Web 单聊和群聊草稿。支持断线重连，不占用剪贴板，不自动发送。HTTP 明文传输，仅限可信局域网。"
+      },
+      "details": {
+        "en": "### Type on your phone, review on your computer\n\n1. In local CH Web, open a chat or group and click the phone widget on the right. The QR code lasts two minutes.\n2. Scan from a phone on the same trusted LAN. Type or dictate with the phone keyboard. No CodexHost sign-in on the phone is required.\n3. Focus the target composer and tap 写入电脑 on your phone. Review the draft and send it yourself. Focus a different chat to switch targets.\n\n### Reconnection\n\nKeep the original phone tab and receiving window open. Returning to the page or reconnecting to the network triggers a retry. Amber means waiting, green means connected. Scan again after eight continuous hours offline, stopping reception, restarting the host or losing the pairing credentials. Changes to either IP, the port or the network may also require pairing again.\n\n### Limits\n\n- Local CH Web only. One phone, up to 4,000 UTF-16 code units per write. No system clipboard access or audio recording.\n- The local Node backend opens a temporary LAN port. HTTP is unencrypted. Use a trusted network, keep the QR code private and avoid sensitive text.\n- No automatic resends. Rendered Markdown in a single chat can make a successful write look unconfirmed. Check the draft before retrying.",
+        "zh-CN": "### 手机输入，电脑确认\n\n1. 在电脑本机的 CH Web 打开单聊或群聊，点右侧手机挂件。二维码 2 分钟有效。\n2. 用同一可信局域网的手机扫码，在浏览器里打字或用输入法听写。无需在手机登录 CodexHost。\n3. 点中电脑上的目标聊天框，再点手机的「写入电脑」。文字插到光标处，消息由你确认发送。换会话时点中新的输入框即可。\n\n### 自动重连\n\n保留原手机标签页和电脑接收窗口。网络恢复或手机回到前台时会自动重试。黄点表示等待配对或重连，绿点表示已连接。连续离线 8 小时、手动停止接收、重启宿主或配对凭据丢失后需重扫。两端 IP、电脑端口或网络变化也可能需要重新配对。\n\n### 使用边界\n\n- 仅支持本机 CH Web。一次配对一部手机，每次最多 4000 个 UTF-16 代码单元。插件不读取或修改系统剪贴板，不录音。\n- 需要电脑开放临时局域网端口。HTTP 明文传输，仅在可信网络使用，勿分享二维码或输入敏感信息。\n- 断线不会自动重发。单聊渲染 Markdown 时可能已写入却提示结果不明，先检查电脑草稿再决定是否重发。"
+      },
+      "author": "hhucz",
+      "repository": "https://github.com/hhucz/codexhost-lanink",
+      "stars": 0,
+      "categories": [
+        "tools",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/hhucz/codexhost-lanink/releases/download/v0.5.1/icon.png",
+      "screenshots": [
+        "https://github.com/hhucz/codexhost-lanink/releases/download/v0.5.1/widget-preview.png",
+        "https://github.com/hhucz/codexhost-lanink/releases/download/v0.5.1/phone-preview.png"
+      ],
+      "downloadUrl": "https://github.com/hhucz/codexhost-lanink/releases/download/v0.5.1/codexhost-lanink-0.5.1.zip",
+      "sha256": "d630b7b8efb214b6b869f3fea2992dcee0cf97846b7e896dbc92854e8d8f718d",
+      "slots": [],
+      "publishedAt": "2027-01-01T07:23:15Z",
+      "updatedAt": "2027-01-01T07:23:15Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "widget": 1,
+        "web": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.5.1",
+          "publishedAt": "2027-01-01T07:23:15Z",
+          "notes": "轻录把手机输入或听写得到的文字写到电脑上当前单聊或群聊的光标处。手机只打开输入页，无需登录 CodexHost。消息由你在电脑上确认发送。0.5.1 补齐了插件库所需的作者、双语说明、图标和演示截图，沿用 0.5.0 的输入和重连逻辑。\n\n## 安装与使用\n\n下载下方的 **codexhost-lanink-0.5.1.zip**，在本机 CH Web 的插件管理中导入并启用。点右侧手机挂件，2 分钟内扫码。在电脑点中聊天框，再点手机的「写入电脑」。每次最多 4000 个 UTF-16 代码单元。插件不读写系统剪贴板，不录音。\n\n## 自动重连的条件\n\n- 保留电脑接收窗口和原手机标签页。网络恢复或回到前台时自动重试，切换单聊、群聊无需重新配对。\n- 电脑超过 3 秒未响应时暂停写入。已配对后超过 90 秒未响应会暂停监听，恢复后尝试重用原地址和端口。\n- 手机连续离线 **8 小时**、手动停止、重启宿主或丢失标签页凭据后需重扫。任一设备 IP、子网或端口改变也可能需要重扫。\n- 未收到成功回执时，当前页面保留原文，不会自动重发。单聊渲染 Markdown 可能造成「写入结果不明」，请先核对电脑草稿。关闭或刷新页面可能丢失草稿。\n\n## 使用边界\n\n仅限可互访的可信 IPv4 局域网。Node 后端按需监听临时端口，HTTP 明文传输，不要分享配对码或输入敏感信息。仅支持本机 CH Web，独立 Codex Desktop 未适配。移动端测试在 Windows 上使用 WebKit、Chrome 和 Edge 模拟完成，未覆盖所有手机真机。\n\n[使用说明与排障](https://github.com/hhucz/codexhost-lanink#重连与排障) · [English](https://github.com/hhucz/codexhost-lanink#english)\n\nZIP SHA-256 `d630b7b8efb214b6b869f3fea2992dcee0cf97846b7e896dbc92854e8d8f718d`",
+          "url": "https://github.com/hhucz/codexhost-lanink/releases/tag/v0.5.1"
         }
       ]
     },
