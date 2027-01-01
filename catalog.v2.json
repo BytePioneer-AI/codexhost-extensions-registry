@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T20:17:20.217Z",
+  "generatedAt": "2027-01-01T20:37:22.967Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -771,7 +771,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-context",
       "stars": 21,
-      "downloads": 1011,
+      "downloads": 1012,
       "categories": [
         "analytics",
         "interface"
@@ -845,7 +845,7 @@
       "author": "laylee533",
       "repository": "https://github.com/laylee533/otto-island",
       "stars": 1,
-      "downloads": 10,
+      "downloads": 11,
       "categories": [
         "workflow",
         "interface"
@@ -1041,7 +1041,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 37,
-      "downloads": 1342,
+      "downloads": 1343,
       "categories": [
         "interface",
         "workflow"
@@ -2430,7 +2430,7 @@
       "author": "Qiu30",
       "repository": "https://github.com/Qiu30/codexhost-git-workbench",
       "stars": 5,
-      "downloads": 46,
+      "downloads": 47,
       "categories": [
         "tools"
       ],
@@ -2844,7 +2844,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 16,
-      "downloads": 340,
+      "downloads": 341,
       "categories": [
         "workflow",
         "tools"
@@ -2922,7 +2922,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 53,
-      "downloads": 1506,
+      "downloads": 1507,
       "categories": [
         "workflow",
         "tools",
@@ -3541,7 +3541,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 32,
-      "downloads": 1269,
+      "downloads": 1270,
       "categories": [
         "integrations",
         "tools",
@@ -3745,7 +3745,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 25,
-      "downloads": 937,
+      "downloads": 938,
       "categories": [
         "interface"
       ],
@@ -4860,7 +4860,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
       "stars": 25,
-      "downloads": 913,
+      "downloads": 914,
       "categories": [
         "workflow",
         "interface"
@@ -5212,7 +5212,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 42,
-      "downloads": 1073,
+      "downloads": 1074,
       "categories": [
         "tools",
         "workflow"
