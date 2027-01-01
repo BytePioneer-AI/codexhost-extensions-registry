@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T04:12:20.239Z",
+  "generatedAt": "2027-01-01T04:17:06.417Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3492,7 +3492,7 @@
       "author": "addedf",
       "repository": "https://github.com/addedf/codexhost-model-providers",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "categories": [
         "integrations",
         "tools"
@@ -3551,7 +3551,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 24,
-      "downloads": 922,
+      "downloads": 923,
       "categories": [
         "interface"
       ],
@@ -4897,7 +4897,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29191,
+      "downloads": 29194,
       "categories": [
         "interface",
         "workflow"
