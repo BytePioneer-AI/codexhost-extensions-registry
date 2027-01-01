@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T04:47:17.365Z",
+  "generatedAt": "2027-01-01T04:57:19.731Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1041,7 +1041,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 36,
-      "downloads": 1324,
+      "downloads": 1325,
       "categories": [
         "interface",
         "workflow"
@@ -3978,7 +3978,7 @@
       "author": "SgAlice",
       "repository": "https://github.com/SgAlice/codexhost-prism-facets",
       "stars": 17,
-      "downloads": 419,
+      "downloads": 420,
       "categories": [
         "appearance",
         "interface",
@@ -4897,7 +4897,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29253,
+      "downloads": 29254,
       "categories": [
         "interface",
         "workflow"
