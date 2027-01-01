@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T09:47:21.417Z",
+  "generatedAt": "2027-01-01T09:49:52.589Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3867,7 +3867,9 @@
           "notes": "## Pet Companion 1.0.10\n\nA standalone CodexHost extension with two offline built-in pets: the original CodexHost otter (selected on first install) and the expressive otter maid. Also includes a persistent desktop companion window, session/child-Agent task cards and Web notification avatars.\n\n### Install\n- **Desktop:** Settings → Plugins → Import, then enable Pet Companion.\n- **Web:** Plugins → Plugin Center → Import, then enable the extension. Open its page from the plugin workspace page switcher.\n\nRequires a CodexHost build with the extension APIs merged in #1332 and the independent CodexHost Desktop Shell for native floating windows. Disabling the extension or exiting the shared Host closes the pet window. The ZIP checksum and icon/screenshots are attached; the checksum file is for `pet-companion.zip`.\n\n### Validation\n- `npm test -- --reporter=dot`: 13 files, 74 tests passed.\n- ZIP import, backend enable/disable, archive integrity, bundled image decoding and built-in pet behavior verified in an isolated Host test environment.\n- Native OS floating-window behavior has not been tested on physical Windows/macOS/Linux hosts.",
           "url": "https://github.com/dooublemai-boop/codexhost-pet-companion/releases/tag/v1.0.10"
         }
-      ]
+      ],
+      "featured": true,
+      "featuredOrder": 3
     },
     {
       "id": "pet-companion-focus",
@@ -4927,9 +4929,7 @@
           "notes": "- **改进（网页端）：当前树的连线颜色也接上了群聊。** 群里的会话打开时，群聊行就是树根，到这个会话的一段用原色；打开「已转接」里的旧会话也一样。群里其余连线调暗。打开群聊本身时，整个群都是原色。插件画的群聊（活动视图、项目文件夹、自定义分区）也一样。\n- **已在 codexhost 0.49.1 上核对。**\n- 其他功能和 0.6.10 相同。\n- 升级：从插件市场装的，直接在插件市场里更新，原来的设置照旧保留。用本地 .zip 装的，codexhost 不会替它自动更新；用新的 .zip 覆盖导入时如果报“Extension installation changed”，先在插件详情里卸载旧版本再导入，或改从插件市场安装。\n- 需要 codexhost 0.24.0 或更高版本，与之前相同；codexhost 自己画的群聊（「最近」「群聊」「置顶」）里的连线颜色需要 0.48.0 或更高版本。\n\n---\n\n- **Improved (Web): the colors of the open Thread's tree reach group chats.** When the open Thread is in a group chat, the group's row is the tree's root: the way from it down to the open Thread is in full color, also when the open Thread is an earlier one in a seat's \"handed-off\" list, and the rest of the group is dimmer. Open the group chat itself and the whole group is in full color. Group chats the extension draws (Activity view, project folders, custom sections) work the same way.\n- **Verified on codexhost 0.49.1.**\n- Everything else is as in 0.6.10.\n- Updating: if you installed it from the extension marketplace, update it there; your settings stay as they are. A copy installed from a local .zip is not updated by codexhost; if importing the newer .zip over it fails with \"Extension installation changed\", uninstall the older version from the extension details first, or install it from the marketplace instead.\n- Needs codexhost 0.24.0 or later, as before; inside a group chat that codexhost draws (Recent, Group chats, Pinned), these colors need codexhost 0.48.0 or later.",
           "url": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree/releases/tag/v0.6.11"
         }
-      ],
-      "featured": true,
-      "featuredOrder": 3
+      ]
     },
     {
       "id": "sidebar-thread-tree-lite",
@@ -5158,7 +5158,7 @@
       "author": "TabFold",
       "repository": "https://github.com/jolchmo/TabFold",
       "stars": 1,
-      "downloads": 4,
+      "downloads": 5,
       "categories": [
         "appearance",
         "interface"
