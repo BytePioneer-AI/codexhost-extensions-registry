@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T11:32:30.649Z",
+  "generatedAt": "2027-01-01T11:47:17.956Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1251,7 +1251,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 29,
-      "downloads": 693,
+      "downloads": 694,
       "categories": [
         "appearance",
         "interface"
@@ -1612,7 +1612,7 @@
       "author": "linxbxxh",
       "repository": "https://github.com/linxbxxh/codexhost-infinite-canvas",
       "stars": 7,
-      "downloads": 82,
+      "downloads": 83,
       "categories": [
         "interface",
         "workflow",
@@ -2101,7 +2101,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
       "stars": 4,
-      "downloads": 149,
+      "downloads": 150,
       "categories": [
         "interface",
         "tools"
@@ -2787,7 +2787,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 53,
-      "downloads": 1477,
+      "downloads": 1478,
       "categories": [
         "workflow",
         "tools",
@@ -3406,7 +3406,7 @@
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
       "stars": 32,
-      "downloads": 1263,
+      "downloads": 1265,
       "categories": [
         "integrations",
         "tools",
@@ -3687,7 +3687,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 12,
-      "downloads": 156,
+      "downloads": 157,
       "categories": [
         "workflow",
         "tools",
@@ -4757,7 +4757,7 @@
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-session-status-plus",
       "stars": 5,
-      "downloads": 28,
+      "downloads": 29,
       "categories": [
         "appearance",
         "interface"
@@ -4810,7 +4810,7 @@
       "author": "TimYuhong",
       "repository": "https://github.com/TimYuhong/codexhost-sidebar-organizer",
       "stars": 7,
-      "downloads": 77,
+      "downloads": 78,
       "categories": [
         "interface"
       ],
@@ -4875,7 +4875,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 68,
-      "downloads": 12065,
+      "downloads": 12067,
       "categories": [
         "interface",
         "workflow"
@@ -4956,7 +4956,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29352,
+      "downloads": 29353,
       "categories": [
         "interface",
         "workflow"
@@ -5029,7 +5029,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 42,
-      "downloads": 1066,
+      "downloads": 1067,
       "categories": [
         "tools",
         "workflow"
