@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T17:47:00.348Z",
+  "generatedAt": "2027-01-01T17:48:56.754Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1521,6 +1521,62 @@
           "publishedAt": "2026-12-21T17:21:33Z",
           "notes": "## v0.1.2\n\n- 复用 CodexHost 已纳管的 Codex 账号槽位，支持固定定时（每日/每周多时间点）与循环间隔（支持生效时段与跨午夜）自动唤醒\n- 全程调用官方 codex exec 与官方 codex app-server（\u0007ccount/rateLimits/read），零私调接口、零反代\n- 活跃账号实时同步官方 5h / 7d / 月额度、Credits 与重置卡；休眠槽与 CodexHost「账号与额度」页自动对齐，唤醒后立即刷新新窗口\n- 支持非阻塞后台执行、Windows 系统代理自动识别（可自定义覆盖）、备用槽 Token 轮换原子回写、错峰延迟与失败自动熔断",
           "url": "https://github.com/doubleauu/codex-account-waker/releases/tag/v0.1.2"
+        }
+      ]
+    },
+    {
+      "id": "codexhost-channel",
+      "version": "0.0.2",
+      "name": {
+        "en": "CodexHost Channel (WeChat Claw)",
+        "zh-CN": "CodexHost 通道（微信 Claw）"
+      },
+      "description": {
+        "en": "Scan QR to connect WeChat Claw (iLink Bot) and bridge text, images and files bidirectionally with CodexHost leader-mode group chats.",
+        "zh-CN": "扫码连接微信 Claw（iLink Bot）通道，将微信消息与 CodexHost 领队模式群聊双向桥接文字、图片和文件。"
+      },
+      "details": {
+        "en": "## Overview\n\n**CodexHost Channel** connects your WeChat Claw (Tencent iLink Bot) directly to a **CodexHost leader-mode group chat** across Desktop and Web using a single shared Host backend.\n\n### Highlights\n- **One-Scan WeChat Claw Login**: Built-in zero-dependency QR code renderer with live countdown, scan redirect, numeric pairing code (`need_verifycode`), and session expiry (`-14`) protection.\n- **Leader-Mode Group Chat Bridge**: Sends inbound WeChat messages into your bound CodexHost group chat to wake the group leader, and forwards the leader's final synthesis back to WeChat without leaking internal teammate chatter.\n- **Images and files**: Forward up to 20 MiB per file. Same-room single-file Artifacts work automatically. Local Markdown links require explicitly allowed export folders.\n- **Flexible Forwarding Modes**: Choose between **Leader Final Reply** (default), **All Leader Messages**, or **All Agents**.\n- **WeChat Slash Commands**: Control the bridge from WeChat with `/status`, `/rooms`, `/bind <index|roomId>`, and `/help`.\n- **Cross-Platform Management Page**: Unified management console (`page`) across Desktop and Web with bespoke room selector, quick test bench, and live activity log.\n- **Zero Runtime Dependencies**: Pure Node ESM `fetch` + `node:crypto` backend with no `child_process`, `eval`, or external CDN scripts.\n\n### Quick Setup\n1. Create a CodexHost dispatch client token in your terminal:\n   ```bash\n   codexhost client add weixin-claw --scope dispatch\n   ```\n2. Open the **WeChat Claw Channel** extension page, paste the token, click **Verify Connection**, and click **Save Host Config**.\n3. Click **Generate QR Code**, scan with WeChat, and confirm login.\n4. Select a CodexHost group chat, pick a forwarding mode, click **Save Policy**, and enable the bridge.",
+        "zh-CN": "## 功能简介\n\n**CodexHost 通道（微信 Claw）**通过共享 Host 单实例后端，实现扫码连接微信 Claw（iLink Bot 协议）并与 **CodexHost 领队模式群聊**双向桥接，在 Desktop 与 Web 端提供一致体验。\n\n### 核心特性\n- **零依赖原生扫码登录**：内置纯 ESM 二维码渲染器，完整支持倒计时、`scaned_but_redirect` 自动切域、`need_verifycode` 数字配对码输入以及 `-14` Token 过期保护。\n- **领队模式群聊双向桥接**：微信消息自动写入已绑定的 CodexHost 群聊唤醒领队；群聊回复按序增量回传微信，默认仅转发**领队最终回复**，过滤中间派活与成员过程消息。\n- **图片与文件双向转发**：每件最多 20 MiB，自动识别同群单文件 Artifact。本地 Markdown 文件链接需先授权导出目录。\n- **三种回传策略**：支持**仅领队最终回复**（默认）、**领队全部消息**与**全群成员消息**按需切换，长文本自动分段并支持防回环去重。\n- **微信端快捷指令**：在微信直接发送 `/status`、`/rooms`、`/bind <序号或roomId>`、`/help` 即可查看或切换绑定群聊。\n- **跨端独立管理页**：提供统一配置、自定义群聊选择、连通性测试与运行日志工作台（`page`），Desktop 与 Web 体验一致。\n- **零 `child_process` / 零外部依赖**：纯原生 `fetch` + `node:crypto` 实现，满足严格 CSP 与插件中心静态安全规范。\n\n### 快速开始\n1. 在终端注册一个用于外部桥接的 CodexHost Dispatch 客户端并复制 Token：\n   ```bash\n   codexhost client add weixin-claw --scope dispatch\n   ```\n2. 打开插件独立页面「微信 Claw 通道」，填入 Token，点击「验证连接」并点击「保存接入配置」。\n3. 点击「生成二维码」，用微信扫码并确认连接。\n4. 在下拉列表中选择目标 CodexHost 群聊，配置回传策略并点击「保存策略」，最后开启桥接开关。"
+      },
+      "author": "liki-0814",
+      "repository": "https://github.com/liki-0814/codexhost-channel",
+      "stars": 1,
+      "categories": [
+        "integrations",
+        "workflow"
+      ],
+      "trustTier": "community",
+      "icon": "https://github.com/liki-0814/codexhost-channel/releases/download/v0.0.2/icon.png",
+      "screenshots": [
+        "https://github.com/liki-0814/codexhost-channel/releases/download/v0.0.2/screenshot-page.png"
+      ],
+      "downloadUrl": "https://github.com/liki-0814/codexhost-channel/releases/download/v0.0.2/codexhost-channel-v0.0.2.zip",
+      "sha256": "d9844b05d1f4ec141617e8f5fd25c1a03ef9a3a3919c4806f0bdb5dbb9176f9e",
+      "slots": [],
+      "publishedAt": "2027-01-01T16:52:17Z",
+      "updatedAt": "2027-01-01T16:52:17Z",
+      "format": "codexhost",
+      "targets": [
+        "desktop",
+        "web"
+      ],
+      "apis": {
+        "page": 1,
+        "backend": 1
+      },
+      "changelog": [
+        {
+          "version": "0.0.2",
+          "publishedAt": "2027-01-01T16:52:17Z",
+          "notes": "## codexhost-channel v0.0.2\n\n### Highlights\n- WeChat Claw (iLink Bot) QR login and bidirectional bridge to CodexHost leader-mode group chats.\n- Unified Host Extension (`manifestVersion: 2`) with shared Desktop & Web `page` and single-instance Node `backend`.\n- Zero `child_process` / zero external runtime dependencies.\n\n### Included Assets\n- `codexhost-channel-v0.0.2.zip` — Importable in CodexHost Desktop (**Settings → Extensions**) or Web (**Extensions** workspace).\n- Standalone `icon.png` and screenshot PNGs matching the archive bytes for CodexHost Extension Registry sync.",
+          "url": "https://github.com/liki-0814/codexhost-channel/releases/tag/v0.0.2"
+        },
+        {
+          "version": "0.0.1",
+          "publishedAt": "2026-12-30T13:35:28Z",
+          "notes": "## codexhost-channel v0.0.1\n\n### Highlights\n- WeChat Claw (iLink Bot) QR login and bidirectional bridge to CodexHost leader-mode group chats.\n- Unified Host Extension (`manifestVersion: 2`) with shared Desktop & Web `page` and single-instance Node `backend`.\n- Zero `child_process` / zero external runtime dependencies.\n\n### Included Assets\n- `codexhost-channel-v0.0.1.zip` — Importable in CodexHost Desktop (**Settings → Extensions**) or Web (**Extensions** workspace).\n- Standalone `icon.png` and screenshot PNGs matching the archive bytes for CodexHost Extension Registry sync.",
+          "url": "https://github.com/liki-0814/codexhost-channel/releases/tag/v0.0.1"
         }
       ]
     },
