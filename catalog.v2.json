@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T00:32:35.691Z",
+  "generatedAt": "2027-01-02T00:37:06.945Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3002,8 +3002,8 @@
       },
       "author": "biground",
       "repository": "https://github.com/biground/codex-host-theme-hdd-fairy",
-      "stars": 1,
-      "downloads": 174,
+      "stars": 2,
+      "downloads": 175,
       "categories": [
         "appearance",
         "interface",
