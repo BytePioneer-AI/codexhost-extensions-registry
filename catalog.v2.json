@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T04:57:33.929Z",
+  "generatedAt": "2027-01-02T05:03:01.966Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3463,7 +3463,7 @@
       },
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/ch-mcp-hub",
-      "stars": 15,
+      "stars": 16,
       "downloads": 310,
       "categories": [
         "integrations",
