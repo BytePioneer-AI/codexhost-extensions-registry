@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T07:46:53.187Z",
+  "generatedAt": "2027-01-02T07:51:58.840Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1041,7 +1041,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 38,
-      "downloads": 1351,
+      "downloads": 1352,
       "categories": [
         "interface",
         "workflow"
@@ -5064,7 +5064,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 69,
-      "downloads": 12090,
+      "downloads": 12091,
       "categories": [
         "interface",
         "workflow"
@@ -5218,7 +5218,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 43,
-      "downloads": 1085,
+      "downloads": 1086,
       "categories": [
         "tools",
         "workflow"
