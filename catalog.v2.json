@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T07:22:22.050Z",
+  "generatedAt": "2027-01-02T07:27:43.044Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -4366,7 +4366,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
       "stars": 26,
-      "downloads": 483,
+      "downloads": 484,
       "categories": [
         "workflow",
         "tools"
@@ -4636,7 +4636,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-relay-baton",
       "stars": 5,
-      "downloads": 91,
+      "downloads": 92,
       "categories": [
         "workflow"
       ],
@@ -5064,7 +5064,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 69,
-      "downloads": 12088,
+      "downloads": 12089,
       "categories": [
         "interface",
         "workflow"
@@ -5145,7 +5145,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29625,
+      "downloads": 29626,
       "categories": [
         "interface",
         "workflow"
@@ -5493,7 +5493,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 33,
-      "downloads": 1338,
+      "downloads": 1339,
       "categories": [
         "workflow",
         "tools"
