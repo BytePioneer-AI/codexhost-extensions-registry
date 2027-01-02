@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T00:12:03.359Z",
+  "generatedAt": "2027-01-02T00:17:02.703Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -844,8 +844,8 @@
       },
       "author": "laylee533",
       "repository": "https://github.com/laylee533/otto-island",
-      "stars": 1,
-      "downloads": 12,
+      "stars": 2,
+      "downloads": 13,
       "categories": [
         "workflow",
         "interface"
@@ -3947,8 +3947,8 @@
       },
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
-      "stars": 8,
-      "downloads": 149,
+      "stars": 9,
+      "downloads": 150,
       "categories": [
         "appearance",
         "workflow",
