@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T08:52:15.804Z",
+  "generatedAt": "2027-01-02T08:57:03.049Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2922,7 +2922,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
       "stars": 55,
-      "downloads": 1537,
+      "downloads": 1538,
       "categories": [
         "workflow",
         "tools",
@@ -5145,7 +5145,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29693,
+      "downloads": 29695,
       "categories": [
         "interface",
         "workflow"
