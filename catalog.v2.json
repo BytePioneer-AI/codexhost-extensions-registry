@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T02:02:03.890Z",
+  "generatedAt": "2027-01-02T02:42:46.963Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1845,7 +1845,7 @@
     },
     {
       "id": "composer-trio",
-      "version": "0.7.8",
+      "version": "0.7.9",
       "name": {
         "en": "Next Line · Follow-up Suggestions",
         "zh-CN": "下一句 · 智能追问"
@@ -1867,18 +1867,18 @@
         "interface"
       ],
       "trustTier": "community",
-      "icon": "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.8/icon.png",
+      "icon": "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.9/icon.png",
       "screenshots": [
-        "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.8/preview-0.png",
-        "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.8/preview-1.png",
-        "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.8/preview-2.png",
-        "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.8/preview-3.png"
+        "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.9/preview-0.png",
+        "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.9/preview-1.png",
+        "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.9/preview-2.png",
+        "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.9/preview-3.png"
       ],
-      "downloadUrl": "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.8/composer-trio-0.7.8.zip",
-      "sha256": "3948f6d37b54fd182ce9ec9f1c49ee9f5f17495d39678f7e2f372d9e546b0695",
+      "downloadUrl": "https://github.com/jayzqj/codexhost-composer-trio/releases/download/v0.7.9/composer-trio-0.7.9.zip",
+      "sha256": "f68683d884f7ddb8d6662e6dec52de4f1afe0ee3bb3177d948843e162fbf9d72",
       "slots": [],
       "publishedAt": "2027-01-01T16:27:01Z",
-      "updatedAt": "2027-01-01T16:27:01Z",
+      "updatedAt": "2027-01-02T02:41:03Z",
       "format": "codexhost",
       "targets": [
         "desktop",
@@ -1890,6 +1890,12 @@
         "backend": 1
       },
       "changelog": [
+        {
+          "version": "0.7.9",
+          "publishedAt": "2027-01-02T02:41:03Z",
+          "notes": "修复原生灰色建议未接受时误触发草稿确认的问题。保留已有文字、图片及文件引用的替换确认。下载下方 composer-trio-0.7.9.zip，在插件中心导入。",
+          "url": "https://github.com/jayzqj/codexhost-composer-trio/releases/tag/v0.7.9"
+        },
         {
           "version": "0.7.8",
           "publishedAt": "2027-01-01T16:27:01Z",
@@ -1913,12 +1919,6 @@
           "publishedAt": "2027-01-01T16:06:53Z",
           "notes": "星光提示在图标上方显示，已绑定的快捷键以独立标签显示，未绑定时隐藏。下载下方 composer-trio-0.7.5.zip，在插件中心导入。",
           "url": "https://github.com/jayzqj/codexhost-composer-trio/releases/tag/v0.7.5"
-        },
-        {
-          "version": "0.7.4",
-          "publishedAt": "2027-01-01T16:03:14Z",
-          "notes": "增强追问列表选中行的底色、侧边条和图标对比度，鼠标和方向键共用同一高亮，适配深浅色及高对比度模式。下载下方 composer-trio-0.7.4.zip，在插件中心导入。",
-          "url": "https://github.com/jayzqj/codexhost-composer-trio/releases/tag/v0.7.4"
         }
       ]
     },
