@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T00:42:05.135Z",
+  "generatedAt": "2027-01-02T00:47:14.298Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1040,7 +1040,7 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
-      "stars": 37,
+      "stars": 38,
       "downloads": 1343,
       "categories": [
         "interface",
@@ -2235,7 +2235,7 @@
       },
       "author": "zxd-666",
       "repository": "https://github.com/zxd-666/codexhost-genui",
-      "stars": 4,
+      "stars": 5,
       "downloads": 151,
       "categories": [
         "interface",
@@ -4859,7 +4859,7 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-second-brain",
-      "stars": 25,
+      "stars": 26,
       "downloads": 914,
       "categories": [
         "workflow",
