@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T06:42:02.712Z",
+  "generatedAt": "2027-01-02T06:52:19.862Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1041,7 +1041,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 38,
-      "downloads": 1349,
+      "downloads": 1350,
       "categories": [
         "interface",
         "workflow"
@@ -1251,7 +1251,7 @@
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
       "stars": 31,
-      "downloads": 700,
+      "downloads": 701,
       "categories": [
         "appearance",
         "interface"
@@ -2844,7 +2844,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 17,
-      "downloads": 350,
+      "downloads": 351,
       "categories": [
         "workflow",
         "tools"
@@ -3948,7 +3948,7 @@
       "author": "dooublemai-boop",
       "repository": "https://github.com/dooublemai-boop/codexhost-pet-companion",
       "stars": 9,
-      "downloads": 150,
+      "downloads": 151,
       "categories": [
         "appearance",
         "workflow",
@@ -5218,7 +5218,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
       "stars": 43,
-      "downloads": 1083,
+      "downloads": 1084,
       "categories": [
         "tools",
         "workflow"
@@ -5493,7 +5493,7 @@
       "author": "mythezone",
       "repository": "https://github.com/mythezone/codexhost-ext-the-althing",
       "stars": 33,
-      "downloads": 1337,
+      "downloads": 1338,
       "categories": [
         "workflow",
         "tools"
