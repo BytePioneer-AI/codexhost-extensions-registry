@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T10:12:35.483Z",
+  "generatedAt": "2027-01-02T10:17:19.086Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -2844,7 +2844,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
       "stars": 17,
-      "downloads": 357,
+      "downloads": 358,
       "categories": [
         "workflow",
         "tools"
@@ -2921,8 +2921,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 55,
-      "downloads": 1540,
+      "stars": 56,
+      "downloads": 1541,
       "categories": [
         "workflow",
         "tools",
@@ -3540,8 +3540,8 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 33,
-      "downloads": 1275,
+      "stars": 34,
+      "downloads": 1276,
       "categories": [
         "integrations",
         "tools",
@@ -5063,8 +5063,8 @@
       },
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
-      "stars": 69,
-      "downloads": 12092,
+      "stars": 70,
+      "downloads": 12093,
       "categories": [
         "interface",
         "workflow"
@@ -5145,7 +5145,7 @@
       "author": "codexhost",
       "repository": "https://github.com/BytePioneer-AI/codexhost-ext-sidebar-thread-tree-lite",
       "stars": 36,
-      "downloads": 29757,
+      "downloads": 29758,
       "categories": [
         "interface",
         "workflow"
@@ -5217,8 +5217,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 43,
-      "downloads": 1087,
+      "stars": 44,
+      "downloads": 1088,
       "categories": [
         "tools",
         "workflow"
