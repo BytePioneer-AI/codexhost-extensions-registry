@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T00:52:08.065Z",
+  "generatedAt": "2027-01-02T00:57:35.856Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1041,7 +1041,7 @@
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/tabpond",
       "stars": 38,
-      "downloads": 1344,
+      "downloads": 1345,
       "categories": [
         "interface",
         "workflow"
@@ -2766,7 +2766,7 @@
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-knowledge-base",
       "stars": 6,
-      "downloads": 69,
+      "downloads": 70,
       "categories": [
         "workflow",
         "tools",
@@ -5064,7 +5064,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 69,
-      "downloads": 12082,
+      "downloads": 12083,
       "categories": [
         "interface",
         "workflow"
