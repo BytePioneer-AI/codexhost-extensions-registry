@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T00:07:15.427Z",
+  "generatedAt": "2027-01-02T00:12:03.359Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -1250,8 +1250,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-claude-style",
-      "stars": 29,
-      "downloads": 696,
+      "stars": 30,
+      "downloads": 697,
       "categories": [
         "appearance",
         "interface"
@@ -2843,8 +2843,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-memory",
-      "stars": 16,
-      "downloads": 342,
+      "stars": 17,
+      "downloads": 343,
       "categories": [
         "workflow",
         "tools"
@@ -2921,8 +2921,8 @@
       },
       "author": "lonehsigle",
       "repository": "https://github.com/lonehsigle/codexhost-group-task-board",
-      "stars": 54,
-      "downloads": 1513,
+      "stars": 55,
+      "downloads": 1515,
       "categories": [
         "workflow",
         "tools",
@@ -3310,8 +3310,8 @@
       },
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/magpie-manager",
-      "stars": 7,
-      "downloads": 113,
+      "stars": 8,
+      "downloads": 114,
       "categories": [
         "tools",
         "integrations"
@@ -3540,8 +3540,8 @@
       },
       "author": "ErkundenSie",
       "repository": "https://github.com/ErkundenSie/codexhost-mcp-hub",
-      "stars": 32,
-      "downloads": 1270,
+      "stars": 33,
+      "downloads": 1271,
       "categories": [
         "integrations",
         "tools",
@@ -4104,8 +4104,8 @@
       },
       "author": "mrytsr",
       "repository": "https://github.com/mrytsr/codexhost-phone-tweaks",
-      "stars": 1,
-      "downloads": 85,
+      "stars": 2,
+      "downloads": 86,
       "categories": [
         "interface"
       ],
@@ -4365,8 +4365,8 @@
       },
       "author": "Solren-zhen",
       "repository": "https://github.com/Solren-zhen/codexhost-prompt-enhancement",
-      "stars": 25,
-      "downloads": 482,
+      "stars": 26,
+      "downloads": 483,
       "categories": [
         "workflow",
         "tools"
@@ -5064,7 +5064,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-sidebar-thread-tree",
       "stars": 69,
-      "downloads": 12081,
+      "downloads": 12082,
       "categories": [
         "interface",
         "workflow"
@@ -5217,8 +5217,8 @@
       },
       "author": "yuanruoyu515",
       "repository": "https://github.com/yuanruoyu515/skill-duck",
-      "stars": 42,
-      "downloads": 1074,
+      "stars": 43,
+      "downloads": 1075,
       "categories": [
         "tools",
         "workflow"
