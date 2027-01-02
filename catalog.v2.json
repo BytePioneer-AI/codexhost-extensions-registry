@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T09:57:00.814Z",
+  "generatedAt": "2027-01-02T10:12:35.483Z",
   "extensions": [
     {
       "id": "a2a-mail",
@@ -3745,7 +3745,7 @@
       "author": "sduhantao-maker",
       "repository": "https://github.com/sduhantao-maker/codexhost-thinkshift",
       "stars": 25,
-      "downloads": 942,
+      "downloads": 943,
       "categories": [
         "interface"
       ],
@@ -3822,7 +3822,7 @@
       "author": "ABC-xiaoxuan",
       "repository": "https://github.com/ABC-xiaoxuan/codexhost-next-prompt",
       "stars": 12,
-      "downloads": 158,
+      "downloads": 159,
       "categories": [
         "workflow",
         "tools",
